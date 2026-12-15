@@ -194,6 +194,9 @@
 | [hungary-double-pass-audit.md](hungary-double-pass-audit.md) | ダブルパス監査と生産性（ハンガリー深掘り） | 1 |
 | [greece-anagennisi-programme.md](greece-anagennisi-programme.md) | アナゲニシ、子ども中心と年齢別の試合形式（ギリシャ深掘り） | 1 |
 | [turkey-altinordu-model.md](turkey-altinordu-model.md) | アルティノルドゥの自前資源システム（トルコ深掘り） | 1 |
+| [serbia-partizan-school.md](serbia-partizan-school.md) | パルチザンのユース・スクール（セルビア深掘り） | 1 |
+| [bosnia-sarajevo-academy.md](bosnia-sarajevo-academy.md) | FKサラエボ・アカデミー、閉じた練習と年齢別のコーチ役割（ボスニア深掘り） | 1 |
+| [montenegro-fscg-model.md](montenegro-fscg-model.md) | 小国の連盟モデル、全クラブ訪問の診断と連盟負担のコーディネーター（モンテネグロ深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
