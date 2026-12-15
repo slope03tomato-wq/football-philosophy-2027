@@ -185,6 +185,9 @@
 | [switzerland-team-ticino.md](switzerland-team-ticino.md) | チーム・ティチーノ（スイス伊語圏深掘り）。州連合の20年と再編 | 1 |
 | [japan-jfa-academy.md](japan-jfa-academy.md) | JFAアカデミー（日本深掘り）。個の育成と2つの寄宿モデル | 1 |
 | [usa-development-academy-standards.md](usa-development-academy-standards.md) | 開発アカデミーの基準（アメリカ深掘り）。練習と試合の比率の逆転 | 1 |
+| [canada-excel-system.md](canada-excel-system.md) | EXCELシステム（カナダ深掘り）。標準カリキュラムと四隅モデル | 1 |
+| [canada-sport-etudes-quebec.md](canada-sport-etudes-quebec.md) | スポール・エチュード（カナダ仏語圏深掘り）。省認定と時間割の解放 | 1 |
+| [australia-skill-acquisition-phase.md](australia-skill-acquisition-phase.md) | スキル獲得フェーズ（オーストラリア深掘り）。4つのコアスキルとGIG | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
