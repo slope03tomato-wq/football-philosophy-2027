@@ -123,6 +123,9 @@
 | [egypt-talent-projects.md](egypt-talent-projects.md) | 才能発掘プロジェクト（エジプト）。クラブに残したまま国のセンターで強化する | 1 |
 | [morocco-mohammed-vi-academy.md](morocco-mohammed-vi-academy.md) | ムハンマド6世アカデミー（モロッコ）。15,000人から37人と共通のアイデンティティ | 1 |
 | [algeria-paradou-barefoot.md](algeria-paradou-barefoot.md) | 裸足のトレーニング（アルジェリア・パラドゥ）。制約から生まれた哲学 | 1 |
+| [israel-israeli-way.md](israel-israeli-way.md) | イスラエルの道。試合は子どものもの、コーチは指示を減らす | 1 |
+| [uzbekistan-state-system.md](uzbekistan-state-system.md) | 国家設計の育成システム（ウズベキスタン）。地域アカデミー網とデジタル選抜 | 1 |
+| [kazakhstan-qj-league.md](kazakhstan-qj-league.md) | QJリーグ（カザフスタン）。若年リーグをプロ水準で運営する | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
