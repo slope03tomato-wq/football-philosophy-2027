@@ -9,3 +9,4 @@
 | [off-ball/](off-ball/INDEX.md) | オフボールの動きと位置 | 2 |
 | [defending/](defending/INDEX.md) | 守備の原則。コンパクトさ、プレスのきっかけ、マークの方式 | 3 |
 | set-pieces.md（予定） | セットプレーの原則（局面側の詳細は `01-phases/set-pieces.md` と相互参照。移行元の資料にまとまった記述が無かったため未着手） | 1 |
+| [positional-play.md](positional-play.md) | ポジショナルプレー（カテゴリ直下）。位置で優位を作る保持の原則。ローテーション収集の初回分（スペイン／スペイン語） | 1 |
