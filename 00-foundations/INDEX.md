@@ -218,6 +218,9 @@
 | [hongkong-taiwan-funding-leagues.md](hongkong-taiwan-funding-leagues.md) | 政府資金と再編（香港）・青年リーグの創設（台湾）深掘り | 1 |
 | [indonesia-filanesia-implementation.md](indonesia-filanesia-implementation.md) | フィラネシアの実装と評価（インドネシア深掘り） | 1 |
 | [malaysia-nfdp-amd.md](malaysia-nfdp-amd.md) | NFDPとモクタル・ダハリ・アカデミー（マレーシア深掘り） | 1 |
+| [singapore-utr-governance.md](singapore-utr-governance.md) | UTRの統治と継続性（シンガポール深掘り） | 1 |
+| [thailand-tds-leading-academy.md](thailand-tds-leading-academy.md) | FIFA TDSと単一ID登録（タイ深掘り） | 1 |
+| [vietnam-two-models.md](vietnam-two-models.md) | 2つのモデル、裸足のJMGと工程のPVF（ベトナム深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
