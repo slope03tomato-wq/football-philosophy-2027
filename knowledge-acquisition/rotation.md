@@ -119,7 +119,10 @@
 - **2巡目深掘り 004 イングランド（実施済み）** — 型①イングランドDNAとレベル1
 - **2巡目深掘り 005 イタリア（実施済み）** — 型①CFTの10の前提
 - **2巡目深掘り 006 フランス（実施済み）** — 型①ラベル・ジューヌ（クラブ審査）
-- **2巡目深掘り 007 ポルトガル（次）** — 未着手
+- **2巡目深掘り 007 ポルトガル（実施済み）** — 型①FPF育成機関の認証（星と9基準）
+- **2巡目深掘り 008 ブラジル（実施済み）** — 型③育成クラブ証明書（法律の定義）
+- **2巡目深掘り 009 アルゼンチン（実施済み）** — 型③ベレス「ラ・ファブリカ」
+- **2巡目深掘り 010 ベルギー（オランダ語）（次）** — 未着手
 
 ## 順番リスト（第1巡）
 
@@ -388,3 +391,6 @@
 | 2026-12-16 | 004 イングランド 2巡目深掘り／英語（型①公式資料） | FA（イングランドDNAとレベル1）（イングランド／英語） | [00-foundations/england-dna-level1.md](../00-foundations/england-dna-level1.md) | なし |
 | 2026-12-16 | 005 イタリア 2巡目深掘り／イタリア語（型①公式資料） | FIGC（CFTの10の前提）（イタリア／イタリア語） | [00-foundations/italy-cft-presupposti.md](../00-foundations/italy-cft-presupposti.md) | なし |
 | 2026-12-16 | 006 フランス 2巡目深掘り／フランス語（型①公式資料） | FFF（ラベル・ジューヌ）（フランス／フランス語） | [00-foundations/france-label-jeunes.md](../00-foundations/france-label-jeunes.md) | なし |
+| 2026-12-16 | 007 ポルトガル 2巡目深掘り／ポルトガル語（型①公式資料） | FPF（育成機関の認証）（ポルトガル／ポルトガル語） | [00-foundations/portugal-fpf-certification.md](../00-foundations/portugal-fpf-certification.md) | なし |
+| 2026-12-16 | 008 ブラジル 2巡目深掘り／ポルトガル語（型③理論解説） | CBF（育成クラブ証明書）（ブラジル／ポルトガル語） | [00-foundations/brazil-clube-formador-certificate.md](../00-foundations/brazil-clube-formador-certificate.md) | なし |
+| 2026-12-16 | 009 アルゼンチン 2巡目深掘り／スペイン語（型③理論解説） | ベレス（ラ・ファブリカ）（アルゼンチン／スペイン語） | [00-foundations/argentina-velez-la-fabrica.md](../00-foundations/argentina-velez-la-fabrica.md) | なし |

@@ -158,6 +158,9 @@
 | [england-dna-level1.md](england-dna-level1.md) | イングランドDNAの運搬者（深掘り）。レベル1と4要素 | 1 |
 | [italy-cft-presupposti.md](italy-cft-presupposti.md) | 10の前提（イタリア深掘り）。検証の問いでセッションを測る | 1 |
 | [france-label-jeunes.md](france-label-jeunes.md) | ラベル・ジューヌ（フランス深掘り）。クラブ全体の審査 | 1 |
+| [portugal-fpf-certification.md](portugal-fpf-certification.md) | 育成機関の認証（ポルトガル深掘り）。9基準100点と星 | 1 |
+| [brazil-clube-formador-certificate.md](brazil-clube-formador-certificate.md) | 育成クラブ証明書（ブラジル深掘り）。法律が育成を定義 | 1 |
+| [argentina-velez-la-fabrica.md](argentina-velez-la-fabrica.md) | ラ・ファブリカ（アルゼンチン深掘り）。継続する育成政策 | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
