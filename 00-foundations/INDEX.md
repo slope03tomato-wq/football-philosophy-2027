@@ -132,6 +132,9 @@
 | [new-zealand-whole-of-football.md](new-zealand-whole-of-football.md) | ホール・オブ・フットボール（ニュージーランド）。形式の標準化と2.0 | 1 |
 | [ethiopia-journey-2029.md](ethiopia-journey-2029.md) | 旅程2029（エチオピア）。選手1人にボール1つと感情を排したタレントID | 1 |
 | [kenya-fkf-acakoro.md](kenya-fkf-acakoro.md) | 寄宿型ハイパフォーマンス（ケニア）。協会と民間アカデミーの覚書 | 1 |
+| [nigeria-coach-education-decentralisation.md](nigeria-coach-education-decentralisation.md) | コーチ教育の地方分散（ナイジェリア）。課程は玄関先に来る | 1 |
+| [ghana-football-dna.md](ghana-football-dna.md) | ガーナ・フットボールDNA。哲学を地区のコーチ経由でU-13に埋め込む | 1 |
+| [cameroon-dtn.md](cameroon-dtn.md) | 国家技術局DTN（カメルーン）。規範と管理、3層の技術センター | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
