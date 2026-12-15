@@ -197,6 +197,9 @@
 | [serbia-partizan-school.md](serbia-partizan-school.md) | パルチザンのユース・スクール（セルビア深掘り） | 1 |
 | [bosnia-sarajevo-academy.md](bosnia-sarajevo-academy.md) | FKサラエボ・アカデミー、閉じた練習と年齢別のコーチ役割（ボスニア深掘り） | 1 |
 | [montenegro-fscg-model.md](montenegro-fscg-model.md) | 小国の連盟モデル、全クラブ訪問の診断と連盟負担のコーディネーター（モンテネグロ深掘り） | 1 |
+| [north-macedonia-ffm-hybrid-system.md](north-macedonia-ffm-hybrid-system.md) | FFMの段階的システム、ハイブリッドとプレーアップ（北マケドニア深掘り） | 1 |
+| [slovenia-nzs-football-class.md](slovenia-nzs-football-class.md) | NZSフットボール・クラス、学校の中の学級（スロベニア深掘り） | 1 |
+| [albania-demand-side-rules.md](albania-demand-side-rules.md) | 需要側の設計、若手の先発義務と連盟アカデミーのリーグ参加（アルバニア深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
