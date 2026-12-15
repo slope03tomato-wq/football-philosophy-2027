@@ -147,6 +147,9 @@
 | [dominican-republic-licence-ladder.md](dominican-republic-licence-ladder.md) | ライセンスのはしご（ドミニカ共和国）。2030年から義務化 | 1 |
 | [ecuador-idv-method.md](ecuador-idv-method.md) | メトドIDV（エクアドル）。個別計画、毎日の指標、60%ルール | 1 |
 | [peru-plan-2027-2030.md](peru-plan-2027-2030.md) | 計画2027–2030（ペルー）。出場時間の義務と放映権の配分 | 1 |
+| [uruguay-onfi-baby-futbol.md](uruguay-onfi-baby-futbol.md) | ベビーフットボール（ウルグアイ）。13歳までを連盟から独立 | 1 |
+| [paraguay-cardif.md](paraguay-cardif.md) | CARDIF（パラグアイ）。全クラブの育成が連盟の屋根の下で | 1 |
+| [trinidad-ttfa-regional-hub.md](trinidad-ttfa-regional-hub.md) | 地域のハブ（トリニダード・トバゴ）。カリブ海初のプロライセンス | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
