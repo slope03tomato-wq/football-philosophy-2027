@@ -13,4 +13,6 @@
 | [pressing.md](pressing.md) | プレス。奪いにいく守備の定義と表し方 | 1 |
 | [transition-attack.md](transition-attack.md) | 攻撃への切り替わり。奪回直後の状態と数え方 | 1 |
 | [transition-defence.md](transition-defence.md) | 守備への切り替わり。レストディフェンスとカウンタープレス | 1 |
+| [priority-principles-france.md](priority-principles-france.md) | 局面の優先原則（フランス育成）。U11〜U14の優先順位の付け方（FFF方法論ガイド） | 1 |
+| [build-up-zone-belgium.md](build-up-zone-belgium.md) | リローンチ・ゾーン。育成年代で組み立てを仕込む（ACFF） | 1 |
 | set-pieces.md（予定） | セットプレー。攻撃・守備の原則（移行元の資料にまとまった記述が無かったため未着手） | 1 |

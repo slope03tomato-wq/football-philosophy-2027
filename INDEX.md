@@ -5,12 +5,12 @@
 
 | カテゴリ | L0サマリー | ノート数 |
 |---|---|---|
-| [00-foundations](00-foundations/INDEX.md) | 基礎。用語・ピッチ区画・数的優位。定義はここを正とする。技術マップ（全883ノード）もここに置く | 7＋技術マップ883ノード |
-| [01-phases](01-phases/INDEX.md) | 局面。ビルドアップ→前進→ファイナルサード、守備ブロックとプレス、両トランジション、セットプレー | 8（＋予定1） |
-| [02-principles](02-principles/INDEX.md) | 原則。パス・オフボール・守備・セットプレー。横パスは目的必須 | 10（＋予定1） |
+| [00-foundations](00-foundations/INDEX.md) | 基礎。用語・ピッチ区画・数的優位。定義はここを正とする。技術マップ（全883ノード）もここに置く | 30＋技術マップ883ノード |
+| [01-phases](01-phases/INDEX.md) | 局面。ビルドアップ→前進→ファイナルサード、守備ブロックとプレス、両トランジション、セットプレー | 10（＋予定1） |
+| [02-principles](02-principles/INDEX.md) | 原則。パス・オフボール・守備・セットプレー。横パスは目的必須 | 15（＋予定1） |
 | [03-systems](03-systems/INDEX.md) | システムと噛み合わせ。システム同士の相性は `matchups/` で個別に扱う | 4（予定）＋噛み合わせ |
 | [04-roles](04-roles/INDEX.md) | 選手ロール。アンカー、インテリオール、ウイングバック、フォルス9など | 4（予定） |
-| [05-analysis](05-analysis/INDEX.md) | 分析指標。xG、PPDA、フィールドティルトなどの定義と使い方 | 1（＋予定2） |
+| [05-analysis](05-analysis/INDEX.md) | 分析指標。xG、PPDA、フィールドティルトなどの定義と使い方 | 2（＋予定2） |
 | [06-memory](06-memory/INDEX.md) | L2。日記・判断ログ。判断の経緯と振り返りの層 | ログ形式 |
 | [templates](templates/INDEX.md) | ノートの雛形（原則→判断基準→プレー例の3点セット） | 1 |
 | [knowledge-acquisition](knowledge-acquisition/INDEX.md) | 運用層。知識の集め方（国・言語ローテーション台帳、情報源マップ）。知識の本体は置かない | 運用 |

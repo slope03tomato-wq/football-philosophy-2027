@@ -5,33 +5,45 @@
 ## 状態と進め方
 
 - 状態は3つだけ: **未着手**／**収集中**（その停車地の資料をあたっている途中）／**一巡済み**（下記の完了条件を満たした）
+- **半永久の前提（2026-12-16 ユーザー補足）**: この収集は半永久的に続く営みであり、停車地に終わりはない。どの国にも資料は無数にあるため、一巡は通過点にすぎず、ローテーションが戻ってくるたびにさらに深掘りする。状態の表記も「一巡済み・深掘り継続」とし、「ドイツ完了」のような終わりの言い方はしない
 - 停車地は1つずつ順番に進める。同時に複数の停車地へ着手しない
 - **一巡の完了条件**: その言語圏で、①協会・連盟の公式指導資料、②指導者教育のページ、③戦術理論の解説、の3つの型を少なくとも1件ずつあたり、得られた知識をノートとしてストックしたこと。入口が見つからない型は「見つからなかった」とこの台帳へ記録して次へ進む（無いことの証明とは書かない）
 - 全停車地を一巡したら、先頭から第2巡に入る。第2巡では第1巡で薄かった型（学術論文・実践者記録など）を厚くする
 - 停車地の中で複数の国をまとめた行は、行の中に書かれた順番に各国をあたる
-- **ペースの目安ライン**: 1ルーティンで停車地10件分・新規ノート最低30件（2026-12-15に当初案の10倍化）。届かない場合は理由を報告へ書く。薄いノートの量産はせず、3点セット・出典・競合併記の形を満たさないものは数えない（運用の正本は [INDEX.md](INDEX.md) の「ペースの最低ライン」節）
+- **ペースの目安ライン**: 1ルーティンで停車地10件分・新規ノート最低30件（2026-12-15に当初案の10倍化）。これは「終わらせるための量」ではなく「回し続けるペース」の目安である（2026-12-16に位置づけ直し）。届かない場合は理由を報告へ書く。薄いノートの量産はせず、3点セット・出典・競合併記の形を満たさないものは数えない（運用の正本は [INDEX.md](INDEX.md) の「ペースの最低ライン」節）
 
 ## 現在の対象
 
-- **001 スペイン／スペイン語（一巡済み）** — 3型（①公式資料＝RFEF教材、②指導者教育＝MBP／Coaches' Voice、③理論解説＝DAWO）を各1件以上あたってノート化し、完了条件を満たした
-- **002 ドイツ／ドイツ語（収集中）** — 型①公式資料（DFBアカデミー）から2ノートをストック済み。型②指導者教育・型③理論解説は未着手
+- **001 スペイン／スペイン語（一巡済み・深掘り継続）** — 3型（①公式資料＝RFEF教材、②指導者教育＝MBP／Coaches' Voice、③理論解説＝DAWO）を各1件以上あたってノート化し、一巡の条件を満たした
+- **002 ドイツ／ドイツ語（一巡済み・深掘り継続）** — 型①DFBアカデミー（既存2ノート＋指導者教育の設計原則）、型②DFBアカデミーのライセンス制度、型③Spielverlagerung系の理論解説（ゲーゲンプレッシング、プレッシングの高さ）をあたって一巡
+- **003 オランダ／オランダ語（一巡済み・深掘り継続）** — 型①KNVB公式ビジョン文書（ザイスト・ヴィジョン）、型②KNVBの指導事例（ランドマーク）、型③レストディフェンスの理論解説・研究をあたって一巡
+- **004 イングランド／英語（一巡済み・深掘り継続）** — 型①The FA（イングランドDNA、指導の基礎）、型③Coaches' Voice／プレミアリーグ等のカウンタープレス計測をあたって一巡
+- **005 イタリア／イタリア語（一巡済み・深掘り継続）** — 型①FIGC SGS（エボリューション・プログラム）、型②FIGC指導教本（セッション設計）、型③L'Ultimo Uomo（人への志向）をあたって一巡
+- **006 フランス／フランス語（一巡済み・深掘り継続）** — 型①FFF／DTN（育成モデル）、型②FFF方法論ガイド（局面の優先原則）とグローバル・メソッド、型③にあたる育成モデルの解説をあたって一巡
+- **007 ポルトガル／ポルトガル語（一巡済み・深掘り継続）** — 型①FPFポルトガル・フットボール・スクール、型③戦術的ピリオダイゼーションとモルフォサイクル（フラーデの理論）をあたって一巡
+- **008 ブラジル／ポルトガル語（一巡済み・深掘り継続）** — 型①CBFアカデミー、型②ウニヴェルシダージ・ド・フチボウ、型③複雑系としてのゲーム観をあたって一巡
+- **009 アルゼンチン／スペイン語（一巡済み・深掘り継続）** — 型①ATFAの指導者養成、型③二大学派（メノッティ派／ビラルド派）と戦術家／選手派の系譜をあたって一巡
+- **010 ベルギー／オランダ語（一巡済み・深掘り継続）** — 型①RBFA／Voetbal Vlaanderenの育成ビジョン、型②指導者のdo's & don'ts、遅熟の選手への配慮をあたって一巡
+- **011 ベルギー／フランス語（一巡済み・深掘り継続）** — 型①ACFF「若年層の育成」、ゾーンの哲学とリローンチ・ゾーンをあたって一巡
+- **012 クロアチア／クロアチア語（一巡済み・深掘り継続）** — 型①ディナモ・ザグレブ公式（方法論）、型③ザグレブ学派と全国カリキュラムのケーススタディをあたって一巡。クロアチア語そのものの一次資料は次巡の深掘り対象
+- **013 デンマーク／デンマーク語（次）** — 未着手。次回バッチの先頭
 
 ## 順番リスト（第1巡）
 
 | # | 国・地域 | 言語パス | 状態 |
 |---|---|---|---|
 | 001 | スペイン | スペイン語 | 一巡済み |
-| 002 | ドイツ | ドイツ語 | 収集中 |
-| 003 | オランダ | オランダ語 | 未着手 |
-| 004 | イングランド | 英語 | 未着手 |
-| 005 | イタリア | イタリア語 | 未着手 |
-| 006 | フランス | フランス語 | 未着手 |
-| 007 | ポルトガル | ポルトガル語（ポルトガル） | 未着手 |
-| 008 | ブラジル | ポルトガル語（ブラジル） | 未着手 |
-| 009 | アルゼンチン | スペイン語（アルゼンチン） | 未着手 |
-| 010 | ベルギー | オランダ語（ベルギー） | 未着手 |
-| 011 | ベルギー | フランス語（ベルギー） | 未着手 |
-| 012 | クロアチア | クロアチア語 | 未着手 |
+| 002 | ドイツ | ドイツ語 | 一巡済み |
+| 003 | オランダ | オランダ語 | 一巡済み |
+| 004 | イングランド | 英語 | 一巡済み |
+| 005 | イタリア | イタリア語 | 一巡済み |
+| 006 | フランス | フランス語 | 一巡済み |
+| 007 | ポルトガル | ポルトガル語（ポルトガル） | 一巡済み |
+| 008 | ブラジル | ポルトガル語（ブラジル） | 一巡済み |
+| 009 | アルゼンチン | スペイン語（アルゼンチン） | 一巡済み |
+| 010 | ベルギー | オランダ語（ベルギー） | 一巡済み |
+| 011 | ベルギー | フランス語（ベルギー） | 一巡済み |
+| 012 | クロアチア | クロアチア語 | 一巡済み |
 | 013 | デンマーク | デンマーク語 | 未着手 |
 | 014 | ノルウェー | ノルウェー語 | 未着手 |
 | 015 | スウェーデン | スウェーデン語 | 未着手 |
@@ -129,3 +141,34 @@
 | 2026-12-15 | 001 スペイン／スペイン語（型②指導者教育・追加） | The Coaches' Voice（スペイン語版）「Salida de balón: principales estructuras」（スペイン／スペイン語） | [01-phases/build-up-structures.md](../01-phases/build-up-structures.md) | あり（ノート内に併記: 人数を集める構造への推しと留保） |
 | 2026-12-15 | 002 ドイツ／ドイツ語（型①公式資料） | DFB-Akademie「"Wie wir trainieren, so spielen wir!"（Trainingsphilosophie Deutschland）」（ドイツ／ドイツ語） | [00-foundations/training-philosophy.md](../00-foundations/training-philosophy.md) | なし |
 | 2026-12-15 | 002 ドイツ／ドイツ語（型①公式資料・追加） | DFB-Akademie「Philosophie（Talententwicklung）」（ドイツ／ドイツ語） | [00-foundations/individual-quality.md](../00-foundations/individual-quality.md) | あり（ノート内に併記: 個人優先（DFB）と集団理解の土台（RFEF）の強調点の競合） |
+| 2026-12-16 | 002 ドイツ／ドイツ語（型②指導者教育） | DFB-Akademie「Trainer*in Ausbildung／Lizenzstufen」（ドイツ／ドイツ語、A／Pro／A+ライセンスの設計） | [00-foundations/coach-education-principles.md](../00-foundations/coach-education-principles.md) | なし |
+| 2026-12-16 | 002 ドイツ／ドイツ語（型③理論解説） | Spielverlagerung 系のゲーゲンプレッシング解説（ドイツ／ドイツ語圏の理論） | [02-principles/defending/gegenpressing.md](../02-principles/defending/gegenpressing.md) | あり（即時奪回と落として構える判断の併記） |
+| 2026-12-16 | 002 ドイツ／ドイツ語（型③理論解説・追加） | shipperland.de（ラルフ・ペーターの引用を含む）／Spielverlagerung（ドイツ／ドイツ語） | [02-principles/defending/pressing-heights.md](../02-principles/defending/pressing-heights.md) | なし |
+| 2026-12-16 | 003 オランダ／オランダ語（型①公式資料） | KNVB「Zeister Visie」公式ビジョン文書（オランダ／オランダ語） | [00-foundations/zeister-visie.md](../00-foundations/zeister-visie.md) | なし |
+| 2026-12-16 | 003 オランダ／オランダ語（型③理論解説） | areacopa／voetbalfocus、Forcher et al. 2023（ブンデスリーガのレストディフェンス研究）（オランダ／オランダ語・英語） | [02-principles/defending/rest-defence-structure.md](../02-principles/defending/rest-defence-structure.md) | あり（人数の固定と可変の併記） |
+| 2026-12-16 | 003 オランダ／オランダ語（型②指導者教育） | KNVB の指導事例（Van Gool、ランドマークの指導）（オランダ／オランダ語） | [02-principles/off-ball/landmarks.md](../02-principles/off-ball/landmarks.md) | なし |
+| 2026-12-16 | 004 イングランド／英語（型①公式資料） | The FA「England DNA」（イングランド／英語） | [00-foundations/england-dna.md](../00-foundations/england-dna.md) | なし |
+| 2026-12-16 | 004 イングランド／英語（型①・②） | The FA「Coaching Fundamentals／Core Strategies」（イングランド／英語） | [00-foundations/coaching-fundamentals-england.md](../00-foundations/coaching-fundamentals-england.md) | なし |
+| 2026-12-16 | 004 イングランド／英語（型③理論解説） | The Coaches' Voice／Premier League／The Pressing Zone（カウンタープレスの計測）（イングランド／英語） | [05-analysis/counter-press-measurement.md](../05-analysis/counter-press-measurement.md) | あり（定義の幅そのものを併記。指標の限界の節あり） |
+| 2026-12-16 | 005 イタリア／イタリア語（型①公式資料） | FIGC SGS「Evolution Programme」（イタリア／イタリア語） | [00-foundations/evolution-programme.md](../00-foundations/evolution-programme.md) | なし |
+| 2026-12-16 | 005 イタリア／イタリア語（型③理論解説） | L'Ultimo Uomo（人への志向の解説）（イタリア／イタリア語） | [02-principles/defending/man-orientation.md](../02-principles/defending/man-orientation.md) | あり（ゾーンとの対比を併記） |
+| 2026-12-16 | 005 イタリア／イタリア語（型②指導者教育） | FIGC 指導教本（youcoach 経由）（イタリア／イタリア語） | [00-foundations/session-design-italy.md](../00-foundations/session-design-italy.md) | なし |
+| 2026-12-16 | 006 フランス／フランス語（型①公式資料） | FFF／DTN（Fournier インタビュー。単一のゲームモデルを持たない設計）（フランス／フランス語） | [00-foundations/french-development-model.md](../00-foundations/french-development-model.md) | あり（統一モデルを持つ国との対比を併記） |
+| 2026-12-16 | 006 フランス／フランス語（型②指導者教育） | FFF 方法論ガイド（U11〜U14）（フランス／フランス語） | [01-phases/priority-principles-france.md](../01-phases/priority-principles-france.md) | なし |
+| 2026-12-16 | 006 フランス／フランス語（型②・追加） | FFF（Blaquart のグローバル・メソッド、BEF の構造）（フランス／フランス語） | [00-foundations/coach-education-france.md](../00-foundations/coach-education-france.md) | なし |
+| 2026-12-16 | 007 ポルトガル／ポルトガル語（型③理論解説） | フラーデの戦術的ピリオダイゼーション（coach-os／bcoach 経由）（ポルトガル／ポルトガル語圏の理論） | [00-foundations/tactical-periodization.md](../00-foundations/tactical-periodization.md) | あり（従来型ピリオダイゼーションとの対比を併記） |
+| 2026-12-16 | 007 ポルトガル／ポルトガル語（型③・追加） | モルフォサイクルの解説（ポルトガル／ポルトガル語圏の理論） | [00-foundations/morphocycle.md](../00-foundations/morphocycle.md) | なし |
+| 2026-12-16 | 007 ポルトガル／ポルトガル語（型①公式資料） | FPF「Portugal Football School」（2017年設立、FMH-ULisboa の修士課程）（ポルトガル／ポルトガル語） | [00-foundations/portugal-football-school.md](../00-foundations/portugal-football-school.md) | なし |
+| 2026-12-16 | 008 ブラジル／ポルトガル語（型①公式資料） | CBF Academy（ライセンス C／B／A／PRO の時間数と費用への批判を含む）（ブラジル／ポルトガル語） | [00-foundations/cbf-academy.md](../00-foundations/cbf-academy.md) | あり（制度への批判を併記） |
+| 2026-12-16 | 008 ブラジル／ポルトガル語（型②指導者教育） | Universidade do Futebol（民間の知識基盤）（ブラジル／ポルトガル語） | [00-foundations/universidade-do-futebol.md](../00-foundations/universidade-do-futebol.md) | なし |
+| 2026-12-16 | 008 ブラジル／ポルトガル語（型③理論解説） | UDF「ゲームを複雑系として見る」（分析の5つのレベル）（ブラジル／ポルトガル語） | [00-foundations/game-as-complex-system.md](../00-foundations/game-as-complex-system.md) | なし |
+| 2026-12-16 | 009 アルゼンチン／スペイン語（型③理論解説） | メノッティ派とビラルド派の系譜解説（アルゼンチン／スペイン語） | [00-foundations/two-schools-argentina.md](../00-foundations/two-schools-argentina.md) | あり（二大学派そのものを併記） |
+| 2026-12-16 | 009 アルゼンチン／スペイン語（型③・追加） | 戦術家と選手派の系譜、スカローニの統合（アルゼンチン／スペイン語） | [00-foundations/tactics-vs-strategy.md](../00-foundations/tactics-vs-strategy.md) | あり（両派を併記） |
+| 2026-12-16 | 009 アルゼンチン／スペイン語（型①公式資料） | ATFA（3年制のはしご C120h／B180h／A240h／PRO300h、CONMEBOL 承認）（アルゼンチン／スペイン語） | [00-foundations/atfa-coach-education.md](../00-foundations/atfa-coach-education.md) | なし |
+| 2026-12-16 | 010 ベルギー／オランダ語（型①公式資料） | RBFA／Voetbal Vlaanderen「De opleidingsvisie」（FUN と formation、学習ライン、試合形式の改革史）（ベルギー／オランダ語） | [00-foundations/belgium-development-vision.md](../00-foundations/belgium-development-vision.md) | なし |
+| 2026-12-16 | 010 ベルギー／オランダ語（型①・追加） | RBFA／Voetbal Vlaanderen 育成ビジョン（遅熟の選手と出生月効果への配慮）（ベルギー／オランダ語） | [00-foundations/late-developers.md](../00-foundations/late-developers.md) | あり（早期選抜の効率との緊張を併記） |
+| 2026-12-16 | 011 ベルギー／フランス語（型①公式資料） | ACFF「La formation des jeunes en ACFF」（2019-2020年版。ゾーンの哲学）（ベルギー／フランス語） | [00-foundations/zone-philosophy-belgium.md](../00-foundations/zone-philosophy-belgium.md) | なし |
+| 2026-12-16 | 011 ベルギー／フランス語（型①・追加） | ACFF「Évolution des formats de jeu 2021-2022」（リローンチ・ゾーン、Festifoot）（ベルギー／フランス語） | [01-phases/build-up-zone-belgium.md](../01-phases/build-up-zone-belgium.md) | なし |
+| 2026-12-16 | 012 クロアチア／クロアチア語（型③理論解説） | coach-os「Inside Dinamo Zagreb」（ヒトレツ＝カツィアン校、技術の文化）（クロアチア／英語版ケーススタディ） | [00-foundations/zagreb-school.md](../00-foundations/zagreb-school.md) | なし |
+| 2026-12-16 | 012 クロアチア／クロアチア語（型③・追加） | coach-os（ヨザクによる HNS 全国カリキュラム化、4つの柱、5つの発達目標）（クロアチア／英語版ケーススタディ） | [00-foundations/national-curriculum-croatia.md](../00-foundations/national-curriculum-croatia.md) | なし |
+| 2026-12-16 | 012 クロアチア／クロアチア語（型①公式資料） | GNK Dinamo Zagreb 公式（Capellas のアカデミー計画。哲学、4-3-3、2030年50%目標）（クロアチア／英語） | [00-foundations/dinamo-methodology.md](../00-foundations/dinamo-methodology.md) | なし |

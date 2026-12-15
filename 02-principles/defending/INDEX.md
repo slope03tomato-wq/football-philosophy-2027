@@ -6,3 +6,7 @@
 | [compactness.md](compactness.md) | コンパクトネス。縦幅・横幅・ライン間隔・選手間距離の測り方 | 1 |
 | [pressing-triggers.md](pressing-triggers.md) | プレスのきっかけ。開始条件の表し方（構える状態と寄せる行動の分離） | 1 |
 | [marking.md](marking.md) | マークの方式。マンツーマン／ゾーンマークと、チャレンジアンドカバーの分担 | 1 |
+| [gegenpressing.md](gegenpressing.md) | ゲーゲンプレッシング。奪回そのものをプレーメイカーにする考え方（ドイツの系譜） | 1 |
+| [pressing-heights.md](pressing-heights.md) | プレッシングの高さ。ハイプレスとミドルプレス（ラルフ・ペーター） | 1 |
+| [rest-defence-structure.md](rest-defence-structure.md) | レストディフェンスの構造。人数と配置（KNVB／ブンデスリーガ研究） | 1 |
+| [man-orientation.md](man-orientation.md) | 人への志向。イタリア式の参照点の置き方（L'Ultimo Uomo） | 1 |
