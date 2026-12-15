@@ -206,6 +206,9 @@
 | [russia-chertanovo-academy.md](russia-chertanovo-academy.md) | チェルタノヴォ、市営の無料寄宿学校と頂点のトップチーム（ロシア深掘り） | 1 |
 | [lithuania-lff-certification.md](lithuania-lff-certification.md) | LFF認証とモバイル・コーチ（リトアニア深掘り） | 1 |
 | [latvia-metta-dual-career.md](latvia-metta-dual-career.md) | FSメッタ、学校・クラブ・大学の三角形（ラトビア深掘り） | 1 |
+| [estonia-ejl-academy-flora.md](estonia-ejl-academy-flora.md) | EJLアカデミーとフローラ、クラブ横断の学校（エストニア深掘り） | 1 |
+| [finland-sha-monitoring.md](finland-sha-monitoring.md) | サミ・ヒーピア・アカデミー、発達モニタリング（フィンランド深掘り） | 1 |
+| [iceland-model-coaching-density.md](iceland-model-coaching-density.md) | アイスランド・モデル、コーチの密度と屋内ホール（アイスランド深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
