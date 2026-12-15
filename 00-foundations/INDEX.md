@@ -161,6 +161,9 @@
 | [portugal-fpf-certification.md](portugal-fpf-certification.md) | 育成機関の認証（ポルトガル深掘り）。9基準100点と星 | 1 |
 | [brazil-clube-formador-certificate.md](brazil-clube-formador-certificate.md) | 育成クラブ証明書（ブラジル深掘り）。法律が育成を定義 | 1 |
 | [argentina-velez-la-fabrica.md](argentina-velez-la-fabrica.md) | ラ・ファブリカ（アルゼンチン深掘り）。継続する育成政策 | 1 |
+| [belgium-double-pass-audit.md](belgium-double-pass-audit.md) | ダブルパス監査（ベルギー深掘り）。第三者が実地で審査 | 1 |
+| [belgium-acff-bridge.md](belgium-acff-bridge.md) | FUNと育成の橋（ベルギー仏語圏深掘り）。ゾーンの哲学 | 1 |
+| [croatia-dinamo-vision-2030.md](croatia-dinamo-vision-2030.md) | システムが優勝する（クロアチア深掘り）。ビジョン2030 | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
