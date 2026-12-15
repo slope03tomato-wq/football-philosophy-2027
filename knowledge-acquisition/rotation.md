@@ -116,7 +116,10 @@
 - **2巡目深掘り 001 スペイン（実施済み）** — 型③二つの資格ルートとディプロマ／ライセンスの分離
 - **2巡目深掘り 002 ドイツ（実施済み）** — 型①子どもフットボール改革（新しい試合形式）
 - **2巡目深掘り 003 オランダ（実施済み）** — 型②Rinusとカデルコーチ（41,000人の認定）
-- **2巡目深掘り 004 イングランド（次）** — 未着手
+- **2巡目深掘り 004 イングランド（実施済み）** — 型①イングランドDNAとレベル1
+- **2巡目深掘り 005 イタリア（実施済み）** — 型①CFTの10の前提
+- **2巡目深掘り 006 フランス（実施済み）** — 型①ラベル・ジューヌ（クラブ審査）
+- **2巡目深掘り 007 ポルトガル（次）** — 未着手
 
 ## 順番リスト（第1巡）
 
@@ -382,3 +385,6 @@
 | 2026-12-16 | 001 スペイン 2巡目深掘り／スペイン語（型③理論解説） | RFEF（資格の二つの道）（スペイン／スペイン語） | [00-foundations/spain-dual-route-licensing.md](../00-foundations/spain-dual-route-licensing.md) | なし |
 | 2026-12-16 | 002 ドイツ 2巡目深掘り／ドイツ語（型①公式資料） | DFB（子どもフットボール改革）（ドイツ／ドイツ語） | [00-foundations/germany-spielformen-reform.md](../00-foundations/germany-spielformen-reform.md) | なし |
 | 2026-12-16 | 003 オランダ 2巡目深掘り／オランダ語（型②実践解説） | KNVB（Rinusとカデルコーチ）（オランダ／オランダ語） | [00-foundations/netherlands-rinus-kadercoach.md](../00-foundations/netherlands-rinus-kadercoach.md) | なし |
+| 2026-12-16 | 004 イングランド 2巡目深掘り／英語（型①公式資料） | FA（イングランドDNAとレベル1）（イングランド／英語） | [00-foundations/england-dna-level1.md](../00-foundations/england-dna-level1.md) | なし |
+| 2026-12-16 | 005 イタリア 2巡目深掘り／イタリア語（型①公式資料） | FIGC（CFTの10の前提）（イタリア／イタリア語） | [00-foundations/italy-cft-presupposti.md](../00-foundations/italy-cft-presupposti.md) | なし |
+| 2026-12-16 | 006 フランス 2巡目深掘り／フランス語（型①公式資料） | FFF（ラベル・ジューヌ）（フランス／フランス語） | [00-foundations/france-label-jeunes.md](../00-foundations/france-label-jeunes.md) | なし |

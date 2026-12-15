@@ -155,6 +155,9 @@
 | [spain-dual-route-licensing.md](spain-dual-route-licensing.md) | 二つの道（スペイン深掘り）。連盟ルートと教育省ルート | 1 |
 | [germany-spielformen-reform.md](germany-spielformen-reform.md) | 子どもフットボール改革（ドイツ深掘り）。得点ごとの交代 | 1 |
 | [netherlands-rinus-kadercoach.md](netherlands-rinus-kadercoach.md) | すべての子どもに認定コーチを（オランダ深掘り）。Rinusと増幅器 | 1 |
+| [england-dna-level1.md](england-dna-level1.md) | イングランドDNAの運搬者（深掘り）。レベル1と4要素 | 1 |
+| [italy-cft-presupposti.md](italy-cft-presupposti.md) | 10の前提（イタリア深掘り）。検証の問いでセッションを測る | 1 |
+| [france-label-jeunes.md](france-label-jeunes.md) | ラベル・ジューヌ（フランス深掘り）。クラブ全体の審査 | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
