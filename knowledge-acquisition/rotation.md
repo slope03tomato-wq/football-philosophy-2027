@@ -26,7 +26,43 @@
 - **010 ベルギー／オランダ語（一巡済み・深掘り継続）** — 型①RBFA／Voetbal Vlaanderenの育成ビジョン、型②指導者のdo's & don'ts、遅熟の選手への配慮をあたって一巡
 - **011 ベルギー／フランス語（一巡済み・深掘り継続）** — 型①ACFF「若年層の育成」、ゾーンの哲学とリローンチ・ゾーンをあたって一巡
 - **012 クロアチア／クロアチア語（一巡済み・深掘り継続）** — 型①ディナモ・ザグレブ公式（方法論）、型③ザグレブ学派と全国カリキュラムのケーススタディをあたって一巡。クロアチア語そのものの一次資料は次巡の深掘り対象
-- **013 デンマーク／デンマーク語（次）** — 未着手。次回バッチの先頭
+- **013 デンマーク／デンマーク語（一巡済み・深掘り継続）** — 型①DBUの子どもサッカーの姿勢、型②指導者教育（C1/C2分割と子ども発達トレーナー）、型③ボールへの喜びの理論をあたって一巡。トレーニング切り口のバッチで実施
+- **014 ノルウェー／ノルウェー語（一巡済み・深掘り継続）** — 型①NFFスポーツ基盤（赤い糸）、型②実践近接の指導者教育、型③代表学校の設計をあたって一巡
+- **015 スウェーデン／スウェーデン語（一巡済み・深掘り継続）** — 型①選手育成計画SUP、型②形式連動の指導者資格、型③全国試合形式の運用をあたって一巡
+- **016 オーストリア／ドイツ語（一巡済み・深掘り継続）** — 型①育成コンセプト（4プロファイルブロック）、型②指導者教育（量より質）、型③オーストリアの道をあたって一巡
+- **017 スイス／ドイツ語（一巡済み・深掘り継続）** — 型①子どものサッカー（3L）、型②SFVとJ+Sの二重構造、型③Footecoの設計をあたって一巡
+- **018 スイス／フランス語（一巡済み・深掘り継続）** — 型①J+S仏語版の子どものサッカー、型③セッション構造の数値化（3 fois 3）をあたって一巡
+- **019 スイス／イタリア語（一巡済み・深掘り継続）** — 型①G+S/ASF伊語版の子どものサッカー理論と実践、型③Footeco原則の伊語版をあたって一巡
+- **020 日本／日本語（一巡済み・深掘り継続）** — 型①JFAトレセン制度とキッズプログラムをあたって一巡
+- **021 アメリカ合衆国／英語（一巡済み・深掘り継続）** — 型①US SoccerのPDI標準、型②グラスルーツ課程、型③遊び―練習―遊びの根拠研究をあたって一巡
+- **022 カナダ／英語（一巡済み・深掘り継続）** — 型①グラスルーツ標準、型③推奨トレーニングモデル（ステーション方式）をあたって一巡
+- **023 カナダ／フランス語（一巡済み・深掘り継続）** — 型①グラスルーツ標準仏語版、型②ケベックのクラブ開発センターをあたって一巡
+- **024 オーストラリア／英語（一巡済み・深掘り継続）** — 型①全国カリキュラム（ビルディングブロック）、型③GIGフレームワークをあたって一巡
+- **025 スコットランド／英語（一巡済み・深掘り継続）** — 型①パフォーマンススクール、型③Let Them Playと選手パスウェイをあたって一巡
+- **026 ウェールズ／英語（一巡済み・深掘り継続）** — 型①FAW全国シラバス（ウェルシュ・ウェイ）、型③ミニフットボール改革をあたって一巡
+- **027 アイルランド／英語（一巡済み・深掘り継続）** — 型①選手育成計画PDP、型②指導者教育パスウェイをあたって一巡
+- **028 北アイルランド／英語（一巡済み・深掘り継続）** — 型①小規模ゲームセンター、型②ユースサッカー枠組みをあたって一巡
+- **029 ポーランド／ポーランド語（一巡済み・深掘り継続）** — 型①AMO育成プログラム、型②学校認証プログラムをあたって一巡
+- **030 チェコ／チェコ語（一巡済み・深掘り継続）** — 型①FAČRグラスルーツ戦略、型③トレーニング内容の配分比率とフライングコーチをあたって一巡
+- **031 スロバキア／スロバキア語（一巡済み・深掘り継続）** — 型①幼稚園プロジェクト「一緒にゴールを決めよう」とグラスルーツリーダー資格をあたって一巡
+- **032 ハンガリー／ハンガリー語（一巡済み・深掘り継続）** — 型①ボジク・プログラムをあたって一巡
+- **033 ギリシャ／ギリシャ語（一巡済み・深掘り継続）** — 型①EPO「遊ぶ―楽しむ―学ぶ」と再生計画をあたって一巡
+- **034 トルコ／トルコ語（一巡済み・深掘り継続）** — 型①サッカー発展プロジェクト（学校サッカーとアカデミー義務化）をあたって一巡
+- **035 セルビア／セルビア語（一巡済み・深掘り継続）** — 型①地域コーディネーター制度、型③サッカー学校の設計をあたって一巡
+- **036 ボスニア・ヘルツェゴビナ／ボスニア語（一巡済み・深掘り継続）** — 型②指導者教育センターの規則（ライセンス時間数）をあたって一巡
+- **037 モンテネグロ／モンテネグロ語（一巡済み・深掘り継続）** — 型①フットボールスクールの独自路線、型③健全な関係プロジェクトをあたって一巡
+- **038 北マケドニア／マケドニア語（一巡済み・深掘り継続）** — 型①FFMアカデミーの設計をあたって一巡
+- **039 スロベニア／スロベニア語（一巡済み・深掘り継続）** — 型②UEFAユースBの課程設計をあたって一巡
+- **040 アルバニア／アルバニア語（一巡済み・深掘り継続）** — 型①FSHFのアクセス戦略（教育は権利、用具と費用の無償化）をあたって一巡
+- **041 ルーマニア／ルーマニア語（一巡済み・深掘り継続）** — 型①FRF育成ビジョン、型②UEFA Bジュニア（バイオバンディング）をあたって一巡
+- **042 ブルガリア／ブルガリア語（一巡済み・深掘り継続）** — 型③BFS若年選手育成コンセプトの解説をあたって一巡
+- **043 ウクライナ／ウクライナ語（一巡済み・深掘り継続）** — 型①UAF発展センター、型②地域セミナー網をあたって一巡
+- **044 ロシア／ロシア語（一巡済み・深掘り継続）** — 型①RFS「学校のサッカー」5要素モデルをあたって一巡
+- **045 リトアニア／リトアニア語（一巡済み・深掘り継続）** — 型①LFF技術部門戦略（認証とモバイルアカデミー）、型③Auri-Dohm方法論をあたって一巡
+- **046 ラトビア／ラトビア語（一巡済み・深掘り継続）** — 型①集中アカデミーのパイロット、型②地域セミナーをあたって一巡
+- **047 エストニア／エストニア語（一巡済み・深掘り継続）** — 型①EJL政策文書「コーチを焦点に」をあたって一巡
+- **048 フィンランド／フィンランド語（一巡済み・深掘り継続）** — 型①Kaikki Pelaaプログラム、型③幼児期フェーズのコーチングラインをあたって一巡
+- **049 アイスランド／アイスランド語（次）** — 未着手。次回バッチの先頭
 
 ## 順番リスト（第1巡）
 
@@ -44,42 +80,42 @@
 | 010 | ベルギー | オランダ語（ベルギー） | 一巡済み |
 | 011 | ベルギー | フランス語（ベルギー） | 一巡済み |
 | 012 | クロアチア | クロアチア語 | 一巡済み |
-| 013 | デンマーク | デンマーク語 | 未着手 |
-| 014 | ノルウェー | ノルウェー語 | 未着手 |
-| 015 | スウェーデン | スウェーデン語 | 未着手 |
-| 016 | オーストリア | ドイツ語（オーストリア） | 未着手 |
-| 017 | スイス | ドイツ語（スイス） | 未着手 |
-| 018 | スイス | フランス語（スイス） | 未着手 |
-| 019 | スイス | イタリア語（スイス） | 未着手 |
-| 020 | 日本 | 日本語 | 未着手 |
-| 021 | アメリカ合衆国 | 英語（アメリカ） | 未着手 |
-| 022 | カナダ | 英語（カナダ） | 未着手 |
-| 023 | カナダ | フランス語（カナダ） | 未着手 |
-| 024 | オーストラリア | 英語（オーストラリア） | 未着手 |
-| 025 | スコットランド | 英語（スコットランド） | 未着手 |
-| 026 | ウェールズ | ウェールズ語／英語 | 未着手 |
-| 027 | アイルランド | 英語／アイルランド語 | 未着手 |
-| 028 | 北アイルランド | 英語 | 未着手 |
-| 029 | ポーランド | ポーランド語 | 未着手 |
-| 030 | チェコ | チェコ語 | 未着手 |
-| 031 | スロバキア | スロバキア語 | 未着手 |
-| 032 | ハンガリー | ハンガリー語 | 未着手 |
-| 033 | ギリシャ | ギリシャ語 | 未着手 |
-| 034 | トルコ | トルコ語 | 未着手 |
-| 035 | セルビア | セルビア語 | 未着手 |
-| 036 | ボスニア・ヘルツェゴビナ | ボスニア語 | 未着手 |
-| 037 | モンテネグロ | モンテネグロ語 | 未着手 |
-| 038 | 北マケドニア | マケドニア語 | 未着手 |
-| 039 | スロベニア | スロベニア語 | 未着手 |
-| 040 | アルバニア／コソボ | アルバニア語 | 未着手 |
-| 041 | ルーマニア／モルドバ | ルーマニア語 | 未着手 |
-| 042 | ブルガリア | ブルガリア語 | 未着手 |
-| 043 | ウクライナ | ウクライナ語 | 未着手 |
-| 044 | ロシア／ベラルーシ | ロシア語 | 未着手 |
-| 045 | リトアニア | リトアニア語 | 未着手 |
-| 046 | ラトビア | ラトビア語 | 未着手 |
-| 047 | エストニア | エストニア語 | 未着手 |
-| 048 | フィンランド | フィンランド語 | 未着手 |
+| 013 | デンマーク | デンマーク語 | 一巡済み |
+| 014 | ノルウェー | ノルウェー語 | 一巡済み |
+| 015 | スウェーデン | スウェーデン語 | 一巡済み |
+| 016 | オーストリア | ドイツ語（オーストリア） | 一巡済み |
+| 017 | スイス | ドイツ語（スイス） | 一巡済み |
+| 018 | スイス | フランス語（スイス） | 一巡済み |
+| 019 | スイス | イタリア語（スイス） | 一巡済み |
+| 020 | 日本 | 日本語 | 一巡済み |
+| 021 | アメリカ合衆国 | 英語（アメリカ） | 一巡済み |
+| 022 | カナダ | 英語（カナダ） | 一巡済み |
+| 023 | カナダ | フランス語（カナダ） | 一巡済み |
+| 024 | オーストラリア | 英語（オーストラリア） | 一巡済み |
+| 025 | スコットランド | 英語（スコットランド） | 一巡済み |
+| 026 | ウェールズ | ウェールズ語／英語 | 一巡済み |
+| 027 | アイルランド | 英語／アイルランド語 | 一巡済み |
+| 028 | 北アイルランド | 英語 | 一巡済み |
+| 029 | ポーランド | ポーランド語 | 一巡済み |
+| 030 | チェコ | チェコ語 | 一巡済み |
+| 031 | スロバキア | スロバキア語 | 一巡済み |
+| 032 | ハンガリー | ハンガリー語 | 一巡済み |
+| 033 | ギリシャ | ギリシャ語 | 一巡済み |
+| 034 | トルコ | トルコ語 | 一巡済み |
+| 035 | セルビア | セルビア語 | 一巡済み |
+| 036 | ボスニア・ヘルツェゴビナ | ボスニア語 | 一巡済み |
+| 037 | モンテネグロ | モンテネグロ語 | 一巡済み |
+| 038 | 北マケドニア | マケドニア語 | 一巡済み |
+| 039 | スロベニア | スロベニア語 | 一巡済み |
+| 040 | アルバニア／コソボ | アルバニア語 | 一巡済み |
+| 041 | ルーマニア／モルドバ | ルーマニア語 | 一巡済み |
+| 042 | ブルガリア | ブルガリア語 | 一巡済み |
+| 043 | ウクライナ | ウクライナ語 | 一巡済み |
+| 044 | ロシア／ベラルーシ | ロシア語 | 一巡済み |
+| 045 | リトアニア | リトアニア語 | 一巡済み |
+| 046 | ラトビア | ラトビア語 | 一巡済み |
+| 047 | エストニア | エストニア語 | 一巡済み |
+| 048 | フィンランド | フィンランド語 | 一巡済み |
 | 049 | アイスランド | アイスランド語 | 未着手 |
 | 050 | フェロー諸島 | フェロー語／デンマーク語 | 未着手 |
 | 051 | ジョージア | ジョージア語 | 未着手 |
@@ -172,3 +208,65 @@
 | 2026-12-16 | 012 クロアチア／クロアチア語（型③理論解説） | coach-os「Inside Dinamo Zagreb」（ヒトレツ＝カツィアン校、技術の文化）（クロアチア／英語版ケーススタディ） | [00-foundations/zagreb-school.md](../00-foundations/zagreb-school.md) | なし |
 | 2026-12-16 | 012 クロアチア／クロアチア語（型③・追加） | coach-os（ヨザクによる HNS 全国カリキュラム化、4つの柱、5つの発達目標）（クロアチア／英語版ケーススタディ） | [00-foundations/national-curriculum-croatia.md](../00-foundations/national-curriculum-croatia.md) | なし |
 | 2026-12-16 | 012 クロアチア／クロアチア語（型①公式資料） | GNK Dinamo Zagreb 公式（Capellas のアカデミー計画。哲学、4-3-3、2030年50%目標）（クロアチア／英語） | [00-foundations/dinamo-methodology.md](../00-foundations/dinamo-methodology.md) | なし |
+| 2026-12-16 | 013 デンマーク／デンマーク語（型①公式資料） | DBU「子どものサッカーの姿勢」（デンマーク／デンマーク語） | [00-foundations/denmark-childrens-football.md](../00-foundations/denmark-childrens-football.md) | なし |
+| 2026-12-16 | 013 デンマーク／デンマーク語（型②指導者教育） | DBU「指導者の10戒」（デンマーク／デンマーク語） | [00-foundations/coach-commandments-denmark.md](../00-foundations/coach-commandments-denmark.md) | なし |
+| 2026-12-16 | 013 デンマーク／デンマーク語（型③理論解説） | DBU／Right to Dream（ボールへの喜び）（デンマーク／デンマーク語・英語） | [00-foundations/boldglaede-denmark.md](../00-foundations/boldglaede-denmark.md) | なし |
+| 2026-12-16 | 013 デンマーク／デンマーク語（型②・追加） | DBU（指導者教育の構造と子ども発達トレーナー）（デンマーク／デンマーク語） | [00-foundations/coach-education-denmark.md](../00-foundations/coach-education-denmark.md) | なし |
+| 2026-12-16 | 014 ノルウェー／ノルウェー語（型①公式資料） | NFF「Sportslig plattform（赤い糸）」（ノルウェー／ノルウェー語） | [00-foundations/norway-red-thread.md](../00-foundations/norway-red-thread.md) | なし |
+| 2026-12-16 | 014 ノルウェー／ノルウェー語（型②指導者教育） | NFF（グラスルーツトレーナーとトレーナー指導員）（ノルウェー／ノルウェー語） | [00-foundations/coach-education-norway.md](../00-foundations/coach-education-norway.md) | なし |
+| 2026-12-16 | 014 ノルウェー／ノルウェー語（型③理論解説） | NFF「Landslagsskolen計画書」（ノルウェー／ノルウェー語） | [00-foundations/landslagsskolen-norway.md](../00-foundations/landslagsskolen-norway.md) | なし |
+| 2026-12-16 | 015 スウェーデン／スウェーデン語（型①公式資料） | SvFF「選手育成計画SUP」（スウェーデン／スウェーデン語） | [00-foundations/sweden-player-development-plan.md](../00-foundations/sweden-player-development-plan.md) | なし |
+| 2026-12-16 | 015 スウェーデン／スウェーデン語（型③理論解説） | SvFF（全国試合形式とセッション例）（スウェーデン／スウェーデン語） | [00-foundations/sweden-game-formats.md](../00-foundations/sweden-game-formats.md) | なし |
+| 2026-12-16 | 015 スウェーデン／スウェーデン語（型②指導者教育） | SvFF（形式連動の資格とフットボール開発者）（スウェーデン／スウェーデン語） | [00-foundations/coach-education-sweden.md](../00-foundations/coach-education-sweden.md) | なし |
+| 2026-12-16 | 016 オーストリア／ドイツ語（型①公式資料） | ÖFB「育成コンセプト10〜14歳」（オーストリア／ドイツ語） | [00-foundations/austria-development-concept.md](../00-foundations/austria-development-concept.md) | なし |
+| 2026-12-16 | 016 オーストリア／ドイツ語（型①・追加） | ÖFB「オーストリアの道」（オーストリア／ドイツ語） | [00-foundations/austria-way.md](../00-foundations/austria-way.md) | なし |
+| 2026-12-16 | 016 オーストリア／ドイツ語（型②指導者教育） | ÖFB／国立スポーツアカデミー（指導者教育の設計）（オーストリア／ドイツ語） | [00-foundations/coach-education-austria.md](../00-foundations/coach-education-austria.md) | なし |
+| 2026-12-16 | 017 スイス／ドイツ語（型①公式資料） | SFV「子どものサッカー」（スイス／ドイツ語） | [00-foundations/switzerland-childrens-football.md](../00-foundations/switzerland-childrens-football.md) | なし |
+| 2026-12-16 | 017 スイス／ドイツ語（型③理論解説） | SFV「Footeco」（スイス／ドイツ語） | [00-foundations/footeco-switzerland.md](../00-foundations/footeco-switzerland.md) | なし |
+| 2026-12-16 | 017 スイス／ドイツ語（型②指導者教育） | SFV／J+S（指導者教育の二重構造）（スイス／ドイツ語） | [00-foundations/coach-education-switzerland.md](../00-foundations/coach-education-switzerland.md) | なし |
+| 2026-12-16 | 018 スイス／フランス語（型①公式資料） | ASF／J+S仏語版「子どものサッカー月間テーマ」「3 fois 3」（スイス／フランス語） | [00-foundations/switzerland-session-architecture.md](../00-foundations/switzerland-session-architecture.md) | あり（スイス国内の3文書で枠組みが異なる点をノート内に併記） |
+| 2026-12-16 | 019 スイス／イタリア語（型①公式資料） | G+S／ASF伊語版「子どものサッカー：理論と実践」（スイス／イタリア語） | [00-foundations/ticino-italian-principles.md](../00-foundations/ticino-italian-principles.md) | なし |
+| 2026-12-16 | 020 日本／日本語（型①公式資料） | JFA「トレセン認定制度」（日本／日本語） | [00-foundations/japan-tracen-system.md](../00-foundations/japan-tracen-system.md) | なし |
+| 2026-12-16 | 020 日本／日本語（型①・追加） | JFA「キッズプログラム／プレーヤーズファースト」（日本／日本語） | [00-foundations/japan-kids-programme.md](../00-foundations/japan-kids-programme.md) | なし |
+| 2026-12-16 | 021 アメリカ／英語（型③理論解説） | US Soccer（遊び―練習―遊びの研究資料）（アメリカ／英語） | [00-foundations/usa-play-practice-play.md](../00-foundations/usa-play-practice-play.md) | なし |
+| 2026-12-16 | 021 アメリカ／英語（型①公式資料） | US Soccer（PDIと小規模ゲーム標準）（アメリカ／英語） | [00-foundations/usa-small-sided-standards.md](../00-foundations/usa-small-sided-standards.md) | なし |
+| 2026-12-16 | 022 カナダ／英語（型①公式資料） | Canada Soccer「グラスルーツ標準」（カナダ／英語） | [00-foundations/canada-grassroots-standards.md](../00-foundations/canada-grassroots-standards.md) | なし |
+| 2026-12-16 | 022 カナダ／英語（型③理論解説） | Canada Soccer「Pathway Coach's Tool Kit」（カナダ／英語） | [00-foundations/canada-preferred-training-model.md](../00-foundations/canada-preferred-training-model.md) | なし |
+| 2026-12-16 | 023 カナダ／フランス語（型①公式資料） | Canada Soccer「グラスルーツ標準仏語版」／Soccer Québec「CDC」（カナダ／フランス語） | [00-foundations/canada-quebec-cdc.md](../00-foundations/canada-quebec-cdc.md) | なし |
+| 2026-12-16 | 024 オーストラリア／英語（型①公式資料） | FFA「全国カリキュラム」（オーストラリア／英語） | [00-foundations/australia-building-blocks.md](../00-foundations/australia-building-blocks.md) | なし |
+| 2026-12-16 | 024 オーストラリア／英語（型③理論解説） | SAPガイド／MiniRoosテンプレート（GIG）（オーストラリア／英語） | [00-foundations/australia-gig-framework.md](../00-foundations/australia-gig-framework.md) | なし |
+| 2026-12-16 | 025 スコットランド／英語（型①公式資料） | SFA「パフォーマンススクール」（スコットランド／英語） | [00-foundations/scotland-performance-schools.md](../00-foundations/scotland-performance-schools.md) | なし |
+| 2026-12-16 | 025 スコットランド／英語（型③理論解説） | SFA「Let Them Play／選手パスウェイ」（スコットランド／英語） | [00-foundations/scotland-let-them-play.md](../00-foundations/scotland-let-them-play.md) | なし |
+| 2026-12-16 | 026 ウェールズ／英語（型①公式資料） | FAW「全国シラバス（ウェルシュ・ウェイ）」（ウェールズ／英語） | [00-foundations/wales-welsh-way.md](../00-foundations/wales-welsh-way.md) | なし |
+| 2026-12-16 | 026 ウェールズ／英語（型③理論解説） | The Coach Diary（ミニフットボール改革のインタビュー）（ウェールズ／英語） | [00-foundations/wales-mini-football.md](../00-foundations/wales-mini-football.md) | あり（ノート内に併記） |
+| 2026-12-16 | 027 アイルランド／英語（型①公式資料） | FAI「選手育成計画PDP」（アイルランド／英語） | [00-foundations/ireland-player-development-plan.md](../00-foundations/ireland-player-development-plan.md) | なし |
+| 2026-12-16 | 027 アイルランド／英語（型②指導者教育） | FAI／FIFA Training Centre（指導者教育パスウェイ）（アイルランド／英語） | [00-foundations/ireland-coach-education-pathway.md](../00-foundations/ireland-coach-education-pathway.md) | なし |
+| 2026-12-16 | 028 北アイルランド／英語（型①公式資料） | Irish FA（小規模ゲームセンター）（北アイルランド／英語） | [00-foundations/northern-ireland-ssg-centres.md](../00-foundations/northern-ireland-ssg-centres.md) | なし |
+| 2026-12-16 | 028 北アイルランド／英語（型①・追加） | Irish FA／UEFA（ユースサッカー枠組み）（北アイルランド／英語） | [00-foundations/northern-ireland-youth-framework.md](../00-foundations/northern-ireland-youth-framework.md) | なし |
+| 2026-12-16 | 029 ポーランド／ポーランド語（型①公式資料） | PZPN／AMO「育成プログラム」（ポーランド／ポーランド語） | [00-foundations/poland-amo-programme.md](../00-foundations/poland-amo-programme.md) | なし |
+| 2026-12-16 | 029 ポーランド／ポーランド語（型①・追加） | PZPN「学校認証プログラム」（ポーランド／ポーランド語） | [00-foundations/poland-school-certification.md](../00-foundations/poland-school-certification.md) | なし |
+| 2026-12-16 | 030 チェコ／チェコ語（型③理論解説） | Můj první gól「クラブ冊子」（チェコ／チェコ語） | [00-foundations/czechia-training-content-ratios.md](../00-foundations/czechia-training-content-ratios.md) | なし |
+| 2026-12-16 | 030 チェコ／チェコ語（型①公式資料） | FAČR「グラスルーツ戦略」（チェコ／チェコ語） | [00-foundations/czechia-flying-coaches.md](../00-foundations/czechia-flying-coaches.md) | なし |
+| 2026-12-16 | 031 スロバキア／スロバキア語（型①公式資料） | SFZ「一緒にゴールを決めよう」（スロバキア／スロバキア語） | [00-foundations/slovakia-dajme-spolu-gol.md](../00-foundations/slovakia-dajme-spolu-gol.md) | なし |
+| 2026-12-16 | 032 ハンガリー／ハンガリー語（型①公式資料） | MLSZ／UEFA（ボジク・プログラム）（ハンガリー／ハンガリー語・英語） | [00-foundations/hungary-bozsik-programme.md](../00-foundations/hungary-bozsik-programme.md) | なし |
+| 2026-12-16 | 033 ギリシャ／ギリシャ語（型①公式資料） | EPO「遊ぶ―楽しむ―学ぶ／再生計画」（ギリシャ／ギリシャ語） | [00-foundations/greece-play-enjoy-learn.md](../00-foundations/greece-play-enjoy-learn.md) | なし |
+| 2026-12-16 | 034 トルコ／トルコ語（型①公式資料） | TFF「サッカー発展プロジェクト」（トルコ／トルコ語） | [00-foundations/turkey-development-project.md](../00-foundations/turkey-development-project.md) | なし |
+| 2026-12-16 | 035 セルビア／セルビア語（型①公式資料） | FSS（地域コーディネーター制度のインタビュー）（セルビア／セルビア語） | [00-foundations/serbia-regional-coordinators.md](../00-foundations/serbia-regional-coordinators.md) | なし |
+| 2026-12-16 | 035 セルビア／セルビア語（型③理論解説） | FSS（サッカー学校の設計）（セルビア／セルビア語） | [00-foundations/serbia-winter-school.md](../00-foundations/serbia-winter-school.md) | なし |
+| 2026-12-16 | 036 ボスニア／ボスニア語（型②指導者教育） | NFSBiH「指導者教育センター規則」（ボスニア／ボスニア語） | [00-foundations/bosnia-coach-education-centre.md](../00-foundations/bosnia-coach-education-centre.md) | あり（実践例として早期グルーピングのクラブ事例を併記） |
+| 2026-12-16 | 037 モンテネグロ／モンテネグロ語（型①公式資料） | Vijesti（フットボールスクールのインタビュー）（モンテネグロ／モンテネグロ語） | [00-foundations/montenegro-football-school.md](../00-foundations/montenegro-football-school.md) | なし |
+| 2026-12-16 | 037 モンテネグロ／モンテネグロ語（型①・追加） | FSCG／UEFA（健全な関係プロジェクト）（モンテネグロ／モンテネグロ語・英語） | [00-foundations/montenegro-healthy-relationships.md](../00-foundations/montenegro-healthy-relationships.md) | なし |
+| 2026-12-16 | 038 北マケドニア／マケドニア語（型①公式資料） | FFM（アカデミーの設計）（北マケドニア／マケドニア語） | [00-foundations/north-macedonia-ffm-academy.md](../00-foundations/north-macedonia-ffm-academy.md) | なし |
+| 2026-12-16 | 039 スロベニア／スロベニア語（型②指導者教育） | NZS「UEFAユースB募集要項」（スロベニア／スロベニア語） | [00-foundations/slovenia-uefa-youth-b.md](../00-foundations/slovenia-uefa-youth-b.md) | なし |
+| 2026-12-16 | 040 アルバニア／アルバニア語（型①公式資料） | FSHF／UEFA（アクセス戦略）（アルバニア／英語・アルバニア語） | [00-foundations/albania-access-design.md](../00-foundations/albania-access-design.md) | なし |
+| 2026-12-16 | 041 ルーマニア／ルーマニア語（型①公式資料） | FRF（育成ビジョンの解説）（ルーマニア／ルーマニア語） | [00-foundations/romania-development-vision.md](../00-foundations/romania-development-vision.md) | なし |
+| 2026-12-16 | 041 ルーマニア／ルーマニア語（型②指導者教育） | FRF（UEFA Bジュニアのモジュール）（ルーマニア／ルーマニア語） | [00-foundations/romania-b-juniori-biobanding.md](../00-foundations/romania-b-juniori-biobanding.md) | なし |
+| 2026-12-16 | 042 ブルガリア／ブルガリア語（型③理論解説） | ViaSport（BFS若年選手育成コンセプトの解説）（ブルガリア／ブルガリア語） | [00-foundations/bulgaria-development-concept.md](../00-foundations/bulgaria-development-concept.md) | なし |
+| 2026-12-16 | 043 ウクライナ／ウクライナ語（型①公式資料） | UAF（発展センターと地域セミナー）（ウクライナ／ウクライナ語・英語） | [00-foundations/ukraine-development-centre.md](../00-foundations/ukraine-development-centre.md) | なし |
+| 2026-12-16 | 044 ロシア／ロシア語（型①公式資料） | RFS（学校のサッカー／会長プログラム）（ロシア／ロシア語） | [00-foundations/russia-football-in-school.md](../00-foundations/russia-football-in-school.md) | なし |
+| 2026-12-16 | 045 リトアニア／リトアニア語（型①公式資料） | LFF（技術部門戦略2027–2030）（リトアニア／リトアニア語） | [00-foundations/lithuania-certification-ecosystem.md](../00-foundations/lithuania-certification-ecosystem.md) | なし |
+| 2026-12-16 | 045 リトアニア／リトアニア語（型③理論解説） | LFF／LSU（Auri-Dohm方法論）（リトアニア／リトアニア語） | [00-foundations/lithuania-auri-dohm.md](../00-foundations/lithuania-auri-dohm.md) | なし |
+| 2026-12-16 | 046 ラトビア／ラトビア語（型①公式資料） | LFF（集中アカデミーのパイロット）（ラトビア／英語・ラトビア語） | [00-foundations/latvia-centralised-academy.md](../00-foundations/latvia-centralised-academy.md) | なし |
+| 2026-12-16 | 047 エストニア／エストニア語（型①公式資料） | EJL（政策文書「コーチを焦点に」）（エストニア／エストニア語） | [00-foundations/estonia-coaches-in-focus.md](../00-foundations/estonia-coaches-in-focus.md) | なし |
+| 2026-12-16 | 048 フィンランド／フィンランド語（型①公式資料） | Palloliitto（Kaikki Pelaaプログラム）（フィンランド／フィンランド語） | [00-foundations/finland-kaikki-pelaa.md](../00-foundations/finland-kaikki-pelaa.md) | なし |
+| 2026-12-16 | 048 フィンランド／フィンランド語（型③理論解説） | Palloliitto（幼児期フェーズのコーチングライン）（フィンランド／フィンランド語） | [00-foundations/finland-childhood-phase.md](../00-foundations/finland-childhood-phase.md) | なし |

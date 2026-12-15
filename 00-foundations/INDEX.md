@@ -35,6 +35,68 @@
 | [zagreb-school.md](zagreb-school.md) | ザグレブ学派。技術の文化（ディナモ・ザグレブ） | 1 |
 | [national-curriculum-croatia.md](national-curriculum-croatia.md) | クロアチアの全国カリキュラム。学派の全国化（HNS） | 1 |
 | [dinamo-methodology.md](dinamo-methodology.md) | ディナモの方法論。現在の設計（クラブ公式） | 1 |
+| [denmark-childrens-football.md](denmark-childrens-football.md) | 子どものサッカー（デンマーク）。DBUの姿勢、25-50-25、選抜の先送り、全員が半分以上出場（HAK） | 1 |
+| [coach-commandments-denmark.md](coach-commandments-denmark.md) | 指導者の10戒（デンマーク）。ステーショントレーニング、早期のポジション固定をしない | 1 |
+| [boldglaede-denmark.md](boldglaede-denmark.md) | ボールへの喜び（デンマーク）。結果と切り離した子どもサッカーと人格第一の育成 | 1 |
+| [coach-education-denmark.md](coach-education-denmark.md) | 指導者教育（デンマーク）。UEFA C1/C2の分割と子ども発達トレーナーという専門職 | 1 |
+| [norway-red-thread.md](norway-red-thread.md) | 赤い糸（ノルウェー）。NFFのスポーツ基盤、結果でなくパフォーマンスを評価する | 1 |
+| [coach-education-norway.md](coach-education-norway.md) | 指導者教育（ノルウェー）。実践に近いゲーム中心の教育とトレーナー指導員 | 1 |
+| [landslagsskolen-norway.md](landslagsskolen-norway.md) | 代表学校（ノルウェー）。地域モデル、クラブ中立の補完環境、RRR | 1 |
+| [sweden-player-development-plan.md](sweden-player-development-plan.md) | 選手育成計画SUP（スウェーデン）。4レベルと特異性の原則 | 1 |
+| [sweden-game-formats.md](sweden-game-formats.md) | 全国試合形式（スウェーデン）。3対3から11対11への段階とセッション数 | 1 |
+| [coach-education-sweden.md](coach-education-sweden.md) | 指導者教育（スウェーデン）。試合形式に連動した資格とフットボール開発者 | 1 |
+| [austria-development-concept.md](austria-development-concept.md) | 育成コンセプト（オーストリア）。10〜14歳の4プロファイルブロックとLAZ | 1 |
+| [austria-way.md](austria-way.md) | オーストリアの道。子ども→LAZ→アカデミーの一本道とProject12 | 1 |
+| [coach-education-austria.md](coach-education-austria.md) | 指導者教育（オーストリア）。量より質、ユース実践年の義務 | 1 |
+| [switzerland-childrens-football.md](switzerland-childrens-football.md) | 子どものサッカー（スイス）。3L＝笑う・学ぶ・成し遂げる | 1 |
+| [footeco-switzerland.md](footeco-switzerland.md) | Footeco（スイス）。FE-12/13/14、リードクラブと地元クラブの二重環境 | 1 |
+| [coach-education-switzerland.md](coach-education-switzerland.md) | 指導者教育（スイス）。SFVとユーゲント+スポーツの二重構造 | 1 |
+| [switzerland-session-architecture.md](switzerland-session-architecture.md) | セッション設計（スイス仏語圏）。3L＝RARとJ+Sのブロック構造の数値化 | 1 |
+| [ticino-italian-principles.md](ticino-italian-principles.md) | 子どものサッカー（スイス伊語圏）。「3per3」と生物学的忍耐 | 1 |
+| [japan-tracen-system.md](japan-tracen-system.md) | トレセン制度（日本）。ピラミッド型の育成と認定比率 | 1 |
+| [japan-kids-programme.md](japan-kids-programme.md) | キッズプログラム（日本）。巡回指導とプレーヤーズファースト | 1 |
+| [usa-play-practice-play.md](usa-play-practice-play.md) | 遊び―練習―遊び（アメリカ）。グラスルーツのセッション型と意図的遊び | 1 |
+| [usa-small-sided-standards.md](usa-small-sided-standards.md) | 小規模ゲーム標準（アメリカ）。PDI、ビルドアウトライン、ヘディング制限 | 1 |
+| [canada-grassroots-standards.md](canada-grassroots-standards.md) | グラスルーツ標準（カナダ）。LTPD、リトリートライン、選抜の先送り | 1 |
+| [canada-preferred-training-model.md](canada-preferred-training-model.md) | 推奨トレーニングモデル（カナダ）。ステーションローテーションと4本柱 | 1 |
+| [canada-quebec-cdc.md](canada-quebec-cdc.md) | クラブ開発センター（ケベック）。開かれたグループと指導者比率 | 1 |
+| [australia-building-blocks.md](australia-building-blocks.md) | ビルディングブロック（オーストラリア）。全国カリキュラムの4段階と4つのコアスキル | 1 |
+| [australia-gig-framework.md](australia-gig-framework.md) | GIGフレームワーク（オーストラリア）。ゲーム―介入―ゲーム | 1 |
+| [scotland-performance-schools.md](scotland-performance-schools.md) | パフォーマンススクール（スコットランド）。学校時間割の中の毎日90分 | 1 |
+| [scotland-let-them-play.md](scotland-let-them-play.md) | プレーヤー・パスウェイ（スコットランド）。Let Them Playと楽しさの前提 | 1 |
+| [wales-welsh-way.md](wales-welsh-way.md) | ウェルシュ・ウェイ。全国シラバスと4段階 | 1 |
+| [wales-mini-football.md](wales-mini-football.md) | ミニフットボール（ウェールズ）。1997年から子どものリーグ戦なし | 1 |
+| [ireland-player-development-plan.md](ireland-player-development-plan.md) | 選手育成計画PDP（アイルランド）。U12まで順位表なし、全員50%出場 | 1 |
+| [ireland-coach-education-pathway.md](ireland-coach-education-pathway.md) | 指導者教育パスウェイ（アイルランド）。教える年代の課程から入る | 1 |
+| [northern-ireland-ssg-centres.md](northern-ireland-ssg-centres.md) | 小規模ゲームセンター（北アイルランド）。64会場とサイレント・サイドライン | 1 |
+| [northern-ireland-youth-framework.md](northern-ireland-youth-framework.md) | ユースサッカー枠組み（北アイルランド）。4本柱とフェスティバル形式 | 1 |
+| [poland-amo-programme.md](poland-amo-programme.md) | 育成プログラムAMO（ポーランド）。創造性・強度・個別化の3本柱 | 1 |
+| [poland-school-certification.md](poland-school-certification.md) | 学校認証プログラム（ポーランド）。星レベルと監視コーチ | 1 |
+| [czechia-training-content-ratios.md](czechia-training-content-ratios.md) | トレーニング内容の配分比率（チェコ）。年齢別の割合表 | 1 |
+| [czechia-flying-coaches.md](czechia-flying-coaches.md) | フライングコーチ（チェコ）。GTM網と移動デモンストレーション | 1 |
+| [slovakia-dajme-spolu-gol.md](slovakia-dajme-spolu-gol.md) | 一緒にゴールを決めよう（スロバキア）。幼稚園プロジェクトとグラスルーツリーダー | 1 |
+| [hungary-bozsik-programme.md](hungary-bozsik-programme.md) | ボジク・プログラム（ハンガリー）。大衆化→発掘→育成の階層 | 1 |
+| [greece-play-enjoy-learn.md](greece-play-enjoy-learn.md) | 遊ぶ―楽しむ―学ぶ（ギリシャ）。EPOの子ども中心の再生計画 | 1 |
+| [turkey-development-project.md](turkey-development-project.md) | サッカー発展プロジェクト（トルコ）。学校サッカーと教師への無料研修 | 1 |
+| [serbia-regional-coordinators.md](serbia-regional-coordinators.md) | 地域コーディネーター網（セルビア）。協会と地域をつなぐ職 | 1 |
+| [serbia-winter-school.md](serbia-winter-school.md) | セルビアのサッカー学校。キャンプの二部構成と代表の形の統一 | 1 |
+| [bosnia-coach-education-centre.md](bosnia-coach-education-centre.md) | 指導者教育センター（ボスニア）。ライセンス時間数と専門トラック | 1 |
+| [montenegro-football-school.md](montenegro-football-school.md) | フットボールスクール（モンテネグロ）。コーディネーター→メンターの二層監督 | 1 |
+| [montenegro-healthy-relationships.md](montenegro-healthy-relationships.md) | 健全な関係（モンテネグロ）。保護者調査から生まれた指導モジュール | 1 |
+| [north-macedonia-ffm-academy.md](north-macedonia-ffm-academy.md) | FFMアカデミー（北マケドニア）。全寮制・2世代制の協会アカデミー | 1 |
+| [slovenia-uefa-youth-b.md](slovenia-uefa-youth-b.md) | UEFAユースB（スロベニア）。移行期に特化した専門資格 | 1 |
+| [albania-access-design.md](albania-access-design.md) | アクセスの設計（アルバニア）。教育は権利、用具と費用を協会が持つ | 1 |
+| [romania-development-vision.md](romania-development-vision.md) | 育成ビジョン（ルーマニア）。最も重要な材料はコーチのメンタリティ | 1 |
+| [romania-b-juniori-biobanding.md](romania-b-juniori-biobanding.md) | UEFA Bジュニア（ルーマニア）。相対年齢効果とバイオバンディング | 1 |
+| [bulgaria-development-concept.md](bulgaria-development-concept.md) | 若年選手育成コンセプト（ブルガリア）。ピッチで学ぶ、間違う権利 | 1 |
+| [ukraine-development-centre.md](ukraine-development-centre.md) | 発展センターと地域セミナー（ウクライナ）。方法論の持ち帰りと普及 | 1 |
+| [russia-football-in-school.md](russia-football-in-school.md) | 学校のサッカー（ロシア）。5要素モデルと教員の指導者化 | 1 |
+| [lithuania-certification-ecosystem.md](lithuania-certification-ecosystem.md) | 6方向1システム（リトアニア）。認証・モバイルアカデミー・指導者教育 | 1 |
+| [lithuania-auri-dohm.md](lithuania-auri-dohm.md) | Auri-Dohm方法論（リトアニア）。デンマーク生まれの方法論の大学導入 | 1 |
+| [latvia-centralised-academy.md](latvia-centralised-academy.md) | 集中アカデミー（ラトビア）。平日アカデミー・週末クラブの二重所属 | 1 |
+| [estonia-coaches-in-focus.md](estonia-coaches-in-focus.md) | コーチを焦点に（エストニア）。賃金・地位・教育学への投資 | 1 |
+| [finland-kaikki-pelaa.md](finland-kaikki-pelaa.md) | みんながプレーする（フィンランド）。半分出場保証とゲームガイド | 1 |
+| [finland-childhood-phase.md](finland-childhood-phase.md) | 幼児期フェーズのコーチングライン（フィンランド）。6人＋1コーチ、列を作らない | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
