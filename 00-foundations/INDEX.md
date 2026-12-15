@@ -117,6 +117,9 @@
 | [india-bengal-five-corner.md](india-bengal-five-corner.md) | 5コーナーモデル（インド・ベンガル）。誰も漏らさないカリキュラム型アカデミー | 1 |
 | [bangladesh-academies-pathways.md](bangladesh-academies-pathways.md) | アカデミーは育つが経路が遅れる（バングラデシュ）。訓練と競技の接続 | 1 |
 | [iran-football-school-regulation.md](iran-football-school-regulation.md) | サッカースクール規則（イラン）。標準の定義とスクールとアカデミーの区別 | 1 |
+| [qatar-aspire-academy.md](qatar-aspire-academy.md) | アスパイア・アカデミー（カタール）。個別計画とメンタリングから始まるセッション | 1 |
+| [jordan-prince-ali-centres.md](jordan-prince-ali-centres.md) | プリンス・アリ・センター（ヨルダン）。65拠点の分担モデル | 1 |
+| [iraq-laliga-youth-leagues.md](iraq-laliga-youth-leagues.md) | 若年リーグの新設（イラク）。外部方法論と初めての年代別リーグ | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
