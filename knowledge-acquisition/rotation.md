@@ -9,17 +9,19 @@
 - **一巡の完了条件**: その言語圏で、①協会・連盟の公式指導資料、②指導者教育のページ、③戦術理論の解説、の3つの型を少なくとも1件ずつあたり、得られた知識をノートとしてストックしたこと。入口が見つからない型は「見つからなかった」とこの台帳へ記録して次へ進む（無いことの証明とは書かない）
 - 全停車地を一巡したら、先頭から第2巡に入る。第2巡では第1巡で薄かった型（学術論文・実践者記録など）を厚くする
 - 停車地の中で複数の国をまとめた行は、行の中に書かれた順番に各国をあたる
+- **ペースの目安ライン**: 1ルーティンで停車地10件分・新規ノート最低30件（2026-12-15に当初案の10倍化）。届かない場合は理由を報告へ書く。薄いノートの量産はせず、3点セット・出典・競合併記の形を満たさないものは数えない（運用の正本は [INDEX.md](INDEX.md) の「ペースの最低ライン」節）
 
 ## 現在の対象
 
-- **001 スペイン／スペイン語（収集中）** — 初回試行で1ノートをストック済み（下記のストック記録）
+- **001 スペイン／スペイン語（一巡済み）** — 3型（①公式資料＝RFEF教材、②指導者教育＝MBP／Coaches' Voice、③理論解説＝DAWO）を各1件以上あたってノート化し、完了条件を満たした
+- **002 ドイツ／ドイツ語（収集中）** — 型①公式資料（DFBアカデミー）から2ノートをストック済み。型②指導者教育・型③理論解説は未着手
 
 ## 順番リスト（第1巡）
 
 | # | 国・地域 | 言語パス | 状態 |
 |---|---|---|---|
-| 001 | スペイン | スペイン語 | 収集中 |
-| 002 | ドイツ | ドイツ語 | 未着手 |
+| 001 | スペイン | スペイン語 | 一巡済み |
+| 002 | ドイツ | ドイツ語 | 収集中 |
 | 003 | オランダ | オランダ語 | 未着手 |
 | 004 | イングランド | 英語 | 未着手 |
 | 005 | イタリア | イタリア語 | 未着手 |
@@ -122,3 +124,8 @@
 | 日付 | 停車地 | 情報源（国・言語・ページ名） | ストックしたノート | 競合する見解 |
 |---|---|---|---|---|
 | 2026-12-15 | 001 スペイン／スペイン語 | DAWO「El juego de posesión explicado」（スペイン／スペイン語） | [02-principles/positional-play.md](../02-principles/positional-play.md) | あり（ノート内に併記: ポゼッションの絶対視への留保と、安全なロングボールの位置づけ） |
+| 2026-12-15 | 001 スペイン／スペイン語（型①公式資料） | RFEF・Escuela Nacional de Entrenadores「Programa Nacional de Formación de Entrenadores, UEFA C, Área Juego, Módulo: Jugadores」（スペイン／スペイン語、©2022 RFEF） | [00-foundations/game-understanding.md](../00-foundations/game-understanding.md) | なし（DFBの個人優先の育成観との対比は individual-quality.md 側に併記） |
+| 2026-12-15 | 001 スペイン／スペイン語（型②指導者教育） | MBP School of Coaches「El pase: ¿Cómo podemos mejorarlo?」（スペイン／スペイン語） | [02-principles/passing/coaching-cues.md](../02-principles/passing/coaching-cues.md) | なし |
+| 2026-12-15 | 001 スペイン／スペイン語（型②指導者教育・追加） | The Coaches' Voice（スペイン語版）「Salida de balón: principales estructuras」（スペイン／スペイン語） | [01-phases/build-up-structures.md](../01-phases/build-up-structures.md) | あり（ノート内に併記: 人数を集める構造への推しと留保） |
+| 2026-12-15 | 002 ドイツ／ドイツ語（型①公式資料） | DFB-Akademie「"Wie wir trainieren, so spielen wir!"（Trainingsphilosophie Deutschland）」（ドイツ／ドイツ語） | [00-foundations/training-philosophy.md](../00-foundations/training-philosophy.md) | なし |
+| 2026-12-15 | 002 ドイツ／ドイツ語（型①公式資料・追加） | DFB-Akademie「Philosophie（Talententwicklung）」（ドイツ／ドイツ語） | [00-foundations/individual-quality.md](../00-foundations/individual-quality.md) | あり（ノート内に併記: 個人優先（DFB）と集団理解の土台（RFEF）の強調点の競合） |

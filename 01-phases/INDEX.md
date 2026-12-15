@@ -6,6 +6,7 @@
 | ノート | 内容 | ノート数 |
 |---|---|---|
 | [build-up.md](build-up.md) | ビルドアップ。自陣・ミドルサードからファイナルサードへ運ぶことの定義と数え方 | 1 |
+| [build-up-structures.md](build-up-structures.md) | ビルドアップの構造。自陣から出る5つの型と、構造ごとの優位とリスク（Coaches' Voiceスペイン語版） | 1 |
 | [progression.md](progression.md) | 前進。保持の中で運ぶ過程と、その測り方 | 1 |
 | [final-third.md](final-third.md) | ファイナルサード。崩しの定義と、供給の表し方 | 1 |
 | [defensive-block.md](defensive-block.md) | 守備ブロック。構える段階と、ブロックの高さ、スライド | 1 |
