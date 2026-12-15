@@ -152,6 +152,9 @@
 | [trinidad-ttfa-regional-hub.md](trinidad-ttfa-regional-hub.md) | 地域のハブ（トリニダード・トバゴ）。カリブ海初のプロライセンス | 1 |
 | [haiti-camp-nou-safeguarding.md](haiti-camp-nou-safeguarding.md) | キャンプ・ヌー（ハイチ）。寄宿制アカデミーの光と影と再建 | 1 |
 | [greenland-kak-year-round.md](greenland-kak-year-round.md) | 一年中、全国で（グリーンランド）。通年化が最初の育成投資 | 1 |
+| [spain-dual-route-licensing.md](spain-dual-route-licensing.md) | 二つの道（スペイン深掘り）。連盟ルートと教育省ルート | 1 |
+| [germany-spielformen-reform.md](germany-spielformen-reform.md) | 子どもフットボール改革（ドイツ深掘り）。得点ごとの交代 | 1 |
+| [netherlands-rinus-kadercoach.md](netherlands-rinus-kadercoach.md) | すべての子どもに認定コーチを（オランダ深掘り）。Rinusと増幅器 | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について

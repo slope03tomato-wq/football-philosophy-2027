@@ -112,7 +112,11 @@
 - **096 カリブ英語圏／英語（一巡済み・深掘り継続）** — 型①TTFA地域ハブ（カリブ海初のプロライセンス）をあたって一巡
 - **097 ハイチ／フランス語（一巡済み・深掘り継続）** — 型②キャンプ・ヌー（寄宿制の光と影、セーフガーディングと再建）をあたって一巡
 - **098 グリーンランド／デンマーク語（一巡済み・深掘り継続）** — 型①KAK戦略2026–2029（通年化とフットサル統合）をあたって一巡
-- **全停車地（001〜098）の一巡が完了（2026-12-16）** — 以後は半永久の前提どおり、各停車地への再訪で深掘り（2巡目）を続ける。次は001スペインの深掘りから
+- **全停車地（001〜098）の一巡が完了（2026-12-16）** — 以後は半永久の前提どおり、各停車地への再訪で深掘り（2巡目）を続ける
+- **2巡目深掘り 001 スペイン（実施済み）** — 型③二つの資格ルートとディプロマ／ライセンスの分離
+- **2巡目深掘り 002 ドイツ（実施済み）** — 型①子どもフットボール改革（新しい試合形式）
+- **2巡目深掘り 003 オランダ（実施済み）** — 型②Rinusとカデルコーチ（41,000人の認定）
+- **2巡目深掘り 004 イングランド（次）** — 未着手
 
 ## 順番リスト（第1巡）
 
@@ -375,3 +379,6 @@
 | 2026-12-16 | 096 カリブ英語圏／英語（型①公式資料） | TTFA（地域のハブ）（トリニダード・トバゴ／英語） | [00-foundations/trinidad-ttfa-regional-hub.md](../00-foundations/trinidad-ttfa-regional-hub.md) | なし |
 | 2026-12-16 | 097 ハイチ／フランス語（型②実践解説） | FHF（キャンプ・ヌーと若年部門）（ハイチ／フランス語） | [00-foundations/haiti-camp-nou-safeguarding.md](../00-foundations/haiti-camp-nou-safeguarding.md) | なし |
 | 2026-12-16 | 098 グリーンランド／デンマーク語（型①公式資料） | KAK（戦略2026–2029）（グリーンランド／デンマーク語） | [00-foundations/greenland-kak-year-round.md](../00-foundations/greenland-kak-year-round.md) | なし |
+| 2026-12-16 | 001 スペイン 2巡目深掘り／スペイン語（型③理論解説） | RFEF（資格の二つの道）（スペイン／スペイン語） | [00-foundations/spain-dual-route-licensing.md](../00-foundations/spain-dual-route-licensing.md) | なし |
+| 2026-12-16 | 002 ドイツ 2巡目深掘り／ドイツ語（型①公式資料） | DFB（子どもフットボール改革）（ドイツ／ドイツ語） | [00-foundations/germany-spielformen-reform.md](../00-foundations/germany-spielformen-reform.md) | なし |
+| 2026-12-16 | 003 オランダ 2巡目深掘り／オランダ語（型②実践解説） | KNVB（Rinusとカデルコーチ）（オランダ／オランダ語） | [00-foundations/netherlands-rinus-kadercoach.md](../00-foundations/netherlands-rinus-kadercoach.md) | なし |
