@@ -212,6 +212,9 @@
 | [faroe-islands-participation-model.md](faroe-islands-participation-model.md) | 参加率の国、砂から人工芝へ（フェロー諸島深掘り） | 1 |
 | [georgia-uefa-pilot-academy.md](georgia-uefa-pilot-academy.md) | UEFAパイロットと国のアカデミー（ジョージア深掘り） | 1 |
 | [armenia-ffa-academy-network.md](armenia-ffa-academy-network.md) | 連盟アカデミーの網とベンフィカ招聘（アルメニア深掘り） | 1 |
+| [azerbaijan-gabala-affa-model.md](azerbaijan-gabala-affa-model.md) | ガバラの例外とAFFAの5つ星モデル（アゼルバイジャン深掘り） | 1 |
+| [south-korea-golden-age.md](south-korea-golden-age.md) | ゴールデンエイジと週末リーグ（韓国深掘り） | 1 |
+| [china-cfa-outline-evergrande.md](china-cfa-outline-evergrande.md) | 青少年訓練大綱と恒大足校（中国深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
