@@ -167,6 +167,24 @@
 | [denmark-star-licence-ranking.md](denmark-star-licence-ranking.md) | 星のランキング（デンマーク深掘り）。透明な順位と生産性 | 1 |
 | [norway-academy-classification.md](norway-academy-classification.md) | アカデミー格付け（ノルウェー深掘り）。生産性は出場時間 | 1 |
 | [sweden-unicoach-certification.md](sweden-unicoach-certification.md) | ユニコーチ認証（スウェーデン深掘り）。過程と成果の分離 | 1 |
+| [austria-laz-model.md](austria-laz-model.md) | LAZモデル（オーストリア深掘り）。平日はセンター、週末は地元クラブで試合 | 1 |
+| [switzerland-footuro-gotti.md](switzerland-footuro-gotti.md) | FOOTURO（スイス独語圏深掘り）。才能一人ひとりに後見人 | 1 |
+| [switzerland-team-vaud.md](switzerland-team-vaud.md) | チーム・ヴォー（スイス仏語圏深掘り）。州のライバルが育成を束ねる | 1 |
+| [belgium-neerpede-purple-talent.md](belgium-neerpede-purple-talent.md) | ネールペーデ（ベルギー深掘り追加）。学校での朝の個人レッスン | 1 |
+| [netherlands-ajax-tips.md](netherlands-ajax-tips.md) | デ・トゥーコムスト（オランダ深掘り追加）。TIPSとポジション交代 | 1 |
+| [germany-trainingsphilosophie.md](germany-trainingsphilosophie.md) | 練習哲学ドイツ（ドイツ深掘り追加）。正味プレー時間 | 1 |
+| [france-poles-espoirs.md](france-poles-espoirs.md) | ポール・エスポワール（フランス深掘り追加）。週末は家族と地元クラブへ | 1 |
+| [italy-atalanta-zingonia.md](italy-atalanta-zingonia.md) | ツィンゴニア（イタリア深掘り追加）。1対1と晩成への忍耐 | 1 |
+| [portugal-tactical-periodisation.md](portugal-tactical-periodisation.md) | 戦術的ピリオダイゼーション（ポルトガル深掘り追加）。ゲームが練習の単位 | 1 |
+| [spain-la-masia.md](spain-la-masia.md) | ラ・マシア（スペイン深掘り追加）。全カテゴリーに1つのゲームアイデア | 1 |
+| [england-dna-coaching-fundamentals.md](england-dna-coaching-fundamentals.md) | DNAコーチング基礎（イングランド深掘り追加）。ボールが転がる時間70% | 1 |
+| [scotland-project-brave.md](scotland-project-brave.md) | プロジェクト・ブレイブ（スコットランド深掘り）。成果で測る格付け | 1 |
+| [wales-national-academy.md](wales-national-academy.md) | ナショナル・アカデミー（ウェールズ深掘り）。U8開始と地理の克服 | 1 |
+| [ireland-fai-pathways-pivot.md](ireland-fai-pathways-pivot.md) | FAIの転換（アイルランド深掘り）。接触時間の3倍化 | 1 |
+| [northern-ireland-jd-academy.md](northern-ireland-jd-academy.md) | JDアカデミー（北アイルランド深掘り）。連盟直営の全日制 | 1 |
+| [switzerland-team-ticino.md](switzerland-team-ticino.md) | チーム・ティチーノ（スイス伊語圏深掘り）。州連合の20年と再編 | 1 |
+| [japan-jfa-academy.md](japan-jfa-academy.md) | JFAアカデミー（日本深掘り）。個の育成と2つの寄宿モデル | 1 |
+| [usa-development-academy-standards.md](usa-development-academy-standards.md) | 開発アカデミーの基準（アメリカ深掘り）。練習と試合の比率の逆転 | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
