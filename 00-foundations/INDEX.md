@@ -203,6 +203,9 @@
 | [romania-hagi-academy.md](romania-hagi-academy.md) | アカデミア・ハジ、創設者の私財と3つのT（ルーマニア深掘り） | 1 |
 | [bulgaria-ludogorets-academy.md](bulgaria-ludogorets-academy.md) | ルドゴレツのキャスティング選抜とホテル水準の寮（ブルガリア深掘り） | 1 |
 | [ukraine-shakhtar-academy.md](ukraine-shakhtar-academy.md) | シャフタールの移転と再建、オランダの基礎（ウクライナ深掘り） | 1 |
+| [russia-chertanovo-academy.md](russia-chertanovo-academy.md) | チェルタノヴォ、市営の無料寄宿学校と頂点のトップチーム（ロシア深掘り） | 1 |
+| [lithuania-lff-certification.md](lithuania-lff-certification.md) | LFF認証とモバイル・コーチ（リトアニア深掘り） | 1 |
+| [latvia-metta-dual-career.md](latvia-metta-dual-career.md) | FSメッタ、学校・クラブ・大学の三角形（ラトビア深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
