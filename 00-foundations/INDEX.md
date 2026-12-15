@@ -150,6 +150,8 @@
 | [uruguay-onfi-baby-futbol.md](uruguay-onfi-baby-futbol.md) | ベビーフットボール（ウルグアイ）。13歳までを連盟から独立 | 1 |
 | [paraguay-cardif.md](paraguay-cardif.md) | CARDIF（パラグアイ）。全クラブの育成が連盟の屋根の下で | 1 |
 | [trinidad-ttfa-regional-hub.md](trinidad-ttfa-regional-hub.md) | 地域のハブ（トリニダード・トバゴ）。カリブ海初のプロライセンス | 1 |
+| [haiti-camp-nou-safeguarding.md](haiti-camp-nou-safeguarding.md) | キャンプ・ヌー（ハイチ）。寄宿制アカデミーの光と影と再建 | 1 |
+| [greenland-kak-year-round.md](greenland-kak-year-round.md) | 一年中、全国で（グリーンランド）。通年化が最初の育成投資 | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
