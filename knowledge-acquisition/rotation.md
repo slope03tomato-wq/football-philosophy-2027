@@ -125,7 +125,10 @@
 - **2巡目深掘り 010 ベルギー（オランダ語）（実施済み）** — 型③ダブルパス監査（第三者の実地監査）
 - **2巡目深掘り 011 ベルギー（フランス語）（実施済み）** — 型①ACFFの橋（FUNと育成）
 - **2巡目深掘り 012 クロアチア（実施済み）** — 型②ディナモ・ビジョン2030
-- **2巡目深掘り 013 デンマーク（次）** — 未着手
+- **2巡目深掘り 013 デンマーク（実施済み）** — 型①星のランキング（DBUライセンス）
+- **2巡目深掘り 014 ノルウェー（実施済み）** — 型①アカデミー格付け（生産性は出場時間）
+- **2巡目深掘り 015 スウェーデン（実施済み）** — 型①ユニコーチ認証（過程と成果）
+- **2巡目深掘り 016 オーストリア（次）** — 未着手
 
 ## 順番リスト（第1巡）
 
@@ -400,3 +403,6 @@
 | 2026-12-16 | 010 ベルギー（オランダ語） 2巡目深掘り／オランダ語（型③理論解説） | Double Pass（監査）（ベルギー／オランダ語） | [00-foundations/belgium-double-pass-audit.md](../00-foundations/belgium-double-pass-audit.md) | なし |
 | 2026-12-16 | 011 ベルギー（フランス語） 2巡目深掘り／フランス語（型①公式資料） | ACFF（若年育成ビジョン）（ベルギー／フランス語） | [00-foundations/belgium-acff-bridge.md](../00-foundations/belgium-acff-bridge.md) | なし |
 | 2026-12-16 | 012 クロアチア 2巡目深掘り／クロアチア語（型②実践解説） | ディナモ・ザグレブ（ビジョン2030）（クロアチア／クロアチア語） | [00-foundations/croatia-dinamo-vision-2030.md](../00-foundations/croatia-dinamo-vision-2030.md) | なし |
+| 2026-12-16 | 013 デンマーク 2巡目深掘り／デンマーク語（型①公式資料） | DBU（星のライセンス・ランキング）（デンマーク／デンマーク語） | [00-foundations/denmark-star-licence-ranking.md](../00-foundations/denmark-star-licence-ranking.md) | なし |
+| 2026-12-16 | 014 ノルウェー 2巡目深掘り／ノルウェー語（型①公式資料） | Norsk Toppfotball（アカデミー格付け）（ノルウェー／ノルウェー語） | [00-foundations/norway-academy-classification.md](../00-foundations/norway-academy-classification.md) | なし |
+| 2026-12-16 | 015 スウェーデン 2巡目深掘り／スウェーデン語（型①公式資料） | SEF（ユニコーチ認証）（スウェーデン／スウェーデン語） | [00-foundations/sweden-unicoach-certification.md](../00-foundations/sweden-unicoach-certification.md) | なし |

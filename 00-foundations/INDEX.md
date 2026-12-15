@@ -164,6 +164,9 @@
 | [belgium-double-pass-audit.md](belgium-double-pass-audit.md) | ダブルパス監査（ベルギー深掘り）。第三者が実地で審査 | 1 |
 | [belgium-acff-bridge.md](belgium-acff-bridge.md) | FUNと育成の橋（ベルギー仏語圏深掘り）。ゾーンの哲学 | 1 |
 | [croatia-dinamo-vision-2030.md](croatia-dinamo-vision-2030.md) | システムが優勝する（クロアチア深掘り）。ビジョン2030 | 1 |
+| [denmark-star-licence-ranking.md](denmark-star-licence-ranking.md) | 星のランキング（デンマーク深掘り）。透明な順位と生産性 | 1 |
+| [norway-academy-classification.md](norway-academy-classification.md) | アカデミー格付け（ノルウェー深掘り）。生産性は出場時間 | 1 |
+| [sweden-unicoach-certification.md](sweden-unicoach-certification.md) | ユニコーチ認証（スウェーデン深掘り）。過程と成果の分離 | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
