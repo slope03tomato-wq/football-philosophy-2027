@@ -126,6 +126,9 @@
 | [israel-israeli-way.md](israel-israeli-way.md) | イスラエルの道。試合は子どものもの、コーチは指示を減らす | 1 |
 | [uzbekistan-state-system.md](uzbekistan-state-system.md) | 国家設計の育成システム（ウズベキスタン）。地域アカデミー網とデジタル選抜 | 1 |
 | [kazakhstan-qj-league.md](kazakhstan-qj-league.md) | QJリーグ（カザフスタン）。若年リーグをプロ水準で運営する | 1 |
+| [kyrgyzstan-national-academy.md](kyrgyzstan-national-academy.md) | 全地域から才能を（キルギス）。エリート組と有料組のはしごと四季大会 | 1 |
+| [tajikistan-tff-academy.md](tajikistan-tff-academy.md) | TFFアカデミー（タジキスタン）。寄宿型と「サッカーがあなたの元へ」 | 1 |
+| [mongolia-unified-system-standard.md](mongolia-unified-system-standard.md) | 統一システムと年齢基準（モンゴル）。12歳までは互角という診断 | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
