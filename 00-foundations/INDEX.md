@@ -129,6 +129,9 @@
 | [kyrgyzstan-national-academy.md](kyrgyzstan-national-academy.md) | 全地域から才能を（キルギス）。エリート組と有料組のはしごと四季大会 | 1 |
 | [tajikistan-tff-academy.md](tajikistan-tff-academy.md) | TFFアカデミー（タジキスタン）。寄宿型と「サッカーがあなたの元へ」 | 1 |
 | [mongolia-unified-system-standard.md](mongolia-unified-system-standard.md) | 統一システムと年齢基準（モンゴル）。12歳までは互角という診断 | 1 |
+| [new-zealand-whole-of-football.md](new-zealand-whole-of-football.md) | ホール・オブ・フットボール（ニュージーランド）。形式の標準化と2.0 | 1 |
+| [ethiopia-journey-2029.md](ethiopia-journey-2029.md) | 旅程2029（エチオピア）。選手1人にボール1つと感情を排したタレントID | 1 |
+| [kenya-fkf-acakoro.md](kenya-fkf-acakoro.md) | 寄宿型ハイパフォーマンス（ケニア）。協会と民間アカデミーの覚書 | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
