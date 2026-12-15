@@ -97,6 +97,11 @@
 | [estonia-coaches-in-focus.md](estonia-coaches-in-focus.md) | コーチを焦点に（エストニア）。賃金・地位・教育学への投資 | 1 |
 | [finland-kaikki-pelaa.md](finland-kaikki-pelaa.md) | みんながプレーする（フィンランド）。半分出場保証とゲームガイド | 1 |
 | [finland-childhood-phase.md](finland-childhood-phase.md) | 幼児期フェーズのコーチングライン（フィンランド）。6人＋1コーチ、列を作らない | 1 |
+| [iceland-ten-tips.md](iceland-ten-tips.md) | 子どもコーチへの10の助言（アイスランド）。見せて、ほめて、笑え | 1 |
+| [iceland-technical-school.md](iceland-technical-school.md) | テクニカルスクール（アイスランド）。全選手への教材配布と反転学習のC課程 | 1 |
+| [faroe-participation-legacy.md](faroe-participation-legacy.md) | 参加率で世界一を目指す（フェロー諸島）。大会レガシーと個人発達計画 | 1 |
+| [georgia-category-d.md](georgia-category-d.md) | Dカテゴリー（ジョージア）。入口資格は6〜9歳専用、教育学と安全な環境 | 1 |
+| [georgia-regional-academies.md](georgia-regional-academies.md) | 地域アカデミー（ジョージア）。才能ある子が地域を離れなくてよいように | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
