@@ -120,6 +120,9 @@
 | [qatar-aspire-academy.md](qatar-aspire-academy.md) | アスパイア・アカデミー（カタール）。個別計画とメンタリングから始まるセッション | 1 |
 | [jordan-prince-ali-centres.md](jordan-prince-ali-centres.md) | プリンス・アリ・センター（ヨルダン）。65拠点の分担モデル | 1 |
 | [iraq-laliga-youth-leagues.md](iraq-laliga-youth-leagues.md) | 若年リーグの新設（イラク）。外部方法論と初めての年代別リーグ | 1 |
+| [egypt-talent-projects.md](egypt-talent-projects.md) | 才能発掘プロジェクト（エジプト）。クラブに残したまま国のセンターで強化する | 1 |
+| [morocco-mohammed-vi-academy.md](morocco-mohammed-vi-academy.md) | ムハンマド6世アカデミー（モロッコ）。15,000人から37人と共通のアイデンティティ | 1 |
+| [algeria-paradou-barefoot.md](algeria-paradou-barefoot.md) | 裸足のトレーニング（アルジェリア・パラドゥ）。制約から生まれた哲学 | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
