@@ -111,6 +111,9 @@
 | [malaysia-nfdp.md](malaysia-nfdp.md) | 国家サッカー発展プログラム（マレーシア）。インスタント麺プロジェクトではない | 1 |
 | [singapore-unleash-the-roar.md](singapore-unleash-the-roar.md) | 咆哮を解き放て（シンガポール）。学校フットボールアカデミーと週4回訓練 | 1 |
 | [thailand-grow-together.md](thailand-grow-together.md) | 共に育つ（タイ）。コーチ教育を第1の柱にし受講者自身がプレーする | 1 |
+| [vietnam-community-instructor.md](vietnam-community-instructor.md) | コミュニティ指導員とSTEPS（ベトナム）。適応の方法を渡す課程と9歳の壁 | 1 |
+| [philippines-football-starts-at-home.md](philippines-football-starts-at-home.md) | サッカーは家から始まる（フィリピン）。3〜6歳は保護者を教育する | 1 |
+| [india-blue-cubs.md](india-blue-cubs.md) | ブルーカブス（インド）。4〜12歳の大衆プログラムと4本柱 | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
