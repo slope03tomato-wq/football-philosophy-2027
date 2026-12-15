@@ -114,6 +114,9 @@
 | [vietnam-community-instructor.md](vietnam-community-instructor.md) | コミュニティ指導員とSTEPS（ベトナム）。適応の方法を渡す課程と9歳の壁 | 1 |
 | [philippines-football-starts-at-home.md](philippines-football-starts-at-home.md) | サッカーは家から始まる（フィリピン）。3〜6歳は保護者を教育する | 1 |
 | [india-blue-cubs.md](india-blue-cubs.md) | ブルーカブス（インド）。4〜12歳の大衆プログラムと4本柱 | 1 |
+| [india-bengal-five-corner.md](india-bengal-five-corner.md) | 5コーナーモデル（インド・ベンガル）。誰も漏らさないカリキュラム型アカデミー | 1 |
+| [bangladesh-academies-pathways.md](bangladesh-academies-pathways.md) | アカデミーは育つが経路が遅れる（バングラデシュ）。訓練と競技の接続 | 1 |
+| [iran-football-school-regulation.md](iran-football-school-regulation.md) | サッカースクール規則（イラン）。標準の定義とスクールとアカデミーの区別 | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
