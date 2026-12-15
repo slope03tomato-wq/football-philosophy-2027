@@ -224,6 +224,9 @@
 | [philippines-adt-coe.md](philippines-adt-coe.md) | 連盟がクラブを持つ、ADTとCOE（フィリピン深掘り） | 1 |
 | [india-aiff-fifa-talent-academy.md](india-aiff-fifa-talent-academy.md) | AIFF-FIFAタレント・アカデミー（インド深掘り） | 1 |
 | [india-mizoram-model.md](india-mizoram-model.md) | ミゾラムのモデル、才能のベルトコンベア（インド地域深掘り） | 1 |
+| [bangladesh-bksp.md](bangladesh-bksp.md) | BKSP、国の寄宿制スポーツ学校（バングラデシュ深掘り） | 1 |
+| [iran-kia-academy.md](iran-kia-academy.md) | KIAアカデミー、伝説の選手の私財とホッフェンハイム・モデル（イラン深掘り） | 1 |
+| [qatar-aspire-football-model.md](qatar-aspire-football-model.md) | カタール・フットボール・モデル、集中と証明と影（湾岸深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
