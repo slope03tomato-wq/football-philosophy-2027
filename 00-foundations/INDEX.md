@@ -227,6 +227,9 @@
 | [bangladesh-bksp.md](bangladesh-bksp.md) | BKSP、国の寄宿制スポーツ学校（バングラデシュ深掘り） | 1 |
 | [iran-kia-academy.md](iran-kia-academy.md) | KIAアカデミー、伝説の選手の私財とホッフェンハイム・モデル（イラン深掘り） | 1 |
 | [qatar-aspire-football-model.md](qatar-aspire-football-model.md) | カタール・フットボール・モデル、集中と証明と影（湾岸深掘り） | 1 |
+| [levant-zaatari-football.md](levant-zaatari-football.md) | ザアタリのサッカー、難民をコーチに育てる（レバント深掘り） | 1 |
+| [egypt-alahly-academy-network.md](egypt-alahly-academy-network.md) | アル・アハリのアカデミー網（ナイル圏深掘り） | 1 |
+| [morocco-mohammed-vi-ecosystem.md](morocco-mohammed-vi-ecosystem.md) | ムハンマド6世アカデミーの生態系（マグリブ深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
