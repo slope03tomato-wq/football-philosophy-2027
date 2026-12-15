@@ -105,6 +105,9 @@
 | [armenia-football-in-schools.md](armenia-football-in-schools.md) | 学校のサッカー（アルメニア）。2009年から全国で「3回目の体育はサッカー」 | 1 |
 | [azerbaijan-five-star-academy.md](azerbaijan-five-star-academy.md) | 5つ星アカデミー発展モデル（アゼルバイジャン）。文書とピッチのずれを測る | 1 |
 | [korea-golden-age.md](korea-golden-age.md) | ゴールデンエイジ（韓国）。技術哲学を良い習慣として植え付ける集中訓練 | 1 |
+| [china-youth-training-outline.md](china-youth-training-outline.md) | 青少年訓練大綱（中国）。4段階の大綱を代表・研修・認定に効かせる | 1 |
+| [hongkong-grassroots-leader.md](hongkong-grassroots-leader.md) | 草の根リーダーと情意教育（香港）。教師とソーシャルワーカーを指導者に | 1 |
+| [indonesia-filanesia.md](indonesia-filanesia.md) | フィラネシア（インドネシア）。自国の長所から哲学を作りモジュールまで落とす | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
