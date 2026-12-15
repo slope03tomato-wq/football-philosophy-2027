@@ -141,6 +141,9 @@
 | [south-africa-vision-2022.md](south-africa-vision-2022.md) | ビジョン2022（南アフリカ）。コーチ対選手比とウブントゥの哲学 | 1 |
 | [south-africa-hpl-criteria.md](south-africa-hpl-criteria.md) | 発展が主導するリーグ（南アフリカ）。加盟基準と遅咲きへの機会 | 1 |
 | [zimbabwe-roots-impact.md](zimbabwe-roots-impact.md) | ルーツ・インパクト（ジンバブエ）。教師を認定コーチに変える | 1 |
+| [madagascar-pathway-ends.md](madagascar-pathway-ends.md) | 経路の両端（マダガスカル）。学校のミニピッチと国家技術センター | 1 |
+| [mexico-fuerzas-basicas.md](mexico-fuerzas-basicas.md) | フエルサス・バシカス（メキシコ）。義務化された育成カテゴリー | 1 |
+| [central-america-talent-academies.md](central-america-talent-academies.md) | 鉱山が枯れた（中央アメリカ）。FIFAタレント・アカデミーという足場 | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
