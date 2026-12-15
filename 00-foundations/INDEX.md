@@ -209,6 +209,9 @@
 | [estonia-ejl-academy-flora.md](estonia-ejl-academy-flora.md) | EJLアカデミーとフローラ、クラブ横断の学校（エストニア深掘り） | 1 |
 | [finland-sha-monitoring.md](finland-sha-monitoring.md) | サミ・ヒーピア・アカデミー、発達モニタリング（フィンランド深掘り） | 1 |
 | [iceland-model-coaching-density.md](iceland-model-coaching-density.md) | アイスランド・モデル、コーチの密度と屋内ホール（アイスランド深掘り） | 1 |
+| [faroe-islands-participation-model.md](faroe-islands-participation-model.md) | 参加率の国、砂から人工芝へ（フェロー諸島深掘り） | 1 |
+| [georgia-uefa-pilot-academy.md](georgia-uefa-pilot-academy.md) | UEFAパイロットと国のアカデミー（ジョージア深掘り） | 1 |
+| [armenia-ffa-academy-network.md](armenia-ffa-academy-network.md) | 連盟アカデミーの網とベンフィカ招聘（アルメニア深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
