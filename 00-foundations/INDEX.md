@@ -5,10 +5,11 @@
 
 | ノート／サブカテゴリ | 内容 | ノート数 |
 |---|---|---|
-| glossary.md（予定） | 用語集。インテリオール、アンカー、ハーフスペースなどの定義を一意に保つ | 1 |
-| pitch-zones.md（予定） | ピッチの区画。ファーストライン〜サードライン、ハーフスペース、ワイドエリア | 1 |
-| numerical-superiority.md（予定） | 数的優位の原則。8対7の形、フリーマンの作り方 | 1 |
-| [technique-map/](technique-map/README.md) | 技術マップの土台。ノード形式の定義（NODE_FORMAT.md）と、大分類10件までの map.json | 土台のみ（全ノードは今後の作業） |
+| [glossary.md](glossary.md) | 用語集。64語の定義を読みのあいうえお順で収載し、一意に保つ。用語集の作り方と「言葉の4層」もここに置く | 1 |
+| [pitch-zones.md](pitch-zones.md) | ピッチの区画。5レーン × 3サードの15ゾーン、レーン境界、相対的な空間、母数の置き方 | 1 |
+| [numerical-superiority.md](numerical-superiority.md) | 数的優位と3種の優位（数・配置・質）。オーバーロードとアイソレーションの成立の見方と数え方 | 1 |
+| [migration-record.md](migration-record.md) | 移行記録。既存の言語シートから各ノートへの対応表と、外したもの | 1 |
+| [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
 

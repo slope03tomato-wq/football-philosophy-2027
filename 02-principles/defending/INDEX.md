@@ -3,5 +3,6 @@
 
 | ノート | 内容 | ノート数 |
 |---|---|---|
-| compactness.md（予定） | コンパクトさ。陣形の幅と深さを保つ原則 | 1 |
-| pressing-triggers.md（予定） | プレスのきっかけ。プレスへ切り替える合図と条件 | 1 |
+| [compactness.md](compactness.md) | コンパクトネス。縦幅・横幅・ライン間隔・選手間距離の測り方 | 1 |
+| [pressing-triggers.md](pressing-triggers.md) | プレスのきっかけ。開始条件の表し方（構える状態と寄せる行動の分離） | 1 |
+| [marking.md](marking.md) | マークの方式。マンツーマン／ゾーンマークと、チャレンジアンドカバーの分担 | 1 |

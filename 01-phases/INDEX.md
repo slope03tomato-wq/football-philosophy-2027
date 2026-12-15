@@ -5,11 +5,11 @@
 
 | ノート | 内容 | ノート数 |
 |---|---|---|
-| build-up.md（予定） | ビルドアップ。自陣から安全に前進を始める形 | 1 |
-| progression.md（予定） | 前進。ミドルサードを運び、相手を動かす | 1 |
-| final-third.md（予定） | ファイナルサード。崩しと決定機の作り方 | 1 |
-| defensive-block.md（予定） | 守備ブロック。構えて守る形とラインの管理 | 1 |
-| pressing.md（予定） | プレス。奪いにいく守備の原則 | 1 |
-| transition-attack.md（予定） | 攻撃への切り替わり。奪った直後の第一選択 | 1 |
-| transition-defence.md（予定） | 守備への切り替わり。失った直後の対応とレストディフェンス | 1 |
-| set-pieces.md（予定） | セットプレー。攻撃・守備の原則 | 1 |
+| [build-up.md](build-up.md) | ビルドアップ。自陣・ミドルサードからファイナルサードへ運ぶことの定義と数え方 | 1 |
+| [progression.md](progression.md) | 前進。保持の中で運ぶ過程と、その測り方 | 1 |
+| [final-third.md](final-third.md) | ファイナルサード。崩しの定義と、供給の表し方 | 1 |
+| [defensive-block.md](defensive-block.md) | 守備ブロック。構える段階と、ブロックの高さ、スライド | 1 |
+| [pressing.md](pressing.md) | プレス。奪いにいく守備の定義と表し方 | 1 |
+| [transition-attack.md](transition-attack.md) | 攻撃への切り替わり。奪回直後の状態と数え方 | 1 |
+| [transition-defence.md](transition-defence.md) | 守備への切り替わり。レストディフェンスとカウンタープレス | 1 |
+| set-pieces.md（予定） | セットプレー。攻撃・守備の原則（移行元の資料にまとまった記述が無かったため未着手） | 1 |
