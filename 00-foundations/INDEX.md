@@ -230,6 +230,9 @@
 | [levant-zaatari-football.md](levant-zaatari-football.md) | ザアタリのサッカー、難民をコーチに育てる（レバント深掘り） | 1 |
 | [egypt-alahly-academy-network.md](egypt-alahly-academy-network.md) | アル・アハリのアカデミー網（ナイル圏深掘り） | 1 |
 | [morocco-mohammed-vi-ecosystem.md](morocco-mohammed-vi-ecosystem.md) | ムハンマド6世アカデミーの生態系（マグリブ深掘り） | 1 |
+| [israel-scouting-revolution.md](israel-scouting-revolution.md) | スカウティング革命、縁故から客観基準へ（イスラエル深掘り） | 1 |
+| [uzbekistan-unified-academies.md](uzbekistan-unified-academies.md) | 14地域の統一とAFC3つ星（ウズベキスタン深掘り） | 1 |
+| [kazakhstan-kff-academy-qjleague.md](kazakhstan-kff-academy-qjleague.md) | KFFアカデミーとQJリーグ（カザフスタン深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
