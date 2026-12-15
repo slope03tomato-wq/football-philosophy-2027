@@ -144,6 +144,9 @@
 | [madagascar-pathway-ends.md](madagascar-pathway-ends.md) | 経路の両端（マダガスカル）。学校のミニピッチと国家技術センター | 1 |
 | [mexico-fuerzas-basicas.md](mexico-fuerzas-basicas.md) | フエルサス・バシカス（メキシコ）。義務化された育成カテゴリー | 1 |
 | [central-america-talent-academies.md](central-america-talent-academies.md) | 鉱山が枯れた（中央アメリカ）。FIFAタレント・アカデミーという足場 | 1 |
+| [dominican-republic-licence-ladder.md](dominican-republic-licence-ladder.md) | ライセンスのはしご（ドミニカ共和国）。2030年から義務化 | 1 |
+| [ecuador-idv-method.md](ecuador-idv-method.md) | メトドIDV（エクアドル）。個別計画、毎日の指標、60%ルール | 1 |
+| [peru-plan-2027-2030.md](peru-plan-2027-2030.md) | 計画2027–2030（ペルー）。出場時間の義務と放映権の配分 | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
