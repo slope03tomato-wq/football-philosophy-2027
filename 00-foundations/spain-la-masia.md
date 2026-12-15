@@ -37,4 +37,4 @@ status: active
 
 - スペイン／スペイン語。Coach OS「La Masia: Cómo entrena el FC Barcelona（ラ・マシア、バルサはいかに練習するか）」: https://www.coach-os.com/es/wiki/la-masia-fc-barcelona-training 、取得日 2026-12-16。出典の別: 理論解説（指導者向け知識ベース）
 - スペイン／スペイン語。AS「Los secretos de la Masia（ラ・マシアの秘密、メンタルマップの哲学）」: https://as.com/futbol/fc-barcelona/los-secretos-de-la-masia-para-crear-bernales-serra-f-7-y-la-filosofia-del-mapa-mental-f202603-n/ 、取得日 2026-12-16。出典の別: 実践資料（取材記事）
-- ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地025 スペイン 2巡目深掘り、型②実践解説）
+- ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地001 スペイン 2巡目深掘り（追加）、型②実践解説）

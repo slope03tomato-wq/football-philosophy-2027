@@ -40,4 +40,4 @@ DFBの「練習哲学ドイツ」（育成・練習・発達ディレクター�
 
 - ドイツ／ドイツ語。DFB「Trainingsphilosophie Deutschland（公式ページ）」: https://www.dfb.de/mehr-fussball/dfb-akademie/trainingsphilosophie-deutschland 、取得日 2026-12-16。出典の別: 公式資料（連盟）
 - ドイツ／ドイツ語。fussballtraining.com「Die Trainingsphilosophie Deutschland – ein Überblick（概要）」: https://fussballtraining.com/artikeldetail/die-trainingsphilosophie-deutschland-ein-ueberblick 、取得日 2026-12-16。出典の別: 理論解説（指導専門誌）
-- ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地021 ドイツ 2巡目深掘り、型①公式資料）
+- ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地002 ドイツ 2巡目深掘り（追加）、型①公式資料）

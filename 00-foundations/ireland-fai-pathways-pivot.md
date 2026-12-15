@@ -36,4 +36,4 @@ status: active
 
 - アイルランド／英語。FAI「FAI engages more than 250 high-potential players in National Pathways Programme pilot」: https://www.fai.ie/latest/fai-engages-more-250-high-potential-players-national-pathways-programme-pilot/ 、取得日 2026-12-16。出典の別: 公式資料（連盟）
 - アイルランド／英語。The Irish Times「FAI to reroute Emerging Talent money to give more coaching time to best young footballers」: https://irishtimes-irishtimes-prod.cdn.arcpublishing.com/sport/soccer/2024/09/23/fai-seeks-to-give-more-coaching-time-to-gifted-young-footballers/ 、取得日 2026-12-16。出典の別: 実践資料（報道）
-- ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地029 アイルランド 2巡目深掘り、型②実践解説）
+- ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地027 アイルランド 2巡目深掘り、型②実践解説）

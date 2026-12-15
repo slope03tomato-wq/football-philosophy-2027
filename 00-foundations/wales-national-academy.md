@@ -36,4 +36,4 @@ status: active
 
 - ウェールズ／英語。FAW「FAW National Academy System launches 2026/27 season with U8 Festivals」: https://faw.cymru/news/faw-national-academy-system-launches-2026-27-season-with-u8-festivals/ 、取得日 2026-12-16。出典の別: 公式資料（連盟）
 - ウェールズ／英語。FAW「26/27 Unified Licence Requirements（統一ライセンス要件）」: https://d3ltsdzld9nilp.cloudfront.net/20261013101019/PDF-2627-National-Academi-Unified-Licence-Regulations-3.pdf 、取得日 2026-12-16。出典の別: 公式資料（連盟の規則）
-- ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地028 ウェールズ 2巡目深掘り、型①公式資料）
+- ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地026 ウェールズ 2巡目深掘り、型①公式資料）

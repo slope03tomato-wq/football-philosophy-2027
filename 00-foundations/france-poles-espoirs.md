@@ -36,4 +36,4 @@ status: active
 
 - フランス／フランス語。FFF「Les Pôles Espoirs masculins（男子ポール・エスポワール）」: https://www.fff.fr/94-les-poles-espoirs-masculins.html 、取得日 2026-12-16。出典の別: 公式資料（連盟）
 - フランス／フランス語。ペイ・ド・ラ・ロワールリーグ「Pôle Espoirs Saint-Sébastien（ポールの案内資料、週の典型を含む）」: https://lfpl.fff.fr/wp-content/uploads/sites/20/2021/04/Plaquette-P%C3%B4le-2023-V2.pdf 、取得日 2026-12-16。出典の別: 公式資料（リーグ資料）
-- ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地022 フランス 2巡目深掘り、型①公式資料）
+- ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地006 フランス 2巡目深掘り（追加）、型①公式資料）

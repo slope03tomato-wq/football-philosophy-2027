@@ -36,4 +36,4 @@ FAのイングランドDNAは、代表の育成年代（男子U15〜U21、女子
 
 - イングランド／英語。The FA「Plan, Do, Review（The Boot Room）」: http://www.thefa.com/bootroom/resources/coaching/plan-do-review 、取得日 2026-12-16。出典の別: 公式資料（連盟の指導誌）
 - イングランド／英語。The FA「England DNA was launched at St. George's Park」: https://www.thefa.com/news/2014/dec/04/england-dna-launch 、取得日 2026-12-16。出典の別: 公式資料（連盟）
-- ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地026 イングランド 2巡目深掘り、型①公式資料）
+- ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地004 イングランド 2巡目深掘り（追加）、型①公式資料）

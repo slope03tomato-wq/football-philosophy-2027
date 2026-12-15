@@ -41,4 +41,4 @@ status: active
 
 - ポルトガル／ポルトガル語。Coach OS「Periodização Tática: Como o FC Porto treina（FCポルトはいかに練習するか）」: https://www.coach-os.com/pt/wiki/taktische-periodisierung-fc-porto 、取得日 2026-12-16。出典の別: 理論解説（指導者向け知識ベース）
 - ポルトガル／英語。BCoach「Tactical Periodization: What It Is and How to Apply It」: https://bcoach.app/en/tactical-periodization-what-it-is-and-how-to-apply-it/ 、取得日 2026-12-16。出典の別: 理論解説（指導者向け解説）
-- ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地024 ポルトガル 2巡目深掘り、型③理論解説）
+- ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地007 ポルトガル 2巡目深掘り（追加）、型③理論解説）

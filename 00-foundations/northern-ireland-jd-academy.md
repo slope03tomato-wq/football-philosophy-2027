@@ -40,4 +40,4 @@ status: active
 
 - 北アイルランド／英語。Irish FA「About JD National Academy」: https://www.irishfa.com/ifa-international/jd-national-academy/about-jd-national-academy 、取得日 2026-12-16。出典の別: 公式資料（連盟）
 - 北アイルランド／英語。Irish FA「Irish FA's elite player pathway is given a makeover」: https://www.irishfa.com/news/2021/december/irish-fa-s-elite-player-pathway-is-given-a-makeover 、取得日 2026-12-16。出典の別: 公式資料（連盟）
-- ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地030 北アイルランド 2巡目深掘り、型①公式資料）
+- ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地028 北アイルランド 2巡目深掘り、型①公式資料）

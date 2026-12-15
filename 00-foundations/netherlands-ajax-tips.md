@@ -36,4 +36,4 @@ status: active
 
 - オランダ／オランダ語。Coach OS「Ajax Amsterdam: Hoe De Toekomst opleidt（デ・トゥーコムストはいかに育てるか）」: https://www.coach-os.com/nl/wiki/ajax-amsterdam-jugendarbeit-training 、取得日 2026-12-16。出典の別: 理論解説（指導者向け知識ベース）
 - オランダ／英語。Ninety Minutes「Ajax: Philosophy, Youth System and Tactical DNA Across Eras」: https://ninetyminutes.org/post/ajax-philosophy-youth-system-and-tactical-dna-across-eras 、取得日 2026-12-16。出典の別: 理論解説（分析記事）
-- ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地020 オランダ 2巡目深掘り、型③理論解説）
+- ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地003 オランダ 2巡目深掘り（追加）、型③理論解説）

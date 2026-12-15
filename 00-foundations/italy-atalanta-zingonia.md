@@ -37,4 +37,4 @@ status: active
 
 - イタリア／イタリア語。Coach OS「Atalanta Zingonia: settore giovanile più prolifico d'Italia」: https://www.coach-os.com/it/wiki/atalanta-zingonia-gasperini 、取得日 2026-12-16。出典の別: 理論解説（指導者向け知識ベース）
 - イタリア／イタリア語。Mister Cacace「Settore giovanile dell'Atalanta: il modello Zingonia」: https://mistercacace.it/settore-giovanile-atalanta/ 、取得日 2026-12-16。出典の別: 理論解説（指導者ブログ、留保つき）
-- ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地023 イタリア 2巡目深掘り、型③理論解説）
+- ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地005 イタリア 2巡目深掘り（追加）、型③理論解説）

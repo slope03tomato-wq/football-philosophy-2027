@@ -37,4 +37,4 @@ status: active
 
 - ベルギー／英語。Cano Football「A Look Inside: R.S.C. Anderlecht's Academy — We Are The Street」: https://www.canofootball.com/articles/a-look-inside-r-s-c-anderlechts-academy-we-are-the-street/ 、取得日 2026-12-16。出典の別: 実践資料（アカデミー訪問記）
 - ベルギー／オランダ語。RSCアンデルレヒト「NEERPEDE SEIZOEN 2025-2026（新体制の発表）」: https://www.rsca.be/nl/news/neerpede-seizoen-2025-2026 、取得日 2026-12-16。出典の別: 公式資料（クラブ公式）
-- ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地019 ベルギー 2巡目深掘り、型②実践解説）
+- ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地010 ベルギー 2巡目深掘り（追加）、型②実践解説）

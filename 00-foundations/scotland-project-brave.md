@@ -40,4 +40,4 @@ status: active
 
 - スコットランド／英語。Scottish FA「Project Brave Update（格付けの発表）」: https://www.scottishfa.co.uk/en/news/project-brave-update 、取得日 2026-12-16。出典の別: 公式資料（連盟）
 - スコットランド／英語。Greenock Morton FC「Warren Hawke – Project Brave Statement（MPOへの批判を含むクラブ声明）」: https://gmfc.net/warren-hawke-project-brave-statement/ 、取得日 2026-12-16。出典の別: 公式資料（クラブ声明）
-- ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地027 スコットランド 2巡目深掘り、型①公式資料）
+- ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地025 スコットランド 2巡目深掘り、型①公式資料）
