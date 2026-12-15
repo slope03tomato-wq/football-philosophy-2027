@@ -102,6 +102,9 @@
 | [faroe-participation-legacy.md](faroe-participation-legacy.md) | 参加率で世界一を目指す（フェロー諸島）。大会レガシーと個人発達計画 | 1 |
 | [georgia-category-d.md](georgia-category-d.md) | Dカテゴリー（ジョージア）。入口資格は6〜9歳専用、教育学と安全な環境 | 1 |
 | [georgia-regional-academies.md](georgia-regional-academies.md) | 地域アカデミー（ジョージア）。才能ある子が地域を離れなくてよいように | 1 |
+| [armenia-football-in-schools.md](armenia-football-in-schools.md) | 学校のサッカー（アルメニア）。2009年から全国で「3回目の体育はサッカー」 | 1 |
+| [azerbaijan-five-star-academy.md](azerbaijan-five-star-academy.md) | 5つ星アカデミー発展モデル（アゼルバイジャン）。文書とピッチのずれを測る | 1 |
+| [korea-golden-age.md](korea-golden-age.md) | ゴールデンエイジ（韓国）。技術哲学を良い習慣として植え付ける集中訓練 | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
