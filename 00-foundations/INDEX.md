@@ -135,6 +135,9 @@
 | [nigeria-coach-education-decentralisation.md](nigeria-coach-education-decentralisation.md) | コーチ教育の地方分散（ナイジェリア）。課程は玄関先に来る | 1 |
 | [ghana-football-dna.md](ghana-football-dna.md) | ガーナ・フットボールDNA。哲学を地区のコーチ経由でU-13に埋め込む | 1 |
 | [cameroon-dtn.md](cameroon-dtn.md) | 国家技術局DTN（カメルーン）。規範と管理、3層の技術センター | 1 |
+| [senegal-diambars.md](senegal-diambars.md) | ディアンバール（セネガル）。サッカーと学校教育の完全な統合 | 1 |
+| [dr-congo-katumbi-academy.md](dr-congo-katumbi-academy.md) | カトゥンビ・アカデミー（コンゴ民主共和国）。技術テストまで裸足 | 1 |
+| [mozambique-fmf-academies.md](mozambique-fmf-academies.md) | プロとして生きることを学ぶ（モザンビーク）。アカデミー認定と世代づくり | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
