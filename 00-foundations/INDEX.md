@@ -221,6 +221,9 @@
 | [singapore-utr-governance.md](singapore-utr-governance.md) | UTRの統治と継続性（シンガポール深掘り） | 1 |
 | [thailand-tds-leading-academy.md](thailand-tds-leading-academy.md) | FIFA TDSと単一ID登録（タイ深掘り） | 1 |
 | [vietnam-two-models.md](vietnam-two-models.md) | 2つのモデル、裸足のJMGと工程のPVF（ベトナム深掘り） | 1 |
+| [philippines-adt-coe.md](philippines-adt-coe.md) | 連盟がクラブを持つ、ADTとCOE（フィリピン深掘り） | 1 |
+| [india-aiff-fifa-talent-academy.md](india-aiff-fifa-talent-academy.md) | AIFF-FIFAタレント・アカデミー（インド深掘り） | 1 |
+| [india-mizoram-model.md](india-mizoram-model.md) | ミゾラムのモデル、才能のベルトコンベア（インド地域深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
