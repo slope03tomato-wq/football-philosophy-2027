@@ -108,6 +108,9 @@
 | [china-youth-training-outline.md](china-youth-training-outline.md) | 青少年訓練大綱（中国）。4段階の大綱を代表・研修・認定に効かせる | 1 |
 | [hongkong-grassroots-leader.md](hongkong-grassroots-leader.md) | 草の根リーダーと情意教育（香港）。教師とソーシャルワーカーを指導者に | 1 |
 | [indonesia-filanesia.md](indonesia-filanesia.md) | フィラネシア（インドネシア）。自国の長所から哲学を作りモジュールまで落とす | 1 |
+| [malaysia-nfdp.md](malaysia-nfdp.md) | 国家サッカー発展プログラム（マレーシア）。インスタント麺プロジェクトではない | 1 |
+| [singapore-unleash-the-roar.md](singapore-unleash-the-roar.md) | 咆哮を解き放て（シンガポール）。学校フットボールアカデミーと週4回訓練 | 1 |
+| [thailand-grow-together.md](thailand-grow-together.md) | 共に育つ（タイ）。コーチ教育を第1の柱にし受講者自身がプレーする | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
