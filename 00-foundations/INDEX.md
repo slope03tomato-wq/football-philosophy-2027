@@ -302,6 +302,9 @@
 | [bulgaria-levski-spanish-restructure.md](bulgaria-levski-spanish-restructure.md) | ゲレナの再編（ブルガリア3巡目深掘り） | 1 |
 | [ukraine-lobanovskiy-academy.md](ukraine-lobanovskiy-academy.md) | ロバノフスキー・アカデミー（ウクライナ3巡目深掘り） | 1 |
 | [russia-krasnodar-endowment.md](russia-krasnodar-endowment.md) | クラスノダールの基金（ロシア3巡目深掘り） | 1 |
+| [lithuania-zalgiris-pyramid.md](lithuania-zalgiris-pyramid.md) | ジャルギリスのピラミッド（リトアニア3巡目深掘り） | 1 |
+| [latvia-rfs-school-became-club.md](latvia-rfs-school-became-club.md) | 学校がクラブになった（ラトビア3巡目深掘り） | 1 |
+| [estonia-tammeka-five-factors.md](estonia-tammeka-five-factors.md) | タンメカの5要因（エストニア3巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
