@@ -909,6 +909,7 @@
 | [korea-licence-price-and-waiting.md](korea-licence-price-and-waiting.md) | ライセンスの値段と、待つ時間 | 指導者資格の階段に公開された価格（D級合計40万ウォンからA級260万ウォン）と期間、オンライン先行の門、進級の待ち時間と2026年からの指導経歴要件の実適用、級別の指導可能年齢、3年の補修義務が付く形を置く（韓国語資料、9巡目深掘り） |
 | [china-separate-training-from-the-exam.md](china-separate-training-from-the-exam.md) | 教える者と、試す者を分ける | 指導者養成の「考培分離」改革が訓練の提供を社会の機関へ開き、連盟は統一考核だけを握る形を取り、幼稚園教師や企業職員が入口に立つ多様化と「8歳以下には子どもの心理が要る」という現場の言葉を置く（中国語資料、9巡目深掘り） |
 | [taiwan-four-hundred-same-conditions.md](taiwan-four-hundred-same-conditions.md) | 400人を、同じ条件で見る | U-15代表の公開選考に全国400人超が応募し、地域別に1日100〜150人を全員同じ手順・時間・条件でテストし、高テンポの配置で集中と判断を見て人材プールを作る設計を置く（繁体字中国語資料、9巡目深掘り） |
+| [indonesia-half-from-outside-clubs.md](indonesia-half-from-outside-clubs.md) | 代表の半分は、クラブの外から来る | U-17代表23人のうち13人がプロクラブ非所属の独立系アカデミー出身（パプアとアジアナが各4人）という供給の実数を置き、連盟の仕事が経路の統一でなく複数経路の接続（ALL-SCOUTの自己申告と4側面評価）へ寄る形を記す（インドネシア語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
