@@ -860,6 +860,7 @@
 | [germany-third-tier-minutes-money.md](germany-third-tier-minutes-money.md) | 3部への、育てて使った分だけ | 3部の育成ファンドが年500万ユーロへ増額され、実際の出場時間をはるかに報いる値段表（990分と5年育成で5万ユーロ、センター外でも3万ユーロ）が公開される構造を置く（ドイツ語資料、9巡目深掘り） |
 | [germany-girls-path-through-the-states.md](germany-girls-path-through-the-states.md) | 応募できない代表への道 | 女子U-15代表への固定の階段（クラブ→拠点→州選抜→年1回の発掘大会→合宿）を州協会の門番の役割として示し、2026年に大会が生物学的年齢の測定を始めたことを置く（ドイツ語資料、9巡目深掘り） |
 | [portugal-eighty-eight-points-self-assessed.md](portugal-eighty-eight-points-self-assessed.md) | 88点は自己評価、12点は訪問 | 連盟認証の配点構造（9基準100点、自己評価88・訪問12、配点自体が価値宣言）と、認証水準が大会参加の条件になりつつある転換を、参加1,579・認証1,161の実数とともに置く（ポルトガル語資料、9巡目深掘り） |
+| [brazil-forming-club-is-a-legal-status.md](brazil-forming-club-is-a-legal-status.md) | 育成クラブは、法律上の地位 | 「育成中」を14〜20歳と法律が定義し、育成クラブ証明（インフラ・運営・健康・社会・スポーツの5領域、就学が権利の条件）が育成契約の権利の鍵になる構造を置く（ポルトガル語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
