@@ -966,6 +966,7 @@
 | [japan-weekend-clubs-leave-school.md](japan-weekend-clubs-leave-school.md) | 休日の部活は、地域へ出る | 部活動改革（地域展開）の設計（2026〜2031年度の6年で休日は原則すべて地域へ、認定地域クラブ活動の基準=活動時間・休養・指導体制・参加費イメージ）を、中学生年代の器が変わる話として置く（日本語資料、10巡目深掘り） |
 | [usa-new-system-not-cheaper-old.md](usa-new-system-not-cheaper-old.md) | 新しい制度を、安く作る | 連盟の改革の言い方（現行制度の値下げでなく、新しい制度を作って安くする）と、その足場としての学校プログラム（2030年に全校アクセス、LA学区で生徒40万人・教育者1,000人研修）、中間の欠落という留保を置く（英語資料、10巡目深掘り） |
 | [canada-fests-build-the-door.md](canada-fests-build-the-door.md) | フェストが、入口を作る | 草の根フェスト（2026年に120回超・5〜12歳75,000人超）と学校への無償の持ち込み、年代別代表合宿の倍増（8回→18回）、女性だけのCディプロマ4州96人を置く（英語資料、10巡目深掘り） |
+| [canada-fr-school-success-first-in-writing.md](canada-fr-school-success-first-in-writing.md) | 学業の優位が、仕様書に書かれている | スポール・エチュードの仕様書（州連盟、2025年9月）が存在理由を「学業の成功への優位を保つ両立」と定義し、同時にプログラムを州の特定の道具・パフォーマンスへのレバーと明記する二重の定義を置く（フランス語資料、10巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
