@@ -944,6 +944,7 @@
 | [paraguay-schooling-as-eligibility.md](paraguay-schooling-as-eligibility.md) | 学校に行くことが、代表の条件 | CARDIFにおける就学の設計（不在率27%の検出から就学率100%へ、学校をセンター内に持ち込む教員派遣と食事、基礎教育の修了を若年代表の資格要件とすること、12クラブから1日約2,500人の日常）を置く（スペイン語資料、9巡目深掘り） |
 | [jamaica-federation-endorses-the-league.md](jamaica-federation-endorses-the-league.md) | 連盟は、民間のリーグを公認する | 連盟が民間のグラスルーツリーグ（年4大会）を公認・提携しスカウトを派遣する統合の形と、カテゴリ横断ポイント制の総合優勝、女子U-14へのU-15選手2人の柔軟化を置く（英語資料、9巡目深掘り） |
 | [haiti-a-department-for-youth.md](haiti-a-department-for-youth.md) | 若年サッカー部が、できた | 連盟が若年サッカー部を公式に創設し、5つの責任（政策・発掘登録追跡・大会の調和・代表・国の若年リーグ設立）と保護の責任者の席を公表したこと、民間の若年リーグの新設と外国の投資を置く（フランス語資料、9巡目深掘り） |
+| [greenland-highest-course-goes-north.md](greenland-highest-course-goes-north.md) | 最高位の課程が、北の町に来た | 連盟初のフットサルA課程（最高位）が北の町イルリサットで開かれたこと（修了9人、子どもの行事の併設）と、全クラブへのアクセスという目標、課程内容の無料オンライン公開を置く（デンマーク語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
