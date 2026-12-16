@@ -25,6 +25,15 @@ status: active
 - ガバラU19はユースリーグで7-0の勝利を重ねるなど、制限の発表後も年代チームの活動は続いている。灯が消えたのではなく、細ったというのが正確な記述である
 - 各年代の代表キャンプがガバラで開かれることで、小都市の施設が国の暦の中に組み込まれていた
 
+## アゼルバイジャン語資料による補完（母国語補完）
+
+英語資料で作った本ノートに、アゼルバイジャン語の原資料から例外の中身と、細った後の現在の仕事を足す。
+
+- 例外は国内初の試みだった: アカデミーは2008年、国のサッカー史上初のフットボールアカデミーとして作られた。初期の副責任者は語る。「子どものサッカーで結果はそれほど重要でない。重要なのは質の高い選手を育てることだ。だが残念なことに、国内の子どもコーチの多くは勝利を考えすぎて、自分の様式と原則まで捨ててしまう」。だからこそ「アカデミーには自前のシステムがなければならず、それは目先の成功のために変えず、固定されなければならない。全チームが同じシステムでプレーし、同じ内容の練習をする」。
+- 入口と目利きの仕組み: 選手は約150名が協会に登録され、地元と地方の両方から集められた。公開の選考日は年2回以上開かれ（200〜1,000名の子が来る）、専任の選考グループが置かれて、国内の全ての才能ある子の情報を得ることが目標とされた。指導者の育成も内側で行われた——地元から「完成したコーチ」はほぼ来ず、最長でも経験1〜2年か、ゼロから始めた者を、内部の課程とUEFAの課程で育てた。
+- 寮の縮小は段階的に進んだ: 予算の大幅な削減で、寮に住む選手は70名から30名へ減ったことが先にあり、その後の廃止へつながった。
+- 細った後の仕事は、地元と性格へ向かう: 現在、フットボールスクールの育成プログラムには新しい責任者が付き、「もう1時間練習して帰るだけにはしない。練習の後に座って議論し、指導者は毎日数時間を共に過ごす」と述べる。財政の制約から「外から招く金はない。手持ちの選手から何かを作らなければならない」と地元の子を優先し、近年の選手の弱点として「才能だけでは足りない。性格が要る」と性格の弱さを挙げる。国の子どものサッカーは「最も傷ついた場所」で、3〜4の大クラブが良い選手を見れば連れていく——ガバラの子から3〜5名の選手が出れば良い、という現在の物差しが、地元の言葉で語られる。
+
 ## 競合する見解
 
 - クラブ側は「二重基準」（他クラブへの譲歩と自クラブへの非譲歩）を訴え、協会の配分の公平性が争点になっている。補助を受ける側と配る側の言い分は分かれており、ここでは両方を記録する
@@ -43,4 +52,7 @@ status: active
 - "Gabala"'s sports director complains about AFFA's double standards（寮の廃止、移転の困難、二重基準の訴え）: https://sportnews.az/en/football/gabalas-sports-director-complains-about-affas-double-standards-towards-clubs
 - Footballers made of gold（ガバラの例外性と国の育成投資の構造）: https://jam-news.net/footballers-made-of-gold/
 - Educational sessions at Shamakhi and Gabala academies（5つ星モデルとEyeballの展開）: https://www.affa.az/index.php/news/educational-sessions-at-shamakhi-and-gabala-academies-photos/81255
+- アゼルバイジャン／アゼルバイジャン語。525.az「Nail Kərimov: "Qəbələ Futbol Akademiyası Avropanın ən yaxşılarından olacaq"」（副責任者への取材。システムの固定、選考日、選考グループ）: https://525.az/news/3198-nail-kerimov-qebele-futbol-akademiyasi-avropanin-en-yaxsilarindan-olacaq 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
+- アゼルバイジャン／アゼルバイジャン語。Qol.az「"İstedadlı futbolçu olmaq kifayət deyil, xarakter də lazımdır"」（新責任者への取材。地元優先と性格の課題）: https://qol.az/news/234145-istedadli-futbolcu-olmaq-kifayet-deyil-xarakter-de-lazimdir 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
+- アゼルバイジャン／アゼルバイジャン語。Qol.az「Futbol akademiyaları azərbaycanlı uşaqlara nə verir? – İkinci hissə」（寮の70名から30名への縮小、指導者の内部育成）: https://qol.az/news/161746-futbol-akademiyalari-azerbaycanli-usaqlara-ne-verir-ikinci-hisse 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
 - ローテーション台帳 054 アゼルバイジャン（4巡目深掘り）
