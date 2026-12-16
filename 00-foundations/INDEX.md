@@ -785,6 +785,7 @@
 | [northern-ireland-average-age-twenty-three.md](northern-ireland-average-age-twenty-three.md) | 先発の平均年齢は、23歳以下である | 25人の寄宿アカデミーの出口実績と、若い代表のネーションズリーグ昇格を経路の証明として読む（英語資料、8巡目深掘り） |
 | [poland-minutes-are-money.md](poland-minutes-are-money.md) | 出場分は、お金になる | 若手の出場分に2,800万ズウォティの賞金をつける報奨設計と、1,579校の認証・外部監査の積層（ポーランド語資料、8巡目深掘り） |
 | [czechia-licence-renews-yearly.md](czechia-licence-renews-yearly.md) | ライセンスは、毎年取り直す | アカデミーの5段階分類と毎年の再証明、ユース特化資格を含む指導者資格の全面改定（チェコ語資料、8巡目深掘り） |
+| [slovakia-family-decides-school.md](slovakia-family-decides-school.md) | 学校は、家族が決める | 出場と転校の結合への明文禁止の提案、生物学的例外と学校年度の区切り、アカデミー削減とU-15専任化（スロバキア語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
