@@ -356,6 +356,9 @@
 | [jamaica-mount-pleasant-plug-and-play.md](jamaica-mount-pleasant-plug-and-play.md) | プラグ・アンド・プレイ（ジャマイカ3巡目深掘り） | 1 |
 | [haiti-ranch-golden-generation.md](haiti-ranch-golden-generation.md) | ランチの黄金世代（ハイチ3巡目深掘り） | 1 |
 | [greenland-first-turf-qaqortoq.md](greenland-first-turf-qaqortoq.md) | 最初の人工芝（グリーンランド3巡目深掘り） | 1 |
+| [spain-villarreal-cornerstone.md](spain-villarreal-cornerstone.md) | プロジェクトの礎石（スペイン4巡目深掘り） | 1 |
+| [germany-freiburg-continuity-school.md](germany-freiburg-continuity-school.md) | 継続性という方法（ドイツ4巡目深掘り） | 1 |
+| [netherlands-sparta-people-first.md](netherlands-sparta-people-first.md) | 人を育てる、専門はサッカー（オランダ4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
