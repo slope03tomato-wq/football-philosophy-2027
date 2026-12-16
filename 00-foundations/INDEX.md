@@ -970,6 +970,7 @@
 | [australia-one-academy-four-states.md](australia-one-academy-four-states.md) | 国と州が、同じアカデミーを試す | 全国で整合した連盟アカデミーを4つの州連盟との共同パイロットとして試行する形（対象は州NTC内の男子12〜15歳・女子12〜18歳、指導者のメンタリングと資格の国際形式化も束になる）を置く（英語資料、10巡目深掘り） |
 | [scotland-cheap-places-to-play.md](scotland-cheap-places-to-play.md) | 遊ぶ場所を、安く作る | 育成転換の施設の側面（プレー費用の3分の1上昇、低コストのコンクリート施設を小国に倣って展開する協議、施設改善へ5年で5,000万ポンドを集める共同事業Pitching In）を置く（英語資料、10巡目深掘り） |
 | [wales-sliding-scale-written-with-clubs.md](wales-sliding-scale-written-with-clubs.md) | 基準は、クラブと一緒に作る | 統一ライセンスの2部構造（義務基準の床と、全17クラブとの協働で作られた滑らかな尺度=標準2点・独自の売り3点）と、6作業部会のロードマップの第1段階としての位置、移行年の設計を置く（英語資料、10巡目深掘り） |
+| [ireland-two-hundred-fifty-at-camp.md](ireland-two-hundred-fifty-at-camp.md) | 250人を、夏に集める | ナショナル・パスウェイズ・プログラム（U-15/U-16男女の3日間全寮制合宿、夏8週間で250人超、アカデミーと草の根の両方から、エアピッチの3対3が新要素）を、選手プールを広げる器として置く（英語資料、10巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
