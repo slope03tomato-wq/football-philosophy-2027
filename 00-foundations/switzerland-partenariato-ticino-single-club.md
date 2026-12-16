@@ -18,6 +18,15 @@ status: active
 - 役割は名簿で固定される。アカデミー責任者（Head of Academy、T4責任者）、タレントマネージャー、T3責任者、Footeco責任者（T2）が、新体制の初年度から名前とともに置かれる
 - パルテナリアートの制度そのものは2005年に生まれた、と協会の責任者は説明する。「各地域の力を結集するために考えられたシステム」であり、2つの水準（エリートと、11〜14歳のFooteco）で運用される。ティチーノの新体制は、その制度の中で運営の主体を合議から単独責任へ寄せた事例である
 
+## イタリア語資料による補完（母国語補完）
+
+本ノートは当初からイタリア語資料で作られているが、地元紙の検証報道から合議制の崩壊の内訳を足す。
+
+- 合議制の来歴: チーム・ティチーノは2006年、ルガーノ、ベッリンツォーナ、キアッソ、ロカルノと州連盟（FTC）が結集して生まれ、技術・学校・育成の経路を一元化する設計だった。2021年には女子のエリート3チーム（U-17、U-15、U-14）も取り込み、関わる若者は300人を超えた。
+- 崩壊は数字で説明される: ルガーノ側の提示では、2022年以降に委員会は17回開かれ、規約改正の試みは5回失敗し、ベッリンツォーナ側の委員は8人替わり、会費（年9万フラン）の支払い遅延は通算727日に及んだ。旧体制の会長自身が「強制された結婚のようだった」と振り返り、ルガーノの決定を「若い選手の育成のためには唯一可能な、遠視眼的な決断」と評したことも記録される。
+- 単独責任にも制約は付いた: ASFが2024年12月にルガーノへ委任した際の条件は、パートナーを自由に選べるが北部（ソプラチェネリ）からでなければならないことだった。ルガーノは2025年6月、ガンバローニョ、ジュビアスコ、ロカルノの3クラブに接触し、ジュビアスコを選んだ。決定権の集中は、地理の分担という形でなお制度に縛られている。
+- 移行期の選手の扱いも論点になった: ベッリンツォーナ側のFootecoを終えた有望な選手がルガーノに登録された件は、地元紙が「子どもたちの将来で火遊びをするな」という批判の文脈で報じた。体制の交代は、所属の移動という形で個々の選手に先に届く。
+
 ## 競合する見解
 
 転換は合意の失敗の結果でもある。旧体制の危機は、2つの主要クラブ（ルガーノとベッリンツォーナ）の間で将来への合意が取れなかったことから生じた。新体制はベッリンツォーナを外し、資金の実績（ルガーノが直近3シーズンで約90万フランを拠出し、旧体制の存続を支えたとされる）を持つクラブへ決定権を寄せた。合議制は「全クラブの力を結集する」という制度の本来の意図に近いが、費用負担と決定権の分離が持続しなかった。単独責任は運営の明快さと引き換えに、州内の他のクラブの関与と正統性を細らせる。その評価は、始まったばかりの体制についてはまだ測れない。
@@ -33,4 +42,7 @@ status: active
 - スイス／イタリア語。FCルガーノ公式「Partenariato Ticino」: https://fclugano.com/partenariato-ticino 、取得日 2026-12-16。出典の別: 公式資料（クラブ）
 - スイス／イタリア語。FCルガーノ公式「F.C. LUGANO SA E U.S. GIUBIASCO PER IL 'PARTENARIATO TICINO'」: https://fclugano.com/news/f-c-lugano-sa-e-u-s-giubiasco-per-il-partenariato-ticino 、取得日 2026-12-16。出典の別: 公式資料（クラブ）
 - スイス／イタリア語。Corriere del Ticino「Il calcio giovanile d'élite passa dall'asse Lugano-Giubiasco」: https://www.cdt.ch/sport/calcio/il-calcio-giovanile-delite-passa-dallasse-lugano-giubiasco-411586 、取得日 2026-12-16。出典の別: 実践解説
+- スイス／イタリア語。Team Ticino公式「La Storia」（合議制の来歴）: https://www.teamticino.ch/la-storia-team-ticino 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
+- スイス／イタリア語。RSI「Il Lugano sceglie il Giubiasco per il Partenariato Ticino」: https://www.rsi.ch/sport/calcio/Il-Lugano-sceglie-il-Giubiasco-per-il-Partenariato-Ticino--3294089.html 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
+- スイス／イタリア語。Corriere del Ticino「Se a Bellinzona si gioca col fuoco e il futuro dei ragazzi」: https://www.cdt.ch/sport/calcio/se-a-bellinzona-si-gioca-col-fuoco-e-il-futuro-dei-ragazzi-399967 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
 - ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地019 スイス／イタリア語 4巡目深掘り、型①公式資料）
