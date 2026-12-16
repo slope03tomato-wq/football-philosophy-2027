@@ -371,6 +371,9 @@
 | [denmark-brondby-masterclass-platform.md](denmark-brondby-masterclass-platform.md) | 知識をクラブに残す（デンマーク4巡目深掘り） | 1 |
 | [norway-bodo-glimt-retention.md](norway-bodo-glimt-retention.md) | 恐怖を減らす（ノルウェー4巡目深掘り） | 1 |
 | [sweden-hammarby-htff-talent-club.md](sweden-hammarby-htff-talent-club.md) | 別法人という橋（スウェーデン4巡目深掘り） | 1 |
+| [austria-liefering-no-promotion-bridge.md](austria-liefering-no-promotion-bridge.md) | 昇格できない橋（オーストリア4巡目深掘り） | 1 |
+| [switzerland-gc-campus-vessel.md](switzerland-gc-campus-vessel.md) | キャンパスという器（スイス独語圏4巡目深掘り） | 1 |
+| [switzerland-lausanne-dual-vessel.md](switzerland-lausanne-dual-vessel.md) | クラブと州協会の二重の器（スイス仏語圏4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
