@@ -278,6 +278,9 @@
 | [switzerland-servette-mindset.md](switzerland-servette-mindset.md) | ジュネーヴの才能工場（スイスFR 3巡目深掘り） | 1 |
 | [switzerland-ticino-two-methods.md](switzerland-ticino-two-methods.md) | ティチーノの2つの方法（スイスIT 3巡目深掘り） | 1 |
 | [japan-high-school-football.md](japan-high-school-football.md) | 高校サッカー（日本3巡目深掘り） | 1 |
+| [usa-philadelphia-union-school.md](usa-philadelphia-union-school.md) | フィラデルフィア・ユニオン（アメリカ3巡目深掘り） | 1 |
+| [canada-whitecaps-network.md](canada-whitecaps-network.md) | ホワイトキャップスの全国網（カナダEN 3巡目深掘り） | 1 |
+| [canada-montreal-academy.md](canada-montreal-academy.md) | モントリオールのアカデミー（カナダFR 3巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
