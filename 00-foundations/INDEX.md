@@ -931,6 +931,7 @@
 | [nigeria-no-more-thousand-boy-camps.md](nigeria-no-more-thousand-boy-camps.md) | 1000人のキャンプを、やめる | 連盟会長が公開キャンプ型の選別を名指しで否定し、U-15のゾーン選抜と14歳からの継続監視・年齢確認の厳格化へ転換する自己診断と、経路は1本の梯子ではないという明記を置く（英語資料、9巡目深掘り） |
 | [ghana-academy-inside-the-school.md](ghana-academy-inside-the-school.md) | アカデミーは、学校の中にある | エリートアカデミーを新設せず名門高校3校（北・中・南のゾーン）の中に置き、通常の時間割を先に訓練を周りに組む日常と、教育行政と協力する選抜・配置、年間約140万セディの支出の公表を置く（英語資料、9巡目深掘り） |
 | [angola-scouts-need-degrees.md](angola-scouts-need-degrees.md) | スカウトに、学位が要る | スカウト調整役の公募に学位・CAFライセンス・5年の経験を求める専門職化と、それが州の指導者を排除するという公の反発、会長自身の「ルアンダ集中」診断と州技術局の手段不足を併記する（ポルトガル語資料、9巡目深掘り） |
+| [south-africa-champions-open-a-school.md](south-africa-champions-open-a-school.md) | 王者が、スクールを開く | 国内最強クラブが4〜15歳の開かれたスクールの層を2026年に新設し、買えない選抜制アカデミーと二層で持つ設計（スクールは観察の網、提携先は基礎段階の指導を担う）を置く（英語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
