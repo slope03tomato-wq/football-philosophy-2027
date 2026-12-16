@@ -836,6 +836,7 @@
 | [nigeria-fifteen-billion-roadmap.md](nigeria-fifteen-billion-roadmap.md) | 150億ナイラの、配分の設計 | 5か年計画が柱ごとの配分と進捗報告の日付つきで総会承認され、A級ライセンスの経路が9年ぶりに25人の枠で開く（英語資料、8巡目深掘り） |
 | [ghana-eight-five-nine-clubs.md](ghana-eight-five-nine-clubs.md) | 859のクラブ、155人の頂点 | コルツ制度の実数（859クラブ、指導者600人養成と審判の若手育成への投資、学校母体の3アカデミー155人と女子の地理的集中）を置く（英語資料、8巡目深掘り） |
 | [cameroon-nineteen-sixty-seven-coaches.md](cameroon-nineteen-sixty-seven-coaches.md) | 1,967人の指導者、3年ごとの更新 | 指導者養成の実績を数で公表し（2023–26年1,967人）、C級の地方開催と2030年3,000人の目標、2027年からの再研修義務化と教員への拡張を置く（フランス語資料、8巡目深掘り） |
+| [senegal-womens-roadmap-885-million.md](senegal-womens-roadmap-885-million.md) | 8億8,500万の、女子の設計図 | 女子の3年ロードマップが内訳つき予算と人数目標（養成415人・発掘1,500人）、5地域から全14地域への段階展開で示され、アカデミーの民間リーグが競争の量を供給する（フランス語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
