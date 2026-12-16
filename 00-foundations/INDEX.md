@@ -864,6 +864,7 @@
 | [argentina-forty-thousand-to-fifty.md](argentina-forty-thousand-to-fifty.md) | 4万人見て、50人取る | 大クラブの発掘の漏斗（年35,000〜40,000人を観察→約400人を追跡→約50人を採用）と、CIESの育成クラブ世界順位で自国3クラブが2〜4位に並ぶ外部の物差しを置く（スペイン語資料、9巡目深掘り） |
 | [belgium-schools-as-second-academy.md](belgium-schools-as-second-academy.md) | 学校が、もう一つの育成機関 | 年齢別の形式の階段（2対2→11対11）の上に、エリートスポーツ校5校への二つの門（クラブのラベル／公開の才能の日の25%基準）と、開かれたエデュフット校（年132時間、審判・指導者教育つき）を置く（オランダ語資料、9巡目深掘り） |
 | [belgium-fr-detection-by-post.md](belgium-fr-detection-by-post.md) | 全員に郵便で届く発掘 | 女子タレントセンターの第一段は、2013〜2017年生まれの登録全員への郵便招待による州の発掘であり、クラブへの上乗せとして代表とエリート学習へつなぐ設計を置く（フランス語資料、9巡目深掘り） |
+| [croatia-academy-and-open-school.md](croatia-academy-and-open-school.md) | アカデミーの隣に、開かれた学校を | 中規模クラブが国外の方法論者を迎えて全年代をトップと共通のモデルに束ね、同時に選考のないサッカー学校を同じ方法論で開く二つの門の構造を置く（クロアチア語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
