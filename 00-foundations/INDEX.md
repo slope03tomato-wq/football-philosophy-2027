@@ -502,6 +502,9 @@
 | [bosnia-minutes-rule-weakening.md](bosnia-minutes-rule-weakening.md) | 分の規則は、緩めるほど弱くなる（ボスニア・ヘルツェゴビナ5巡目深掘り） | 1 |
 | [montenegro-coach-education-first.md](montenegro-coach-education-first.md) | 小さな国の学校は、指導者教育から作る（モンテネグロ5巡目深掘り） | 1 |
 | [north-macedonia-hybrid-academy.md](north-macedonia-hybrid-academy.md) | ハイブリッドのアカデミーは、一学年上と戦う（北マケドニア5巡目深掘り） | 1 |
+| [slovenia-football-class-in-school.md](slovenia-football-class-in-school.md) | サッカークラスは、学校の中に住む（スロベニア5巡目深掘り） | 1 |
+| [albania-mandatory-one-bench-three.md](albania-mandatory-one-bench-three.md) | 義務の一人は、控えの三人で守られる（アルバニア5巡目深掘り） | 1 |
+| [lithuania-minutes-into-money.md](lithuania-minutes-into-money.md) | 分を点数に変えて、お金で返す（リトアニア5巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
