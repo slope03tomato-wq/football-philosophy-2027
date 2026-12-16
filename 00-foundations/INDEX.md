@@ -260,6 +260,9 @@
 | [greenland-one-week-championship.md](greenland-one-week-championship.md) | 1週間の選手権（グリーンランド深掘り） | 1 |
 | [spain-lezama-philosophy.md](spain-lezama-philosophy.md) | レサマの哲学（スペイン3巡目深掘り） | 1 |
 | [germany-hoffenheim-laboratory.md](germany-hoffenheim-laboratory.md) | ホッフェンハイムの実験室（ドイツ3巡目深掘り） | 1 |
+| [netherlands-az-cognition-model.md](netherlands-az-cognition-model.md) | AZの認知モデル（オランダ3巡目深掘り） | 1 |
+| [england-bio-banding.md](england-bio-banding.md) | バイオバンディング（イングランド3巡目深掘り） | 1 |
+| [italy-coverciano-school.md](italy-coverciano-school.md) | コヴェルチャーノ（イタリア3巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
