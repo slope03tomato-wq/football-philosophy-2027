@@ -962,6 +962,7 @@
 | [sweden-safeguarding-every-six-months.md](sweden-safeguarding-every-six-months.md) | 安全は、半年ごとに確かめる | 子ども・若者のためのセーフガーディング方針（2025年12月採択・2026年3月開始）と、犯罪歴抄本の確認の厳格化（有効期間12か月→6か月、対象の拡大）を置く（スウェーデン語圏資料、10巡目深掘り） |
 | [austria-direct-youth-ladder.md](austria-direct-youth-ladder.md) | 育成の梯子は、直行になった | 指導者教育の連盟／州の分担と、育成専門の梯子にできた直行路（ジュニアB→エリートジュニアAをシニア経由なしで）を置く（ドイツ語資料、10巡目深掘り） |
 | [switzerland-national-status-not-a-shortcut.md](switzerland-national-status-not-a-shortcut.md) | 名選手にも、実践は免れない | 「ナショナル」ステータス（7年契約または公式戦175試合）の選手への軽減はB級までで、A級ではユーストップ環境での主責任者12か月が全員に課される線引きを置く（ドイツ語資料、10巡目深掘り） |
+| [switzerland-performance-centre-full-time.md](switzerland-performance-centre-full-time.md) | プロが、未来のプロを育てる | 育成ラベルの上に立つパフォーマンスセンター（M-15〜M-21の完全構造、4領域の全体概念、技術体制は全職務100%常勤、狙いはM-17以降に集中）を置く（フランス語資料、10巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
