@@ -858,6 +858,7 @@
 | [france-labels-for-amateur-clubs.md](france-labels-for-amateur-clubs.md) | 966クラブの、品質の物差し | アマチュアクラブを結果でなく4つの柱のプロジェクトで格付けするラベル制度（966クラブ、3段階、地区の伴走と自己診断から始まる）を置く（フランス語資料、9巡目深掘り） |
 | [italy-less-tactics-more-technique.md](italy-less-tactics-more-technique.md) | 戦術を減らし、技術を戻す | 連盟が「戦術と結果の行き過ぎ」という自己診断を公言し、3部門を単一の技術統括に束ねて個の技術を中心に戻す改革と、継続を値とする5水準のクラブ品質制度を置く（イタリア語資料、9巡目深掘り） |
 | [germany-third-tier-minutes-money.md](germany-third-tier-minutes-money.md) | 3部への、育てて使った分だけ | 3部の育成ファンドが年500万ユーロへ増額され、実際の出場時間をはるかに報いる値段表（990分と5年育成で5万ユーロ、センター外でも3万ユーロ）が公開される構造を置く（ドイツ語資料、9巡目深掘り） |
+| [germany-girls-path-through-the-states.md](germany-girls-path-through-the-states.md) | 応募できない代表への道 | 女子U-15代表への固定の階段（クラブ→拠点→州選抜→年1回の発掘大会→合宿）を州協会の門番の役割として示し、2026年に大会が生物学的年齢の測定を始めたことを置く（ドイツ語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
