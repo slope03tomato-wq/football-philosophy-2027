@@ -32,6 +32,12 @@ status: active
 - 主導クラブ型は決定を速くするが、州の他の地域の才能へのアクセスと中立性が問われる。
 - 費用の非対称は、能力の非対称の反映でもある。対等な共同運営がそもそも可能だったかは議論が分かれる。
 
+## 発足後の実地と、資金の器（8巡目追記）
+
+- 協定型への移行は、2026年7月1日に実地へ移った。ルガーノをクラブ・リーダーとする新しいパートナーシップが稼働し、ジュビアスコが北部（ソプラチェネリ）のU-15とベッリンツォーナ地域のFootecoを担う。連盟は2024年12月の書簡でルガーノに州のエリート育成の管理を委ねていた。ルガーノ側の説明によれば、同クラブは直近3季で約89.9万フランを拠出して州のエリートサッカーの存続を支え、旧協会型の運営（選手約250人、指導者55人規模で、流動性の確保が常時課題になる）への解約を通告した経緯がある
+- ルガーノの管理責任者は、モデルの選択肢を明示的に二つに整理した: 規約と協定で関係を律する「協会型」と、協定のみに基づく型である。旧Team Ticinoは前者であり、新体制は後者である。連盟のパートナーシップ責任者は、パートナーシップ自体は2005年に始まり国内に14あり、ティチーノは国内のユース選手の約3.9%を占めること、仕事はエリートとFooteco（11〜14歳）の二層であることを説明した
+- 資金の器も別に用意されている。ルガーノに登記された「Footuro財団」は、州連盟（FTC）地域のクラブに属する才能ある若手の育成の継続を促し、草の根のユース事業を支え、フェアプレー教育を通じてユース年代の暴力を防ぎ、理事会の定める範囲でTeam Ticinoの活動に資金を出すことを目的に掲げる（2026年の登記更新）。運営の主体が協定型へ移っても、育成を支える資金の器は財団として残る設計である
+
 ## 関連ノート
 
 - [switzerland-ticino-leadership-moves.md](switzerland-ticino-leadership-moves.md)
@@ -43,4 +49,6 @@ status: active
 - Corriere del Ticino「Il calcio giovanile d'élite passa dall'asse Lugano-Giubiasco」（イタリア語）: https://www.cdt.ch/sport/calcio/il-calcio-giovanile-delite-passa-dallasse-lugano-giubiasco-411586
 - RSI「Il Lugano sceglie il Giubiasco per il Partenariato Ticino」（イタリア語）: https://www.rsi.ch/sport/calcio/Il-Lugano-sceglie-il-Giubiasco-per-il-Partenariato-Ticino--3294089.html
 - Team Ticino「La Storia」（イタリア語、協会の歴史）: https://www.teamticino.ch/la-storia-team-ticino
+- Team Ticino「Associazione」（イタリア語、協会の目的と規模、予算約140万フラン）: https://www.teamticino.ch/associazione 、取得日 2026-12-16（8巡目追記）
+- Moneyhouse 登記情報「Fondazione Footuro - Sostegno alla formazione del calcio ticinese」（イタリア語、財団の目的条項、2026年11月公示）: https://www.moneyhouse.ch/it/company/fondazione-footuro-sostegno-alla-formazione-d-17008176411 、取得日 2026-12-16（8巡目追記）
 - ローテーション台帳: knowledge-acquisition/rotation.md（停車地019 スイス（イタリア語圏）、7巡目深掘り）
