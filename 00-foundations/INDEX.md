@@ -934,6 +934,7 @@
 | [south-africa-champions-open-a-school.md](south-africa-champions-open-a-school.md) | 王者が、スクールを開く | 国内最強クラブが4〜15歳の開かれたスクールの層を2026年に新設し、買えない選抜制アカデミーと二層で持つ設計（スクールは観察の網、提携先は基礎段階の指導を担う）を置く（英語資料、9巡目深掘り） |
 | [south-africa-state-three-pillars.md](south-africa-state-three-pillars.md) | 国家は、3つの柱で支える | スポーツ省が議会答弁で示す国のパイプライン（学校スポーツ＝大衆参加の土台、州アカデミー＝約4,000人の支援、地域クラブ1,608の持続の層）と、農村への焦点、連盟の層との重なりを置く（アフリカーンス語検索・英語資料、9巡目深掘り） |
 | [zimbabwe-by-design-not-chance.md](zimbabwe-by-design-not-chance.md) | 偶然でなく、設計で | 銀行の20万ドルで作られた全国標準化ジュニアリーグ（U-14/U-16男女、全州）の設計＝5か月の事前特定、学校を才能の孵化センターとする教育省との覚書、教員へのCAF D課程と審判研修を置く（英語資料、9巡目深掘り） |
+| [madagascar-school-intelligence-feeds-game.md](madagascar-school-intelligence-feeds-game.md) | 学校の知性が、ゲームの知性を養う | カリオンのTDSにおける教育の doctrine（学業のまじめさが選考基準、退所後の追跡の約束、約200セッション・37試合の量を理解の手段とする考え方）を置く（フランス語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
