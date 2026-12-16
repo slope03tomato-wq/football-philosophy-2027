@@ -1000,6 +1000,7 @@
 | [china-two-families-decide.md](china-two-families-decide.md) | 一家でなく、二家で決める | 育成の主導が協会単独から政府主導へ移った転換（体育と教育の両部門が作業・大会・教師研修の計画を毎年共同公表、政府の役割は統・建・定、学校大会と協会大会の暦と登録の衝突の解消）を置く（中国語資料、10巡目深掘り） |
 | [taiwan-selected-not-seated.md](taiwan-selected-not-seated.md) | 選ばれても、居続けられない | エリート計画の流動的な名簿（3か月ごとの補充選拔と調整、外れた選手は元の環境に戻り再参加できる）と、学校を越えて才能を集める仕組み、進学・就業・海外まで含む出口の設計を置く（繁体字中国語資料、10巡目深掘り） |
 | [indonesia-an-academy-off-the-pitch.md](indonesia-an-academy-off-the-pitch.md) | ピッチの外にも、アカデミーが要る | 運営人材を育てるガルーダ・アカデミー（FIFA・AFC・省・教育基金との共催、応募250人超から段階選考で最終10人、戦略・財務・収入創出を学び海外大学院へ接続）を置く（インドネシア語資料、10巡目深掘り） |
+| [malaysia-every-step-has-a-price.md](malaysia-every-step-has-a-price.md) | 階段には、値段が付いている | 指導者ライセンスの6段の階段と公表された受講料（グラスルーツRM350→D RM1,200→C RM3,500→B RM6,000→A RM10,000）と、Bへの進級に要るC取得後の指導経験の条件を置く（マレー語資料、10巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
