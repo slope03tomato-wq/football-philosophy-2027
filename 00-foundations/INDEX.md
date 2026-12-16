@@ -332,6 +332,9 @@
 | [uzbekistan-pakhtakor-factory.md](uzbekistan-pakhtakor-factory.md) | サッカー工場（ウズベキスタン3巡目深掘り） | 1 |
 | [kazakhstan-kairat-two-way.md](kazakhstan-kairat-two-way.md) | カイラト・アカデミー（カザフスタン3巡目深掘り） | 1 |
 | [kyrgyzstan-dordoi-dusty-pitch.md](kyrgyzstan-dordoi-dusty-pitch.md) | ドルドイの土のピッチ（キルギス3巡目深掘り） | 1 |
+| [mongolia-futsal-winter-half.md](mongolia-futsal-winter-half.md) | 冬の半分はフットサル（モンゴル3巡目深掘り） | 1 |
+| [new-zealand-ole-way.md](new-zealand-ole-way.md) | オレの道（ニュージーランド3巡目深掘り） | 1 |
+| [ethiopia-uneven-ground.md](ethiopia-uneven-ground.md) | でこぼこの地面（エチオピア3巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
