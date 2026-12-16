@@ -269,6 +269,9 @@
 | [argentina-griffa-semillero.md](argentina-griffa-semillero.md) | グリファとロサリオの苗床（アルゼンチン3巡目深掘り） | 1 |
 | [belgium-genk-oxygen-tank.md](belgium-genk-oxygen-tank.md) | ヘンクの酸素タンク（ベルギーNL 3巡目深掘り） | 1 |
 | [belgium-standard-brain-learning.md](belgium-standard-brain-learning.md) | 脳中心学習（ベルギーFR 3巡目深掘り） | 1 |
+| [croatia-diaspora-network.md](croatia-diaspora-network.md) | ディアスポラの網（クロアチア3巡目深掘り） | 1 |
+| [denmark-ebedei-pipeline.md](denmark-ebedei-pipeline.md) | エベデイのパイプライン（デンマーク3巡目深掘り） | 1 |
+| [norway-godfot-theory.md](norway-godfot-theory.md) | ゴッドフォート理論（ノルウェー3巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
