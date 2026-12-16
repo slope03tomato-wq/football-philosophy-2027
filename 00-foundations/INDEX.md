@@ -780,6 +780,7 @@
 | [canada-fr-afternoon-alternates.md](canada-fr-afternoon-alternates.md) | 午後は、練習と勉強が交代する | スポール・エチュードの時間割工学（練習と義務自習の交互配置）と、地域からクラブへの接続、女子プログラムの引き継ぎ（フランス語資料、8巡目深掘り） |
 | [australia-seven-years-league-product.md](australia-seven-years-league-product.md) | 7年ぶりの切符は、リーグの製品である | U-17代表21人の内訳（国内クラブ17・欧州4、デビュー済み5）と、U-15選抜の新設・識別リードの専任化（英語資料、8巡目深掘り） |
 | [scotland-closes-its-own-schools.md](scotland-closes-its-own-schools.md) | 13年かけた学校を、閉じる | 連盟がパフォーマンススクール7校の閉鎖を決め、資源を出生〜12歳へ移す転換と、W杯基金によるクラブ支援（英語資料、8巡目深掘り） |
+| [wales-one-year-earlier.md](wales-one-year-earlier.md) | イングランドより、1年早く | 国家アカデミーをU-8から始める国境を意識した時間設計と、ライセンス43%削減・統一ライセンスへの見直し（英語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
