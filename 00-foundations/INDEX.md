@@ -988,6 +988,7 @@
 | [north-macedonia-nine-academies-in-schools.md](north-macedonia-nine-academies-in-schools.md) | 9つのアカデミーは、学校の中に | 9か所の国立アカデミーを既存の教育制度の内部に置く設計（三者による中央集約、学校の教育課程への挿入、入口は公開募集、人工芝10面の整備）を置く（マケドニア語資料、10巡目深掘り） |
 | [slovenia-titles-for-specialists.md](slovenia-titles-for-specialists.md) | 肩書きが、専門ごとに分かれた | 指導者養成規則V4.0（2026年、UEFA条約2025へ整合）による専門の肩書きの明確化（ユースB／A、フィットネスA、分析指導者、指導者の教師）と、養成の担い手（名を持つ指導者学校と大学）を置く（スロベニア語資料、10巡目深掘り） |
 | [albania-inter-academy-in-tirana.md](albania-inter-academy-in-tirana.md) | インテルのアカデミーが、ティラナに来る | 外国クラブの公式アカデミーを三者覚書（省＝制度的支援、連盟＝インフラ提供）で国内に置く形と、地元指導者の訓練・奨学金・学校の成績と規律の評価を組み込んだ設計を置く（アルバニア語資料、10巡目深掘り） |
+| [lithuania-six-hundred-eighty-four-licences.md](lithuania-six-hundred-eighty-four-licences.md) | 684人の、UEFAライセンス | 連盟の年次報告が示す指導者の在庫（2025年にUEFAライセンス保持者684人、年190件の発行）と、技術部門の束（アカデミー認証・地域才能センター・指導者養成）、自治体の投資と2028年U-17欧州選手権の文脈を置く（リトアニア語資料、10巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
