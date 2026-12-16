@@ -514,6 +514,9 @@
 | [armenia-plan-with-conscription.md](armenia-plan-with-conscription.md) | 兵役と資金を、計画の前提に置く（アルメニア5巡目深掘り） | 1 |
 | [azerbaijan-strategy-and-grass.md](azerbaijan-strategy-and-grass.md) | 戦略の次に、足りないのは芝である（アゼルバイジャン5巡目深掘り） | 1 |
 | [korea-golden-age-pyramid.md](korea-golden-age-pyramid.md) | ゴールデンエイジは、ピラミッドで測る（韓国5巡目深掘り） | 1 |
+| [china-campus-scale-coach-ceiling.md](china-campus-scale-coach-ceiling.md) | 特色学校3万校と、指導者の天井（中国5巡目深掘り） | 1 |
+| [hong-kong-funding-with-audit.md](hong-kong-funding-with-audit.md) | 助成は、監査とセットで渡される（香港5巡目深掘り） | 1 |
+| [indonesia-filanesia-philosophy-league.md](indonesia-filanesia-philosophy-league.md) | 哲学に名前をつけ、リーグで試す（インドネシア5巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
