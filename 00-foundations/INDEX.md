@@ -772,6 +772,7 @@
 | [sweden-positions-in-writing.md](sweden-positions-in-writing.md) | 連盟は、立場を文書にした | SvFFが選抜・専門化への立場を研究裏づけ付きの指針として公表し、カリキュラムは技能一覧でなく試合形式の階段である（スウェーデン語資料、8巡目深掘り） |
 | [austria-train-central-play-local.md](austria-train-central-play-local.md) | 練習はセンターで、試合は地元で | LAZの二重所属（練習は州センター、試合は母クラブ）と、2026年整備のアカデミー規程・地域リーグが中間層を厚くする（ドイツ語資料、8巡目深掘り） |
 | [switzerland-measured-its-own-decline.md](switzerland-measured-its-own-decline.md) | 成果は、減ったと自分で測った | SFVが育成成果の低下を委託研究で確定し、個別計画・タレントマネージャーの義務化・出場時間への報酬で応える（ドイツ語資料、8巡目深掘り） |
+| [switzerland-record-year-bridge-strategy.md](switzerland-record-year-bridge-strategy.md) | 記録の年の、戦略は橋のこと | 登録者記録の年にASF戦略2026-2030が移行の改善を中心に置き、ラベルの助成は専門職の雇用時間を買う（フランス語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
