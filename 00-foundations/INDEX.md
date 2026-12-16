@@ -559,6 +559,9 @@
 | [greenland-strategy-without-membership.md](greenland-strategy-without-membership.md) | 加盟できない国の戦略は共同体である（グリーンランド5巡目） | KAK戦略2026-2029、人口の1割、人工芝とフットサル、CONCACAF申請 |
 | [spain-form-players-not-systems.md](spain-form-players-not-systems.md) | 選手を育てよシステムを育てるな（スペイン6巡目） | 育成の不変とスタイルの変化、技術→戦術→身体の順序、近隣学校 |
 | [france-clockwork-under-strain.md](france-clockwork-under-strain.md) | 時計仕掛けの制度と売る経済の緊張（フランス6巡目） | DTNと前育成の分業、義務廃止の論争、輸出40億ユーロ |
+| [france-diploma-defines-the-role.md](france-diploma-defines-the-role.md) | 資格がクラブの役職を定義する（フランス地域圏6巡目） | 三つの連盟資格と役職、選考と位置づけ、IR2Fの交付 |
+| [italy-bridge-after-primavera.md](italy-bridge-after-primavera.md) | プリマヴェーラの後の橋とテニス式の専門化（イタリア6巡目） | 18〜21歳の断絶、指導者の専門分化、起用への経済的誘因 |
+| [germany-correcting-misunderstandings.md](germany-correcting-misunderstandings.md) | 誤解を正すことが改革の実装である（ドイツ6巡目） | 連盟の誤解訂正、勝敗の置き場所、子どもの自己判定 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
