@@ -704,6 +704,7 @@
 | [north-macedonia-continuity-to-first-qualifiers.md](north-macedonia-continuity-to-first-qualifiers.md) | 継続は、最初の予選まで | アカデミーの継続を世代の最初の予選まで延ばし、一つ上の世代との対戦を負荷の設計にする（マケドニア語資料、7巡目深掘り） |
 | [slovenia-individual-development-only.md](slovenia-individual-development-only.md) | クラスは、個人だけを育てる | サッカークラスは結果の責任をクラブに残し個人の発達だけを担い、二重のキャリアを学校が支える（スロベニア語資料、7巡目深掘り） |
 | [albania-bench-must-carry-youth-too.md](albania-bench-must-carry-youth-too.md) | ベンチにも、若者を載せよ | 起用義務はベンチの厚みに及び、コソボではディアスポラの追跡がもう一つの網となる（アルバニア語資料、7巡目深掘り） |
+| [lithuania-kindergarten-base.md](lithuania-kindergarten-base.md) | ピラミッドの底は、幼稚園である | 就学前の入口は教師が届け、495機関・31,692名の規模と初等リーグへの階段、選抜なしの設計（リトアニア語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
