@@ -634,6 +634,9 @@
 | [mongolia-start-right-continue-right.md](mongolia-start-right-continue-right.md) | 正しく始め、正しく続ける | 統一訓練システムの不在が停滞の原因で、年齢別の標準と試合での検証と入口資格が始まった（モンゴル語資料、6巡目深掘り） |
 | [new-zealand-counting-touches.md](new-zealand-counting-touches.md) | タッチ数で、設計を検証する | 小さい形式を長く続ける設計は平均3,800回のタッチ増で検証され、段階的実施と学校連携が続く（英語資料、6巡目深掘り） |
 | [ethiopia-diamonds-need-polishing.md](ethiopia-diamonds-need-polishing.md) | ダイヤは、磨かなければ光らない | 才能は原石として豊かで欠けているのは訓練と競争と組織、外部の関心を受け止める窓口も課題（アムハラ語資料、6巡目深掘り） |
+| [east-africa-real-age-or-football-age.md](east-africa-real-age-or-football-age.md) | 本当の年齢か、サッカー年齢か | 年齢詐称の常態化が成功を幻にし、居住型の経路と学校両立のセンターが新しい建設になる（スワヒリ語・英語資料、6巡目深掘り） |
+| [nigeria-build-twelve-year-olds.md](nigeria-build-twelve-year-olds.md) | 完成品の17歳を探すな、12歳を育てよ | イーグレッツ低迷への青写真はパスポートと分散スカウティングと育成コーチの任用で、病巣は雇用の不安定と選考の政治化（英語資料、6巡目深掘り） |
+| [ghana-did-colts-die.md](ghana-did-colts-die.md) | コルツは、死んだのか | 草の根の衰退を巡り協会の数字と批判者の診断が正面から食い違い、移行の実績で測る基準が問われる（英語資料、6巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
