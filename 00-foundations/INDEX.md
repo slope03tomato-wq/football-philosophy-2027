@@ -889,6 +889,7 @@
 | [bulgaria-academy-everyday-life.md](bulgaria-academy-everyday-life.md) | 連盟のアカデミーの日常 | 連盟直営アカデミーの選抜基準に性格と態度が明記され、費用は連盟負担・登録はクラブに残して補償し、部屋割りと電話制限を含む日常の設計とテレビ化による「増殖」の狙いを置く（ブルガリア語資料、9巡目深掘り） |
 | [serbia-twenty-four-instructors.md](serbia-twenty-four-instructors.md) | 24人のインストラクターが国を見る | 連盟の発掘を24人の専任インストラクター組織が担い、選手像の定義、選抜試合、7日間60人・約30人スタッフの学校、名のついた発達大会の暦で観察し、ユースリーグは14→12クラブへ狭まる設計を置く（セルビア語資料、9巡目深掘り） |
 | [greece-imports-the-learning.md](greece-imports-the-learning.md) | 学び方を、輸入する | 子どもの学びの設計をアヤックスの元ユース指導者の組織と作り直し（U-8は3対3、U-10はダイヤモンドの5対5）、ベルギー式の二重のU-15代表で遅熟を受け止め、32地域連盟へ4か月で展開する構図を置く（ギリシャ語圏資料・連盟公式英語版、9巡目深掘り） |
+| [turkey-education-goes-to-the-provinces.md](turkey-education-goes-to-the-provinces.md) | 教育は地方へ出向く | 指導者教育が東部・南東部の県を巡回して周辺県の指導者を束ね、頂点ではアカデミー責任者が5モジュールの修了証課程（才能の同一性、移行）を受け、手引書が続く構図を置く（トルコ語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
