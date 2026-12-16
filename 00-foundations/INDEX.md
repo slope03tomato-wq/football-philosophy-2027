@@ -662,6 +662,9 @@
 | [spain-uniformity-without-a-plan.md](spain-uniformity-without-a-plan.md) | 計画なき均一性 | 技術の均一性は連盟の計画でなく文化の再生産の結果で、カンテラは厳しいフィルターとして測り直される（スペイン語資料、7巡目深掘り） |
 | [france-mesh-and-continuity.md](france-mesh-and-continuity.md) | 網の目と、継続 | 検出の網は才能を見つけるが、育て切るのは3〜5年保持される指導原理であり、責任者の交代がそれを断つ（フランス語資料、7巡目深掘り） |
 | [france-volunteers-inside-the-system.md](france-volunteers-inside-the-system.md) | ボランティアは、システムの中にいる | 40万人の無給の担い手を、資格の階段と養成助成と地位の設計で正式な担い手にする（フランス語資料、7巡目深掘り） |
+| [italy-reform-in-three-phases.md](italy-reform-in-three-phases.md) | 改革は3つの段階で | 育成→橋→義務の順序で改革を設計し、低年齢の順位禁止と出場分50%保証と放映権の育成配分が並ぶ（イタリア語資料、7巡目深掘り） |
+| [germany-system-under-critique.md](germany-system-under-critique.md) | システムは、批判の下にある | NLZは際立つ選手を生まないという批判を受け、子どもフットボールの小人数形式改革で自らを作り替える（ドイツ語資料、7巡目深掘り） |
+| [germany-pipeline-kept-open.md](germany-pipeline-kept-open.md) | パイプラインは、開かれ続ける | 拠点は地元に残して上乗せし、協会の第二の層が落ちた選手を受け、評価は発達の経過で追う（ドイツ語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
