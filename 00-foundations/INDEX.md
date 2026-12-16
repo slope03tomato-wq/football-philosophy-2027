@@ -437,6 +437,9 @@
 | [nigeria-expectations-industry.md](nigeria-expectations-industry.md) | 期待を売る産業（ナイジェリア4巡目深掘り） | 1 |
 | [ghana-right-to-dream-commitment.md](ghana-right-to-dream-commitment.md) | 入れた子は、切らない（ガーナ4巡目深掘り） | 1 |
 | [cameroon-brewery-academies-unregulated.md](cameroon-brewery-academies-unregulated.md) | 醸造会社が育て、規制が無い（カメルーン4巡目深掘り） | 1 |
+| [senegal-two-locomotives-industry.md](senegal-two-locomotives-industry.md) | 二つの機関車と、並行産業（西アフリカ仏語圏4巡目深掘り） | 1 |
+| [dr-congo-katumbi-barefoot-patron.md](dr-congo-katumbi-barefoot-patron.md) | 裸足の技術テストと、一人の後援者（コンゴ民主共和国4巡目深掘り） | 1 |
+| [angola-afa-school-fee-wall.md](angola-afa-school-fee-wall.md) | 大統領の学校と、月謝の壁（アンゴラ・モザンビーク4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
