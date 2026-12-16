@@ -451,6 +451,9 @@
 | [madagascar-model-school-fifa-centre.md](madagascar-model-school-fifa-centre.md) | 一つの模範校と、FIFAが建てた国の中心（マダガスカル4巡目深掘り） | 1 |
 | [mexico-cantera-world-ranking.md](mexico-cantera-world-ranking.md) | カンテラが世界ランキングで測られる国（メキシコ4巡目深掘り） | 1 |
 | [central-america-fifa-talent-diaspora.md](central-america-fifa-talent-diaspora.md) | FIFAの才能アカデミーと、在外のもう一つのカンテラ（中央アメリカ4巡目深掘り） | 1 |
+| [caribbean-spanish-imported-models.md](caribbean-spanish-imported-models.md) | 野球の島々に、輸入される育成（カリブ海スペイン語圏4巡目深掘り） | 1 |
+| [andes-envigado-two-doors.md](andes-envigado-two-doors.md) | 英雄のカンテラと、二つの入口（アンデス北部4巡目深掘り） | 1 |
+| [peru-bolsa-minutos-debate.md](peru-bolsa-minutos-debate.md) | 義務の分と、自然なデビュー（ペルー・ボリビア4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
