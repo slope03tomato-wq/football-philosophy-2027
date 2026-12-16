@@ -1004,6 +1004,7 @@
 | [singapore-accreditation-and-compensation.md](singapore-accreditation-and-compensation.md) | 草の根に、認定と補償を | アカデミー認定制度（3層制、基準は才能発見・指導・パフォーマンス・福利・年次評価、才能発見プログラムへの接続）と、国内移籍に適用される育成補償金（12〜21歳の年数で計算、23歳まで）を置く（英語資料、10巡目深掘り） |
 | [thailand-training-becomes-credit.md](thailand-training-becomes-credit.md) | 練習が、単位になる | 制度の外の子ども（60万人超、危険のある子130万人）を対象に、サッカーを基盤にした柔軟な教育カリキュラムと、練習・試合の経験を正式な教育の単位に振り替えるクレジット・バンクの仕組みを置く（タイ語資料、10巡目深掘り） |
 | [vietnam-teaching-the-teachers-at-home.md](vietnam-teaching-the-teachers-at-home.md) | 教える側も、自国で育てる | C級課程の全体（内容・教案・教授法）が初めてベトナム人講師のみで構築・運営された転換と、講師の国内化で外国専門家への依存を減らす設計、体育大学との共催の形を置く（ベトナム語資料、10巡目深掘り） |
+| [philippines-tutors-dont-lecture.md](philippines-tutors-dont-lecture.md) | 講師は、講義をしない | 指導者教育の方法の転換（教師中心から学習者中心へ、チューターは講義者でなく促進者とメンター、指導者は知識を発見・分析・応用する。A級は30日間180時間、評価は実技・理論・プロジェクト）を置く（英語資料、10巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
