@@ -308,6 +308,9 @@
 | [finland-hjk-two-pathways.md](finland-hjk-two-pathways.md) | HJKの2つの道（フィンランド3巡目深掘り） | 1 |
 | [iceland-breidablik-leisure-subsidy.md](iceland-breidablik-leisure-subsidy.md) | ブレイダブリク（アイスランド3巡目深掘り） | 1 |
 | [faroe-ki-academy-upgrade.md](faroe-ki-academy-upgrade.md) | クラクスヴィークのアカデミー（フェロー諸島3巡目深掘り） | 1 |
+| [georgia-dinamo-daraselia-academy.md](georgia-dinamo-daraselia-academy.md) | ダラセリア・アカデミー（ジョージア3巡目深掘り） | 1 |
+| [armenia-pyunik-new-philosophy.md](armenia-pyunik-new-philosophy.md) | ピュニクの新しい哲学（アルメニア3巡目深掘り） | 1 |
+| [azerbaijan-qarabag-every-stone.md](azerbaijan-qarabag-every-stone.md) | 全ての石の下を見る（アゼルバイジャン3巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
