@@ -616,6 +616,9 @@
 | [hong-kong-reform-on-a-funding-leash.md](hong-kong-reform-on-a-funding-leash.md) | 改革は、時限の補助金で買う | 鳳凰計劃は政府の時限補助と指標の監視で駆動され、施設の乏しい都市ではフットサルが入口になる（中国語資料、6巡目深掘り） |
 | [indonesia-talent-outside-the-clubs.md](indonesia-talent-outside-the-clubs.md) | 代表の半分は、クラブの外から来た | U-17代表23人中13人は非クラブ機関の出身で、同定の網はALL-SCOUTが周縁まで届ける（インドネシア語資料、6巡目深掘り） |
 | [malaysia-not-instant-noodles.md](malaysia-not-instant-noodles.md) | 即席麺ではない | NFDP再編は技術を協会が担い、最大の網と試験への配慮と段階的配置で長期の生態系を作る（マレー語資料、6巡目深掘り） |
+| [singapore-consistency-or-death.md](singapore-consistency-or-death.md) | 一貫性が、計画を殺すか生かすか | 過去の計画は担当者交代で死に、UTRは数字と2034年までの約束で縛り、忍耐と結果要求が同時に走る（英語資料、6巡目深掘り） |
+| [thailand-lottery-or-system.md](thailand-lottery-or-system.md) | 宝くじを買うな、システムを作れ | ウィタヤの8要素診断は監督でなくシステムを見よと言い、継続性のなさを宝くじと呼ぶ（タイ語資料、6巡目深掘り） |
+| [vietnam-building-on-the-wrong-floor.md](vietnam-building-on-the-wrong-floor.md) | 間違った階に、建てている | 建つのはブランドの階で基礎の草の根指導者は空洞、教える人を教える費用はどの予算にもない（ベトナム語資料、6巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
