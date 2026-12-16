@@ -671,6 +671,9 @@
 | [belgium-keeping-them-home.md](belgium-keeping-them-home.md) | 家に留めて、見守る | U-15/U-16代表を廃止し、クラブに留めて3つの柱で見守ることが帰属を守るという逆説の改革（オランダ語資料、7巡目深掘り） |
 | [belgium-fr-labels-as-politics.md](belgium-fr-labels-as-politics.md) | ラベルは、政治である | ラベルと星の換算で質に金を結ぶが、支払いの遅延と制度改革の交渉が制度を政治の対象にし続ける（フランス語資料、7巡目深掘り） |
 | [croatia-curriculum-outlives-people.md](croatia-curriculum-outlives-people.md) | カリキュラムは、人より長生きする | ザグレブの方法は文書化されて国の末端まで届き、技術文化と目標の順序が人の異動を超えて残る（英語・ドイツ語資料、7巡目深掘り） |
+| [denmark-cost-of-the-ladder.md](denmark-cost-of-the-ladder.md) | 梯子のコスト | ライセンスの段には値札があり、家庭の経済が才能へのアクセスを左右しないかが問われる（デンマーク語資料、7巡目深掘り） |
+| [norway-who-watches-the-person.md](norway-who-watches-the-person.md) | 才能の後ろの人を、誰が見ているか | 分類モデルは組織を測るが学びと人全体については語らず、共通原則の議論が求められる（ノルウェー語資料、7巡目深掘り） |
+| [sweden-evidence-and-grouping.md](sweden-evidence-and-grouping.md) | 証拠は、どこまで語るか | レベル分けを控える勧告は妥当でも、その因果の根拠はどこまで研究に支えられているかが検証される（スウェーデン語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
