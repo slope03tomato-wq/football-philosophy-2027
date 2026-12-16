@@ -709,6 +709,7 @@
 | [estonia-women-coaches-norway-model.md](estonia-women-coaches-norway-model.md) | 女子の指導者は、隣国のモデルで育てる | ノルウェーモデルのUEFA Cを国内初実施、22名の女性指導者と約200名の少女の実習フェスティバル（エストニア語資料、7巡目深掘り） |
 | [finland-late-specialisation-girls-pathway.md](finland-late-specialisation-girls-pathway.md) | 家はクラブにあり、専門化は遅く | 女子経路の出発点はクラブの日常、専門化は15〜19歳という公式助言を選手と親へのガイドで届ける（フィンランド語資料、7巡目深掘り） |
 | [iceland-municipal-leisure-grant.md](iceland-municipal-leisure-grant.md) | 入口のお金は、自治体が出す | 全児童への余暇助成（使途は練習費、根拠は福祉と予防）と参加者比例のクラブ配分（アイスランド語資料、7巡目深掘り） |
+| [faroe-federation-writes-the-sessions.md](faroe-federation-writes-the-sessions.md) | 練習メニューは、連盟が書く | 連盟技術部門が6〜12歳の完成メニューを著し、9〜12歳を技術の黄金期と宣言する（フェロー語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
