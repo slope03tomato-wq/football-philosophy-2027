@@ -311,6 +311,9 @@
 | [georgia-dinamo-daraselia-academy.md](georgia-dinamo-daraselia-academy.md) | ダラセリア・アカデミー（ジョージア3巡目深掘り） | 1 |
 | [armenia-pyunik-new-philosophy.md](armenia-pyunik-new-philosophy.md) | ピュニクの新しい哲学（アルメニア3巡目深掘り） | 1 |
 | [azerbaijan-qarabag-every-stone.md](azerbaijan-qarabag-every-stone.md) | 全ての石の下を見る（アゼルバイジャン3巡目深掘り） | 1 |
+| [korea-pohang-hwasubun.md](korea-pohang-hwasubun.md) | 浦項の「ファスブン」（韓国3巡目深掘り） | 1 |
+| [china-genbao-chongming.md](china-genbao-chongming.md) | 十年一剣を磨く（中国3巡目深掘り） | 1 |
+| [taiwan-stage-cliff.md](taiwan-stage-cliff.md) | 熱潮から断層へ（台湾3巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
