@@ -884,6 +884,7 @@
 | [poland-twenty-four-coaches-two-years.md](poland-twenty-four-coaches-two-years.md) | 24人の指導者を2年かけて作る | 連盟が次代のトップ指導者24人を2シーズンの伴走型教育で作り、11人制移行期の離脱の崖にはU-13〜U-16指導者の大量養成で応え、監査をリーグ階層ごとに導入して認証と結合させる設計を置く（ポーランド語検索・連盟公式英語版で確認、9巡目深掘り） |
 | [czechia-new-coaches-at-fifty-five.md](czechia-new-coaches-at-fifty-five.md) | 新しい指導者は55歳でも新しい | 草の根の指導者不足に連盟と銀行の入口事業（教育・メンタリング・定着支援、対象U-6〜U-13）で応え、推薦年齢の上限を45歳から55歳へ上げ、学校300校へのプログラムと並走させる構図を置く（チェコ語資料、9巡目深掘り） |
 | [slovakia-coaches-go-to-kindergarten.md](slovakia-coaches-go-to-kindergarten.md) | 幼稚園へ、クラブの指導者が出向く | 連盟の入口事業が幼稚園と小学1年（5〜7歳）に地元クラブのライセンス指導者を6か月派遣し、大人の比率を規定した上で全員を登録させ、目的を6〜10歳の会員基盤の成長と明示する設計を置く（スロバキア語資料、9巡目深掘り） |
+| [hungary-productivity-maps-the-country.md](hungary-productivity-maps-the-country.md) | 生産性スコアが映す地図 | 連盟の生産性スコア（若手の出場分が支援金に連動）が育成の産出を会計し、登録数が10年で2.5倍になる一方で効率の遅れを連盟自身が認め、学術研究が産出の地理的集中を示す構図を置く（ハンガリー語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
