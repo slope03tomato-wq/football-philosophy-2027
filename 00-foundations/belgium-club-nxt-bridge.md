@@ -19,6 +19,15 @@ status: active
 - 支援は技術の外側にも置かれる。「Study, Mindset & Development Coach」が、ピッチ外の生活を含めて選手を支える。スタッフの規模は、スポーツスタッフ54人、スカウト52人、チームリーダー28人、ドライバー14人と記録される（U8〜U23で224人の選手）
 - U23のリーグ参加は、デビューの場として数えられる。そのシーズンに10人の選手がプロデビューした年があり、平均年齢19.93歳、15歳の選手が2部でデビューした記録も残る。若い編成で戦うことが前提として受け入れられている
 
+## オランダ語資料による補完（母国語補完）
+
+英語の公式資料で作った本ノートに、オランダ語の指導者誌の取材から運用の層を足す。
+
+- 学業は「副次」ではないと明言される: 社会面責任者（Head of Social）の言葉では、クラブにとって学校は絶対に脇の話ではなく優先事項の一つであり、選手はスポーツの発達と並んで卒業証書を取り、社会で自立する技能を身につけることが要件になる。提携校は2つ（カトリック校と公立のトップスポーツ校）で、複数の寄宿先から選べ、学習コーチ、メンタルコーチ、ライフスタイルコーチ、発達部門が支える。U-13からU-23まで100人超の生徒が在籍し、楽をするために低い教育課程をあえて選ぶことには目を光らせる、という運用まで語られる。
+- 昇級には数値のノルマを置かない: 育成責任者は「基準はあるが硬いノルマはない。水準に届かない選手を無理に上げるより、昇級の少ない年を受け入れる」と述べ、2部残留は不可欠としつつ、勝つことと届けることの緊張を正面から運用する。指導者自身もクラブNXTの中で育てて昇級させる対象に含まれる。
+- 原則は成績が悪いときこそ守る: アカデミー、女子部門、トップチームが同じプレー原則でプレーし、U23がリーグ下位に低迷しても原則は不変だという。革新はスポーツと非スポーツを横断する一つの革新チームが担う。
+- 育てる選手像には名前がある: 「ライフスタイル・アスリート」。自分で判断し、健康な生活を営み、特定の指導者に依存しない選手像で、練習は指導者個人の流儀（コーチの練習）よりクラブの練習を重くする、という設計原則と結びつく。
+
 ## 競合する見解
 
 橋の設計には対価がある。U23が大人のリーグで戦う形は、結果への圧力を育成の最終段階へ持ち込む。クラブ自身の言葉でも、U23の監督は「選手が同じように発達し続けるなら満足だが、全てを賭けて勝たなければならない」と併記する。発達と勝利の両立は、ここでは解決済みの原則でなく、毎シーズン運用される緊張として記録される。また、ライセンスの順位（3年連続1位）は測られる項目（インフラ・スタッフ・進展と契約）への最適化を促す。測られることが振る舞いを形作る点は、レンヌの5基準と同じ構造である。
@@ -34,4 +43,7 @@ status: active
 - ベルギー／英語。クラブ・ブルッヘ公式「About Club NXT」: https://www.clubbrugge.be/en/about-club-nxt?utm_source=chatgpt.com 、取得日 2026-12-16。出典の別: 公式資料（クラブ）
 - ベルギー／英語。クラブ・ブルッヘ公式「Club NXT again voted best youth operation in Belgium」: https://www.clubbrugge.be/en/news/club-nxt-again-voted-best-youth-operation-in-belgium 、取得日 2026-12-16。出典の別: 公式資料（クラブ）
 - ベルギー／英語。belgianleague.com「Club NXT U23」: https://belgianleague.com/club/club-nxt-u23 、取得日 2026-12-16。出典の別: 実践解説
+- ベルギー／オランダ語。De Voetbaltrainer誌296号「Head of Social: Christophe De Nolf、Topsport en onderwijs optimaal combineren」: https://www.voetbaltrainer.nl/eisbook/pages/de-voetbaltrainer-296-pag-62/ 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
+- ベルギー／オランダ語。De Voetbaltrainer誌296号（育成責任者インタビュー、基準とノルマ・原則の不変）: https://www.voetbaltrainer.nl/eisbook/pages/de-voetbaltrainer-296-pag-34/ 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
+- ベルギー／オランダ語。4allfootball「Club NXT (Belfius Basecamp) – De filosofie achter België's topjeugdopleiding」: https://4allfootball.com/library/nl/all/club-nxt-belfius-basecamp-de-filosofie-achter-belgie-s-topjeugdopleiding 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
 - ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地010 ベルギー／オランダ語 4巡目深掘り、型①公式資料）
