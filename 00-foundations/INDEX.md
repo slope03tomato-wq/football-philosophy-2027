@@ -377,6 +377,9 @@
 | [switzerland-partenariato-ticino-single-club.md](switzerland-partenariato-ticino-single-club.md) | 合議制から単独責任へ（スイス伊語圏4巡目深掘り） | 1 |
 | [japan-sanfrecce-mitsuya-dormitory.md](japan-sanfrecce-mitsuya-dormitory.md) | 生活を成長から分けない（日本4巡目深掘り） | 1 |
 | [usa-fc-dallas-pyramid.md](usa-fc-dallas-pyramid.md) | ピラミッドの頂点（アメリカ4巡目深掘り） | 1 |
+| [canada-whitecaps-residency-funded.md](canada-whitecaps-residency-funded.md) | 全額負担の寄宿制（カナダ英語圏4巡目深掘り） | 1 |
+| [canada-cf-montreal-free-academy.md](canada-cf-montreal-free-academy.md) | 無料であること（カナダ仏語圏4巡目深掘り） | 1 |
+| [australia-mariners-academy-without-money.md](australia-mariners-academy-without-money.md) | お金でなく人で（オーストラリア4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
