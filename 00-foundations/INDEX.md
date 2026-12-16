@@ -975,6 +975,7 @@
 | [poland-licence-on-the-bench.md](poland-licence-on-the-bench.md) | ベンチにも、免許が要る | 資格要件の具体化（2026年9月からJunior Cの試合を率いる指導者にUEFA B必須、主指導者3人の有資格要件、初の指導者条約）と、認証の規模（約1,603校・112,348人、3段階）を置く（ポーランド語資料、10巡目深掘り） |
 | [czechia-pitches-for-the-future.md](czechia-pitches-for-the-future.md) | ピッチに、1億4,000万コルナ | 加盟クラブのインフラ近代化への公募助成「未来へのピッチ」（第2回公募で307件承認、支援総額1億4,040万コルナ超）を、育成の物理的な土台への分散投資として置く（チェコ語資料、10巡目深掘り） |
 | [slovakia-thirty-euros-at-the-door.md](slovakia-thirty-euros-at-the-door.md) | 入口は30ユーロ、更新の遅れは割増し | 入口ライセンスの設計（オンライン20時間・30ユーロでU-7〜U-11を率いる資格）と、継続教育の仕組み（更新の遅れは3年ごとに+5時間の割増し、子どもの保護講座はほぼ全ライセンスで必須）を置く（スロバキア語資料、10巡目深掘り） |
+| [hungary-twelve-hundred-pitches.md](hungary-twelve-hundred-pitches.md) | ピッチを1,200面、最も貧しい地域に100面 | 大衆化の物理的な土台（草の根ピッチ1,200面以上の新設、うち100面は最も貧しい地域へ、2,700面の改修）と、参加プログラム・指導者の知識共有基盤との対を置く（英語資料、10巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
