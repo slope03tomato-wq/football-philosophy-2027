@@ -571,6 +571,9 @@
 | [croatia-age-programmes-written-down.md](croatia-age-programmes-written-down.md) | 年齢別のプログラムを連盟が文章で持つ（クロアチア6巡目） | HNSの年齢別文書、反復の量、クラブの方法の全国化 |
 | [denmark-licence-cliff-economics.md](denmark-licence-cliff-economics.md) | ライセンス順位の崖（デンマーク6巡目） | 16位と32位の境界、星を上げる人件費、移行による評価 |
 | [norway-what-classification-cannot-measure.md](norway-what-classification-cannot-measure.md) | 分類モデルが測れないもの（ノルウェー6巡目） | 同じ枠組みと異なる実践、伴走の基準、人の成長の欄 |
+| [sweden-policy-against-the-talent-trap.md](sweden-policy-against-the-talent-trap.md) | 方針文書が才能の罠を止める（スウェーデン6巡目） | 調整と振り分けの区別、クラブ方針の禁止事項、相対年齢効果 |
+| [austria-academy-shared-with-association.md](austria-academy-shared-with-association.md) | 協会と分かち合うアカデミー（オーストリア6巡目） | 4年ごとの点数評価と12席、州協会・学校との共同運営 |
+| [switzerland-footeco-test-phase.md](switzerland-footeco-test-phase.md) | 所属を変えない選抜、3年間のテスト期間（スイス独語圏6巡目） | Footecoの推薦経路、半年ごとの継続選抜、人数の階段 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
