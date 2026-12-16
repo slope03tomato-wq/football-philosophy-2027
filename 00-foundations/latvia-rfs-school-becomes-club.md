@@ -25,6 +25,14 @@ status: active
 - クラブは2009〜2011年、「リガ・フットボールスクール」の名で運営された（1962年創設の同名の市営アカデミーとは無関係）。名前の混同そのものが、「学校」を名乗る出自の証しになっている
 - 開業初日の試合で格下に敗れるなど、施設の完成と競技の安定は同時には来なかった
 
+## ラトビア語資料による補完（母国語補完）
+
+英語資料で作った本ノートに、ラトビア語の原資料から、同名の学校と入口の層を足す。
+
+- 名前の混同の相手側は、公的な教育機関である: 市営の「リガ・フットボールスクール」（1962年創設）は職業志向のスポーツ教育機関で、6〜19歳の500名超（男女）が在籍し、認可された教育プログラム、就学前児を含む趣味教育、個人の上達プログラム、才能育成プログラムを市内の各地区で実施する。目標は「就学前から代表レベルまで」の完全な育成システムと公言される。RFSの出自の物語は、この公的な学校と名前を分け合うことで、意図せずとも正統性の問いを複雑にしている。
+- RFS側の入口は、学校の中へ入っていく: アカデミーの趣味教育プログラムは、子どもの通う幼稚園・学校そのもので週1回行われ（月30ユーロの共同負担、運営は関連団体「RFS Kids」）、就学前から4年生まで経験不問で受け入れる。複合施設を建てたクラブが、最も低い層では学校へ出向く形を取る。
+- アカデミーの日常は複合施設だけに閉じない: 協会の登録では、アカデミーは市内の複数の学校や競技場も会場として使う。複合施設では大規模な子どものフェスティバル（1日で40チーム・500名超）が開かれ、施設はエリートの本拠であると同時に大衆化の舞台でもある。
+
 ## 競合する見解
 
 - 民間の開発資本による複合施設は、公共性（社会プロジェクト）と所有の私的性格の緊張を持つ。代表チームが民間の施設を日常的に使う構造は、国の基盤整備のあり方への問いでもある
@@ -42,4 +50,6 @@ status: active
 - FK RFS（起源、ライセンスの移転、LNK Sporta Parks）: https://en.wikipedia.org/wiki/FK_RFS
 - In Riga, on the banks of the Daugava River, Latvia's largest private sports complex, LNK Sport Park, was officially opened（社会プロジェクトの表明と拡張計画）: https://lnk-properties.lv/en/posts/riga-daugavas-krasta-atklats-latvija-lielakais-privatais-sporta-komplekss-lnk-sporta-parks
 - FC RFS Builds a World-Class Football Training Facility（施設の全層での利用）: https://www.technogym.com/en-INT/stories/fc-rfs-training-facility/
+- ラトビア／ラトビア語。リガ・フットボールスクール公式「Par skolu」（1962年創設の市営教育機関、500名超、プログラムの構成）: https://www.rigasfs.lv/par-skoluvesture/ 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
+- ラトビア／ラトビア語。RFS Academy趣味教育プログラム「Futbols skolā vai pirmsskolā」（学校内での週1回、月30ユーロ）: https://futbolsvisiem.lv/ 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
 - ローテーション台帳 047 ラトビア（4巡目深掘り）
