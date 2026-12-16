@@ -984,6 +984,7 @@
 | [ukraine-first-coach-twenty-five-percent.md](ukraine-first-coach-twenty-five-percent.md) | 最初の指導者に、25%を | 育成補償の直接支払いの仕組み（選手の最初の指導者が個人として補償総額の25%を受け取る権利を保証され、連盟の口座を経由して透明に支払われる）を置く（ウクライナ語資料、10巡目深掘り） |
 | [israel-uefa-accompanies-the-academy.md](israel-uefa-accompanies-the-academy.md) | 伴走者が、目標を置いていく | UEFAのエリート・ユース・アカデミー・プログラムによる伴走支援（3連盟へのオーダーメイド支援、専門家の定期訪問と目標設定、70人の寄宿と2,000人の学校、専任の福祉担当者）を置く（英語資料、10巡目深掘り） |
 | [bosnia-national-c-becomes-uefa-c.md](bosnia-national-c-becomes-uefa-c.md) | 国内Cを、UEFA Cへ読み替える | UEFA条約2025に沿った指導者教育規則（2026年）の下での移行の設計（国内CからUEFA Cへの適応コース＝実務6か月が条件、定員は応募に応じて増減、Elite Youth Aは実践の場のクラブ証明が入学条件）を置く（ボスニア語資料、10巡目深掘り） |
+| [montenegro-mentors-watch-the-clubs.md](montenegro-mentors-watch-the-clubs.md) | メンターが、クラブの指導を見に来る | 教育センターによるクラブ指導の観察の連鎖（コーディネーター→メンター）とミニ・アカデミー、フィットネス指導者のライセンス義務化、指導者供給の不足（50%増の養成が必要）を置く（モンテネグロ語資料、10巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
