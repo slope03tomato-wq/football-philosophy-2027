@@ -1455,3 +1455,4 @@
 | 2026-12-16 | 003 フランス（地域リーグ・草の根）（7巡目深掘り） | 00-foundations/france-volunteers-inside-the-system.md | フランス語資料: ボランティアの地位、FAFA養成助成 |
 | 2026-12-16 | 090 中央アメリカ（6巡目深掘り） | 00-foundations/central-america-who-builds-the-missing-rungs.md | スペイン語資料: グアテマラの全国U-11/U-13大会とライセンス規則、エルサルバドルの基本計画（CAR・連盟アカデミー・エリート選抜）、ホンジュラスの合宿型過程、MLS回路への依存の併記 |
 | 2026-12-16 | 007 ポルトガル（4巡目ノート母国語補完） | 00-foundations/portugal-benfica-seixal-factory.md | ポルトガル語資料: FPF育成機関認証（9基準100点・2015年開始・Lei 54/2017）、Portugal Football Schoolの技術責任者教育（約600人）、セイシャル20周年の実数（選手192人・寮生76人・指導者47人・全国タイトル23）、指導者資格の二重経路とANTFの対立を追記 |
+| 2026-12-16 | 008 ブラジル（4巡目ノート母国語補完） | 00-foundations/brazil-fluminense-xerem-futsal-gateway.md | ポルトガル語資料: クラブ公式のDNA Tricolorと指針文書、6つの柱、公式学校網ゲヘイリーニョスの統合、フットサル9〜13歳の両立と出身者100人超、講義科目と英語授業を追記 |

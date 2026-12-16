@@ -18,6 +18,15 @@ status: active
 - 哲学は全年代で共有される。魅力的な攻撃サッカー（知的な保持、速いパス、創造性、ドリブル、絶え間ない動き）を促し、戦術システムの暗記でなく、ゲームを理解する選手を育てる。スカウトが見るのはゴールや身体の強さだけでなく、ファーストタッチ、知性、認知、創造性、意思決定、人格、教えやすさ、一貫性である
 - 入口の選抜（ペネイラ＝ふるい）は公開トライアルではなく、全国のスカウティング網と観察の継続に基づく
 
+## ポルトガル語資料による補完（母国語補完）
+
+英語資料で作った本ノートに、クラブ公式のポルトガル語資料から次の具体を足す。
+
+- 方法には名前と文書がある: クラブは育成哲学を「DNA Tricolor」と呼び、全指導者が日常で適用すべき指針文書（Documento Orientador）を置く。ゲームの概念は年代ごとに漸進的かつ一様に発達させ、練習は技術・身体・認知・感情・社会の発達段階に合わせて計画される、と公式に定める。
+- 哲学は6つの柱に分解される: 目的のある保持、空間の不断の探索、プレーの強度、パスとドリブルを優先するサッカー、ボールを奪い返す追求、フェアプレー。この柱はU-11からU-20まで、フットサルにも適応されて共有され、全スタッフが週次の方法論会議で議論し続ける。
+- 入口はフットサルだけではない: 公式学校網「プロジェト・ゲヘイリーニョス」は50を超える学校を持ち、かつての商業的な学校事業から、シェレムの育成に完全に統合された入口へ作り替えられた。目立った選手はシェレムで評価される。フットサルは9歳から13歳までコートと芝を分け合い、フットサル出身の選手は100人を超えてCTVLに在籍する。フットサル部門は育成部門の直轄であり、スタッフの側も両競技を行き来する。
+- 人の形成は標語でなく科目である: 標語は「より良い人を作れば、より良い選手が得られる」。育成には講義の科目（クラブと施設の歴史、薬物の危険、性感染症、イメージの管理、SNSの使い方、スポーツ法、持続可能性）や英語の授業が含まれ、心理士・ソーシャルアシスタントを含む多職種の体制が公式に列挙される。
+
 ## 競合する見解
 
 急がないことが、生産の現場でも語られる。トップチーム監督スベルディアの言葉である。「段階を飛ばせば、選手はキャリアの6、7年を失いかねない。それは取り返しがつかない」。デビューは1試合でなく、継続と重要な試合への参加まで含めて数える、という基準も併記される。一方で、元選手フレッジ（ユースの指導者）の観察は逆向きの圧力を記録する。13〜15歳の選手が個人のフィットネスコーチや個人の戦術アナリストを持ち、クラブの方法と衝突する事例が増えている。クラブの方法論の外側で個別最適化が進むことが、統合の設計への競合として残る。
@@ -33,4 +42,8 @@ status: active
 - ブラジル／英語。Futsal Focus「Fluminense 'Futsal is our main gateway to football'」: https://www.futsalfocus.net/fluminense-futsal-is-our-main-gateway-to-football/ 、取得日 2026-12-16。出典の別: 実践解説
 - ブラジル／英語。FIFA公式の特集（Capital Balls 転載）「Fluminense / Xerém」: https://capital-balls.com/2007/07/page/14/ 、取得日 2026-12-16。出典の別: 公式資料（FIFA）
 - ブラジル／英語。FIFPlay「Fluminense Academy - CT de Xerém」: https://www.fifplay.com/football/academies/fluminense-academy-ct-de-xerem/ 、取得日 2026-12-16。出典の別: 実践解説
+- ブラジル／ポルトガル語。フルミネンセ公式「Trabalho（育成の仕事）」: https://fluminense.com.br/sobre/trabalho 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
+- ブラジル／ポルトガル語。フルミネンセ公式「Uma metodologia própria e atualizada para a formação em Xerém」: https://www.fluminense.com.br/noticia/uma-metodologia-propria-e-atualizada-para-a-formacao-em-xerem 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
+- ブラジル／ポルトガル語。フルミネンセ公式「Integração total entre futsal e Xerém é um dos segredos da base do Flu」: https://www.fluminense.com.br/noticia/integracao-total-entre-futsal-e-xerem-e-um-dos-segredos-da-base-do-flu 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
+- ブラジル／ポルトガル語。フルミネンセ公式「Do futsal ao profissional, Xerém faz trabalho completo de formação」: https://www.fluminense.com.br/noticia/do-futsal-ao-profissional-xerem-faz-trabalho-completo-de-formacao 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
 - ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地008 ブラジル 4巡目深掘り、型②実践解説）
