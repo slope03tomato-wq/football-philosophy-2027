@@ -478,6 +478,9 @@
 | [switzerland-footeco-knowing-not-knowing.md](switzerland-footeco-knowing-not-knowing.md) | 「分からないことを、分かっている」（スイス・ドイツ語圏5巡目深掘り） | 1 |
 | [switzerland-label-minutes-crisis.md](switzerland-label-minutes-crisis.md) | ラベルと、出場時間の危機（スイス・フランス語圏5巡目深掘り） | 1 |
 | [switzerland-ticino-who-pays-who-decides.md](switzerland-ticino-who-pays-who-decides.md) | 誰が払い、誰が決めるのか（スイス・イタリア語圏5巡目深掘り） | 1 |
+| [japan-japans-way-versioning.md](japan-japans-way-versioning.md) | 100年計画の文書が、4年で書き換わる（日本5巡目深掘り） | 1 |
+| [usa-pay-to-play-structure.md](usa-pay-to-play-structure.md) | 払う者が残り、払えない者が消える（アメリカ5巡目深掘り） | 1 |
+| [canada-club-licensing-ladder.md](canada-club-licensing-ladder.md) | ライセンスは、階段である（カナダ英語圏5巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
