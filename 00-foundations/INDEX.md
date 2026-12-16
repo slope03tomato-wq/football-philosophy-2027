@@ -813,6 +813,7 @@
 | [china-no-more-last-minute-squads.md](china-no-more-last-minute-squads.md) | 国少は、臨時編成をやめた | 人材データベースと多重の観察による編成の体系化、週末ホーム＆アウェイの大会改革、四系統の並行と融合（中国語資料、8巡目深掘り） |
 | [taiwan-rebuild-the-base.md](taiwan-rebuild-the-base.md) | ピラミッドの底を、打ち直す | 中断していたエリート計画をTDSと結合して2.0として再起動し、全国の据点と性格を含む評価で底辺を作り直す（繁体字中国語資料、8巡目深掘り） |
 | [indonesia-twenty-three-scouters.md](indonesia-twenty-three-scouters.md) | スカウトは、23人の専門家になった | TDSの下で23人のエリートスカウターを任命し、成熟の偏りの補正を任務に掲げ、若い年代の代表拠点を地方に作る（インドネシア語資料、8巡目深掘り） |
+| [malaysia-league-with-a-scouting-kpi.md](malaysia-league-with-a-scouting-kpi.md) | リーグに、発掘の数値目標が付いた | 全国ユースリーグに60人の特定というKPIを設定し、制度の規模を研修生16,221人・指導者792人の数字で公表する（マレー語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
