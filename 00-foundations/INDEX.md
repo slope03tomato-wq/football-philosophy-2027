@@ -637,6 +637,9 @@
 | [east-africa-real-age-or-football-age.md](east-africa-real-age-or-football-age.md) | 本当の年齢か、サッカー年齢か | 年齢詐称の常態化が成功を幻にし、居住型の経路と学校両立のセンターが新しい建設になる（スワヒリ語・英語資料、6巡目深掘り） |
 | [nigeria-build-twelve-year-olds.md](nigeria-build-twelve-year-olds.md) | 完成品の17歳を探すな、12歳を育てよ | イーグレッツ低迷への青写真はパスポートと分散スカウティングと育成コーチの任用で、病巣は雇用の不安定と選考の政治化（英語資料、6巡目深掘り） |
 | [ghana-did-colts-die.md](ghana-did-colts-die.md) | コルツは、死んだのか | 草の根の衰退を巡り協会の数字と批判者の診断が正面から食い違い、移行の実績で測る基準が問われる（英語資料、6巡目深掘り） |
+| [cameroon-traceability-without-competition.md](cameroon-traceability-without-competition.md) | 追跡可能性と、競争の不在 | 年代間の接続を制度にする一方でアカデミーには結果の重みのある競争がなく、指導者の地位と規制の権限が争われる（フランス語資料、6巡目深掘り） |
+| [senegal-two-models-and-informal-schools.md](senegal-two-models-and-informal-schools.md) | 二つの機関車と、無数の非公式な学校 | 提携型と教育型の二つのアカデミーが成果の8割を担い、底辺では非公式な学校の形式化が課題になる（フランス語資料、6巡目深掘り） |
+| [dr-congo-apparent-success-fragile-foundations.md](dr-congo-apparent-success-fragile-foundations.md) | 見かけの成功、脆い土台 | 育成は国のプロジェクトでなく孤立した試みの連続で、モナコ提携と正常化の中で国立アカデミーが計画される（フランス語資料、6巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
