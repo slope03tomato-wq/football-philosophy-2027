@@ -541,6 +541,9 @@
 | [ghana-character-longest-lever.md](ghana-character-longest-lever.md) | 人格が最も長いレバーである（ガーナ5巡目） | Right to Dream：人格の5柱、目的の仕事、2万人から15人の選抜 |
 | [cameroon-ksa-war-with-federation.md](cameroon-ksa-war-with-federation.md) | 冠軍の学校と協会との戦争（カメルーン5巡目） | KSAの両立強制と事業モデル、FECAFOOTとの対立とU-17選手権の不在 |
 | [senegal-two-transfers-feed-everyone.md](senegal-two-transfers-feed-everyone.md) | 2人の移籍で全員を養う（セネガル5巡目） | ジェネラシオン・フット×メス提携の経済、ディアンバールの成績基準 |
+| [dr-congo-barefoot-until-technical-test.md](dr-congo-barefoot-until-technical-test.md) | 裸足で技術試験に受かるまで（コンゴ民主共和国5巡目） | KFA：裸足の段階設計、生活の規律、後援者依存の脆さ |
+| [angola-school-without-first-team.md](angola-school-without-first-team.md) | トップチームを持たない学校（アンゴラ5巡目） | AFA：育成専門、4-3-3統一、指導者養成までが使命 |
+| [south-africa-broadcaster-built-bridge.md](south-africa-broadcaster-built-bridge.md) | 放送局が作ったリザーブリーグ（南アフリカ5巡目） | DDC：放送の商品としての接続、クラブ別の育成の個性 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
