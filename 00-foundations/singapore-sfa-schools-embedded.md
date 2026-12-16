@@ -25,6 +25,14 @@ status: active
 - パイロット校の一つでは、開始2か月で生徒の日常が変わった——週4回の訓練とスポーツ科学の支援が、通常の学校の部活動の水準を超えて届く形が、現場の報告で描かれる
 - SFAのチームは全国学校大会に加え、SFA同士や育成センター、民間アカデミーとの大会で戦う設計が進められた
 
+## その後の展開（英語原資料による深掘り）
+
+本ノートは当初から公用語である英語の原資料で作られている。ここに、その後の公式の数字と新しい層を足す。
+
+- 大会の層が数字で語られるようになった: 2026年3月の国会答弁で、シンガポール・ユースリーグ（SYL）には6,000名の少年少女が参加し、一人あたり年平均30試合の公式戦を戦う——SYL開始前の2倍である。民間アカデミーへの依存が問われたのに対し、政府は「全国を挙げた取り組み」として民間のクラブとアカデミーも才能の土台の一部と位置づけ、JNDCとNDCへの発掘は全ての関係者から行うと答えた。海外奨学金は、2023年以降に28名が欧州や米国のトップ環境へ送られたと更新された。
+- 頂点の大会が新しく置かれた: 2026年8月、協会はUTRの支援でシンガポール・プレミアユースリーグ（SPYL）を発足させた。U10からU19までの7カテゴリーに57チームが入り、SPLクラブのユース、民間アカデミー、NDCのチーム、スポーツスクールに加え、マレーシアのJDTも招かれた。SPYLとSYLは同じ「FASユース選手プロファイル」で選手を追跡し、代表の選考につなげる。UTRの責任者はSPYLを「ユースサッカーの頂点」と呼び、一方で裾野については「数字を追うのではない。構造とプログラムがよく設計されていることを確かめたい」と述べ、ゾーン計画に沿った2〜3年の拡大を示した。
+- 最も下の層にはフットサルが来た: ActiveSGフットボールアカデミーは地域のコミュニティと組み、6〜16歳のフットサルプログラムを始めた。小さな空間での早期の訓練から才能を見つける狙いで、学校施設が新しいセンターとして開かれる。
+
 ## 競合する見解
 
 - 学校に埋め込む方式は、学業との両立と到達のしやすさを持つ一方、クラブのアカデミーのような日常の選抜圧からは遠い。どちらの環境が選手を伸ばすかは、経路ごとの到達実績で測られ続ける
@@ -43,4 +51,7 @@ status: active
 - Has Singapore football Unleashed the Roar to achieve its goals?（UTRの全体像と成果への評価）: https://www.straitstimes.com/sport/football/world-cup-2034-has-singapore-football-unleashed-the-roar-to-achieve-its-dream
 - IN FOCUS: What does Singapore football need to raise its game?（SFAの現場、週2回のコーチの学び合い、NFC）: https://www.channelnewsasia.com/sport/singapore-football-lions-spl-unleash-the-roar-538271
 - Unleash The Roar! Project welcomes LaLiga and Borussia Dortmund as strategic partners（パートナーの役割）: https://www.aseanfootball.org/v3/unleash-the-roar-project-welcomes-laliga-and-borussia-dortmund-as-strategic-partners/
+- シンガポール／英語（公用語）。MCCY国会答弁「Singapore Youth League (SYL) and private academies」（2026年3月。6,000名と年30試合、民間の位置づけ）: https://www.mccy.gov.sg/about-us/news-and-resources/singapore-youth-league-syl-and-private-academies/ 、取得日 2026-12-16。出典の別: 公式資料（深掘り追記）
+- シンガポール／英語（公用語）。FAS「Singapore Premier Youth League to kick off」（2026年8月。57チームと選手プロファイル、JDTの参加）: https://fas.org.sg/singapore-premier-youth-league-to-kick-off-providing-a-new-competitive-platform-for-singapores-leading-young-players/ 、取得日 2026-12-16。出典の別: 公式資料（深掘り追記）
+- シンガポール／英語（公用語）。The Straits Times「Indra Sahdan hopes to unearth future Lions goal poachers through new community futsal programme」（地域フットサルと責任者の言葉）: https://www.straitstimes.com/sport/football/indra-sahdan-hopes-to-unearth-future-lions-goalpoachers-through-new-community-futsal-programme 、取得日 2026-12-16。出典の別: 実践解説（深掘り追記）
 - ローテーション台帳 060 シンガポール（4巡目深掘り）
