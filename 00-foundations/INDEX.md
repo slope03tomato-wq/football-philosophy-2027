@@ -877,6 +877,7 @@
 | [canada-grassroots-without-certification.md](canada-grassroots-without-certification.md) | 草の根には認定がない | 草の根の指導者教育は発達段階別の4講習（男女で年齢がずれる）で公式評価を持たず「認定指導者」と記されず、認定と3年ライセンスはCディプロマから始まる二層の設計を置く（英語資料、9巡目深掘り） |
 | [canada-fr-state-recognised-school-programme.md](canada-fr-state-recognised-school-programme.md) | 州政府が認める学校育成 | ケベックのスポール・エチュードは州政府と教育省が認める唯一の学校育成で、週の形（月曜理論・火〜木実技・金曜身体づくり）、毎回の練習にGK指導者とセラピストという基準、価格の明示までが公開される形を置く（フランス語資料、9巡目深掘り） |
 | [australia-tournament-designed-for-watching.md](australia-tournament-designed-for-watching.md) | 全員を見せるための大会設計 | 国の発掘大会が出場時間の配分と交代を義務づけ、技術研究班が「見えていないもの」を含むフィードバックを毎日州のTDへ返す、観察のために設計された大会の形を置く（英語資料、9巡目深掘り） |
+| [scotland-beyond-the-tick-box.md](scotland-beyond-the-tick-box.md) | チェックボックスをやめる | 連盟レビューが27アカデミーへの基準型資金を「形式適合を報いるチェックボックス」と批判し、資源を12〜16歳から0〜12歳へ、代替として開かれた地域ハブと遅熟・田園部のためのフューチャーズを提案する構図を置く（英語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
