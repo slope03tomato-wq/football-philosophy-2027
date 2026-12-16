@@ -1026,6 +1026,10 @@
 | [world-cup-expansion-upsets.md](world-cup-expansion-upsets.md) | 出場枠の拡大と番狂わせ。減った理由は力の差の分布でなく、格下がリードを守り切る終盤の力（YouTube「サッカー解剖図」） | 1 |
 | [stoppage-time.md](stoppage-time.md) | アディショナルタイムの長期化。止まった時間の足し方が「決まった分」から「測って足す」へ変わった（YouTube「サッカー解剖図」） | 1 |
 | [premier-league-tv-distribution.md](premier-league-tv-distribution.md) | プレミアリーグの放映権分配。国内の半分と海外の大半を同額で分け、最下位が他国の王者より稼ぐ仕組み（YouTube「サッカー解剖図」） | 1 |
+| [j-league-season-calendar.md](j-league-season-calendar.md) | Jリーグの秋春制移行。雪の理由は消えず、ACLと移籍市場の外の時計が先に動いた（YouTube「サッカー解剖図」） | 1 |
+| [monaco-cross-border-league.md](monaco-cross-border-league.md) | モナコの越境参加。お金での決着は取り消され、1924年からの加盟の積み重ねが特別な扱いの理由になった（YouTube「サッカー解剖図」） | 1 |
+| [offside-law-1925.md](offside-law-1925.md) | 1925年のオフサイド改正。3人が2人になり点が4割増え、守る側は3人目のバックと揃う線で答えた（YouTube「サッカー解剖図」） | 1 |
+| [golden-goal.md](golden-goal.md) | ゴールデンゴールの廃止。先に取られれば終わる規則が追いかける時間を消し、守備的にした（YouTube「サッカー解剖図」） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
