@@ -811,6 +811,7 @@
 | [azerbaijan-hovsan-legacy-runs-weekly.md](azerbaijan-hovsan-legacy-runs-weekly.md) | 大会の遺産は、毎週動く | U-15世界大会のために3か月で建てた施設を、学校大会からアカデミーまで重ねる常時活動の国家センターに変える計画（アゼルバイジャン語資料、8巡目深掘り） |
 | [korea-youth-money-audited.md](korea-youth-money-audited.md) | ユースの金は、ユースに使われたか | 国家センターの完成と移転の一方で、ユース指定の大会残余財産の使途が国家監査の対象になり、地方拠点とリーグ標準体系が並走する（韓国語資料、8巡目深掘り） |
 | [china-no-more-last-minute-squads.md](china-no-more-last-minute-squads.md) | 国少は、臨時編成をやめた | 人材データベースと多重の観察による編成の体系化、週末ホーム＆アウェイの大会改革、四系統の並行と融合（中国語資料、8巡目深掘り） |
+| [taiwan-rebuild-the-base.md](taiwan-rebuild-the-base.md) | ピラミッドの底を、打ち直す | 中断していたエリート計画をTDSと結合して2.0として再起動し、全国の据点と性格を含む評価で底辺を作り直す（繁体字中国語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
