@@ -425,6 +425,9 @@
 | [iran-gol-koochak-street-and-system.md](iran-gol-koochak-street-and-system.md) | 路上の小さなゴールと、国の制度（イラン4巡目深掘り） | 1 |
 | [gulf-aspire-global-funnel.md](gulf-aspire-global-funnel.md) | 世界中から集める漏斗（湾岸諸国4巡目深掘り） | 1 |
 | [levant-talent-without-system.md](levant-talent-without-system.md) | 才能は豊かで、制度が続かない（レバント・イラク4巡目深掘り） | 1 |
+| [egypt-two-clubs-branch-network.md](egypt-two-clubs-branch-network.md) | 二大クラブの支店網が国を覆う（ナイル／エジプト4巡目深掘り） | 1 |
+| [maghreb-morocco-institution-first.md](maghreb-morocco-institution-first.md) | 選手の前に制度を設計する（マグリブ／モロッコ4巡目深掘り） | 1 |
+| [uzbekistan-regional-academies-uniform.md](uzbekistan-regional-academies-uniform.md) | 14の地域に同じアカデミーを置く（ウズベキスタン4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
