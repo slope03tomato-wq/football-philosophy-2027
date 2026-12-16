@@ -493,6 +493,9 @@
 | [hungary-tao-pyramid-funding.md](hungary-tao-pyramid-funding.md) | 税金の還流が、ピラミッドを建てた（ハンガリー5巡目深掘り） | 1 |
 | [romania-classification-as-league-table.md](romania-classification-as-league-table.md) | 分類は、順位表である（ルーマニア5巡目深掘り） | 1 |
 | [bulgaria-mission-talent-categorisation.md](bulgaria-mission-talent-categorisation.md) | 測ってから、建てる（ブルガリア5巡目深掘り） | 1 |
+| [serbia-one-system-all-teams.md](serbia-one-system-all-teams.md) | 全ての代表が、同じシステムで戦う（セルビア5巡目深掘り） | 1 |
+| [greece-rebirth-starts-with-children.md](greece-rebirth-starts-with-children.md) | 再生は、子どもから始まる（ギリシャ5巡目深掘り） | 1 |
+| [turkey-academy-mandate-in-debt.md](turkey-academy-mandate-in-debt.md) | 借金の国で、アカデミーを義務にする（トルコ5巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
