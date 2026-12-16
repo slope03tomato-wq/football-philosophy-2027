@@ -538,6 +538,9 @@
 | [ethiopia-academies-without-model.md](ethiopia-academies-without-model.md) | アカデミーはあるがモデルがない（エチオピア5巡目） | 国家モデルの不在という専門家診断、旅2029事業、U-17の22年ぶり出場 |
 | [east-africa-fee-academy-and-game-teacher.md](east-africa-fee-academy-and-game-teacher.md) | 有料の国際アカデミーとゲームが先生の草の根（東アフリカ5巡目） | TTAの4コーナー設計、ムワンザの草の根、出口の商品化 |
 | [nigeria-age-honesty-foundation.md](nigeria-age-honesty-foundation.md) | 年齢の正直さが育成の土台である（ナイジェリア5巡目） | アカデミカルズの資格設計、MRIとNIN検証、良いアカデミーの見分け方 |
+| [ghana-character-longest-lever.md](ghana-character-longest-lever.md) | 人格が最も長いレバーである（ガーナ5巡目） | Right to Dream：人格の5柱、目的の仕事、2万人から15人の選抜 |
+| [cameroon-ksa-war-with-federation.md](cameroon-ksa-war-with-federation.md) | 冠軍の学校と協会との戦争（カメルーン5巡目） | KSAの両立強制と事業モデル、FECAFOOTとの対立とU-17選手権の不在 |
+| [senegal-two-transfers-feed-everyone.md](senegal-two-transfers-feed-everyone.md) | 2人の移籍で全員を養う（セネガル5巡目） | ジェネラシオン・フット×メス提携の経済、ディアンバールの成績基準 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
