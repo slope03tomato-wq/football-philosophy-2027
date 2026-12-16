@@ -674,6 +674,9 @@
 | [denmark-cost-of-the-ladder.md](denmark-cost-of-the-ladder.md) | 梯子のコスト | ライセンスの段には値札があり、家庭の経済が才能へのアクセスを左右しないかが問われる（デンマーク語資料、7巡目深掘り） |
 | [norway-who-watches-the-person.md](norway-who-watches-the-person.md) | 才能の後ろの人を、誰が見ているか | 分類モデルは組織を測るが学びと人全体については語らず、共通原則の議論が求められる（ノルウェー語資料、7巡目深掘り） |
 | [sweden-evidence-and-grouping.md](sweden-evidence-and-grouping.md) | 証拠は、どこまで語るか | レベル分けを控える勧告は妥当でも、その因果の根拠はどこまで研究に支えられているかが検証される（スウェーデン語資料、7巡目深掘り） |
+| [austria-who-should-own-the-academy.md](austria-who-should-own-the-academy.md) | アカデミーは、誰のものか | 運営主体はクラブでも協会でも協力でもよく、基準は一律という制度の緊張と4年周期の評価（ドイツ語資料、7巡目深掘り） |
+| [switzerland-know-what-you-dont-know.md](switzerland-know-what-you-dont-know.md) | 知らないことを、知っている | Footecoは選抜の不確実さを前提に、地元に残す3年の試験段階と全員の出場時間で才能を守る（ドイツ語資料、7巡目深掘り） |
+| [switzerland-young-but-foreign.md](switzerland-young-but-foreign.md) | 若いが、外国人である | 若手の出場時間は外国人のものになり、金の誘因は効かず、問題は才能でなくトップへの道にある（フランス語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
