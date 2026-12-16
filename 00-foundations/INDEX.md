@@ -607,6 +607,9 @@
 | [estonia-standards-opened-stepwise.md](estonia-standards-opened-stepwise.md) | 基準は、一段ずつ開ける | 品質基準の五水準は下の段から段階的に開放し、指導者の賃金は連盟の補助で30%押し上げる（エストニア語資料、6巡目深掘り） |
 | [finland-led-by-knowledge.md](finland-led-by-knowledge.md) | 知識で率いる、道具で支える | 連盟は方法論でなくデータの道具をクラブへ配り、戦略は継続率80%などの数字で書かれる（フィンランド語資料、6巡目深掘り） |
 | [iceland-first-coach-matters-most.md](iceland-first-coach-matters-most.md) | 最初の指導者が、いちばん大事 | 親は指導せず全員有給の専門職、幼い子ほど経験ある指導者、アカデミーの不在は社会所有の設計（アイスランド語資料の制約つき、6巡目深掘り） |
+| [faroe-world-champions-of-participation.md](faroe-world-champions-of-participation.md) | 参加で、世界王者になる | 目標は参加の世界王者、5年で参加20%増を達成し、哲学は内訳を数える点検の問いになる（フェロー語資料、6巡目深掘り） |
+| [georgia-philosophy-in-the-genes.md](georgia-philosophy-in-the-genes.md) | 遺伝子に、哲学を求める | 26年ぶりの哲学づくりと統一方法論、UEFA事業のアカデミーに自前のU-16を1年足す（ジョージア語資料、6巡目深掘り） |
+| [armenia-measurable-promises.md](armenia-measurable-promises.md) | 候補者の、測定できる約束 | 戦略は現在の値と目標値を対で示す八つの公約、ベンフィカのアカデミーは連盟の土地で始まる（アルメニア語資料、6巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
