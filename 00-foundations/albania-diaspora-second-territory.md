@@ -25,6 +25,14 @@ status: active
 - 2025年には、スロベニア、コソボ、イタリア生まれのディアスポラ選手が新たに代表資格の地位を得た——動員は継続中である
 - Step by StepはU17での試行（約8回のセッション）を経て、U15・U17・U19へ広げられた
 
+## アルバニア語資料による補完（母国語補完）
+
+英語と学術資料で作った本ノートに、アルバニア語の原資料から動員の現在形と、国内軸の新しい規則を足す。
+
+- Open Stageは年次行事として定着し、対象は下へ広がる: 第4回（2026年12月）は3日間で約260名のディアスポラ選手がティラナに集まり、2013年生まれが初めて加わった。翌年は2014年生まれまで広げる計画が明言される。技術部門と年代別代表の指導者全員が継続して観察し、前回はニューヨークでも開催された——選考日は本国だけでなく、ディアスポラの側へも出張する。女子のOpen Stageも年代別に開かれる。
+- 国内軸には、規則による需要の創出が加わった: 2026-27シーズンから、1部とカップ戦の全チームは2007年以降生まれでアルバニアのパスポートを持つ選手を先発させ少なくとも前後半の片方をプレーさせなければならず、下部リーグではその選手が全試合を通して（交代する場合は同じ条件の選手と）ピッチにいなければならない。U-21代表監督はこれを戦略的な決定と呼び、「1人いればよいのでなく、負傷に備えて控えにも2〜3人要る。クラブがアカデミーへ目を向ける動機が増した」と述べる。国内の若手への需要を、選抜でなく出場規則で作る設計である。
+- 緊張は国内の言葉で公然と議論されている: パートナーの出自でパスポートを得たイタリア人GKの事例をめぐり、代表のベテランGKベリシャは「優先されるべきはアルバニアの選手、あるいはここで育ち貢献した者だ。外から選手を取り始めれば代表の価値は同じでなくなる。これは何よりアルバニアのサッカーの問題を示している」と公言した。逆向きの流出もある——年代別代表の構造を通った選手がスイス代表を選んだ事例が、動員の限界として報じられる。ディアスポラ動員は称賛の物語だけでなく、国内の公開の論争として記録されるべきものである。
+
 ## 競合する見解
 
 - 国外生まれが4分の3を占める代表は、「国の育成の成果」とは何かという問いを生む。学術研究が示すように、ディアスポラ動員は帰属とアイデンティティの再定義を伴い、国内で育った選手の機会との緊張を常に持つ
@@ -43,4 +51,7 @@ status: active
 - FSHF to hold selection day for diaspora footballers on 15 January（Open Stageの実施）: https://direktinfo.live/en/news/fshf-to-hold-selection-day-for-diaspora-footballers-on-15-january
 - The "Step by Step" project starts in August（国内軸の設計と技術部長の方針）: https://www.balkanweb.com/en/The-step-by-step-project-starts-in-August-and-aims-to-significantly-increase-the-quality-of-national-youth-teams./
 - Interview / President Duka speaks（門戸開放の表明とコソボとの関係）: https://fshf.org/en/interview-president-duka-speaks-about-the-sponsorship-law-the-national-teams-success-and-the-future-of-albanian-football/
+- アルバニア／アルバニア語。Balkan Horizon「«Open Stage» mbyllet me sukses: rreth 260 talente të diasporës」（第4回、約260名、対象年代の拡大）: http://news.nexusdigital.dk/en/artikulli/open-stage-2026-osmani-260-futbolliste-diaspore-11-dhjetor-2026 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
+- アルバニア／アルバニア語。Panorama Sport「Revolucion në futbollin shqiptar」（2026-27からの若手先発義務の規則）: https://www.panorama.com.al/sport/revolucion-ne-futbollin-shqiptar-fshf-merr-vendimin-final-per-lojtaret-ne-sezonin-e-ri/ 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
+- アルバニア／アルバニア語。Panorama Sport「Paradoksi i FSHF me Kaprile」（帰化をめぐるベリシャの発言と逆向きの流出）: https://www.panorama.com.al/sport/paradoksi-i-fshf-me-kaprile-fiksimi-me-portierin-italian-shton-injorimin-ndaj-futbollisteve-shqiptare/ 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
 - ローテーション台帳 045 アルバニア／コソボ（4巡目深掘り）
