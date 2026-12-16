@@ -25,6 +25,14 @@ status: active
 - 2023-24のU18は、シーズン中に選手（プキンスカス）の死去という喪失を経験しながら優勝し、UEFAユースリーグの第2段階へ進み、BチームはIIリーグを制した。人間の喪失と競技の到達が同じシーズンにあったことは、コーチの回顧で中心に語られる
 - マンチェスター・ユナイテッドとのユースの対戦が「歴史的結果」として記録され、小国のアカデミーにとって欧州の舞台が物差しになる
 
+## リトアニア語資料による補完（母国語補完）
+
+英語資料で作った本ノートに、リトアニア語の原資料からプログラムの中身と始まりの層を足す。
+
+- プログラムには名と契約の形がある: 育成プログラムは「ボールへの全てのタッチに思考を」（2020〜2030）と名づけられ、スポーツ教育契約は3つのパッケージで構成される——市に認定された非公式教育のパッケージ、最大の潜在能力のパッケージ、個人の発達のパッケージ。使命は「知識と道具を与えて、人格の最大の可能性を開くこと」と定義され、価値には「毎日良くなること」「自分と他者の上達を助けること」「ピッチの内外での多面性」が並ぶ。完全なピラミッドは、教育契約の束として家庭と結ばれている。
+- 始まりは寒い体育館と3人の子どもだった: 創設者の回顧では、経済危機の冬、暗く寒い室内練習場で、指導者2名、ボール20個、子ども3人から始まった。「全員がサッカー選手になることは目標にしていない。はるかに大事なのは、良い人間として育つことだ」「結果を棒で叩き出す者はいない」と語り、指導者の採用では「子どもの心理学を理解しない者の起用は断った。どこでプレーし、どれほど良い選手だったかは関係ない。アカデミーでは子どもと働けなければならない」——個人の発達の強調は、指導者選びの基準にまで降りている。
+- ピラミッドは市全体の協力の上に立つ: 首都の3つのフットボールスクールがジャルギリスの旗の下で協力し、約1,300名の生徒に共通の練習プログラムを段階的に導入し、最良の選手は合同のエリートチームで戦う。スポーツクラスはギムナジウムに置かれ、国内初のGKアカデミー（6〜18歳、男女）も作られた。クラブ単独の所有という形は、市の学校網との協力と両立している。
+
 ## 競合する見解
 
 - バスケットボールが優位な国で、サッカーのピラミッドの維持は常に資源配分の問いを伴う。完全な所有は質の統制と引き換えに、運営の全責任をクラブが負う形である
@@ -42,4 +50,7 @@ status: active
 - Kids welcome to join Žalgiris football academy（クラブ公式。入口の年齢、会場、助成の適用）: https://fkzalgiris.lt/akademija/en/kids-invited-to-football-training-for-the-2025-2026-season/
 - Successful Žalgiris Youth Season - From the Coach's Perspective（個人発達の強調、年少編成、Bチームの昇格）: https://www.eurofootball.com/football-news/successful-zalgiris-youth-season-from-the-coachs-perspective/
 - Vilnius 'Žalgiris' signed contracts with five academy youth players（全段階を経た選手とピラミッドの所有）: https://www.eurofootball.com/football-news/vilnius-zalgiris-signed-contracts-with-five-academy-youth-players/
+- リトアニア／リトアニア語。ジャルギリス公式「VšĮ Žalgirietis スポーツ教育契約」（プログラム名、3パッケージ、使命と価値）: https://fkzalgiris.lt/akademija/wp-content/uploads/2024/04/VSI-Zalgirietis-Ugdymo-sutartis-2024.pdf 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
+- リトアニア／リトアニア語。Sportland Magazine「Nuo šalto maniežo iki talentų kalvės」（寒い体育館の始まりと指導者選びの基準）: https://sportland.lt/magazine/nuo-salto-maniezo-iki-talentu-kalves/ 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
+- リトアニア／リトアニア語。A lyga公式「Dirbs išvien su trimis Vilniaus futbolo mokyklomis」（市内3校の協力と合同エリートチーム）: https://alyga.lt/naujiena/dirbs-isvien-su-trimis-vilniaus-futbolo-mokyklomis/2455 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
 - ローテーション台帳 046 リトアニア（4巡目深掘り）
