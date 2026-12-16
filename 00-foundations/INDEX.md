@@ -290,6 +290,9 @@
 | [czechia-sparta-strahov.md](czechia-sparta-strahov.md) | ストラホフ（チェコ3巡目深掘り） | 1 |
 | [slovakia-zilina-first-choice.md](slovakia-zilina-first-choice.md) | ジリナの卵（スロバキア3巡目深掘り） | 1 |
 | [hungary-sandor-karoly-agard.md](hungary-sandor-karoly-agard.md) | アガールドの城（ハンガリー3巡目深掘り） | 1 |
+| [greece-olympiacos-rentis.md](greece-olympiacos-rentis.md) | レンティス（ギリシャ3巡目深掘り） | 1 |
+| [turkey-trabzonspor-flat-holacracy.md](turkey-trabzonspor-flat-holacracy.md) | エズカン・シュメル・アカデミー（トルコ3巡目深掘り） | 1 |
+| [serbia-zvezda-written-trace.md](serbia-zvezda-written-trace.md) | ズヴェズダのユース学校（セルビア3巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
