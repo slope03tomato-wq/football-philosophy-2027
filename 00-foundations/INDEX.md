@@ -953,6 +953,7 @@
 | [germany-all-day-school-opens.md](germany-all-day-school-opens.md) | 全日制が、クラブの機会になる | 全日制の導入を機会と読む州協会の学校連携助成（体育の外側のAG・才能育成グループ・女子AGが対象、有資格指導者と10人以上の条件）と、学校プロジェクトの成果を新しいクラブ会員（146人）で測る実践を置く（ドイツ語資料、10巡目深掘り） |
 | [portugal-two-roads-never-cross.md](portugal-two-roads-never-cross.md) | 2つの道は、交わらない | 指導者学位の2つの道（連盟のUEFA学位と、スポーツ庁認定の民間による国内職業資格）が単位移行なしに封じられている設計と、スカウティングと指導者養成が独立の小計画として立つ戦略の粒度を置く（ポルトガル語資料、10巡目深掘り） |
 | [brazil-licence-while-playing.md](brazil-licence-while-playing.md) | 現役のまま、免許を取る | ライセンスが担える年代と結びつく実践（B級=U-17までの育成、A級=U-20と国内大会、PRO=大陸大会の要件）と、現役選手が引退前に梯子を上る型、外国資格への暫定ライセンスの橋を置く（ポルトガル語資料、10巡目深掘り） |
+| [argentina-twenty-six-percent-too-young.md](argentina-twenty-six-percent-too-young.md) | 26.9%は、若すぎる | トップ登録選手の26.9%（314/1,166人）が20歳以下という若年化の実数と、「早く売ることが問題の根」という専門家の診断（準備でなく売却が昇格を駆動する構造、入口前段階への代理人の到達）を置く（スペイン語資料、10巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
