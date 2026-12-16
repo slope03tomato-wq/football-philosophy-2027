@@ -457,6 +457,9 @@
 | [chile-minutes-rule-inflation-reform.md](chile-minutes-rule-inflation-reform.md) | 分の水増しと、規則の直し方（チリ・ウルグアイ4巡目深掘り） | 1 |
 | [paraguay-cardif-shared-centre.md](paraguay-cardif-shared-centre.md) | 全クラブが通う、国の育成センター（パラグアイ4巡目深掘り） | 1 |
 | [jamaica-mount-pleasant-school-club.md](jamaica-mount-pleasant-school-club.md) | 一人の出資者が建てた、学校のあるクラブ（ジャマイカ・カリブ海英語圏4巡目深掘り） | 1 |
+| [haiti-department-external-scaffolding.md](haiti-department-external-scaffolding.md) | 部門の創設と、外からの足場（ハイチ4巡目深掘り） | 1 |
+| [greenland-retention-density.md](greenland-retention-density.md) | 人口あたり世界2位の国が、続けることに悩む（グリーンランド4巡目深掘り） | 1 |
+| [spain-formation-constant-style-changes.md](spain-formation-constant-style-changes.md) | 育成は変わらず、スタイルが変わる（スペイン5巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
