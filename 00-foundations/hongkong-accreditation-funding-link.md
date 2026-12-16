@@ -25,6 +25,14 @@ status: active
 - 民間のアカデミー（ACミラン・アカデミー香港等）は、U13〜U18をジョッキークラブ・ユースリーグとプレミアユースリーグに出場させ、顕著な選手は1部クラブの練習に招かれる——民間の入口と公的な大会の接続が、経路の一部になっている
 - U23代表が2023年アジア競技大会で準決勝に進んだことが、U22リーグ新設の根拠として語られる
 
+## 中国語資料による補完（母国語補完）
+
+英語資料で作った本ノートに、中国語（繁体字）の原資料（協会公式の規程）から、認定の物語の下にある草の根の機械を足す。
+
+- 入口は18区の地区網である: ジョッキークラブ青少年サッカー発展計画は二つの柱でできている。一つは4〜17歳を対象に全18区で訓練組を置く「訓練項目」、もう一つは6〜11歳（U8・U10・U12、各区各組40名）を対象とする「黄金年齢足球訓練計画」である。協会の公式の目的は、興味と団体・スポーツ精神の育成と、「潜在力のある学員に継続の訓練を受けさせ、優れた者は地域エリートチームの選考へ、さらに代表チームへ」という接続の明記である。
+- 選考は四つの物差しで公開されている: 規律、出席率、練習の表現、技術テスト。費用（450香港ドル）は選考を通った者だけが払い、全ての指導者は協会の登録指導者で協会が任命する（元代表選手も含む）。訓練の量も規程に数字で書かれる——黄金年齢のU10・U12は約54回、U8は36回、訓練項目は各年代約36回、いずれも1回1.5時間。地区のユースチーム（U16・U18）は22名＋3名の編成である。
+- 年齢の統治はここでも厳格である: 組分けは出生年で決まり、「昇級も降級も認めない」。認定と資金の話はクラブの層の話だが、その下では、地区・選考・回数まで規程化された公的な入口が、同じ協会の手で回っている。
+
 ## 競合する見解
 
 - 認定と資金の連動は、水準の引き上げに効く一方、書類と基準への適合が目的化する危険を持つ。認定の評価が「現場の育成の質」そのものを測れているかは、継続的な検証が要る
@@ -42,4 +50,6 @@ status: active
 - HKFA receives AFC Elite Youth Scheme One-Star renewal（認定と資金の連動、協働文化、ワークショップ）: https://www.the-afc.com/en/about_afc/technical/youth_development.html/news/hkfa-receives-afc-elite-youth-scheme-one-star-renewal
 - Kevin Yeung praises HK football team（政府の年間資金とユースリーグ補助）: https://www.news.gov.hk/eng/2022/07/20220713/20220713_124640_883.html?type=ticker
 - Exclusive | 2034 Fifa World Cup still Hong Kong's goal（U22リーグと育成戦略）: https://www.scmp.com/sport/football/article/3294331/2034-fifa-world-cup-still-hong-kongs-goal-kai-tak-can-boost-interest-eric-fok-qa?module=top_story&pgtype=section
+- 香港／中国語（繁体字）。中國香港足球總會「賽馬會青少年足球發展計劃 黃金年齡足球訓練計劃 2026-27 規程」（選考の四基準、回数と費用、地域エリートへの接続）: https://resource.hkfa.com/upload/grassroots/2026-2027/Golden Age/02 Programme and Regulations/GAT Scheme 2026-27 - Regulations C.pdf 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
+- 香港／中国語（繁体字）。中國香港足球總會「賽馬會青少年足球發展計劃 訓練項目 2026-27 規程」（18区の訓練網、地区ユースチームの編成）: https://resource.hkfa.com/upload/grassroots/2026-2027/training%20scheme/03%20Regulations/Training%20Scheme%202026-27%20-%20Regulations%20CHI.pdf 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
 - ローテーション台帳 057 台湾・香港（4巡目深掘り、香港を中心に）
