@@ -622,6 +622,9 @@
 | [philippines-five-gates.md](philippines-five-gates.md) | 5つの関門、一番弱いのはプロへの移行 | 同定・指導・競技・移行・進級の関門で監査し、弱いのは移行、入口は家庭から始まる（英語資料、6巡目深掘り） |
 | [india-six-years-late.md](india-six-years-late.md) | 6年遅れて、始める国 | 開始は12歳で世界標準の倍、全年代に継続参加した認定アカデミーは10.6%だけ（英語資料、6巡目深掘り） |
 | [india-kolkata-report-cards.md](india-kolkata-report-cards.md) | 誰も落とさない、という設計 | 教育グループの学校網をサテライトに変え通知表で評価を返し、同じ街にアルゼンチンの方法も上陸する（ベンガル語資料、6巡目深掘り） |
+| [bangladesh-academies-grow-pathways-lag.md](bangladesh-academies-grow-pathways-lag.md) | アカデミーは増えた、経路は遅れた | 登録300超と参加者増の一方で地区リーグと学校大会は不在、資格を使う機会のない指導者が残る（英語資料、6巡目深掘り） |
+| [iran-talent-without-system.md](iran-talent-without-system.md) | 才能はある、システムがない | 移行の危機は才能でなく経路の問題、学術モデルは計画とクォータと育成志向への転換を勧める（ペルシア語資料、6巡目深掘り） |
+| [gulf-aspire-exports-science-to-coaches.md](gulf-aspire-exports-science-to-coaches.md) | 科学を、指導者教育へ輸出する | アスパイアの科学は協会の指導者コースへ供給され、プロ資格を自国で発行できる体制が資産になる（アラビア語資料、6巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
