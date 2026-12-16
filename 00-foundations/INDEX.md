@@ -656,6 +656,9 @@
 | [peru-bag-with-enforcement.md](peru-bag-with-enforcement.md) | 分の袋には、番人が要る | 復活する分の袋の成否は規則でなく執行に懸かり、段階飛ばしへの警告と漸進設計の議論が並ぶ（スペイン語資料、6巡目深掘り） |
 | [chile-old-league-young-rule.md](chile-old-league-young-rule.md) | 最古参のリーグと、若い規則 | 平均年齢28.7歳のリーグで分の規則が生き残り、対象はU-20へ若返る。床は機会を作るが育てるのはクラブ（スペイン語資料、6巡目深掘り） |
 | [paraguay-factory-under-debate.md](paraguay-factory-under-debate.md) | 選手工場は、議論の下で回る | CARDIFはインフラに方法を組み合わせて底上げするが、親のアクセスと成果の帰属を巡る論争が続く（スペイン語資料、6巡目深掘り） |
+| [jamaica-schoolboy-or-pathway.md](jamaica-schoolboy-or-pathway.md) | スクールボーイか、経路か | 学校フットボールは世界の経路に変換できず、試合数と継続と回復を備えた設計とクラブ型への転換が議論になる（英語資料、6巡目深掘り） |
+| [haiti-department-without-a-report.md](haiti-department-without-a-report.md) | 部門はできた、報告はまだ無い | 若年部門の創設から6か月、活動も報告も無く、制度の実在は公開という最も安い透明性で試される（フランス語資料、6巡目深掘り） |
+| [greenland-community-through-football.md](greenland-community-through-football.md) | フットボールを通じた共同体 | KAKの戦略は目的を共同体と幸福に置き、指導者養成を因果の中心に据えて一年中・全国の環境を作る（デンマーク語資料、6巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
