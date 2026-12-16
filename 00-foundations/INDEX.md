@@ -816,6 +816,7 @@
 | [malaysia-league-with-a-scouting-kpi.md](malaysia-league-with-a-scouting-kpi.md) | リーグに、発掘の数値目標が付いた | 全国ユースリーグに60人の特定というKPIを設定し、制度の規模を研修生16,221人・指導者792人の数字で公表する（マレー語資料、8巡目深掘り） |
 | [singapore-who-owns-the-plan.md](singapore-who-owns-the-plan.md) | 誰が、全体の責任者なのか | 並存する育成制度の統合者不在と支出減が公に問われる一方、欠けていた毎週の競争の層として新ユースリーグが創設された（英語資料、8巡目深掘り） |
 | [thailand-playing-up-a-year.md](thailand-playing-up-a-year.md) | 1歳下のチームを、大会に送る | 地域選手権へU-16チームを意図的に飛び級出場させ、3世代の監督会議で世代間の受け渡しを制度化する（タイ語資料、8巡目深掘り） |
+| [vietnam-foreign-hands-patience.md](vietnam-foreign-hands-patience.md) | 外国人への委託は、辛抱とセットで | 年代別代表と育成センターの技術責任者を外国人専門家に長く託し、地元とのペアと連盟自身の辛抱を戦略とする（ベトナム語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
