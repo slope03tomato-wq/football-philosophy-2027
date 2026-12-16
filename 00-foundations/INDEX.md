@@ -959,6 +959,7 @@
 | [croatia-relegation-pays-for-youth.md](croatia-relegation-pays-for-youth.md) | 降格したら、育成に払う | 上位クラブの育成年代保有義務と、流動的なユースリーグから外れたクラブに連盟への育成拠出金が生じる設計（公式ガゼット2026年）を置く（クロアチア語資料、10巡目深掘り） |
 | [denmark-talent-id-is-a-qualification.md](denmark-talent-id-is-a-qualification.md) | 見つける仕事にも、資格がある | 才能特定（Talent ID）の段階制教育（最上段は約40時間・出席100%・最終面談、修了が指導者ライセンス更新の21ポイントになる接続）を置く（デンマーク語資料、10巡目深掘り） |
 | [norway-make-private-academies-superfluous.md](norway-make-private-academies-superfluous.md) | 私立を、不要にする | 私立アカデミーへの連盟戦略の答え（禁止でなく、クラブの質で不要にする。品質クラブ60%・資格指導者80%の実数と女性指導者C→Pro包括モデル）を置く（ノルウェー語資料、10巡目深掘り） |
+| [sweden-safeguarding-every-six-months.md](sweden-safeguarding-every-six-months.md) | 安全は、半年ごとに確かめる | 子ども・若者のためのセーフガーディング方針（2025年12月採択・2026年3月開始）と、犯罪歴抄本の確認の厳格化（有効期間12か月→6か月、対象の拡大）を置く（スウェーデン語圏資料、10巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
