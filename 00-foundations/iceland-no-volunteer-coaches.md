@@ -25,6 +25,14 @@ status: active
 - EURO 2016の代表のほぼ全員が、新制度の下で10代を過ごした。改革の開始（2000年代初頭）から成果まで約15年を要したことが、振り返りで繰り返し指摘される
 - 数学教師を辞めてブレイダブリクの監督になった指導者のように、コーチは「第二の職業」として成立し、代表監督が歯科医を兼ねる文化と地続きである
 
+## アイスランド語資料による補完（母国語補完）
+
+英語資料で作った本ノートに、アイスランド語の原資料（協会規則とクラブの育成ハンドブック）から制度の実務を足す。
+
+- 資格義務は協会の規則として条文になっている: KSÍのコーチ教育規則は、全てのコーチが担う仕事に見合う十分で適切な教育を受けなければならないとし、水準ごとに最低要件を定める（トップ部門のユース責任者はB級または能力の認定）。A級・B級の保持者は、権利を維持するために3年ごとに15時間以上の再教育を受けなければならない。義務には更新の仕組みまで含まれる。
+- クラブのハンドブックは、コーチを「育てる者・教師」と定義する: HKの育成ハンドブックは、協会の基本要件に加えてスポーツ科学・教育学など子どもの育成に関わる専門教育を重視し、「コーチは自らを育成者であり教師とみなすべきだ」と書く。最年少年代の責任者はA級、3・4カテゴリーはB級が最低要件で、資格の無いまま採用された者は翌季までに不足分の課程を受けなければならず、全てのアシスタントも協会の第1課程を取る。保護者会が若年層の運営に組み込まれている。
+- 有給の実務も明文化されている: フィルキルのハンドブックでは、採用時に資格の状態を確認し、契約では教育と経験を考慮し、部門の全ての給与は性別によらず同一労働同一賃金で統一され、全コーチが書面の契約を持ち、協力契約には犯罪歴のないことの証明が求められる。子どもとユース部門の会計は、シニアチームから完全に分離される。「ボランティアの不在」は標語でなく、契約と会計の形として運用されている。
+
 ## 競合する見解
 
 - 有給化と資格義務は質を上げるが、費用は保護者の学費（年齢と共に上がる）に支えられる。バウチャーがその緩和策だが、完全な無償ではない——普遍性の水準は財政の設計次第である
@@ -43,4 +51,7 @@ status: active
 - Scottish FA Review of Youth Development in Men's Football（アカデミー構造を持たないという外部の整理、資格義務と補助）: https://scottishfa.co.uk/media/13692/review-of-youth-development-in-men-s-football.pdf
 - Soccer success: Iceland investment takes tiny nation to WCup（有給化、バウチャー、最良のコーチを最年少へ）: https://www.nbcsports.com/soccer/news/soccer-success-iceland-investment-takes-tiny-nation-to-wcup
 - What U.S. Soccer Can Learn from Iceland's Football Model（ボランティア不在の証言）: https://urbansoccerpark.com/blog/the-secret-strength-of-iceland-football
+- アイスランド／アイスランド語。KSÍ「Reglugerð KSÍ um menntun knattspyrnuþjálfara」（コーチ教育規則。最低要件と3年ごとの再教育）: https://bi88.is/knattspyrna/skraarsafn_knattspyrnudeildar/skra/20/ 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
+- アイスランド／アイスランド語。HK「Uppeldishandbók」（育成ハンドブック。コーチは育成者であり教師、年代ごとの最低資格）: https://www.hk.is/static/files/ithrottastefna/uppeldishandbok.pdf 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
+- アイスランド／アイスランド語。フィルキル「Handbók Fylkis Knattspyrnudeild 2023-2027」（同一労働同一賃金、書面契約、会計の分離）: https://fylkir.is/wp-content/uploads/2024/11/Fyrirmyndarfelag-Fylkis-KND-2023.pdf 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
 - ローテーション台帳 050 アイスランド（4巡目深掘り）
