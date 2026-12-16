@@ -496,6 +496,9 @@
 | [serbia-one-system-all-teams.md](serbia-one-system-all-teams.md) | 全ての代表が、同じシステムで戦う（セルビア5巡目深掘り） | 1 |
 | [greece-rebirth-starts-with-children.md](greece-rebirth-starts-with-children.md) | 再生は、子どもから始まる（ギリシャ5巡目深掘り） | 1 |
 | [turkey-academy-mandate-in-debt.md](turkey-academy-mandate-in-debt.md) | 借金の国で、アカデミーを義務にする（トルコ5巡目深掘り） | 1 |
+| [russia-ladder-of-2200-schools.md](russia-ladder-of-2200-schools.md) | 2,200校を、一つの階梯に並べ直す（ロシア5巡目深掘り） | 1 |
+| [ukraine-homegrown-quota-asset.md](ukraine-homegrown-quota-asset.md) | 育成選手枠が、アカデミーを資産に変える（ウクライナ5巡目深掘り） | 1 |
+| [israel-three-reports-before-callup.md](israel-three-reports-before-callup.md) | 召集の前に、報告書が三つ要る（イスラエル5巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
