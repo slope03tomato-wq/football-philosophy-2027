@@ -25,6 +25,14 @@ status: active
 - イルヴェスのU11はタリンの国際大会（キングスカップ）で欧州の強豪アカデミーと同列に招かれ、2つの年代で決勝へ進んだ実績がある——大衆クラブの選抜層が、専門アカデミーと同じ舞台に立つ
 - エーリッキラの大会にはハンマルビーやブレンビー（自クラブの運営を公開発表したことが評価された）といった北欧の育成クラブが招かれ、試合と同時に知識の交換の場になっている
 
+## フィンランド語資料による補完（母国語補完）
+
+英語資料で作った本ノートに、フィンランド語の原資料から二層の設計と個別化の層を足す。
+
+- 二層の設計は保護者向けの案内に明記される: フティス・リーガ（地区リーグ）は年約3,500名がプレーし、保護者約1,000名がボランティアとして運営し、全員がプレーでき、近所のピッチで、費用は低く、週2回。そこから競技志向の子がジュニア代表チームへ上がる「跳躍台」として位置づけられる。代表チームの層はクラブの指導方針に従い、雇用された専門コーチが主責任を持ち、目標は「自クラブのトップチームを経て国際舞台へ」と書かれる。活動は3〜4歳の親子グループから70歳超のチームまで続く。
+- 大衆クラブは今、個別指導の層を足している: クラブは「フィンランド最良の育成環境」を目標に、個別指導の責任者を置き、U-15〜U-18男子の才能コーチと、女子の個別コーチ（元代表スタッフ）を配置した。手本はデンマーク、オランダ、ドイツから取られ、トップチームの運営会社と育成の協会の共同投資とされる。アカデミー責任者は分析の結果として個別指導の不足を認め、「スキュッタ、ユッコラ、レフトら、コッラネンのような自前の卒業生をもっと」と、卒業生の名前を目標の形で挙げる。個別指導は少なくとも国内トップ水準の可能性を持つ選手に提供され、グループは大きくしすぎないことが条件とされる。
+- 市も育成の費用を一部持つ: タンペレ市は、アカデミー選手のタンメラ・スタジアムでの朝の練習の費用に、プロジェクト助成8,000ユーロを出す決定をした。会員制クラブの育成は、会費だけでなく自治体の小さな助成の束の上にも成り立っている。
+
 ## 競合する見解
 
 - 4,000名の規模は、指導の質の均一化という課題と表裏である。大衆層の厚さが選抜層の質に変換されるかは、コーチの配置と選抜の設計次第である
@@ -42,4 +50,6 @@ status: active
 - Ilves: Finland's Fierce Lynx Roars Again（4,000名超の登録と地域との接続）: https://soccerwizdom.com/2025/05/02/ilves-finlands-fierce-lynx-roars-again/
 - Finnish Clubs Dominate International Guests with Younger Players（エーリッキラの大会、U15集中と年長の空白、SPLユナイテッド）: https://eerikkila.fi/en/finnish-clubs-dominate-international-guests-with-younger-players/
 - 10 Best Football Academies in Finland（イルヴェスの規模と卒業生）: https://seekward.com/football/best-football-academies-in-finland/
+- フィンランド／フィンランド語。イルヴェス公式「Opas jalkapalloilijan vanhemmalle」（保護者案内。二層の設計と規模）: https://ilvesjalkapallo.fi/wp-content/uploads/2021/11/Ilves-vanhemman-sahkoinen-opas-v5.pdf 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
+- フィンランド／フィンランド語。イルヴェス公式「Ilves kehittää yksilövalmennusta – tavoitteena Suomen paras kehitysympäristö」（個別指導の新設）: https://ilvesjalkapallo.fi/ilves-kehittaa-yksilovalmennusta-tavoitteena-suomen-paras-kehitysymparisto/ 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
 - ローテーション台帳 049 フィンランド（4巡目深掘り）
