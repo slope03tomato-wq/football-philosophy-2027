@@ -305,6 +305,9 @@
 | [lithuania-zalgiris-pyramid.md](lithuania-zalgiris-pyramid.md) | ジャルギリスのピラミッド（リトアニア3巡目深掘り） | 1 |
 | [latvia-rfs-school-became-club.md](latvia-rfs-school-became-club.md) | 学校がクラブになった（ラトビア3巡目深掘り） | 1 |
 | [estonia-tammeka-five-factors.md](estonia-tammeka-five-factors.md) | タンメカの5要因（エストニア3巡目深掘り） | 1 |
+| [finland-hjk-two-pathways.md](finland-hjk-two-pathways.md) | HJKの2つの道（フィンランド3巡目深掘り） | 1 |
+| [iceland-breidablik-leisure-subsidy.md](iceland-breidablik-leisure-subsidy.md) | ブレイダブリク（アイスランド3巡目深掘り） | 1 |
+| [faroe-ki-academy-upgrade.md](faroe-ki-academy-upgrade.md) | クラクスヴィークのアカデミー（フェロー諸島3巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
