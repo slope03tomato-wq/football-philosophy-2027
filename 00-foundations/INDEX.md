@@ -517,6 +517,9 @@
 | [china-campus-scale-coach-ceiling.md](china-campus-scale-coach-ceiling.md) | 特色学校3万校と、指導者の天井（中国5巡目深掘り） | 1 |
 | [hong-kong-funding-with-audit.md](hong-kong-funding-with-audit.md) | 助成は、監査とセットで渡される（香港5巡目深掘り） | 1 |
 | [indonesia-filanesia-philosophy-league.md](indonesia-filanesia-philosophy-league.md) | 哲学に名前をつけ、リーグで試す（インドネシア5巡目深掘り） | 1 |
+| [malaysia-nfdp-not-instant.md](malaysia-nfdp-not-instant.md) | インスタント麺プロジェクト、とは呼ばせない（マレーシア5巡目深掘り） | 1 |
+| [singapore-roar-from-schools.md](singapore-roar-from-schools.md) | 咆哮は、学校から放たれる（シンガポール5巡目深掘り） | 1 |
+| [thailand-registered-from-day-one.md](thailand-registered-from-day-one.md) | 登録した日から、選手に番号がつく（タイ5巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
