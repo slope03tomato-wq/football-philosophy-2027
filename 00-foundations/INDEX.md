@@ -748,6 +748,7 @@
 | [madagascar-carion-selection-becomes-residence.md](madagascar-carion-selection-becomes-residence.md) | 選抜の先に、寮があった | カリオン国立アカデミー（TDS、25人、学業両立）がU-17代表20人中16人を供給し、選抜が育成の入口になる（フランス語資料、7巡目深掘り） |
 | [mexico-1170-minutes-obligation.md](mexico-1170-minutes-obligation.md) | 1,170分という義務 | リーガMXが2004年以降生まれの出場1,170分を全クラブに義務づけ、勝点と金の二重の制裁で出口を規制する（スペイン語資料、7巡目深掘り） |
 | [panama-home-and-microcycles.md](panama-home-and-microcycles.md) | 欠けた段は、家と周期で埋める | パナマ連盟が高性能センター（CAR）と番号つきミクロシクロで若年代表を回し、クラブ供給と代表を接続する（スペイン語資料、7巡目深掘り） |
+| [dominican-republic-luck-converted.md](dominican-republic-luck-converted.md) | 棚ぼたを、実力に変えた | ドミニカ共和国U-17が繰り上げ出場をW杯初勝利に変え、国内アカデミーとディアスポラの合成が進む（スペイン語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
