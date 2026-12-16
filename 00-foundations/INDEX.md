@@ -353,6 +353,9 @@
 | [peru-cristal-metodo-celeste.md](peru-cristal-metodo-celeste.md) | まず人、次に選手（ペルー3巡目深掘り） | 1 |
 | [chile-catolica-french-school.md](chile-catolica-french-school.md) | フランスの学校（チリ3巡目深掘り） | 1 |
 | [paraguay-libertad-player-factory.md](paraguay-libertad-player-factory.md) | 選手工場（パラグアイ3巡目深掘り） | 1 |
+| [jamaica-mount-pleasant-plug-and-play.md](jamaica-mount-pleasant-plug-and-play.md) | プラグ・アンド・プレイ（ジャマイカ3巡目深掘り） | 1 |
+| [haiti-ranch-golden-generation.md](haiti-ranch-golden-generation.md) | ランチの黄金世代（ハイチ3巡目深掘り） | 1 |
+| [greenland-first-turf-qaqortoq.md](greenland-first-turf-qaqortoq.md) | 最初の人工芝（グリーンランド3巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
