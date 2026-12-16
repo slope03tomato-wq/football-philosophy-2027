@@ -843,6 +843,7 @@
 | [south-africa-no-open-trials.md](south-africa-no-open-trials.md) | トライアルは、開かれていない | プロのアカデミーの入口は公開トライアルでなくスカウトと地域の網であり、公開の入口は連盟の構造に残り、「トライアルは無料」が詐欺から家族を守る線になる（アフリカーンス語で検索、実質資料は英語、8巡目深掘り） |
 | [southern-africa-prize-money-for-schools.md](southern-africa-prize-money-for-schools.md) | 賞金は、学校のために使われる | 学校選手権の賞金は個人の報酬でなく学校のインフラ投資に使途が限定され、大会は若い審判・指導者・レポーターの育成の場としても設計される（英語資料、8巡目深掘り） |
 | [madagascar-academy-becomes-the-team.md](madagascar-academy-becomes-the-team.md) | アカデミーが、代表になる日 | 国立アカデミーの最初の世代がU-17代表20人中16人を占めて世代ごと上がり、残り4席は国内選手権から埋まり、資格の門は指導者にも適用される（フランス語資料、8巡目深掘り） |
+| [mexico-eighteen-doors.md](mexico-eighteen-doors.md) | 入口は、18しかなかった | 連盟が「国内のフットボールの大部分は構造の外」「プロへの入口は18」と診断し、学校大会113万人・常設の発掘網（観察11,000人超）・年齢別の形式・アカデミー認定で入口を広げる（スペイン語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
