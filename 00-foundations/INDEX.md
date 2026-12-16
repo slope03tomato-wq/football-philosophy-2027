@@ -257,6 +257,9 @@
 | [paraguay-cardif-centre.md](paraguay-cardif-centre.md) | CARDIF、競わない国のセンター（パラグアイ深掘り） | 1 |
 | [jamaica-schoolboy-football.md](jamaica-schoolboy-football.md) | スクールボーイ・フットボール（ジャマイカ深掘り） | 1 |
 | [haiti-exile-qualification.md](haiti-exile-qualification.md) | 亡命の予選（ハイチ深掘り） | 1 |
+| [greenland-one-week-championship.md](greenland-one-week-championship.md) | 1週間の選手権（グリーンランド深掘り） | 1 |
+| [spain-lezama-philosophy.md](spain-lezama-philosophy.md) | レサマの哲学（スペイン3巡目深掘り） | 1 |
+| [germany-hoffenheim-laboratory.md](germany-hoffenheim-laboratory.md) | ホッフェンハイムの実験室（ドイツ3巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
