@@ -896,6 +896,7 @@
 | [montenegro-teams-up-clubs-down.md](montenegro-teams-up-clubs-down.md) | 代表は強く、クラブは最下位 | 代表が歴史的成功を重ねる同じ時期にクラブは欧州で10戦10敗の最下位となり、診断が基盤投資（15年2,600万ユーロ）ではなく10〜12か月契約と1日1時間半の日常、義務による若手起用に向けられる構図を置く（モンテネグロ語資料、9巡目深掘り） |
 | [north-macedonia-milan-for-five-days.md](north-macedonia-milan-for-five-days.md) | 5日間、ミランが来る | 連盟のトレーニングセンターに外国の有力クラブの公式キャンプが5日間入り（5〜17歳約100人、公式指導者3人、大臣出席）、自国の段階的制度と外国の方法の窓が同居する形と、キャンプにできることの限界を置く（マケドニア語資料、9巡目深掘り） |
 | [slovenia-thousand-euros-for-a-coach.md](slovenia-thousand-euros-for-a-coach.md) | 中位クラブの指導者に月1,000ユーロ | 連盟が分類B2/C1の中位・基盤クラブの年少指導者の給与を月1,000ユーロ・3年間共同出資し、対価として連盟の発達プログラムとU-13までの統一カリキュラムをクラブの内側で実施させる設計を置く（スロベニア語資料、9巡目深掘り） |
+| [albania-pe-hour-becomes-football.md](albania-pe-hour-becomes-football.md) | 体育の時間を、サッカーの時間に | 小学校の体育を週2回のサッカーに変える事業が体育教員へのUEFA C付与で約20,000人・280校超へ広がり、連盟が審判・救急用具・ピッチ賃料と無料のボールで草の根の摩擦費用を引き受ける構図を置く（アルバニア語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
