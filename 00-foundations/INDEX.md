@@ -956,6 +956,7 @@
 | [argentina-twenty-six-percent-too-young.md](argentina-twenty-six-percent-too-young.md) | 26.9%は、若すぎる | トップ登録選手の26.9%（314/1,166人）が20歳以下という若年化の実数と、「早く売ることが問題の根」という専門家の診断（準備でなく売却が昇格を駆動する構造、入口前段階への代理人の到達）を置く（スペイン語資料、10巡目深掘り） |
 | [belgium-fast-ladder-for-ex-pros.md](belgium-fast-ladder-for-ex-pros.md) | 元プロの女性に、速い梯子を | （元）プロの女性選手専用の加速・短縮されたUEFA C-B養成（国内シニア3シーズンの経験が条件、1年3部制、UEFA奨学金）を置く（オランダ語資料、10巡目深掘り） |
 | [belgium-fr-entry-at-the-basecamp.md](belgium-fr-entry-at-the-basecamp.md) | 入口は、国の基地に集まる | フット・エリート・エチュードの入口設計（4センター共通のテストを国の基地Tubizeに集約、対象は1つの出生年、提携学校への在籍が前提条件）を置く（フランス語資料、10巡目深掘り） |
+| [croatia-relegation-pays-for-youth.md](croatia-relegation-pays-for-youth.md) | 降格したら、育成に払う | 上位クラブの育成年代保有義務と、流動的なユースリーグから外れたクラブに連盟への育成拠出金が生じる設計（公式ガゼット2026年）を置く（クロアチア語資料、10巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
