@@ -469,6 +469,9 @@
 | [brazil-ideal-profile-who-decides.md](brazil-ideal-profile-who-decides.md) | 理想の型を、誰が決めるのか（ブラジル5巡目深掘り） | 1 |
 | [argentina-selling-fast-rushes-formation.md](argentina-selling-fast-rushes-formation.md) | 早く売ることが、育成を急がせる（アルゼンチン5巡目深掘り） | 1 |
 | [belgium-reform-from-data.md](belgium-reform-from-data.md) | データから始まった改革（ベルギー・オランダ語圏5巡目深掘り） | 1 |
+| [belgium-fr-label-and-second-door.md](belgium-fr-label-and-second-door.md) | 品質ラベルと、開かれた第2の入口（ベルギー・フランス語圏5巡目深掘り） | 1 |
+| [croatia-half-homegrown-target.md](croatia-half-homegrown-target.md) | トップの半分を、自前で作る（クロアチア5巡目深掘り） | 1 |
+| [denmark-future-second-pathway.md](denmark-future-second-pathway.md) | 遅れて育つ選手のための、もう一本の道（デンマーク5巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
