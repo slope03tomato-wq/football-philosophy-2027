@@ -18,5 +18,7 @@
 | [long-ball-duels.md](long-ball-duels.md) | ロングボールの競り合い。浅い場所では競り負ける方が保持しやすく、競り勝つ得はゴール前で大きくなる。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
 | [goalkeeper-one-on-one.md](goalkeeper-one-on-one.md) | GKと1対1。近ければ打つ／かわすは互角、遠ければかわす方が点になりやすく、その価値の中心はPK。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
 | [direct-shots-and-blocks.md](direct-shots-and-blocks.md) | ダイレクトシュートとブロック。寄せる相手には勝てるが、コースを塞ぐ相手は速さでどかせない。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
+| [penalty-kick-goalkeeper.md](penalty-kick-goalkeeper.md) | PKのGK。飛ぶ方向は読まれないように混ぜるのが正解で、勝負は飛ぶ前の立つ位置。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
+| [mid-range-shots.md](mid-range-shots.md) | ミドルシュートの減少。比べる相手はエリア内の決定率ではなく、打たなかった攻撃の横パス。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
 | ppda.md（予定） | PPDA。相手のパス何本に対して守備アクションが起きたかでプレスの強度を表す指標 | 1 |
 | field-tilt.md（予定） | フィールドティルト。ファイナルサードでのボール支配の偏り | 1 |
