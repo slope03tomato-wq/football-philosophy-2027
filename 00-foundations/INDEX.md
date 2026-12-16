@@ -392,6 +392,9 @@
 | [bulgaria-ludogorets-small-town-magnet.md](bulgaria-ludogorets-small-town-magnet.md) | 小さな町から全国を集める（ブルガリア4巡目深掘り） | 1 |
 | [serbia-partizan-production-survival.md](serbia-partizan-production-survival.md) | 生産は生存の条件（セルビア4巡目深掘り） | 1 |
 | [greece-paok-football-prints.md](greece-paok-football-prints.md) | 契約でなく関係でつなぐ（ギリシャ4巡目深掘り） | 1 |
+| [turkey-altinordu-good-person-first.md](turkey-altinordu-good-person-first.md) | 良い人、良い市民、良い選手（トルコ4巡目深掘り） | 1 |
+| [russia-krasnodar-endowment-academy.md](russia-krasnodar-endowment-academy.md) | 基金で回すアカデミー（ロシア4巡目深掘り） | 1 |
+| [ukraine-shakhtar-academy-in-exile.md](ukraine-shakhtar-academy-in-exile.md) | 亡命するアカデミー（ウクライナ4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
