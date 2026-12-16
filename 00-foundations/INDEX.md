@@ -1017,6 +1017,7 @@
 | [new-zealand-half-the-seniors-home-grown.md](new-zealand-half-the-seniors-home-grown.md) | 地元で育て、半分を自前で | 全国初の完全クラブ・ライセンス取得クラブのアカデミー・ハンドブック（ユース80%・シニア50%を自前で育てる目標、4つの柱で人格を最重要とし、B・C級ライセンスの指導体制と週3回の練習を明記）を置く（英語資料、10巡目深掘り） |
 | [ethiopia-every-bench-seat-licensed.md](ethiopia-every-bench-seat-licensed.md) | ベンチの全員に、ライセンスを | 全リーグでのCAFライセンス義務化（2026/27から、プレミアは監督とアシスタント双方がA級・GKコーチはC級以上、2部・3部と女子リーグにも段階的な下限、女子リーグのベンチに女性1人の義務）を置く（英語資料、10巡目深掘り） |
 | [tanzania-showcase-as-pathway.md](tanzania-showcase-as-pathway.md) | 見せる場が、経路になる | 民間アカデミーのタレント・ショーケース（U-20/U-23対象の5日間にタンザニアとケニアの10クラブが代表者を派遣、若い年代はチプキジ・カップが入口となり大クラブのユースへの実績）を置く（英語資料、10巡目深掘り） |
+| [nigeria-schools-championship-is-a-pathway.md](nigeria-schools-championship-is-a-pathway.md) | 学校選手権が、代表への道になる | 全国学校選手権（全36州と首都圏、U-15/U-17代表への経路として設計、年齢詐欺排除のためのNIMC統合の生体認証、参加校の体育教師への指導者ライセンス研修を内蔵）を置く（英語資料、10巡目深掘り） |
 | [thailand-training-becomes-credit.md](thailand-training-becomes-credit.md) | 練習が、単位になる | 制度の外の子ども（60万人超、危険のある子130万人）を対象に、サッカーを基盤にした柔軟な教育カリキュラムと、練習・試合の経験を正式な教育の単位に振り替えるクレジット・バンクの仕組みを置く（タイ語資料、10巡目深掘り） |
 | [vietnam-teaching-the-teachers-at-home.md](vietnam-teaching-the-teachers-at-home.md) | 教える側も、自国で育てる | C級課程の全体（内容・教案・教授法）が初めてベトナム人講師のみで構築・運営された転換と、講師の国内化で外国専門家への依存を減らす設計、体育大学との共催の形を置く（ベトナム語資料、10巡目深掘り） |
 | [philippines-tutors-dont-lecture.md](philippines-tutors-dont-lecture.md) | 講師は、講義をしない | 指導者教育の方法の転換（教師中心から学習者中心へ、チューターは講義者でなく促進者とメンター、指導者は知識を発見・分析・応用する。A級は30日間180時間、評価は実技・理論・プロジェクト）を置く（英語資料、10巡目深掘り） |
