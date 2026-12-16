@@ -891,6 +891,7 @@
 | [greece-imports-the-learning.md](greece-imports-the-learning.md) | 学び方を、輸入する | 子どもの学びの設計をアヤックスの元ユース指導者の組織と作り直し（U-8は3対3、U-10はダイヤモンドの5対5）、ベルギー式の二重のU-15代表で遅熟を受け止め、32地域連盟へ4か月で展開する構図を置く（ギリシャ語圏資料・連盟公式英語版、9巡目深掘り） |
 | [turkey-education-goes-to-the-provinces.md](turkey-education-goes-to-the-provinces.md) | 教育は地方へ出向く | 指導者教育が東部・南東部の県を巡回して周辺県の指導者を束ね、頂点ではアカデミー責任者が5モジュールの修了証課程（才能の同一性、移行）を受け、手引書が続く構図を置く（トルコ語資料、9巡目深掘り） |
 | [russia-paid-every-year.md](russia-paid-every-year.md) | 育てた指導者に、毎年届く | 育成への支払いがプロの年収への年次拠出（男子2%・女子5%）となり、公的機関では半分が指導者個人へ、退職後も請求でき毎年繰り返される設計と、学校の階層分類と段階モデルを置く（ロシア語資料、9巡目深掘り） |
+| [israel-top-talent-grants.md](israel-top-talent-grants.md) | 止まった日常へ、奨学金を届ける | 連盟とスポーツくじの事業が、戦争で日常を失った14〜17歳の30人に助成金1万シェケルと用具と代表指導者のメンタリングを届け、ピッチを日常を返す錨と位置づける構図を置く（ヘブライ語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
