@@ -798,6 +798,7 @@
 | [bosnia-programme-three-to-seven-years.md](bosnia-programme-three-to-seven-years.md) | 育成計画書は、3年以上7年以内 | ライセンスの中核に書面の育成計画（必須項目と有効期間）を置き、ゼニツァのキャンプが濾過器として働く（ボスニア語資料、8巡目深掘り） |
 | [montenegro-grow-up-in-own-league.md](montenegro-grow-up-in-own-league.md) | 自国のリーグで、大人になる | 史上初のW杯出場を国内クラブの骨格で果たし、U-19監督が「自国のリーグでプレーせよ」と公言する小国の原則（モンテネグロ語資料、8巡目深掘り） |
 | [north-macedonia-no-guaranteed-place.md](north-macedonia-no-guaranteed-place.md) | 席は、保証されていない | 2年連続のエリート段階進出を過程の指標と位置づけ、元代表選手の監視網と「保証なし」の公言で選考の実力主義を保つ（マケドニア語資料、8巡目深掘り） |
+| [slovenia-one-youngster-must-start.md](slovenia-one-youngster-must-start.md) | 先発に、若者を一人 | 1部は先発にU-21選手1人・2部は2人、ホームグロウン枠と各15万ユーロの報奨を対にした起用義務（スロベニア語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
