@@ -505,6 +505,9 @@
 | [slovenia-football-class-in-school.md](slovenia-football-class-in-school.md) | サッカークラスは、学校の中に住む（スロベニア5巡目深掘り） | 1 |
 | [albania-mandatory-one-bench-three.md](albania-mandatory-one-bench-three.md) | 義務の一人は、控えの三人で守られる（アルバニア5巡目深掘り） | 1 |
 | [lithuania-minutes-into-money.md](lithuania-minutes-into-money.md) | 分を点数に変えて、お金で返す（リトアニア5巡目深掘り） | 1 |
+| [latvia-square-metres-per-player.md](latvia-square-metres-per-player.md) | 一人当たりの平方メートルを数える（ラトビア5巡目深掘り） | 1 |
+| [estonia-scholarship-at-the-cliff.md](estonia-scholarship-at-the-cliff.md) | 離脱の崖に、奨学金を置く（エストニア5巡目深掘り） | 1 |
+| [finland-hybrid-academy-ownership.md](finland-hybrid-academy-ownership.md) | ハイブリッドの所有権は、クラブに置く（フィンランド5巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
