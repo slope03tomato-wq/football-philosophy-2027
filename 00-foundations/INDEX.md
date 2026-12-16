@@ -640,6 +640,9 @@
 | [cameroon-traceability-without-competition.md](cameroon-traceability-without-competition.md) | 追跡可能性と、競争の不在 | 年代間の接続を制度にする一方でアカデミーには結果の重みのある競争がなく、指導者の地位と規制の権限が争われる（フランス語資料、6巡目深掘り） |
 | [senegal-two-models-and-informal-schools.md](senegal-two-models-and-informal-schools.md) | 二つの機関車と、無数の非公式な学校 | 提携型と教育型の二つのアカデミーが成果の8割を担い、底辺では非公式な学校の形式化が課題になる（フランス語資料、6巡目深掘り） |
 | [dr-congo-apparent-success-fragile-foundations.md](dr-congo-apparent-success-fragile-foundations.md) | 見かけの成功、脆い土台 | 育成は国のプロジェクトでなく孤立した試みの連続で、モナコ提携と正常化の中で国立アカデミーが計画される（フランス語資料、6巡目深掘り） |
+| [angola-manifesto-mozambique-myth.md](angola-manifesto-mozambique-myth.md) | 宣言と、神話 | アンゴラの指導者の10原則は発達による評価を求め、モザンビークでは育成は指導者養成そのものだと言われる（ポルトガル語資料、6巡目深掘り） |
+| [south-africa-diski-not-fit-for-purpose.md](south-africa-diski-not-fit-for-purpose.md) | 橋は、目的に合っているか | リザーブリーグの年齢と管轄を巡る論争の裏で、無料アカデミーの持続は補償の執行に懸かる（英語資料、6巡目深掘り） |
+| [south-africa-no-follow-up.md](south-africa-no-follow-up.md) | 追跡のない育成は、育成ではない | 年代代表に6か月の空白がある追跡の不在を代表監督が名指しし、研究は指導と支援網を最重要と測る（英語資料、6巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
