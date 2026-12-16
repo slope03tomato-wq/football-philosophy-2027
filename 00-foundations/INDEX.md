@@ -731,6 +731,7 @@
 | [egypt-three-generations-windfall.md](egypt-three-generations-windfall.md) | 実りの年と、制度の宿題 | 2026年に三世代の年代別代表が同時に実り、W杯収益をモロッコ型の制度へ変える議論が公然と行われる（アラビア語資料、7巡目深掘り） |
 | [morocco-u20-world-title-proof.md](morocco-u20-world-title-proof.md) | 証明は、決勝の夜に終わった | U-20W杯優勝でアカデミー中心の生態系が結果を出し、敗北を贖罪の物語に変えた世代の駆動と併記される（フランス語資料、7巡目深掘り） |
 | [uzbekistan-academy-as-asset-economy.md](uzbekistan-academy-as-asset-economy.md) | 選手は、資産として育つ | 連帯金と売却益シェアと電子プラットフォームで、アカデミーの経済がビジネス誌の言語で語られる（ウズベク語資料、7巡目深掘り） |
+| [kazakhstan-qj-league-digital-footprint.md](kazakhstan-qj-league-digital-footprint.md) | 見えることが、移籍を生む | QJリーグのデジタル基盤（Wyscout/Hudl/統一DB）がサトパエフのチェルシー移籍を支えた可視性を供給する（ロシア語・英語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
