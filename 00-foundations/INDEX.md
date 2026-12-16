@@ -827,6 +827,7 @@
 | [egypt-searching-for-the-next-salah.md](egypt-searching-for-the-next-salah.md) | 次のサラーを探す、国の仕組み | 省が国際的アカデミーモデルに技術を委託して5つの地域センター網を作り、連盟も8センター・10年の独自計画を並行させる（アラビア語資料、8巡目深掘り） |
 | [morocco-university-runs-the-academies.md](morocco-university-runs-the-academies.md) | 育成は、大学の子会社に委託された | クラブ育成センターの運営を大学の子会社が担い、対価はプロ契約時に発生し、48人のプロ契約にも帰属の留保が付けられる（フランス語資料、8巡目深掘り） |
 | [uzbekistan-stars-renewed-seams-uneven.md](uzbekistan-stars-renewed-seams-uneven.md) | 星は更新された。しかし接続は、まだらだ | 三つ星認定が査察を経て更新される一方、国内の研究は段階間の移行基準が地域で一様に機能していないと名指しする（ウズベク語資料、8巡目深掘り） |
+| [kazakhstan-seven-thousand-coaches.md](kazakhstan-seven-thousand-coaches.md) | 指導者は7,300人、ライセンスは1,131人 | 人の不足の数字を起点に、頂点の統合装置（デジタル基盤・スカウト20人・代表研究所）と村の無料フットボールを両端から進める（カザフ語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
