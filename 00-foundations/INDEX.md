@@ -233,6 +233,9 @@
 | [israel-scouting-revolution.md](israel-scouting-revolution.md) | スカウティング革命、縁故から客観基準へ（イスラエル深掘り） | 1 |
 | [uzbekistan-unified-academies.md](uzbekistan-unified-academies.md) | 14地域の統一とAFC3つ星（ウズベキスタン深掘り） | 1 |
 | [kazakhstan-kff-academy-qjleague.md](kazakhstan-kff-academy-qjleague.md) | KFFアカデミーとQJリーグ（カザフスタン深掘り） | 1 |
+| [kyrgyz-tajik-tds.md](kyrgyz-tajik-tds.md) | FIFA TDSの3年、発掘をゼロから作る（キルギス/タジキスタン深掘り） | 1 |
+| [mongolia-air-dome.md](mongolia-air-dome.md) | エアドーム、氷点下30度を建築で解く（モンゴル深掘り） | 1 |
+| [newzealand-tdp-standards.md](newzealand-tdp-standards.md) | TDPの基準、22人・65%自前・12対1（ニュージーランド深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
