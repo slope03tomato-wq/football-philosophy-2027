@@ -1013,6 +1013,7 @@
 | [uzbekistan-selection-on-a-screen.md](uzbekistan-selection-on-a-screen.md) | 選抜を、画面の上で透明に | 大統領決議PQ-262による国民サッカー電子プラットフォーム（アカデミー・学校の段階的接続、練習のオンライン観察、医学的・身体的指標のモニタリング、透明な選抜、生体認証タブレット、才能早期特定のデジタル状況センター）を置く（ウズベク語資料、10巡目深掘り） |
 | [kazakhstan-promises-in-numbers.md](kazakhstan-promises-in-numbers.md) | 次の6年は、数字で約束する | 連盟戦略2027-2032（数えられる8目標=指導者5,000人・登録150万人・1万人に1ピッチ・アカデミー5つ・新ピッチ1,300面、単一哲学Batyr Zholy、統一Talent ID）を置く（カザフ語資料、10巡目深掘り） |
 | [kyrgyzstan-referees-are-developed-too.md](kyrgyzstan-referees-are-developed-too.md) | 審判も、育成の対象に | 連盟の審判学校の公開募集（要件と書類の明示、夕方の授業、国のカテゴリーからFIFA審判への経路、北と南の地域担当）を置く（英語資料、10巡目深掘り） |
+| [mongolia-technical-department-by-open-competition.md](mongolia-technical-department-by-open-competition.md) | 技術部門を、公募で作る | 2026-2030年技術発展計画のもとでの技術部門の公募（7つの専門職=育成・フットサル・女子・アカデミー基準とライセンス・分析・グラスルーツ・代表、応募には最初の12か月の提案が必須）を置く（モンゴル語資料、10巡目深掘り） |
 | [thailand-training-becomes-credit.md](thailand-training-becomes-credit.md) | 練習が、単位になる | 制度の外の子ども（60万人超、危険のある子130万人）を対象に、サッカーを基盤にした柔軟な教育カリキュラムと、練習・試合の経験を正式な教育の単位に振り替えるクレジット・バンクの仕組みを置く（タイ語資料、10巡目深掘り） |
 | [vietnam-teaching-the-teachers-at-home.md](vietnam-teaching-the-teachers-at-home.md) | 教える側も、自国で育てる | C級課程の全体（内容・教案・教授法）が初めてベトナム人講師のみで構築・運営された転換と、講師の国内化で外国専門家への依存を減らす設計、体育大学との共催の形を置く（ベトナム語資料、10巡目深掘り） |
 | [philippines-tutors-dont-lecture.md](philippines-tutors-dont-lecture.md) | 講師は、講義をしない | 指導者教育の方法の転換（教師中心から学習者中心へ、チューターは講義者でなく促進者とメンター、指導者は知識を発見・分析・応用する。A級は30日間180時間、評価は実技・理論・プロジェクト）を置く（英語資料、10巡目深掘り） |
