@@ -680,6 +680,9 @@
 | [switzerland-ticino-forced-marriage.md](switzerland-ticino-forced-marriage.md) | 強制された結婚の終わり | 州の共同育成は費用と決定権の不一致で崩れ、主導クラブと地域パートナーの協定型へ移った（イタリア語資料、7巡目深掘り） |
 | [japan-vision-invites-argument.md](japan-vision-invites-argument.md) | ビジョンは、議論を招くためにある | Japan's Wayは批判を恐れず議論の活性化のために公開され、多様性とダブルピラミッドと武器を持つ選手像を掲げる（日本語資料、7巡目深掘り） |
 | [usa-taming-the-wild-west.md](usa-taming-the-wild-west.md) | ワイルド・ウェストを飼い慣らす | 分断と高額の制度を、最大組織の統合と新しい制度の創設で組み替える試みが始まった（英語資料、7巡目深掘り） |
+| [canada-competition-licensing-question.md](canada-competition-licensing-question.md) | 競技にも、ライセンスが要るか | 白書は経路を開く原則と、競技そのものへの全国基準の拡張を問う（英語資料、7巡目深掘り） |
+| [canada-fr-school-first-recognised-programme.md](canada-fr-school-first-recognised-programme.md) | 学業の成功が、第一の柱である | ケベックのスポール・エチュードは唯一の認定として学校に埋め込まれ、学業の優位を柱の順序に刻む（フランス語資料、7巡目深掘り） |
+| [australia-what-does-the-word-academy-mean.md](australia-what-does-the-word-academy-mean.md) | 「アカデミー」という言葉は、何を意味するか | 同じ名が連盟の監督下から無規制の商業までを覆い、親の検証と技術優先の議論が要る（英語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
