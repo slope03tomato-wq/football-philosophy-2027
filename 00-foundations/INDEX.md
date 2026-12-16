@@ -335,6 +335,9 @@
 | [mongolia-futsal-winter-half.md](mongolia-futsal-winter-half.md) | 冬の半分はフットサル（モンゴル3巡目深掘り） | 1 |
 | [new-zealand-ole-way.md](new-zealand-ole-way.md) | オレの道（ニュージーランド3巡目深掘り） | 1 |
 | [ethiopia-uneven-ground.md](ethiopia-uneven-ground.md) | でこぼこの地面（エチオピア3巡目深掘り） | 1 |
+| [kenya-ligi-ndogo-planets.md](kenya-ligi-ndogo-planets.md) | 惑星たち（ケニア3巡目深掘り） | 1 |
+| [nigeria-beyond-limits-process.md](nigeria-beyond-limits-process.md) | 勝つために大会へ行かない（ナイジェリア3巡目深掘り） | 1 |
+| [ghana-wafa-side-by-side.md](ghana-wafa-side-by-side.md) | 勝利と育成は並んで進む（ガーナ3巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
