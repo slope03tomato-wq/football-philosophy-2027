@@ -981,6 +981,7 @@
 | [greece-width-of-participation.md](greece-width-of-participation.md) | 参加の幅が、再建の物差し | 「サッカーの再建」の下での参加拡大の実測（学校サッカー1,000超の会場・10,000人超の児童生徒・1,000人の教育者、包摂の参加は毎年1,000人超）と、発達年代の運営原則（分離のない参加の明記）を置く（ギリシャ語資料、10巡目深掘り） |
 | [turkey-teachers-become-coaches.md](turkey-teachers-become-coaches.md) | 教師6,000人を、指導者にする | 二つの省と連盟の三者協定（学校で100,000人の子どもへ到達する目標、教師約6,000人への無料の指導者教育）と、アカデミー義務に連盟の給与肩代わり（220人・6か月）を組み合わせた立ち上げの設計を置く（トルコ語資料、10巡目深掘り） |
 | [russia-football-starts-at-kindergarten.md](russia-football-starts-at-kindergarten.md) | 入口は、幼稚園に降りた | 道の最初の一段を幼稚園に置く設計（パイロット88園・10,500人の実測、保育者の研修と用具の供給、学校のサッカーへの橋、2028年50万人・2030年100万人の目標）を置く（ロシア語資料、10巡目深掘り） |
+| [ukraine-first-coach-twenty-five-percent.md](ukraine-first-coach-twenty-five-percent.md) | 最初の指導者に、25%を | 育成補償の直接支払いの仕組み（選手の最初の指導者が個人として補償総額の25%を受け取る権利を保証され、連盟の口座を経由して透明に支払われる）を置く（ウクライナ語資料、10巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
