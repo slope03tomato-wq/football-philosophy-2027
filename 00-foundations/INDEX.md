@@ -619,6 +619,9 @@
 | [singapore-consistency-or-death.md](singapore-consistency-or-death.md) | 一貫性が、計画を殺すか生かすか | 過去の計画は担当者交代で死に、UTRは数字と2034年までの約束で縛り、忍耐と結果要求が同時に走る（英語資料、6巡目深掘り） |
 | [thailand-lottery-or-system.md](thailand-lottery-or-system.md) | 宝くじを買うな、システムを作れ | ウィタヤの8要素診断は監督でなくシステムを見よと言い、継続性のなさを宝くじと呼ぶ（タイ語資料、6巡目深掘り） |
 | [vietnam-building-on-the-wrong-floor.md](vietnam-building-on-the-wrong-floor.md) | 間違った階に、建てている | 建つのはブランドの階で基礎の草の根指導者は空洞、教える人を教える費用はどの予算にもない（ベトナム語資料、6巡目深掘り） |
+| [philippines-five-gates.md](philippines-five-gates.md) | 5つの関門、一番弱いのはプロへの移行 | 同定・指導・競技・移行・進級の関門で監査し、弱いのは移行、入口は家庭から始まる（英語資料、6巡目深掘り） |
+| [india-six-years-late.md](india-six-years-late.md) | 6年遅れて、始める国 | 開始は12歳で世界標準の倍、全年代に継続参加した認定アカデミーは10.6%だけ（英語資料、6巡目深掘り） |
+| [india-kolkata-report-cards.md](india-kolkata-report-cards.md) | 誰も落とさない、という設計 | 教育グループの学校網をサテライトに変え通知表で評価を返し、同じ街にアルゼンチンの方法も上陸する（ベンガル語資料、6巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
