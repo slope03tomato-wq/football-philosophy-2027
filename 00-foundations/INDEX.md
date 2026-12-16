@@ -589,6 +589,9 @@
 | [czechia-fewer-deeper-academies.md](czechia-fewer-deeper-academies.md) | 才能を、少なく深く | 53センター＋78拠点を11のクラブアカデミーへ集中、ライセンスの階層と出張指導で周囲を支える（チェコ語資料、6巡目深掘り） |
 | [slovakia-fifty-euros-per-player.md](slovakia-fifty-euros-per-player.md) | 1人あたり50ユーロの現実 | 広く薄い封筒aと狭く厚い封筒b、指導者の報酬を法律は語らない、政策は1人あたりの金額で読む（スロバキア語資料、6巡目深掘り） |
 | [hungary-what-to-protect-when-money-shrinks.md](hungary-what-to-protect-when-money-shrinks.md) | 財源が細る時、何を守るか | 国の資金19%減に連盟は積立金と守る順序の明示で応える、入口の費用負担は参加の防衛（ハンガリー語資料、6巡目深掘り） |
+| [romania-where-the-child-gets-lost.md](romania-where-the-child-gets-lost.md) | 子どもは、どこで失われるか | 分類は58から130クラブへ成熟、それでも親が資金を出す民間アカデミーの正直さと早期流出が問われる（ルーマニア語資料、6巡目深掘り） |
+| [bulgaria-registered-but-unused.md](bulgaria-registered-but-unused.md) | 登録はされても、使われない | U21は登録の22%で出場の12%、初の全国分類監査は哲学まで見て、現場は統一プログラムの不在を訴える（ブルガリア語資料、6巡目深掘り） |
+| [serbia-coaches-cannot-live.md](serbia-coaches-cannot-live.md) | 指導者が、生活できない | ユース指導者は無登録・掛け持ちで先生は忘れられた職業、戦略は月例の合同訓練と配分の処方で実装する（セルビア語資料、6巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
