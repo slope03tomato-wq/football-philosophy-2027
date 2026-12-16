@@ -398,6 +398,9 @@
 | [israel-maccabi-haifa-boarding-investment.md](israel-maccabi-haifa-boarding-investment.md) | 寮費を投資に変える（イスラエル4巡目深掘り） | 1 |
 | [bosnia-sarajevo-two-tier-filter.md](bosnia-sarajevo-two-tier-filter.md) | 学校がフィルター、アカデミーが寮（ボスニア4巡目深掘り） | 1 |
 | [montenegro-fscg-generation-school.md](montenegro-fscg-generation-school.md) | 世代を丸ごと集める（モンテネグロ4巡目深掘り） | 1 |
+| [north-macedonia-uefa-pilot-growth.md](north-macedonia-uefa-pilot-growth.md) | パイロット国として育つ（北マケドニア4巡目深掘り） | 1 |
+| [slovenia-domzale-solidarity-cycle.md](slovenia-domzale-solidarity-cycle.md) | 連帯金で寮を増やす（スロベニア4巡目深掘り） | 1 |
+| [albania-diaspora-second-territory.md](albania-diaspora-second-territory.md) | ディアスポラはもう一つの育成圏（アルバニア／コソボ4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
