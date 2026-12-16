@@ -792,6 +792,7 @@
 | [serbia-anti-hoarding-reform.md](serbia-anti-hoarding-reform.md) | 抱え込むな、という規則 | 登録上限と1クラブ1チームで会費型の抱え込みを断ち、ユースの外国人枠とBチームリーグで出番を作る改革（セルビア語資料、8巡目深掘り） |
 | [greece-one-youngster-always-on.md](greece-one-youngster-always-on.md) | 若い選手を、一人ずっと出せ | 全時間を通じて若手を1人置く義務がカップ→3部→2部へ登る拡大と、代表選考の偏りを数字で問う公開の議論（ギリシャ語資料、8巡目深掘り） |
 | [turkey-four-became-two.md](turkey-four-became-two.md) | 4人は、2人になった | 外国人枠への年齢条件（若手4人義務）が実施前に2人へ緩和された経緯と、自国若手の名簿なし起用の設計（トルコ語資料、8巡目深掘り） |
+| [russia-federation-pays-the-travel.md](russia-federation-pays-the-travel.md) | 連盟が、旅費を払う | ユースリーグ1,266試合の移動・宿泊・食事を連盟が中央負担する設計と、選手1人の育成費の公開、学校・幼稚園への展開（ロシア語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
