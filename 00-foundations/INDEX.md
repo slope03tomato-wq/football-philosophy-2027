@@ -490,6 +490,9 @@
 | [poland-stars-move-state-money.md](poland-stars-move-state-money.md) | 星が、国の金を動かす（ポーランド5巡目深掘り） | 1 |
 | [czechia-borrowed-years-return.md](czechia-borrowed-years-return.md) | 14歳で借りられ、16歳で戻る（チェコ5巡目深掘り） | 1 |
 | [slovakia-data-profile-selection.md](slovakia-data-profile-selection.md) | 選手の姿を、データの輪郭で描く（スロバキア5巡目深掘り） | 1 |
+| [hungary-tao-pyramid-funding.md](hungary-tao-pyramid-funding.md) | 税金の還流が、ピラミッドを建てた（ハンガリー5巡目深掘り） | 1 |
+| [romania-classification-as-league-table.md](romania-classification-as-league-table.md) | 分類は、順位表である（ルーマニア5巡目深掘り） | 1 |
+| [bulgaria-mission-talent-categorisation.md](bulgaria-mission-talent-categorisation.md) | 測ってから、建てる（ブルガリア5巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
