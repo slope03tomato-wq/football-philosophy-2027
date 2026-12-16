@@ -380,6 +380,9 @@
 | [canada-whitecaps-residency-funded.md](canada-whitecaps-residency-funded.md) | 全額負担の寄宿制（カナダ英語圏4巡目深掘り） | 1 |
 | [canada-cf-montreal-free-academy.md](canada-cf-montreal-free-academy.md) | 無料であること（カナダ仏語圏4巡目深掘り） | 1 |
 | [australia-mariners-academy-without-money.md](australia-mariners-academy-without-money.md) | お金でなく人で（オーストラリア4巡目深掘り） | 1 |
+| [scotland-celtic-school-partnership.md](scotland-celtic-school-partnership.md) | 学校に練習を持ち込む（スコットランド4巡目深掘り） | 1 |
+| [wales-swansea-school-learning-club.md](wales-swansea-school-learning-club.md) | 学校から学ぶクラブ（ウェールズ4巡目深掘り） | 1 |
+| [ireland-rovers-funding-invention.md](ireland-rovers-funding-invention.md) | 資金の発明とその境界（アイルランド4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
