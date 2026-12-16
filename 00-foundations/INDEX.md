@@ -362,6 +362,9 @@
 | [england-crewe-virtuous-circle.md](england-crewe-virtuous-circle.md) | 好循環の設計（イングランド4巡目深掘り） | 1 |
 | [italy-empoli-much-with-little.md](italy-empoli-much-with-little.md) | 少ないもので多くを行う（イタリア4巡目深掘り） | 1 |
 | [france-rennes-ranked-first.md](france-rennes-ranked-first.md) | 3年連続1位の物差し（フランス4巡目深掘り） | 1 |
+| [portugal-benfica-seixal-factory.md](portugal-benfica-seixal-factory.md) | 才能工場の標準化（ポルトガル4巡目深掘り） | 1 |
+| [brazil-fluminense-xerem-futsal-gateway.md](brazil-fluminense-xerem-futsal-gateway.md) | フットサルが入口（ブラジル4巡目深掘り） | 1 |
+| [argentina-river-la-cantera-fast-track.md](argentina-river-la-cantera-fast-track.md) | 最速の昇級（アルゼンチン4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
