@@ -992,6 +992,7 @@
 | [latvia-age-groups-follow-the-world.md](latvia-age-groups-follow-the-world.md) | 年代の区切りを、国際周期に合わせる | ユース大会の年代区分の組み替え（U-16/U-18→U-17/U-19、国際周期への適合）と、ユース・クラブの構造化された分類制度、国外でプレーする才能の二世代にわたる監視を置く（ラトビア語資料、10巡目深掘り） |
 | [estonia-trained-in-estonia.md](estonia-trained-in-estonia.md) | 「エストニアで育った」の定義 | ETM（エストニアで育った選手）の定義（国籍未定の住民を含む4条件と7シーズンの道）と、階層ごとに厳しくなる枠（1部は非ETM12人まで、2部は25人以上、3部は27人以上がETM、非ETMはプロ契約必須）を置く（日本語資料、10巡目深掘り） |
 | [finland-a-process-not-a-course.md](finland-a-process-not-a-course.md) | 資格でなく、過程を渡す | 子どもの指導者の開発プロセス（クラブ単位で約1年、研修・メンタリング・開発計画・クラブ内部の学習を組み合わせ、恒常的な運営モデルを作る。支援は資料と専門家の伴走と1,000ユーロ、対象8クラブ）を置く（フィンランド語資料、10巡目深掘り） |
+| [iceland-parents-dont-coach.md](iceland-parents-dont-coach.md) | 親は、コーチをしない | 全ての指導者が有給のプロであるモデル（4〜5歳でも親が指導しない）と、クラブの社会所有・自治体の施設負担・会費による指導者給与の構造、平等の物差し（女性選手30%、練習回数の平等）を置く（英語資料、10巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
