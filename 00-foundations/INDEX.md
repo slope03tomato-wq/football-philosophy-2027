@@ -987,6 +987,7 @@
 | [montenegro-mentors-watch-the-clubs.md](montenegro-mentors-watch-the-clubs.md) | メンターが、クラブの指導を見に来る | 教育センターによるクラブ指導の観察の連鎖（コーディネーター→メンター）とミニ・アカデミー、フィットネス指導者のライセンス義務化、指導者供給の不足（50%増の養成が必要）を置く（モンテネグロ語資料、10巡目深掘り） |
 | [north-macedonia-nine-academies-in-schools.md](north-macedonia-nine-academies-in-schools.md) | 9つのアカデミーは、学校の中に | 9か所の国立アカデミーを既存の教育制度の内部に置く設計（三者による中央集約、学校の教育課程への挿入、入口は公開募集、人工芝10面の整備）を置く（マケドニア語資料、10巡目深掘り） |
 | [slovenia-titles-for-specialists.md](slovenia-titles-for-specialists.md) | 肩書きが、専門ごとに分かれた | 指導者養成規則V4.0（2026年、UEFA条約2025へ整合）による専門の肩書きの明確化（ユースB／A、フィットネスA、分析指導者、指導者の教師）と、養成の担い手（名を持つ指導者学校と大学）を置く（スロベニア語資料、10巡目深掘り） |
+| [albania-inter-academy-in-tirana.md](albania-inter-academy-in-tirana.md) | インテルのアカデミーが、ティラナに来る | 外国クラブの公式アカデミーを三者覚書（省＝制度的支援、連盟＝インフラ提供）で国内に置く形と、地元指導者の訓練・奨学金・学校の成績と規律の評価を組み込んだ設計を置く（アルバニア語資料、10巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
