@@ -781,6 +781,7 @@
 | [australia-seven-years-league-product.md](australia-seven-years-league-product.md) | 7年ぶりの切符は、リーグの製品である | U-17代表21人の内訳（国内クラブ17・欧州4、デビュー済み5）と、U-15選抜の新設・識別リードの専任化（英語資料、8巡目深掘り） |
 | [scotland-closes-its-own-schools.md](scotland-closes-its-own-schools.md) | 13年かけた学校を、閉じる | 連盟がパフォーマンススクール7校の閉鎖を決め、資源を出生〜12歳へ移す転換と、W杯基金によるクラブ支援（英語資料、8巡目深掘り） |
 | [wales-one-year-earlier.md](wales-one-year-earlier.md) | イングランドより、1年早く | 国家アカデミーをU-8から始める国境を意識した時間設計と、ライセンス43%削減・統一ライセンスへの見直し（英語資料、8巡目深掘り） |
+| [ireland-brexit-dividend-underfunded.md](ireland-brexit-dividend-underfunded.md) | 残された選手と、足りない300万ユーロ | Brexitで選手が国内に残る一方、アカデミー投資は要求の3分の1にとどまり常勤は全体で10人という実装の現実（英語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
