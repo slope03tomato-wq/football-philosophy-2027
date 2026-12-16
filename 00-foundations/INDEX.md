@@ -625,6 +625,9 @@
 | [bangladesh-academies-grow-pathways-lag.md](bangladesh-academies-grow-pathways-lag.md) | アカデミーは増えた、経路は遅れた | 登録300超と参加者増の一方で地区リーグと学校大会は不在、資格を使う機会のない指導者が残る（英語資料、6巡目深掘り） |
 | [iran-talent-without-system.md](iran-talent-without-system.md) | 才能はある、システムがない | 移行の危機は才能でなく経路の問題、学術モデルは計画とクォータと育成志向への転換を勧める（ペルシア語資料、6巡目深掘り） |
 | [gulf-aspire-exports-science-to-coaches.md](gulf-aspire-exports-science-to-coaches.md) | 科学を、指導者教育へ輸出する | アスパイアの科学は協会の指導者コースへ供給され、プロ資格を自国で発行できる体制が資産になる（アラビア語資料、6巡目深掘り） |
+| [iraq-first-youth-leagues.md](iraq-first-youth-leagues.md) | 初めてのユースリーグ | ラ・リーガ提携で史上初の組織的ユースリーグと連盟アカデミーが生まれ、作ることと留めることは別の設計になる（アラビア語資料、6巡目深掘り） |
+| [egypt-buy-and-build-without-protection.md](egypt-buy-and-build-without-protection.md) | 買うことと育てること、そして保護の不在 | 強豪は製造と早期購入のハイブリッドへ移りアマチュア移籍は自由化されたが、若年選手の保護制度はまだない（アラビア語資料、6巡目深掘り） |
+| [morocco-fifteen-thousand-to-thirtyseven.md](morocco-fifteen-thousand-to-thirtyseven.md) | 15,000人から37人 | 選抜の歩留まり47/57は地域セルの同定と完全な保護と教育保証と共通様式で説明される（アラビア語資料、6巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
