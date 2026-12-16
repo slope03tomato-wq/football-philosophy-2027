@@ -628,6 +628,9 @@
 | [iraq-first-youth-leagues.md](iraq-first-youth-leagues.md) | 初めてのユースリーグ | ラ・リーガ提携で史上初の組織的ユースリーグと連盟アカデミーが生まれ、作ることと留めることは別の設計になる（アラビア語資料、6巡目深掘り） |
 | [egypt-buy-and-build-without-protection.md](egypt-buy-and-build-without-protection.md) | 買うことと育てること、そして保護の不在 | 強豪は製造と早期購入のハイブリッドへ移りアマチュア移籍は自由化されたが、若年選手の保護制度はまだない（アラビア語資料、6巡目深掘り） |
 | [morocco-fifteen-thousand-to-thirtyseven.md](morocco-fifteen-thousand-to-thirtyseven.md) | 15,000人から37人 | 選抜の歩留まり47/57は地域セルの同定と完全な保護と教育保証と共通様式で説明される（アラビア語資料、6巡目深掘り） |
+| [uzbekistan-transition-criteria-vary.md](uzbekistan-transition-criteria-vary.md) | 移行の基準が、地域で違う | 制度の3時代を比較すると残る課題は移行基準の地域差で、処方箋はデジタルパスポートと選抜の監査（ウズベク語資料、6巡目深掘り） |
+| [kazakhstan-strategy-counts-its-weaknesses.md](kazakhstan-strategy-counts-its-weaknesses.md) | 戦略は、自分の弱さを数える | 戦略文書は中央集権とデジタル基盤を掲げながら弱さをSWOTで数え、結果不振時のレビューまで公約する（ロシア語資料、6巡目深掘り） |
+| [central-asia-every-region-a-chance.md](central-asia-every-region-a-chance.md) | すべての地域に、機会を | FIFAの足場で全地域への同定と学校施設の共有を進め、タレンツ・カップが中央アジアを一つの育成圏に束ねる（ロシア語・英語資料、6巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
