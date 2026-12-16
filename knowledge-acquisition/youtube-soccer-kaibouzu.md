@@ -1,0 +1,64 @@
+# YouTube「サッカー解剖図」動画ストック台帳
+
+ユーザー指示（2026-12-16）で、YouTubeチャンネル「サッカー解剖図」（@soccer-kaibouzu）の全動画からサッカー知識を抽出し、本リポジトリへストックするための台帳。動画の転載・長文引用はせず、要約と知識の抽出のみを行う。
+
+- チャンネル: https://youtube.com/@soccer-kaibouzu
+- 対象: 動画51本（Shorts・ライブ配信アーカイブは無し。2026-12-16確認）
+- 取得方法: 各動画の日本語字幕（自動生成を含む）と概要欄から内容を取得し、標準形ノート（原則→判断基準→実際のプレー例→参照）へ抽出
+- 取得日: 2026-12-16
+
+| # | 公開日 | 動画 | 状態 | ストック先 |
+|---|---|---|---|---|
+| 1 | 2026-12-16 | [無回転のフリーキックを見なくなったのは、ボールのせいなのか](https://www.youtube.com/watch?v=6eBPBVRCZMU) | 未処理 |  |
+| 2 | 2026-12-14 | [ボールを60%持っても、なぜ勝てなくなったのか](https://www.youtube.com/watch?v=WdfbotAIbaI) | 未処理 |  |
+| 3 | 2026-12-12 | [なぜ今のコーナーキックは、マンツーマンだけで守らないのか](https://www.youtube.com/watch?v=vwbkeUME1dI) | 未処理 |  |
+| 4 | 2026-12-10 | [4-2-3-1と4-3-3、試合の中では何が違うのか](https://www.youtube.com/watch?v=HXS03j1-3NA) | 未処理 |  |
+| 5 | 2026-12-09 | [W杯公式ボール、不満が大きかった5選](https://www.youtube.com/watch?v=lT15ACvYXLM) | 未処理 |  |
+| 6 | 2026-12-08 | [xGとは？本当にシュート数より当てになるのか](https://www.youtube.com/watch?v=BUPgSnpADtQ) | 未処理 |  |
+| 7 | 2026-12-06 | [なぜウイングバックは、逆サイドから点を取りに来るのか](https://www.youtube.com/watch?v=Mu0tYcx3za4) | 未処理 |  |
+| 8 | 2026-12-05 | [48チームに増えたW杯で、なぜ番狂わせは減ったのか](https://www.youtube.com/watch?v=TFum9sipjqk) | 未処理 |  |
+| 9 | 2026-12-04 | [森保ジャパンは、なぜ格上に勝てるようになったのか](https://www.youtube.com/watch?v=Eahmn2oiAKA) | 未処理 |  |
+| 10 | 2026-12-03 | [なぜアディショナルタイムは、こんなに長くなったのか](https://www.youtube.com/watch?v=BMgx1hYGjYA) | 未処理 |  |
+| 11 | 2026-11-30 | [なぜ今、3バックのチームが増えているのか](https://www.youtube.com/watch?v=bGdwnOElIWA) | 未処理 |  |
+| 12 | 2026-11-28 | [スライディングは、どこで滑ると損なのか](https://www.youtube.com/watch?v=pia50D1FFb0) | 未処理 |  |
+| 13 | 2026-11-26 | [なぜロングスローが、急に増えたのか](https://www.youtube.com/watch?v=UsqDTdmIaNM) | 未処理 |  |
+| 14 | 2026-11-24 | [ハーフスペースとは？なぜ全チームがそこを狙うのか](https://www.youtube.com/watch?v=NfaAW8zaCeA) | 未処理 |  |
+| 15 | 2026-11-22 | [なぜスルーパスは、昔より減ったのか](https://www.youtube.com/watch?v=_szW_Kl_aY0) | 未処理 |  |
+| 16 | 2026-11-21 | [リベロは、なぜサッカーから消えたのか](https://www.youtube.com/watch?v=AeRBOzHVcD8) | 未処理 |  |
+| 17 | 2026-11-20 | [終盤のパワープレーは、本当に点になっているのか](https://www.youtube.com/watch?v=HW8034ND6UE) | 未処理 |  |
+| 18 | 2026-11-19 | [カウンターを受けたら、ファウルで止めるのは本当に得なのか](https://www.youtube.com/watch?v=uJo5lBsnDjM) | 未処理 |  |
+| 19 | 2026-11-16 | [ハイプレスは、本当に90分もたないのか](https://www.youtube.com/watch?v=o5GGCGXaCoY) | 未処理 |  |
+| 20 | 2026-11-13 | [先制されたら、本当にカウンターを食らうのか](https://www.youtube.com/watch?v=HoHb5i8AJ2I) | 未処理 |  |
+| 21 | 2026-11-12 | [クリアは、タッチラインへ蹴るのと前へ蹴るのと、どちらが安全なのか](https://www.youtube.com/watch?v=-eue11GK5Xc) | 未処理 |  |
+| 22 | 2026-11-11 | [エリアの中で、打つかパスかを分ける境界線はどこにあるのか](https://www.youtube.com/watch?v=DCAfimRtCfY) | 未処理 |  |
+| 23 | 2026-11-10 | [オフサイドとパスカット、失うならどちらが得なのか](https://www.youtube.com/watch?v=9zxUTy7AFBc) | 未処理 |  |
+| 24 | 2026-11-08 | [ロングボールは、競り勝つのと競り負けるの、どっちがマイボールになりやすい？](https://www.youtube.com/watch?v=yRSlmyWa0-w) | 未処理 |  |
+| 25 | 2026-11-07 | [キーパーと1対1になったら、打つのとかわすのと、どちらが決まるのか](https://www.youtube.com/watch?v=s7VkQ9ww-Ao) | 未処理 |  |
+| 26 | 2026-11-06 | [カウンタープレスは、本当にカウンターを防いでいるのか](https://www.youtube.com/watch?v=na2SrHQtodE) | 未処理 |  |
+| 27 | 2026-11-04 | [ダイレクトシュートは、本当にブロックされにくいのか](https://www.youtube.com/watch?v=Z4ETGN4WvWU) | 未処理 |  |
+| 28 | 2026-11-02 | [なぜスローインは、すぐ相手ボールになってしまうのか](https://www.youtube.com/watch?v=_DexTQ4NawA) | 未処理 |  |
+| 29 | 2026-11-01 | [なぜ左のセンターバックに、左利きを置きたがるのか](https://www.youtube.com/watch?v=q6DKs6HhHFQ) | 未処理 |  |
+| 30 | 2026-10-31 | [ショートコーナーは、本当に得なのか](https://www.youtube.com/watch?v=dwrEUSzHO0I) | 未処理 |  |
+| 31 | 2026-10-30 | [なぜマイナスの折り返しは、決まりやすいのか](https://www.youtube.com/watch?v=SjFgruu8-SE) | 未処理 |  |
+| 32 | 2026-10-29 | [CKは、インスイングとアウトスイング、どちらが良いのか](https://www.youtube.com/watch?v=IWwYcFpPm-M) | 未処理 |  |
+| 33 | 2026-10-28 | [偽9番は、本当に消えたのか](https://www.youtube.com/watch?v=lpKGzLSzkls) | 未処理 |  |
+| 34 | 2026-10-27 | [PKのキーパーは、本当に当てずっぽうで跳んでいるのか](https://www.youtube.com/watch?v=6nUzGBvut94) | 未処理 |  |
+| 35 | 2026-10-26 | [なぜ4-4-2は一度消えて、また戻ってきたのか](https://www.youtube.com/watch?v=mDFaKVh6LsQ) | 未処理 |  |
+| 36 | 2026-10-25 | [なぜミドルシュートは、昔ほど見なくなったのか](https://www.youtube.com/watch?v=cGiLJjFMArs) | 未処理 |  |
+| 37 | 2026-10-24 | [なぜ2-0は、危険なスコアと言われるのか](https://www.youtube.com/watch?v=cUTZ6Hd7j7U) | 未処理 |  |
+| 38 | 2026-10-23 | [なぜサイドバックが、中盤に入るようになったのか](https://www.youtube.com/watch?v=Go_zkyl9m0I) | 未処理 |  |
+| 39 | 2026-10-22 | [なぜオフサイドトラップを、昔ほど見なくなったのか](https://www.youtube.com/watch?v=JJgn0euJ2CQ) | 未処理 |  |
+| 40 | 2026-10-21 | [なぜトップ下は、司令塔ではなくなったのか](https://www.youtube.com/watch?v=sc8uLDWewoc) | 未処理 |  |
+| 41 | 2026-10-20 | [なぜクロスは、ほとんど点にならないのに上げ続けるのか](https://www.youtube.com/watch?v=Nnk2eZUd-ms) | 未処理 |  |
+| 42 | 2026-10-19 | [プレミアリーグの最下位は、なぜイタリアの王者よりテレビで稼ぐのか](https://www.youtube.com/watch?v=QsvVu-1BdUA) | 未処理 |  |
+| 43 | 2026-10-18 | [なぜJリーグは、30年続けた春秋制をやめたのか](https://www.youtube.com/watch?v=LnwvwKt5710) | 未処理 |  |
+| 44 | 2026-10-17 | [なぜモナコは、フランスではないのにフランスのリーグにいるのか](https://www.youtube.com/watch?v=baDp0ZedZNs) | 未処理 |  |
+| 45 | 2026-10-17 | [なぜウイングは、利き足と逆のサイドに置かれるのか](https://www.youtube.com/watch?v=jlyTPCfIPxU) | 未処理 |  |
+| 46 | 2026-10-14 | [オフサイドが1人減った年、点は4割増えた](https://www.youtube.com/watch?v=f4dSu97V29c) | 未処理 |  |
+| 47 | 2026-10-13 | [ゴールデンゴールは、なぜ消えたのか](https://www.youtube.com/watch?v=5cWDkfK4bvM) | 未処理 |  |
+| 48 | 2026-10-12 | [ゲーゲンプレスの生みの親は、クロップではなかった](https://www.youtube.com/watch?v=B0c8bEcTuPQ) | 未処理 |  |
+| 49 | 2026-10-10 | [勝ち点3は、サッカーを攻撃的にしたのか](https://www.youtube.com/watch?v=FhdwZdbSB3c) | 未処理 |  |
+| 50 | 2026-10-08 | [蹴ればいいのに。なぜGKは危険を冒してつなぐのか](https://www.youtube.com/watch?v=USwqV63K6lw) | 未処理 |  |
+| 51 | 2026-10-07 | [なぜサッカーは、番狂わせが一番多いスポーツなのか](https://www.youtube.com/watch?v=M5ioHd_-ZJs) | 未処理 |  |
+
+状態は「未処理／処理済み（新規）／処理済み（追記）／内容取得不十分」で管理する。
