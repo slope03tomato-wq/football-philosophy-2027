@@ -856,6 +856,7 @@
 | [spain-eighty-percent-hit-rate.md](spain-eighty-percent-hit-rate.md) | 80%を、当てる | 発掘の成否をコホートの残存率（U-14の70〜80%が上がり続けること）で測り、7人の専任スカウトと地域連盟の接続、全ポジションのプロファイル、カテゴリーをまたぐ監督配置で接触時間の不足を補う（スペイン語資料、9巡目深掘り） |
 | [france-detect-orient-accompany.md](france-detect-orient-accompany.md) | 発見し、導き、伴走する | 連邦パフォーマンス計画の経路を層と定員で示す（学校セクション約1,000、男子ポール16か所450人、女子ポール8か所177人、認可センター15〜19歳）: 男女の年齢と規模の非対称も事実として置く（フランス語資料、9巡目深掘り） |
 | [france-labels-for-amateur-clubs.md](france-labels-for-amateur-clubs.md) | 966クラブの、品質の物差し | アマチュアクラブを結果でなく4つの柱のプロジェクトで格付けするラベル制度（966クラブ、3段階、地区の伴走と自己診断から始まる）を置く（フランス語資料、9巡目深掘り） |
+| [italy-less-tactics-more-technique.md](italy-less-tactics-more-technique.md) | 戦術を減らし、技術を戻す | 連盟が「戦術と結果の行き過ぎ」という自己診断を公言し、3部門を単一の技術統括に束ねて個の技術を中心に戻す改革と、継続を値とする5水準のクラブ品質制度を置く（イタリア語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
