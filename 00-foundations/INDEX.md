@@ -251,6 +251,9 @@
 | [mexico-pachuca-model.md](mexico-pachuca-model.md) | パチューカのモデル（メキシコ深掘り） | 1 |
 | [costa-rica-alajuelense-car.md](costa-rica-alajuelense-car.md) | アラフエレンセのCAR（中米深掘り） | 1 |
 | [dominican-republic-three-years.md](dominican-republic-three-years.md) | ドミニカ共和国の3年（カリブ海深掘り） | 1 |
+| [ecuador-idv-model.md](ecuador-idv-model.md) | IDVのモデル（エクアドル深掘り） | 1 |
+| [bolivia-tahuichi-academy.md](bolivia-tahuichi-academy.md) | タウイチ・アカデミー（ボリビア深掘り） | 1 |
+| [uruguay-baby-futbol-tabarez.md](uruguay-baby-futbol-tabarez.md) | ベビー・フットボールとタバレスの計画（ウルグアイ深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
