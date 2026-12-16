@@ -296,6 +296,9 @@
 | [bosnia-zeljeznicar-one-pitch.md](bosnia-zeljeznicar-one-pitch.md) | グルバヴィツァの学校（ボスニア3巡目深掘り） | 1 |
 | [montenegro-buducnost-scholarship.md](montenegro-buducnost-scholarship.md) | ブドゥチノストの学校（モンテネグロ3巡目深掘り） | 1 |
 | [north-macedonia-rabotnicki-nursery.md](north-macedonia-rabotnicki-nursery.md) | ラボトニツキの苗床（北マケドニア3巡目深掘り） | 1 |
+| [slovenia-domzale-collapse.md](slovenia-domzale-collapse.md) | ドムジャレの終わり（スロベニア3巡目深掘り） | 1 |
+| [albania-vllaznia-pact.md](albania-vllaznia-pact.md) | シュコドラの協定（アルバニア3巡目深掘り） | 1 |
+| [moldova-sheriff-complex-paradox.md](moldova-sheriff-complex-paradox.md) | ティラスポリの複合施設（モルドバ3巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
