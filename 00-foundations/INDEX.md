@@ -925,6 +925,7 @@
 | [kazakhstan-status-for-existing-schools.md](kazakhstan-status-for-existing-schools.md) | 認定は、既存の学校に与えられる | 連盟が自前の網を建てる代わりに既存の私立アカデミーへ地域センターの地位を与え、方法論と監視 対 基盤とスタッフの交換で広さの層（8センター400人、対象は12〜13歳まで）を担う設計を置く（カザフ語検索・連盟公式資料、9巡目深掘り） |
 | [tajikistan-a-youngster-starts.md](tajikistan-a-youngster-starts.md) | 先発に、若者を1人 | トップリーグの先発に2008年以降生まれを1人入れ交代は同年齢に限る規則と、2027年パッケージ（U-13チーム義務・GPS・指導者1,517人のライセンス一斉更新・アナリスト等の新設）を置く（タジク語資料、9巡目深掘り） |
 | [mongolia-mass-football-through-schools.md](mongolia-mass-football-through-schools.md) | 大衆のサッカーは、学校の大会から | ピラミッドの土台＝12歳までの大衆サッカーという連盟の言明の下で、大統領の国民運動「大衆のサッカー」が県の郡の学校大会（25チーム・240人超、3年齢区分、学級が母体）として末端に届く形を置く（モンゴル語資料、9巡目深掘り） |
+| [new-zealand-talent-fee.md](new-zealand-talent-fee.md) | 才能の値段は、575ドル | TDP認定クラブの経路に公表された値段（才能費575ドル＝有給指導者・30週間週3回・録画へのアクセス）があり、クラブごとに置き方が違い、指導者資格を全会員に無償化する逆の設計も並ぶ形を置く（英語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
