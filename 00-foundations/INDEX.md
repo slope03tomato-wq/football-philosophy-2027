@@ -829,6 +829,7 @@
 | [uzbekistan-stars-renewed-seams-uneven.md](uzbekistan-stars-renewed-seams-uneven.md) | 星は更新された。しかし接続は、まだらだ | 三つ星認定が査察を経て更新される一方、国内の研究は段階間の移行基準が地域で一様に機能していないと名指しする（ウズベク語資料、8巡目深掘り） |
 | [kazakhstan-seven-thousand-coaches.md](kazakhstan-seven-thousand-coaches.md) | 指導者は7,300人、ライセンスは1,131人 | 人の不足の数字を起点に、頂点の統合装置（デジタル基盤・スカウト20人・代表研究所）と村の無料フットボールを両端から進める（カザフ語資料、8巡目深掘り） |
 | [kyrgyzstan-stars-went-up.md](kyrgyzstan-stars-went-up.md) | 星が、上がった | 連盟が二つ星、アカデミーが三つ星へ上がり、第二のアカデミーはスポーツカレッジに接ぎ木され、元代表が指導者課程に入る（キルギス語資料、8巡目深掘り） |
+| [mongolia-coaching-as-a-degree.md](mongolia-coaching-as-a-degree.md) | 指導者は、学士になる | 連盟と国立教育大学が指導者・マネージャーの学士課程を新設し、学位とライセンスと就職を一つの合意に束ねる（モンゴル語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
