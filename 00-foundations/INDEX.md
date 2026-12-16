@@ -946,6 +946,7 @@
 | [haiti-a-department-for-youth.md](haiti-a-department-for-youth.md) | 若年サッカー部が、できた | 連盟が若年サッカー部を公式に創設し、5つの責任（政策・発掘登録追跡・大会の調和・代表・国の若年リーグ設立）と保護の責任者の席を公表したこと、民間の若年リーグの新設と外国の投資を置く（フランス語資料、9巡目深掘り） |
 | [greenland-highest-course-goes-north.md](greenland-highest-course-goes-north.md) | 最高位の課程が、北の町に来た | 連盟初のフットサルA課程（最高位）が北の町イルリサットで開かれたこと（修了9人、子どもの行事の併設）と、全クラブへのアクセスという目標、課程内容の無料オンライン公開を置く（デンマーク語資料、9巡目深掘り） |
 | [spain-two-roads-to-a-licence.md](spain-two-roads-to-a-licence.md) | 免許は、2つの道から | 指導者資格の二重の経路（連盟のUEFA梯子と、公式学歴であるスポーツ技術者の道との同等表）、カテゴリ別の最低免許の通達、更新に3年15時間の継続教育を求める証明書、実習クラブが本当の隘路であることを置く（スペイン語資料、10巡目深掘り） |
+| [france-two-summits.md](france-two-summits.md) | 育成の指導者には、別の頂点がある | 指導者資格の頂点がプロ（BEPF）と育成（BEFF）に分かれる設計、2023/24年に作り替えられたボランティア経路（年代別入門証明書と連邦資格）、3シーズンごとの継続教育の義務を置く（フランス語資料、10巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
