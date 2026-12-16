@@ -787,6 +787,7 @@
 | [czechia-licence-renews-yearly.md](czechia-licence-renews-yearly.md) | ライセンスは、毎年取り直す | アカデミーの5段階分類と毎年の再証明、ユース特化資格を含む指導者資格の全面改定（チェコ語資料、8巡目深掘り） |
 | [slovakia-family-decides-school.md](slovakia-family-decides-school.md) | 学校は、家族が決める | 出場と転校の結合への明文禁止の提案、生物学的例外と学校年度の区切り、アカデミー削減とU-15専任化（スロバキア語資料、8巡目深掘り） |
 | [hungary-village-club-feeds-upward.md](hungary-village-club-feeds-upward.md) | 村のクラブの仕事は、上へ送ること | 支援申請の実務から見える層構造（草の根・地区センター・アカデミー）と、底辺の「送る」役割、生産性ボーナス（ハンガリー語資料、8巡目深掘り） |
+| [romania-same-club-eight-years.md](romania-same-club-eight-years.md) | 首位は、8年連続で同じクラブ | 130クラブ分類の上位の固定と配点改定、ライセンスの歯の2部への拡大、個別計画の義務化（ルーマニア語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
