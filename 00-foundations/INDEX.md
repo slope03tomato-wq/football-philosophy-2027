@@ -565,6 +565,9 @@
 | [germany-association-as-second-academy.md](germany-association-as-second-academy.md) | 州協会が第二のアカデミーを持つ（ドイツ地域6巡目） | BFVの63拠点と16育成センター、週1回の補完、ライセンス提携 |
 | [portugal-who-teaches-the-teachers.md](portugal-who-teaches-the-teachers.md) | 教える者を誰が教えるのか（ポルトガル6巡目） | 上位資格の連盟独占、国の認定、既習認定の細道 |
 | [brazil-match-volume-ceiling.md](brazil-match-volume-ceiling.md) | 試合の数に天井がある（ブラジル6巡目） | 年45試合の仮説、方法論コーディネーター、開始年齢の標準化 |
+| [argentina-factories-of-running.md](argentina-factories-of-running.md) | 走る工場ではなく遊ぶ場所を（アルゼンチン6巡目） | 技術の欠落の批評、身体偏重の選抜、育成者の監査の欠如 |
+| [belgium-pre-pathway-no-youth-teams.md](belgium-pre-pathway-no-youth-teams.md) | 代表の若い年代をやめる（ベルギー蘭語圏6巡目） | U15/U16代表の廃止とプレ・パスウェイ、二重国籍との関係、Play to Grow |
+| [belgium-fr-structural-funding.md](belgium-fr-structural-funding.md) | 助成を恵みから構造へ（ベルギー仏語圏6巡目） | ラベル助成の構造化、財源の時間軸、地位による学校両立 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
