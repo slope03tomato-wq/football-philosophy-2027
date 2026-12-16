@@ -807,6 +807,7 @@
 | [iceland-exhaust-the-pool.md](iceland-exhaust-the-pool.md) | 才能プールを、掘り尽くす | 人口36万の国が13歳以上の全国的な評価・追跡と遠隔地選手の航空券負担でプールを掘り尽くす戦略（アイスランド語資料、8巡目深掘り） |
 | [faroe-eighty-coaches-one-room.md](faroe-eighty-coaches-one-room.md) | 国中の指導者が、一堂に会する | 年次会議に約80人の指導者が集まる規模の利点と、国内8クラブでほぼ完結する年代別代表の構造（フェロー語資料、8巡目深掘り） |
 | [georgia-coaches-rotate-with-generation.md](georgia-coaches-rotate-with-generation.md) | 監督は、世代と一緒に回る | 1歳刻み7つの年代別代表と監督の年次回転で選手の知識を保存し、連盟アカデミーは資金終了後も広げる（ジョージア語資料、8巡目深掘り） |
+| [armenia-unfulfilled-published.md](armenia-unfulfilled-published.md) | 未達成は、公表される | 連盟が戦略の未達成（統一プログラムは2〜3クラブのみ等）を自ら列挙し、対抗馬は8つの数値公約で競う（アルメニア語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
