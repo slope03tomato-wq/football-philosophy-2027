@@ -770,6 +770,7 @@
 | [denmark-ladder-has-cliffs.md](denmark-ladder-has-cliffs.md) | 梯子は、崖でできている | ライセンス格付けが全体を押し上げる一方で価値は順位の崖に集中し、遅咲きのフューチャーは独立した道になる（デンマーク語資料、8巡目深掘り） |
 | [norway-one-red-thread.md](norway-one-red-thread.md) | 計画は、6歳から代表まで一本の糸で | NFFの計画体系2026は同じゲーム思想を全経路に通し、完成セッションと実装研修で現場まで届ける（ノルウェー語資料、8巡目深掘り） |
 | [sweden-positions-in-writing.md](sweden-positions-in-writing.md) | 連盟は、立場を文書にした | SvFFが選抜・専門化への立場を研究裏づけ付きの指針として公表し、カリキュラムは技能一覧でなく試合形式の階段である（スウェーデン語資料、8巡目深掘り） |
+| [austria-train-central-play-local.md](austria-train-central-play-local.md) | 練習はセンターで、試合は地元で | LAZの二重所属（練習は州センター、試合は母クラブ）と、2026年整備のアカデミー規程・地域リーグが中間層を厚くする（ドイツ語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
