@@ -783,6 +783,7 @@
 | [wales-one-year-earlier.md](wales-one-year-earlier.md) | イングランドより、1年早く | 国家アカデミーをU-8から始める国境を意識した時間設計と、ライセンス43%削減・統一ライセンスへの見直し（英語資料、8巡目深掘り） |
 | [ireland-brexit-dividend-underfunded.md](ireland-brexit-dividend-underfunded.md) | 残された選手と、足りない300万ユーロ | Brexitで選手が国内に残る一方、アカデミー投資は要求の3分の1にとどまり常勤は全体で10人という実装の現実（英語資料、8巡目深掘り） |
 | [northern-ireland-average-age-twenty-three.md](northern-ireland-average-age-twenty-three.md) | 先発の平均年齢は、23歳以下である | 25人の寄宿アカデミーの出口実績と、若い代表のネーションズリーグ昇格を経路の証明として読む（英語資料、8巡目深掘り） |
+| [poland-minutes-are-money.md](poland-minutes-are-money.md) | 出場分は、お金になる | 若手の出場分に2,800万ズウォティの賞金をつける報奨設計と、1,579校の認証・外部監査の積層（ポーランド語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
