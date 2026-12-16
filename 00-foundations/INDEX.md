@@ -416,6 +416,9 @@
 | [indonesia-epa-league-spine.md](indonesia-epa-league-spine.md) | リーグを背骨にし、協会のチームを中に入れる（インドネシア4巡目深掘り） | 1 |
 | [malaysia-nfdp-national-tower.md](malaysia-nfdp-national-tower.md) | 国家が一本の塔を建てる（マレーシア4巡目深掘り） | 1 |
 | [singapore-sfa-schools-embedded.md](singapore-sfa-schools-embedded.md) | 学校の中にアカデミーを埋め込む（シンガポール4巡目深掘り） | 1 |
+| [thailand-clubs-grow-league-binds.md](thailand-clubs-grow-league-binds.md) | クラブが育て、リーグが束ねる（タイ4巡目深掘り） | 1 |
+| [vietnam-four-systems-minutes-gap.md](vietnam-four-systems-minutes-gap.md) | 4つの制度が並走し、出場時間で詰まる（ベトナム4巡目深掘り） | 1 |
+| [philippines-private-mix-checkpoints.md](philippines-private-mix-checkpoints.md) | 民間の寄せ集めに、協会が検問所を置く（フィリピン4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
