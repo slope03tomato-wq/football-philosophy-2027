@@ -677,6 +677,9 @@
 | [austria-who-should-own-the-academy.md](austria-who-should-own-the-academy.md) | アカデミーは、誰のものか | 運営主体はクラブでも協会でも協力でもよく、基準は一律という制度の緊張と4年周期の評価（ドイツ語資料、7巡目深掘り） |
 | [switzerland-know-what-you-dont-know.md](switzerland-know-what-you-dont-know.md) | 知らないことを、知っている | Footecoは選抜の不確実さを前提に、地元に残す3年の試験段階と全員の出場時間で才能を守る（ドイツ語資料、7巡目深掘り） |
 | [switzerland-young-but-foreign.md](switzerland-young-but-foreign.md) | 若いが、外国人である | 若手の出場時間は外国人のものになり、金の誘因は効かず、問題は才能でなくトップへの道にある（フランス語資料、7巡目深掘り） |
+| [switzerland-ticino-forced-marriage.md](switzerland-ticino-forced-marriage.md) | 強制された結婚の終わり | 州の共同育成は費用と決定権の不一致で崩れ、主導クラブと地域パートナーの協定型へ移った（イタリア語資料、7巡目深掘り） |
+| [japan-vision-invites-argument.md](japan-vision-invites-argument.md) | ビジョンは、議論を招くためにある | Japan's Wayは批判を恐れず議論の活性化のために公開され、多様性とダブルピラミッドと武器を持つ選手像を掲げる（日本語資料、7巡目深掘り） |
+| [usa-taming-the-wild-west.md](usa-taming-the-wild-west.md) | ワイルド・ウェストを飼い慣らす | 分断と高額の制度を、最大組織の統合と新しい制度の創設で組み替える試みが始まった（英語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
