@@ -683,6 +683,9 @@
 | [canada-competition-licensing-question.md](canada-competition-licensing-question.md) | 競技にも、ライセンスが要るか | 白書は経路を開く原則と、競技そのものへの全国基準の拡張を問う（英語資料、7巡目深掘り） |
 | [canada-fr-school-first-recognised-programme.md](canada-fr-school-first-recognised-programme.md) | 学業の成功が、第一の柱である | ケベックのスポール・エチュードは唯一の認定として学校に埋め込まれ、学業の優位を柱の順序に刻む（フランス語資料、7巡目深掘り） |
 | [australia-what-does-the-word-academy-mean.md](australia-what-does-the-word-academy-mean.md) | 「アカデミー」という言葉は、何を意味するか | 同じ名が連盟の監督下から無規制の商業までを覆い、親の検証と技術優先の議論が要る（英語資料、7巡目深掘り） |
+| [scotland-minutes-at-the-vote.md](scotland-minutes-at-the-vote.md) | 出場時間は、投票の前で止まる | 4.1%の現実への義務と誘因の提案は11対1の壁に当たり、協力制度が静かに時間を生んだ（英語資料、7巡目深掘り） |
+| [wales-the-word-academy-is-licensed.md](wales-the-word-academy-is-licensed.md) | 「アカデミー」という言葉は、ライセンスである | 資金は質のカテゴリーに従い、名称の使用は認定と結びつけられた（英語資料、7巡目深掘り） |
+| [ireland-audit-before-money.md](ireland-audit-before-money.md) | 金の前に、監査がある | 全アカデミーの監査が複数年資金の根拠となり、Brexit後の痩せるプールへの処方箋となった（英語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
