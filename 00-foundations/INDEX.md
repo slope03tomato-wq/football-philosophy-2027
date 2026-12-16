@@ -888,6 +888,7 @@
 | [romania-mentors-are-former-internationals.md](romania-mentors-are-former-internationals.md) | 元代表が、メンターになる | 元代表15人が事前課程を受けて46人の若手を6か月メンタリングし「キャリア計画2030」を書かせ、指導者サミットと学校640校への「サッカーの時間」が教育の層を束ねる構図を置く（ルーマニア語資料、9巡目深掘り） |
 | [bulgaria-academy-everyday-life.md](bulgaria-academy-everyday-life.md) | 連盟のアカデミーの日常 | 連盟直営アカデミーの選抜基準に性格と態度が明記され、費用は連盟負担・登録はクラブに残して補償し、部屋割りと電話制限を含む日常の設計とテレビ化による「増殖」の狙いを置く（ブルガリア語資料、9巡目深掘り） |
 | [serbia-twenty-four-instructors.md](serbia-twenty-four-instructors.md) | 24人のインストラクターが国を見る | 連盟の発掘を24人の専任インストラクター組織が担い、選手像の定義、選抜試合、7日間60人・約30人スタッフの学校、名のついた発達大会の暦で観察し、ユースリーグは14→12クラブへ狭まる設計を置く（セルビア語資料、9巡目深掘り） |
+| [greece-imports-the-learning.md](greece-imports-the-learning.md) | 学び方を、輸入する | 子どもの学びの設計をアヤックスの元ユース指導者の組織と作り直し（U-8は3対3、U-10はダイヤモンドの5対5）、ベルギー式の二重のU-15代表で遅熟を受け止め、32地域連盟へ4か月で展開する構図を置く（ギリシャ語圏資料・連盟公式英語版、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
