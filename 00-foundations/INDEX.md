@@ -463,6 +463,9 @@
 | [france-systemic-model-economic-asset.md](france-systemic-model-economic-asset.md) | システムとしての育成と、経済資産化（フランス5巡目深掘り） | 1 |
 | [france-volunteer-educator-ladder.md](france-volunteer-educator-ladder.md) | ボランティアの梯子を、制度が支える（フランス地域圏5巡目深掘り） | 1 |
 | [italy-lost-street-reform-order.md](italy-lost-street-reform-order.md) | 路地を失った国の、改革の順序（イタリア5巡目深掘り） | 1 |
+| [germany-forms-grow-like-shoes.md](germany-forms-grow-like-shoes.md) | 靴のように、子と育つ形式（ドイツ5巡目深掘り） | 1 |
+| [germany-volunteer-coach-economy.md](germany-volunteer-coach-economy.md) | 21.8億ユーロの無償労働と、指導者不足（ドイツ地域圏5巡目深掘り） | 1 |
+| [portugal-courage-not-taught.md](portugal-courage-not-taught.md) | 抜く勇気を、教えないものとして守る（ポルトガル5巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
