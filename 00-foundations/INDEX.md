@@ -323,6 +323,9 @@
 | [india-tata-football-academy.md](india-tata-football-academy.md) | タタ・フットボール・アカデミー（インド3巡目深掘り） | 1 |
 | [india-kerala-sevens.md](india-kerala-sevens.md) | ケララのセブンズ（インド地域言語3巡目深掘り） | 1 |
 | [bangladesh-pathways-lag.md](bangladesh-pathways-lag.md) | アカデミーは育ち、道筋は遅れる（バングラデシュ3巡目深掘り） | 1 |
+| [iran-foolad-la-masia.md](iran-foolad-la-masia.md) | イランのラ・マシア（イラン3巡目深掘り） | 1 |
+| [saudi-mahd-academy.md](saudi-mahd-academy.md) | マフド・アカデミー（湾岸アラビア語3巡目深掘り） | 1 |
+| [lebanon-athletico-lyon.md](lebanon-athletico-lyon.md) | アトレティコとリヨン（レバント3巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
