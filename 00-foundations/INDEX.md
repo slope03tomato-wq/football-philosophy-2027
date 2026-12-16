@@ -767,6 +767,7 @@
 | [belgium-stars-for-village-clubs.md](belgium-stars-for-village-clubs.md) | 星は、アマチュアにもある | フランデレンの監査と星ラベルが村のクラブにまで届き、上位リーグの参加権と剥奪条項で質を契約化する（オランダ語資料、8巡目深掘り） |
 | [belgium-fr-label-five-levels.md](belgium-fr-label-five-levels.md) | ラベルは、5段階になった | FFA（旧ACFF）がラベルを3段階から5段階へ作り替え、測ることと伴走を対にし、連盟の研鑽センター網を持つ（フランス語資料、8巡目深掘り） |
 | [croatia-made-in-clubs.md](croatia-made-in-clubs.md) | 代表は、クラブで作られる | 連盟首席インストラクターが成果をクラブに帰し、郡センターの観察と比較で代表を組み、旗艦は方法を輸入する（クロアチア語資料、8巡目深掘り） |
+| [denmark-ladder-has-cliffs.md](denmark-ladder-has-cliffs.md) | 梯子は、崖でできている | ライセンス格付けが全体を押し上げる一方で価値は順位の崖に集中し、遅咲きのフューチャーは独立した道になる（デンマーク語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
