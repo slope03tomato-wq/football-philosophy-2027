@@ -25,6 +25,15 @@ status: active
 - リガ・エリテロールの優勝はヴィトルル／ファルル・コンスタンツァ（ハジのアカデミー）が重ねており、分類制度の上位と競技結果は概ね重なる
 - 学術研究は、ハジ・アカデミーとセプシOSKをベストプラクティスとして分析しつつ、クラブ間の資金配分の格差とUEFA推奨水準との差を課題として挙げる
 
+## ルーマニア語資料による補完（母国語補完）
+
+英語と学術資料で作った本ノートに、ルーマニア語の原資料（協会の手続き文書と順位表）から運用の層を足す。
+
+- 制度の設計者は協会の外にいた: 分類の仕組みは、アカデミー評価に15年以上の経験を持つオランダのNMCブライト社の支援で構成された。手続きは5段階（申請書、書類の確認、監査、予備評価報告書、分類と認証）で、監査の観察と提出書類の両方から各項目が採点される。
+- 罰金は育成へ還流する: 75点に届かないクラブの罰金10万レイは特別基金に入り、ユースリーグのクラブへ均等に再配分される。制裁の金が、そのまま下の層の資金になる設計である。
+- 上位は固定し、裾野は広がる: 2023年の第5回で124クラブ（前年より9増）、2026年の評価では130クラブが対象になった。首位のファルル・コンスタンツァは92点台で、全ての回の評価で1位を続けている。格付けは変動の道具であると同時に、上位の固定を可視化する道具にもなっている。
+- 格付けは保護者の情報としても使われる: 2026年の保護者向けの学校選びの案内は、協会の分類を比較の物差しとして示しつつ、指導者のライセンス、実際の練習条件、その年代のプログラムを個別に確かめるよう求める。公的な格付けと現場の確認を併用する使い方が、地元で定着している。
+
 ## 競合する見解
 
 - スコア化は底上げの圧力になる一方、「測れるものへの最適化」を招く。インフラと結果で41%を占める重み付けは、施設投資の余力のあるクラブに有利であり、資金格差を格付けが追認する面がある
@@ -43,4 +52,7 @@ status: active
 - New education project in Romania（UEFA。責任者教育と投資義務の段階引き上げ）: https://www.uefa.com/news-media/news/0277-159110815109-dee844a5d988-1000--new-education-project-in-romania/
 - Romania: Preparing youth players for their future lives（UEFA。代表での7モジュール教育）: https://www.uefa.com/news-media/news/025a-0f8e750bfbee-f10f05cd610e-1000--romania-preparing-youth-players-for-their-future-lives/
 - Liga Elitelor（大会の構成と優勝の記録）: https://en.wikipedia.org/wiki/Liga_Elitelor
+- ルーマニア／ルーマニア語。FRF公式「Clasificarea academiilor de fotbal pentru copii și juniori din România」（手続き文書。5段階、7領域）: https://www.frf.ro/wp-content/uploads/2023/12/Manual-clasificare-juniori-Ianuarie-2024.pdf 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
+- ルーマニア／ルーマニア語。FRF公式「Clasificarea academiilor din România | Clasamentul din 2024」（順位表、罰金の還流、参加条件）: https://www.frf.ro/recomandate/clasificarea-academiilor-din-romania-clasamentul-din-2024/ 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
+- ルーマニア／ルーマニア語。DolceSport「Cum se alege școala de fotbal pentru copii în 2026」（保護者の学校選びと分類の使い方、2026年評価130クラブ）: https://dolcesport.ro/fotbal-intern/cum-se-alege-scoala-de-fotbal-pentru-copii-in-2026-de-la-clasamentul/index.html.md 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
 - ローテーション台帳 033 ルーマニア（4巡目深掘り）
