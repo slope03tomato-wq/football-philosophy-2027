@@ -964,6 +964,7 @@
 | [switzerland-national-status-not-a-shortcut.md](switzerland-national-status-not-a-shortcut.md) | 名選手にも、実践は免れない | 「ナショナル」ステータス（7年契約または公式戦175試合）の選手への軽減はB級までで、A級ではユーストップ環境での主責任者12か月が全員に課される線引きを置く（ドイツ語資料、10巡目深掘り） |
 | [switzerland-performance-centre-full-time.md](switzerland-performance-centre-full-time.md) | プロが、未来のプロを育てる | 育成ラベルの上に立つパフォーマンスセンター（M-15〜M-21の完全構造、4領域の全体概念、技術体制は全職務100%常勤、狙いはM-17以降に集中）を置く（フランス語資料、10巡目深掘り） |
 | [japan-weekend-clubs-leave-school.md](japan-weekend-clubs-leave-school.md) | 休日の部活は、地域へ出る | 部活動改革（地域展開）の設計（2026〜2031年度の6年で休日は原則すべて地域へ、認定地域クラブ活動の基準=活動時間・休養・指導体制・参加費イメージ）を、中学生年代の器が変わる話として置く（日本語資料、10巡目深掘り） |
+| [usa-new-system-not-cheaper-old.md](usa-new-system-not-cheaper-old.md) | 新しい制度を、安く作る | 連盟の改革の言い方（現行制度の値下げでなく、新しい制度を作って安くする）と、その足場としての学校プログラム（2030年に全校アクセス、LA学区で生徒40万人・教育者1,000人研修）、中間の欠落という留保を置く（英語資料、10巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
