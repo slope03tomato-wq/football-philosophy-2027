@@ -25,6 +25,15 @@ status: active
 - 1966年の欧州カップ決勝（レアル・マドリードに惜敗）では、アカデミー出身6名が出場した。生産の伝統は、クラブの自己像の核として語り継がれる
 - 近年の卒業生（ヨヴェティッチ、ナスタシッチ、リャイッチ、マルコヴィッチ、ミトロヴィッチ、ヨイッチら）が欧州の主要クラブへ進んだ
 
+## セルビア語資料による補完（母国語補完）
+
+英語資料で作った本ノートに、セルビア語の原資料から再建の現在形を足す。
+
+- 弱点は橋そのものだった、と内部が認める: 現在の責任者スレイマニ（卒業生）の説明では、学校の仕事は止まったことがないが、ユースからシニアへの移行が以前は十分に体系立てて組織されていなかった。今は選手はまず提携クラブのテレオプティクのトップチームを通り、それからパルチザンへ進む順序が明示され、その期間は身体面と精神面の両方の準備とされる。テレオプティクを2部へ上げることも、橋の質を上げる目標として掲げられる。
+- 支援の専門職が日常に入る: 心理学者は全ての練習に同行して子どもと話し、栄養士の導入も計画され、医師による生活様式の講義（なぜ眠るのか等）が行われる。編成はテレオプティクに5カテゴリー、スタジアム側に6カテゴリー、各カテゴリーに指導者2名と体力・GKの専門職が置かれ、指導者はセミナーと海外の学校との交流で育つ側にも回る。
+- 現在のトップチームの約70%は学校の出身者であり、若い選手には「居心地の良い範囲にとどまらず、年上で才能のある選手と競う」ことが求められる。2025/26には4カテゴリーが国内タイトルを取り、2026年2月にはユース3名とテレオプティクの2名がプロ契約を結んだ——橋の先の出口が、契約の形でも締め直されている。
+- 内部からの批判も記録する: かつて多くの選手を育てた指導者スパシッチは、近年はトップチームの弱体化とともに学校も停滞し、テレオプティクとの連携も水準に達していなかったと述べる。若手をトップの合宿に呼ぶだけの見せかけの接続は「純粋なマーケティングで、正直でない」とし、6年間その選手を率いた指導者が後ろに立って支えることこそ「プロジェクト」だと語る。生産の機構が、人の継続と正直な接続を欠くと空転するという、内側からの警告である。
+
 ## 競合する見解
 
 - 「毎年生み出さざるを得ない」という生産圧力は、若手の起用を早める一方、選手がトップに定着する前に売られる循環（1〜2季で国外へ）を固定する。育成の成功と、チームの継続的な強化は別の物差しである
@@ -42,4 +51,7 @@ status: active
 - Partizan Belgrade illustrates how much Serbia has given football（ESPN。ゲーム感覚、生産の圧力、CIESの順位）: https://www.espn.ph/football/story/_/id/37404948/partizan-belgrade-illustrates-how-much-serbia-given-football
 - FK Partizan Academy（スクールの哲学、人格形成、提携クラブへの経路）: https://en.wikipedia.org/wiki/FK_Partizan_Academy
 - Partizan plans to move the first academy residents in March（寄宿舎の建設計画）: https://serbiansport.com/football/news/sr-partizan-akademija-radovi/
+- セルビア／セルビア語。Kurir「Omladinska škola FK Partizan, velika reportaža iz Zemunela」（責任者と補佐への取材。移行の再設計、心理学者、編成）: https://www.kurir.rs/sport/fudbal/9850359/omladinska-skola-fk-partizan-velika-reportaza-iz-zemunela 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
+- セルビア／セルビア語。Meridian Sport「Igor Spasić — tvorac brojnih bisera Partizana」（元指導者の批判）: https://meridiansport.rs/fudbal/igor-spasic-partizan-omladinska-skola-intervju/ 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
+- セルビア／セルビア語。FKパルチザン公式「Omladinska škola FK Partizana i Teleoptik: put do prvog tima」（橋としてのテレオプティク、2025/26のタイトル、プロ契約）: https://fkpartizan.co/fudbal/omladinska-skola-fk-partizana-i-teleoptik-put-do-prvog-tima/ 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
 - ローテーション台帳 035 セルビア（4巡目深掘り）
