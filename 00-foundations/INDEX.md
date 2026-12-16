@@ -711,6 +711,7 @@
 | [iceland-municipal-leisure-grant.md](iceland-municipal-leisure-grant.md) | 入口のお金は、自治体が出す | 全児童への余暇助成（使途は練習費、根拠は福祉と予防）と参加者比例のクラブ配分（アイスランド語資料、7巡目深掘り） |
 | [faroe-federation-writes-the-sessions.md](faroe-federation-writes-the-sessions.md) | 練習メニューは、連盟が書く | 連盟技術部門が6〜12歳の完成メニューを著し、9〜12歳を技術の黄金期と宣言する（フェロー語資料、7巡目深掘り） |
 | [georgia-domergue-mental-diagnosis.md](georgia-domergue-mental-diagnosis.md) | 足りないのは、技術でなく心だと言われた | 外部キュレーターの繰り返しの監督、全ての環の等しい発達、技術の賛辞とメンタルの不足の診断（ジョージア語資料、7巡目深掘り） |
+| [armenia-benfica-academy-arrives.md](armenia-benfica-academy-arrives.md) | 借りた方法は、フランチャイズになった | ベンフィカ・アカデミーが連盟の土地に2027年開所、約1,000名・4〜17歳、2段階の建設と技術監督（アルメニア語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
