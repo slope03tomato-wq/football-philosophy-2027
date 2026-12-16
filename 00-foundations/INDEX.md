@@ -698,6 +698,9 @@
 | [turkey-federation-pays-first.md](turkey-federation-pays-first.md) | まず、連盟が払う | アカデミー義務と同時に指導者220人の訓練と6か月の給与を連盟が担い、学校の経路を20万人へ開く（トルコ語資料、7巡目深掘り） |
 | [russia-scale-as-strategy.md](russia-scale-as-strategy.md) | 規模そのものが、戦略である | 学校サッカー数千校とユースリーグの拡大を公の指標とし、育てた指導者への支払いを改革する（ロシア語資料、7巡目深掘り） |
 | [ukraine-vertical-under-construction.md](ukraine-vertical-under-construction.md) | 建設中の垂直 | 3カテゴリー同時の選抜キャンプで一人も失わない網を作り、育成選手の枠が制度の議論となる（ウクライナ語資料、7巡目深掘り） |
+| [israel-three-reports-and-a-college.md](israel-three-reports-and-a-college.md) | 3本のレポートと、指導者の大学 | 選抜は3本の詳細なレポートと議論の手続きとなり、周辺へのスカウティングと指導者養成の専管化が進む（ヘブライ語資料、7巡目深掘り） |
+| [bosnia-staircase-written-in-a-rulebook.md](bosnia-staircase-written-in-a-rulebook.md) | 規則書に書かれた階段 | 資格の引き上げは期限つきの段階制で宣言され、育成プログラムの承認と選手の教育保障が条文になる（ボスニア語資料、7巡目深掘り） |
+| [montenegro-school-before-the-system.md](montenegro-school-before-the-system.md) | 制度の前に、学校があった | 指導の継続とミニ・アカデミーの建設と並行し、郊外の学校が送り出す機能で地図を変えた（モンテネグロ語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
