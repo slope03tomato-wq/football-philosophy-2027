@@ -887,6 +887,7 @@
 | [hungary-productivity-maps-the-country.md](hungary-productivity-maps-the-country.md) | 生産性スコアが映す地図 | 連盟の生産性スコア（若手の出場分が支援金に連動）が育成の産出を会計し、登録数が10年で2.5倍になる一方で効率の遅れを連盟自身が認め、学術研究が産出の地理的集中を示す構図を置く（ハンガリー語資料、9巡目深掘り） |
 | [romania-mentors-are-former-internationals.md](romania-mentors-are-former-internationals.md) | 元代表が、メンターになる | 元代表15人が事前課程を受けて46人の若手を6か月メンタリングし「キャリア計画2030」を書かせ、指導者サミットと学校640校への「サッカーの時間」が教育の層を束ねる構図を置く（ルーマニア語資料、9巡目深掘り） |
 | [bulgaria-academy-everyday-life.md](bulgaria-academy-everyday-life.md) | 連盟のアカデミーの日常 | 連盟直営アカデミーの選抜基準に性格と態度が明記され、費用は連盟負担・登録はクラブに残して補償し、部屋割りと電話制限を含む日常の設計とテレビ化による「増殖」の狙いを置く（ブルガリア語資料、9巡目深掘り） |
+| [serbia-twenty-four-instructors.md](serbia-twenty-four-instructors.md) | 24人のインストラクターが国を見る | 連盟の発掘を24人の専任インストラクター組織が担い、選手像の定義、選抜試合、7日間60人・約30人スタッフの学校、名のついた発達大会の暦で観察し、ユースリーグは14→12クラブへ狭まる設計を置く（セルビア語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
