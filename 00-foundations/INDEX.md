@@ -804,6 +804,7 @@
 | [latvia-weekdays-together-weekends-home.md](latvia-weekdays-together-weekends-home.md) | 平日は集まり、週末は帰る | 選手をクラブから引き抜かない中央アカデミーの試行（平日は中央、週末はクラブ）を地方センターの網の上に載せる（ラトビア語資料、8巡目深掘り） |
 | [estonia-academy-as-pathfinder.md](estonia-academy-as-pathfinder.md) | 連盟のアカデミーは、見本である | 連盟アカデミーをクラブへの先導役として運営し、18〜20歳の奨学金の橋と共通哲学の策定で代表の年代をつなぐ（エストニア語資料、8巡目深掘り） |
 | [finland-subsidy-pays-for-results.md](finland-subsidy-pays-for-results.md) | 補助金は、給料ではなく結果に払う | 外部評価を経てクラブ補助を成果連動の一つのモデルに統合し、人口減少を前提に資源を振り向け直す（フィンランド語資料、8巡目深掘り） |
+| [iceland-exhaust-the-pool.md](iceland-exhaust-the-pool.md) | 才能プールを、掘り尽くす | 人口36万の国が13歳以上の全国的な評価・追跡と遠隔地選手の航空券負担でプールを掘り尽くす戦略（アイスランド語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
