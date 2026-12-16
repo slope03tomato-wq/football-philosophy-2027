@@ -1426,3 +1426,4 @@
 | 2026-12-16 | 087 南部アフリカ（6巡目深掘り） | 00-foundations/zimbabwe-academies-or-structures.md | 英語資料: アカデミー規制論、選考の混沌、リザーブリーグ提案 |
 | 2026-12-16 | 088 マダガスカル（6巡目深掘り） | 00-foundations/madagascar-selection-is-not-development.md | フランス語資料: TDSの漏斗、選考の公正、落選者の行方 |
 | 2026-12-16 | 089 メキシコ（6巡目深掘り） | 00-foundations/mexico-the-mine-ran-dry-again.md | スペイン語資料: カンテラ危機、外国人枠、学校計画 |
+| 2026-12-16 | 090 中央アメリカ（6巡目深掘り） | 00-foundations/central-america-who-builds-the-missing-rungs.md | スペイン語資料: グアテマラの全国U-11/U-13大会とライセンス規則、エルサルバドルの基本計画（CAR・連盟アカデミー・エリート選抜）、ホンジュラスの合宿型過程、MLS回路への依存の併記 |
