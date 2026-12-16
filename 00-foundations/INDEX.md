@@ -236,6 +236,9 @@
 | [kyrgyz-tajik-tds.md](kyrgyz-tajik-tds.md) | FIFA TDSの3年、発掘をゼロから作る（キルギス/タジキスタン深掘り） | 1 |
 | [mongolia-air-dome.md](mongolia-air-dome.md) | エアドーム、氷点下30度を建築で解く（モンゴル深掘り） | 1 |
 | [newzealand-tdp-standards.md](newzealand-tdp-standards.md) | TDPの基準、22人・65%自前・12対1（ニュージーランド深掘り） | 1 |
+| [ethiopia-saint-george-academy.md](ethiopia-saint-george-academy.md) | セント・ジョージのアカデミー（エチオピア深掘り） | 1 |
+| [kenya-mysa-model.md](kenya-mysa-model.md) | MYSAのモデル、勝利3点・奉仕6点（東アフリカ深掘り） | 1 |
+| [nigeria-mri-gate.md](nigeria-mri-gate.md) | MRIの門、年齢検証と選抜（ナイジェリア深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
