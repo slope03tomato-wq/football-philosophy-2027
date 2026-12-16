@@ -25,6 +25,15 @@ status: active
 - ナイジェリアのGBSアカデミーから来たモーゼス・サイモンは、アヤックスの練習参加を経て「提携先のスロバキアで育てるのが最善」と判断され、トレンチーンで記録的なリーグ2位に貢献した——提携が選手の配置先を決めた事例
 - ウェズレイのクラブ・ブルッヘへの移籍（390万ユーロ）、ブカリを6万ユーロで獲得するなど、売買の実績が「踏み台」としての評判を更新し続ける
 
+## スロバキア語資料による補完（母国語補完）
+
+英語・オランダ語資料で作った本ノートに、スロバキア語の原資料から地元の制度の層を足す。アカデミーの名は「This is my sen（これが私の夢）」である。
+
+- 移植された哲学の下には、地元の学校の設計がある: 育成のスポーツ責任者の説明では、過程はU-6、U-7から始まり、5年生からスポーツクラスが義務になる。全選手を5年生から1つの小学校に集めることで、学校とスポーツの過程を効率よく結び、体育の不足を補う。中等教育はスポーツ中等学校へ続く。輸入されたプレーの型と、学校を1か所に集める現地の仕組みが、同じ経路の上下に重なっている。
+- 最も難しい段には専用の橋がある: シニアへの移行が最も難しいとして、Bチームが3部の大人のリーグに置かれ、若い選手を早めに大人のサッカーへ慣らすことが明示される。若手の起用率は国際的な集計で世界4位（U-21の選手が29.4%）と数えられた。
+- 哲学は指導者の交代に耐える: 2026年秋、U-19の監督がシーズン途中で替わった際のクラブの報告では、新任者は既存の原則を引き継ぎ、U-17の監督は「クラブの哲学のおかげで何も変える必要がなく、確立されたプレーと練習の様式を続けた」と述べる。型が人と一緒に来ただけでなく、人が替わっても残る段階に入っていることが、地元の言葉で確認できる。
+- 方法は外へも開かれる: 2025年にクーバー・コーチングとの提携を結び、指導者セミナーは他クラブの指導者にも開かれ、アカデミー外のGK向けの公開練習も開かれる。
+
 ## 競合する見解
 
 - 自己資金によるインフラ投資は、クラブの自立の証であると同時に、オーナー一人の資金力への依存でもある。「友人たちの支援がなければ破綻し得た」という本人の言葉が、モデルの持続可能性への留保になる
@@ -43,4 +52,7 @@ status: active
 - List of AFC Ajax affiliated clubs（2012年の提携とロボツカのレンタル）: https://en.wikipedia.org/wiki/List_of_AFC_Ajax_affiliated_clubs
 - Nigerian striker Moses Simon making his name at Slovakian side AS Trencin（提携による配置の事例）: https://www.espn.ph/football/story/_/id/37405416/nigerian-striker-moses-simon-making-name-slovakian-side-trencin
 - Who is James Lawrence?（選手の証言。オランダの思考とスロバキアの厳しさ）: https://www.skysports.com/football/news/11545584/who-is-james-lawrence-his-heart-scare-at-ajax-and-life-in-slovakia
+- スロバキア／スロバキア語。Niké liga公式「Na Sihoti ťažia zo systematickej práce s mládežou」（育成責任者の説明と学校の設計）: https://www.nikeliga.sk/clanok/4740-na-sihoti-tazia-zo-systematickej-prace-s-mladezou 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
+- スロバキア／スロバキア語。ASトレンチーン公式「Akadémia | Dorastenci uzavreli jeseň」（監督交代と哲学の継続）: https://www.astn.sk/clanek.asp?id=12677 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
+- スロバキア／スロバキア語。ASトレンチーン公式（クーバー提携と指導者セミナーの告知群）: https://www.astrencin.sk/archiv.asp?file=&start=2240&kde=clanky&mesic=5&rok=2016&anotace=true&kategorie=1&zobraz=kategorie&razeni=1 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
 - ローテーション台帳 031 スロバキア（4巡目深掘り）
