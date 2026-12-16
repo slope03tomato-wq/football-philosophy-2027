@@ -1010,6 +1010,7 @@
 | [levant-after-qualification-sustainability.md](levant-after-qualification-sustainability.md) | 出場の次に、何を建てるか | ヨルダンのワールドカップ初出場の後の持続可能性の議論（優先事項は指導者の資格・年代の機会・ピッチと大会・統合された仕組み、年代活動の継続性、印象でなくデータに基づく判断、明確な指標を持つ複数年計画）を置く（アラビア語資料、10巡目深掘り） |
 | [egypt-classified-by-size-licensed-by-rule.md](egypt-classified-by-size-licensed-by-rule.md) | 規模で分け、資格で縛る | アカデミーの新分類基準（登録選手数で分類A=350人超・B=150〜350人、分類ごとに施設と責任者・各年代指導者のライセンス下限と大会参加の年代数を連動）を置く（アラビア語資料、10巡目深掘り） |
 | [morocco-private-schools-get-a-yardstick.md](morocco-private-schools-get-a-yardstick.md) | 民間の学校にも、物差しが来た | 私立のサッカー学校とアカデミーへの連盟の指針（承認の段階とラベルA=基準95%・B=75%・C=50%＋改善計画、責任者CAF Aと年代別ライセンス下限、未成年者担当者・保険・料金掲示・保護者との書面合意、外国クラブ名の使用禁止）を置く（英語資料、10巡目深掘り） |
+| [uzbekistan-selection-on-a-screen.md](uzbekistan-selection-on-a-screen.md) | 選抜を、画面の上で透明に | 大統領決議PQ-262による国民サッカー電子プラットフォーム（アカデミー・学校の段階的接続、練習のオンライン観察、医学的・身体的指標のモニタリング、透明な選抜、生体認証タブレット、才能早期特定のデジタル状況センター）を置く（ウズベク語資料、10巡目深掘り） |
 | [thailand-training-becomes-credit.md](thailand-training-becomes-credit.md) | 練習が、単位になる | 制度の外の子ども（60万人超、危険のある子130万人）を対象に、サッカーを基盤にした柔軟な教育カリキュラムと、練習・試合の経験を正式な教育の単位に振り替えるクレジット・バンクの仕組みを置く（タイ語資料、10巡目深掘り） |
 | [vietnam-teaching-the-teachers-at-home.md](vietnam-teaching-the-teachers-at-home.md) | 教える側も、自国で育てる | C級課程の全体（内容・教案・教授法）が初めてベトナム人講師のみで構築・運営された転換と、講師の国内化で外国専門家への依存を減らす設計、体育大学との共催の形を置く（ベトナム語資料、10巡目深掘り） |
 | [philippines-tutors-dont-lecture.md](philippines-tutors-dont-lecture.md) | 講師は、講義をしない | 指導者教育の方法の転換（教師中心から学習者中心へ、チューターは講義者でなく促進者とメンター、指導者は知識を発見・分析・応用する。A級は30日間180時間、評価は実技・理論・プロジェクト）を置く（英語資料、10巡目深掘り） |
