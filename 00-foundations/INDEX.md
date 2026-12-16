@@ -407,6 +407,9 @@
 | [finland-ilves-mass-membership-club.md](finland-ilves-mass-membership-club.md) | 4,000人の会員制クラブ（フィンランド4巡目深掘り） | 1 |
 | [iceland-no-volunteer-coaches.md](iceland-no-volunteer-coaches.md) | ボランティア・コーチを廃止する（アイスランド4巡目深掘り） | 1 |
 | [faroe-volunteer-culture-pitches.md](faroe-volunteer-culture-pitches.md) | 村ごとにピッチ、人口の1割が選手（フェロー諸島4巡目深掘り） | 1 |
+| [georgia-gff-regional-academies-compete.md](georgia-gff-regional-academies-compete.md) | 協会のアカデミーが地方で競う（ジョージア4巡目深掘り） | 1 |
+| [armenia-benfica-borrowed-method.md](armenia-benfica-borrowed-method.md) | 国の器に世界の方法を借りる（アルメニア4巡目深掘り） | 1 |
+| [azerbaijan-gabala-fragile-light.md](azerbaijan-gabala-fragile-light.md) | 例外の灯が細る（アゼルバイジャン4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
