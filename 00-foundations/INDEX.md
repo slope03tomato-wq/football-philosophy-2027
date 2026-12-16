@@ -386,6 +386,9 @@
 | [northern-ireland-ifa-leaving-pathway.md](northern-ireland-ifa-leaving-pathway.md) | 離れるための育成（北アイルランド4巡目深掘り） | 1 |
 | [poland-lech-measure-and-promote.md](poland-lech-measure-and-promote.md) | 測って、上げる（ポーランド4巡目深掘り） | 1 |
 | [czechia-slavia-education-ladder.md](czechia-slavia-education-ladder.md) | 教育のはしご（チェコ4巡目深掘り） | 1 |
+| [slovakia-trencin-philosophy-transplant.md](slovakia-trencin-philosophy-transplant.md) | 哲学の移植（スロバキア4巡目深掘り） | 1 |
+| [hungary-mtk-question-answer.md](hungary-mtk-question-answer.md) | 問いと答えの練習（ハンガリー4巡目深掘り） | 1 |
+| [romania-frf-classification-floor.md](romania-frf-classification-floor.md) | 点数で底上げする（ルーマニア4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
