@@ -445,6 +445,9 @@
 | [uefa-playmakers-storytelling.md](uefa-playmakers-storytelling.md) | 物語で入る入門設計（UEFA Playmakers）。5〜8歳少女向け、遊びと物語による導入 | 1 |
 | [uefa-grassroots-framework.md](uefa-grassroots-framework.md) | グラスルーツ開発の枠組み（UEFA）。Charter 2023の定義と4つの柱、Football in Schools | 1 |
 | [uefa-technician-specialist-coach.md](uefa-technician-specialist-coach.md) | スペシャリストコーチの台頭（The Technician No.66）。局面ごとの専門分業と束ね役 | 1 |
+| [south-africa-broadcast-reserve-league.md](south-africa-broadcast-reserve-league.md) | 放送局が作ったリザーブリーグ（南アフリカ4巡目深掘り） | 1 |
+| [south-africa-franchise-fee-market.md](south-africa-franchise-fee-market.md) | 無料の名門と、月謝の市場と、フランチャイズ（南アフリカ現地語圏4巡目深掘り） | 1 |
+| [southern-africa-cross-border-exchange.md](southern-africa-cross-border-exchange.md) | 国境を越える交流が、制度の薄さを補う（南部アフリカ4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
