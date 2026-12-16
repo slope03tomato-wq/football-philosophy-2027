@@ -248,6 +248,9 @@
 | [south-africa-diski-debate.md](south-africa-diski-debate.md) | ディスキ論争、目的ある技術と見せびらかし（南アフリカ現地諸語深掘り） | 1 |
 | [zambia-golden-generation-pathway.md](zambia-golden-generation-pathway.md) | ザンビアの黄金世代の経路（南部アフリカ深掘り） | 1 |
 | [madagascar-ajesaia-school.md](madagascar-ajesaia-school.md) | アジェサイア、33年の学校（マダガスカル深掘り） | 1 |
+| [mexico-pachuca-model.md](mexico-pachuca-model.md) | パチューカのモデル（メキシコ深掘り） | 1 |
+| [costa-rica-alajuelense-car.md](costa-rica-alajuelense-car.md) | アラフエレンセのCAR（中米深掘り） | 1 |
+| [dominican-republic-three-years.md](dominican-republic-three-years.md) | ドミニカ共和国の3年（カリブ海深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
