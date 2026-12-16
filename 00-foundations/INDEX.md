@@ -604,6 +604,9 @@
 | [albania-youth-on-the-bench-too.md](albania-youth-on-the-bench-too.md) | ベンチにも、若手を | 起用規則はベンチの層まで設計し、動機は収益の言葉で語られ、指導者教育は全地域で権利になる（アルバニア語資料、6巡目深掘り） |
 | [lithuania-mobile-coaches-academy.md](lithuania-mobile-coaches-academy.md) | 移動アカデミー | 連盟の指導者がアカデミーの日常に入り、認証は3,000から80,000ユーロの資金階段と一体（リトアニア語資料、6巡目深掘り） |
 | [latvia-weekdays-central-weekends-club.md](latvia-weekdays-central-weekends-club.md) | 週日は中央で、週末はクラブへ | U-14中央アカデミーの試験事業、試合形式は面積の計算で段階化し、推奨の実施は指導者と審判の教育で担う（ラトビア語資料、6巡目深掘り） |
+| [estonia-standards-opened-stepwise.md](estonia-standards-opened-stepwise.md) | 基準は、一段ずつ開ける | 品質基準の五水準は下の段から段階的に開放し、指導者の賃金は連盟の補助で30%押し上げる（エストニア語資料、6巡目深掘り） |
+| [finland-led-by-knowledge.md](finland-led-by-knowledge.md) | 知識で率いる、道具で支える | 連盟は方法論でなくデータの道具をクラブへ配り、戦略は継続率80%などの数字で書かれる（フィンランド語資料、6巡目深掘り） |
+| [iceland-first-coach-matters-most.md](iceland-first-coach-matters-most.md) | 最初の指導者が、いちばん大事 | 親は指導せず全員有給の専門職、幼い子ほど経験ある指導者、アカデミーの不在は社会所有の設計（アイスランド語資料の制約つき、6巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
