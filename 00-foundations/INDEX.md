@@ -520,6 +520,9 @@
 | [malaysia-nfdp-not-instant.md](malaysia-nfdp-not-instant.md) | インスタント麺プロジェクト、とは呼ばせない（マレーシア5巡目深掘り） | 1 |
 | [singapore-roar-from-schools.md](singapore-roar-from-schools.md) | 咆哮は、学校から放たれる（シンガポール5巡目深掘り） | 1 |
 | [thailand-registered-from-day-one.md](thailand-registered-from-day-one.md) | 登録した日から、選手に番号がつく（タイ5巡目深掘り） | 1 |
+| [vietnam-supply-chain-academies.md](vietnam-supply-chain-academies.md) | 育成は、サプライチェーンである（ベトナム5巡目深掘り） | 1 |
+| [philippines-talent-not-by-chance.md](philippines-talent-not-by-chance.md) | 機会は、偶然に任せない（フィリピン5巡目深掘り） | 1 |
+| [india-vision-2047-in-stages.md](india-vision-2047-in-stages.md) | 2047年への道は、4年ごとに区切る（インド（英語圏）5巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
