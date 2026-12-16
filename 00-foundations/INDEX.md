@@ -882,6 +882,7 @@
 | [ireland-buys-people-and-data-first.md](ireland-buys-people-and-data-first.md) | 常勤とデータを先に買う | 政府投資の最初の使い道がクラブごとの2つの常勤職（47職創出）とリーグ全体のデータ基盤（約2,800人の運動能力テストと年2回のベンチマーク）であり、遅熟への配慮が運用の言葉になる過程を置く（英語資料、9巡目深掘り） |
 | [northern-ireland-girls-pathway-redesigned.md](northern-ireland-girls-pathway-redesigned.md) | 女子の経路を、設計し直す | 女子の経路を地域NPP（11〜14歳・4地域・200人超）から地元クラブ登録を保つエリート・アカデミーへの2層で設計し直し、UEFAの再分配資金と選手情報の単一基盤で支える構図を置く（英語資料、9巡目深掘り） |
 | [poland-twenty-four-coaches-two-years.md](poland-twenty-four-coaches-two-years.md) | 24人の指導者を2年かけて作る | 連盟が次代のトップ指導者24人を2シーズンの伴走型教育で作り、11人制移行期の離脱の崖にはU-13〜U-16指導者の大量養成で応え、監査をリーグ階層ごとに導入して認証と結合させる設計を置く（ポーランド語検索・連盟公式英語版で確認、9巡目深掘り） |
+| [czechia-new-coaches-at-fifty-five.md](czechia-new-coaches-at-fifty-five.md) | 新しい指導者は55歳でも新しい | 草の根の指導者不足に連盟と銀行の入口事業（教育・メンタリング・定着支援、対象U-6〜U-13）で応え、推薦年齢の上限を45歳から55歳へ上げ、学校300校へのプログラムと並走させる構図を置く（チェコ語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
