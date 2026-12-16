@@ -25,6 +25,14 @@ status: active
 - アカデミーのスプリト移転と並行して、協会経由でキーウ、ハルキウ、ポルタヴァ、ドニプロの子どもチームがハンガリーへ移動した——クラブ単位と協会単位の二つの避難が同時に行われた
 - 侵攻後も国内リーグは観客制限の下で継続され、欧州大会のホームゲームはワルシャワやハンブルク等で開催された
 
+## ウクライナ語資料による補完（母国語補完）
+
+英語資料で作った本ノートに、ウクライナ語と受け入れ国の原資料から避難の実行の層を足す。
+
+- 移転は個人の人脈が政府を動かして実現した: フットボール責任者のスルナ（クロアチアの元代表）は、クロアチア政府の首相・副首相・大臣と直接話し、アカデミー全員をクロアチアへ送るよう手配した。ディナモ・ザグレブとハイドゥク・スプリトが協力し、85名超の子ども、10〜15名の母親、60歳超の指導者数名が移った。練習は週4回と親善試合が維持された。スルナの言葉は「今日、私はウクライナ人であり、全世界がウクライナである」。
+- 受け入れ側の生活の設計も記録されている: スプリトのホテルには8〜16歳の182名（大半はシャフタール、他クラブの子も含む）が滞在し、ウクライナの授業をオンラインで続けるための技術が用意され、スポーツ用具と市営スタジアムでの練習が確保された。保護者のいない子どもには社会福祉センターが後見人を定めた。避難先での育成の継続は、練習の確保だけでなく、学業の接続と法的な保護の手配まで含む仕事だった。
+- トラウマ配慮の方法は、大学と組んで形式知になった: EUのプロジェクト「Pace for Health」は2年間で、ウクライナ国内5か所で200名超の子どもに100回のセッションを行い、60名がギリシャとイタリアのキャンプに参加した。国内避難民の子を指導する対話型ガイドの方法論はキーウの大学の専門家が開発し、サッカーの練習とトラウマ配慮・包括の原則を組み合わせ、映像はシャフタールのアカデミーで撮影された。非常時の工夫が、他者へ渡せる教材の形にまで仕上げられている。
+
 ## 競合する見解
 
 - 「卒業生だけで優勝した」という物語は、クラブの回復力の証であると同時に、戦前の輸入モデル（とその収益）が失われたことの裏面でもある。自前化の評価は、選択として称えるか、適応として記録するかで分かれる
@@ -42,4 +50,6 @@ status: active
 - 'Shakhtar Donetsk isn't just a football team, but the face of a country at war'（CEOへの取材。卒業生での再建）: https://scm.global/news-and-views/shakhtar-donetsk-isnt-just-a-football-team-but-the-face-of-a-country-at-war/
 - The UAF has agreed to place young football players from Ukraine in academies in Latvia, Hungary, and Italy（協会公式。調整センターの受け入れ仲介）: https://uaf.ua/en/article/44563
 - Shakhtar Social presents the results of Pace for Health（トラウマ配慮の指導者ガイド）: https://scm.global/shakhtar-social-presents-the-results-of-pace-for-health-its-eu-funded-football-project-for-ukrainian-children
+- ウクライナ／ウクライナ語。Sport.ua「Даріо СРНА: «Я сьогодні – українець, а весь світ – Україна»」（移転の手配と週4回の練習）: https://sport.ua/uk/news/579698-dario-srna-ya-segodnya-ukrainets-a-ves-mir-ukraina 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
+- クロアチア／クロアチア語。クロアチア政府「Ministar Piletić: U Hrvatskoj više od 6.800 djece iz Ukrajine」（182名の滞在、オンライン授業、後見人の手配）: https://vlada.gov.hr/vijesti/ministar-piletic-u-hrvatskoj-vise-od-6-800-djece-iz-ukrajine/35524?big=1 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
 - ローテーション台帳 039 ウクライナ（4巡目深掘り）
