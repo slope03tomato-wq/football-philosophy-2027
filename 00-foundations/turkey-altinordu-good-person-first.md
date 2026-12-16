@@ -25,6 +25,15 @@ status: active
 - 12歳のチームは「移行グループ」とされ、シーズン前半は8人制の小さいピッチ、後半は11人制の大きいピッチで戦う。形式の移行を、暦でなく設計で段階化する
 - トップチームの平均年齢は21歳前後で、半数以上がアカデミー出身——昇格しても1部定着とは別の壁があることは、戦績が示している
 
+## トルコ語資料による補完（母国語補完）
+
+英語資料で作った本ノートに、トルコ語の原資料から仕組みの内側と、その後の転回を足す。
+
+- 仕組みの名は「自前資源システム（Öz Kaynak Sistemi）」で、予算はトップチームと同額と会長は述べる。拠点は2つに分かれ、4〜12歳はイェシルユルトの施設、11〜19歳はトルバルーの施設（8面、190床）で全日制の寄宿生活を送り、学校の後に練習へ戻る。トップチームの監督は8年間250試合超を同じ人物が務め、10歳から19歳までの体系的な仕事の出口に立った。
+- 卒業生の証言は標語の順序を裏側から確認する: 「良い選手であることは私たちにとって最後に来る。まず良い人と良い個人を身につけさせられた」。英語の授業、心理学の授業、栄養士による毎月の体脂肪の確認があり、「サッカーを遊びでなく職業として身につけた。幼い頃から欧州の最高水準の仕組みへ備えさせられた」と語られる。施設では有機農業で野菜を育て、卵を集め、牛の乳を搾る経験も課され、チェスやメディア対応の授業、大学と提携した母語話者による英語のプログラムがある——送り出す先の文化への適応までが育成の内側にある。
+- 経済の条件は数字で語られる: アカデミーの年間費用は約2,000万トルコリラで、毎年少なくとも200万ユーロの移籍収入が必要とされ、2016年のソユンジュ売却以来その目標を達成し「自前で予算を賄う構造」とされた。技術への投資（パスの測定装置に30万ユーロ、ソフトウェアは自作）も同じ思想の延長にある。
+- そして転回があった: クラブ公式の現在の記録によれば、会長は20年の疲労と世界的な経済危機を理由に、アカデミーを閉鎖し、トップチームを3部リーグから撤退させた。今後の基本目的は、同じ考え方でクラブが生き続け発展できる、信頼できる後継の形を見つけることとされる。哲学の純度を例外なく守った仕組みは、最後は創設者一人の持続可能性の問題に行き着いた——本ノートの原則は存続中の制度の記述でなく、完結した実験の記録として読むべき段階に入っている。
+
 ## 競合する見解
 
 - 「外国人を一切使わない」原則は、会長自身が「人種差別ではなく、地元の子どもに機会を与えるため」と説明する。機会の配分の哲学として読むか、排除の線引きとして読むかは、受け手によって分かれる。記録としては、クラブの意図と外部の視線の両方を残す
@@ -43,4 +52,8 @@ status: active
 - ALTINORDU FK | LinkedIn（平等原則とAIによる編成、移行グループの設計）: https://www.linkedin.com/company/altinordu
 - Altinordu would reject Lionel Messi, even if he played for free（会長の哲学表明）: http://espn.ph/football/story/_/id/37514927/altinordu-reject-lionel-messi-even-played-free-chairman
 - Alkass International Cup（4センターと教育内容）: https://internationalcup.alkass.net/u17/newsdetails.php?id=172
+- トルコ／トルコ語。Borsa'nın Gündemi「Türkiye'nin "futbolcu fabrikası"nın hikayesi」（仕組みの構造と証言の集成）: https://www.borsaningundemi.com/haber/turkiyenin-futbolcu-fabrikasinin-hikayesi-1475129 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
+- トルコ／トルコ語。アルトゥノルドゥ公式「Yöneticilerimiz」（会長の経歴、アカデミー閉鎖と撤退の現況）: https://www.altinordu.org.tr/kurumsal/17/yoneticilerimiz 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
+- トルコ／トルコ語。Hürriyet「Yiğit Emre Çeltik'ten Bayern Münih ve Arda Güler sözleri」（卒業生の証言）: https://www.hurriyet.com.tr/sporarena/yigit-emre-celtikten-bayern-munih-ve-arda-guler-sozleri-bayern-munih-beni-istedi-ama-baskan-gondermedi-arda-guler-daha-fazla-oynamali-42208529 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
+- トルコ／トルコ語。Yeni Gün「Avrupa'ya uzanan köprü Altınordu」（農業の経験、年間200万ユーロの売却目標、技術投資）: https://www.gazeteyenigun.com.tr/haber/17153053/avrupaya-uzanan-kopru-altinordu 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
 - ローテーション台帳 037 トルコ（4巡目深掘り）
