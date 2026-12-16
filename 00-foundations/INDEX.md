@@ -526,6 +526,9 @@
 | [india-kolkata-club-culture.md](india-kolkata-club-culture.md) | クラブの消長が、アカデミーの運命になる（インド（地域言語）5巡目深掘り） | 1 |
 | [bangladesh-academy-in-second-division.md](bangladesh-academy-in-second-division.md) | アカデミーは、二部のリーグで戦う（バングラデシュ5巡目深掘り） | 1 |
 | [iran-roadmap-from-research.md](iran-roadmap-from-research.md) | 才能は、路地からシステムへ（イラン5巡目深掘り） | 1 |
+| [gulf-aspire-one-academy.md](gulf-aspire-one-academy.md) | 一国の才能を一つのアカデミーに集める（湾岸諸国5巡目） | アスパイア：全国スカウティングで5歳から追跡、弱点から作る個別計画、18名のW杯代表 |
+| [levant-strategy-implementation-gap.md](levant-strategy-implementation-gap.md) | 戦略は立てる課題は実装である（レバント／イラク5巡目） | ヨルダン戦略2029、イラク地域センター処方箋、レバノン4年アマチュア事業 |
+| [egypt-buried-treasure-two-giants.md](egypt-buried-treasure-two-giants.md) | 埋もれた宝と二大クラブの買い集め（エジプト5巡目） | 製造と購入のハイブリッド化、アマチュア移籍の自由化、保護の仕組みの不在 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
