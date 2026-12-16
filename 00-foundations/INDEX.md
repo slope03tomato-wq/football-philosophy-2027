@@ -532,6 +532,9 @@
 | [morocco-scouting-thousands-of-kilometres.md](morocco-scouting-thousands-of-kilometres.md) | スターの工場は全国を回る発掘から始まる（モロッコ5巡目） | ムハンマド6世：6歳からの地域発掘網、生活の全面支援、U-20優勝 |
 | [uzbekistan-biocorrect-selection.md](uzbekistan-biocorrect-selection.md) | 選抜を24の物差しで測り成熟で割り引く（ウズベキスタン5巡目） | 24基準の診断と成熟補正BioCorrect、制度の接続の診断 |
 | [kazakhstan-centralised-chase.md](kazakhstan-centralised-chase.md) | 隣国の成功を雛形に中央集権で追う（カザフスタン5巡目） | 戦略2030、3層スカウト網、デジタル基盤、タラズ新アカデミー |
+| [central-asia-fifa-scaffold-deepens.md](central-asia-fifa-scaffold-deepens.md) | FIFAの足場が国の才能識別を置き換える（中央アジア5巡目） | キルギスFIFA認定アカデミー、タジキスタン地域寄宿制の目標、機会の平等 |
+| [mongolia-team-in-every-school.md](mongolia-team-in-every-school.md) | 全ての学校にチームをという順序（モンゴル5巡目） | AFCシルバー認定、教師を指導者に、国家事業Public Football |
+| [new-zealand-sell-to-sustain.md](new-zealand-sell-to-sustain.md) | 育てて売るがクラブの土台である（ニュージーランド5巡目） | フェニックス：出場時間の3割超、突破前の準備期間、協会との提携 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
