@@ -32,6 +32,10 @@ status: active
 - 代表の成果の80%が2〜3のアカデミーという集中は、国の裾野の広がりとは別の話である。
 - 非公式学校の形式化は質を上げるが、費用と手続きが貧しい地域の入口を狭める危険がある。
 
+## 追記（9巡目、2026-12-16）
+
+- **アカデミーは「並行する産業」になったと、外の目が言う** — BBCアフリカの特集（2026年5月）は、セネガルのアカデミーを、20年でスポーツと社会と経済にまたがる「本当の並行産業」になったと描く。観察者の言葉では、**U-15からフル代表までの代表チームの骨格は、主としてこれらのセンターから来ている**。選手は数年にわたって追跡され、国際的な最良の実践に触発された方法で育てられ、アカデミーは思春期から細部と厳密さの文化を持ち込んだとされる。二つの機関車の外にも、Be Sport Academyのような新しい担い手が現れ、部門そのものがなお広がっている。機関車の集中（成果の80%）というこのノートの留保と並べて読むと、集中の内側で起きている部門の拡大という、もう一つの動きが見える
+
 ## 関連ノート
 
 - [senegal-two-transfers-feed-everyone.md](senegal-two-transfers-feed-everyone.md)
@@ -43,4 +47,5 @@ status: active
 - Sportblot「Génération Foot and Diambars Built the Senegal That Europe Trusts」: https://sportblot.com/generation-foot-and-diambars/
 - APS（セネガル通信社）「Plaidoyer pour la formation des entraîneurs des écoles de foot」（フランス語）: https://aps.sn/plaidoyer-pour-la-formation-des-entraineurs-des-ecoles-de-foot/
 - Le Soleil「Les académies, pierre angulaire des succès en sélections」（フランス語）: https://lesoleil.sn/actualites/sports/les-academies-pierre-angulaire-des-succes-en-selections-1-11/
-- ローテーション台帳: knowledge-acquisition/rotation.md（停車地082 セネガル、6巡目深掘り）
+- BBC News Afrique「Coupe du monde 2026 : les académies de football, nouvelle niche de talents du Sénégal」（フランス語、2026年5月: アカデミーは20年でスポーツ・社会・経済にまたがる並行産業になり、U-15からフル代表までの代表の骨格は主としてセンターから来ている。選手は数年にわたり追跡され、思春期から細部と厳密さの文化が持ち込まれた。Be Sport Academyのような新しい担い手も現れている）: https://sahelvision.net/coupe-du-monde-2026-les-academies-de-football-nouvelle-niche-de-talents-du-senegal-bbc-news-afrique/ 、取得日 2026-12-16。出典の別: 実践解説
+- ローテーション台帳: knowledge-acquisition/rotation.md（停車地082 セネガル、6巡目深掘り／9巡目追記）
