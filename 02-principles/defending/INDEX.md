@@ -14,3 +14,4 @@
 | [sliding-tackle.md](sliding-tackle.md) | スライディングの損得。損が大きいのはゴール前でまだ後がある場面の滑り（YouTube「サッカー解剖図」） | 1 |
 | [tactical-fouls.md](tactical-fouls.md) | カウンターへの戦術的ファウル。価値は運ばれた距離とともに増え、奪われた直後でははっきりしない（YouTube「サッカー解剖図」） | 1 |
 | [clearances.md](clearances.md) | クリアの向き。外へ出た結果でなく蹴る向きで比べると、エリアの中では前へ蹴る方がわずかに安全（YouTube「サッカー解剖図」） | 1 |
+| [offside-trap.md](offside-trap.md) | オフサイドトラップの変化。おとりに笛が鳴らなくなり判定が正確になって、動く罠から置く罠へ（YouTube「サッカー解剖図」） | 1 |

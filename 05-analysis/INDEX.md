@@ -20,5 +20,7 @@
 | [direct-shots-and-blocks.md](direct-shots-and-blocks.md) | ダイレクトシュートとブロック。寄せる相手には勝てるが、コースを塞ぐ相手は速さでどかせない。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
 | [penalty-kick-goalkeeper.md](penalty-kick-goalkeeper.md) | PKのGK。飛ぶ方向は読まれないように混ぜるのが正解で、勝負は飛ぶ前の立つ位置。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
 | [mid-range-shots.md](mid-range-shots.md) | ミドルシュートの減少。比べる相手はエリア内の決定率ではなく、打たなかった攻撃の横パス。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
+| [two-goal-lead.md](two-goal-lead.md) | 2-0の危険さ。安全なリードだが予想より崩れやすく、揺れるのは1点返された後の時間。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
+| [crosses-value.md](crosses-value.md) | クロスの価値。多いのは負けている側が増やすためで、2本目まで数えると約45本で1点。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
 | ppda.md（予定） | PPDA。相手のパス何本に対して守備アクションが起きたかでプレスの強度を表す指標 | 1 |
 | field-tilt.md（予定） | フィールドティルト。ファイナルサードでのボール支配の偏り | 1 |

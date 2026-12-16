@@ -1025,6 +1025,7 @@
 | [world-cup-match-balls.md](world-cup-match-balls.md) | W杯公式ボールへの不満の系譜。規則が飛び方と手触りを揃えていないことが出発点（YouTube「サッカー解剖図」） | 1 |
 | [world-cup-expansion-upsets.md](world-cup-expansion-upsets.md) | 出場枠の拡大と番狂わせ。減った理由は力の差の分布でなく、格下がリードを守り切る終盤の力（YouTube「サッカー解剖図」） | 1 |
 | [stoppage-time.md](stoppage-time.md) | アディショナルタイムの長期化。止まった時間の足し方が「決まった分」から「測って足す」へ変わった（YouTube「サッカー解剖図」） | 1 |
+| [premier-league-tv-distribution.md](premier-league-tv-distribution.md) | プレミアリーグの放映権分配。国内の半分と海外の大半を同額で分け、最下位が他国の王者より稼ぐ仕組み（YouTube「サッカー解剖図」） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
