@@ -1008,6 +1008,7 @@
 | [iran-talent-is-not-the-problem.md](iran-talent-is-not-the-problem.md) | 才能は、足りている。移行が、壊れている | 学術研究の診断（専門家18人への調査。移行の危機は才能の不足でなく経路を導く仕組みの不在に由来し、法的保護と全人的教育を含む8要素の枠組み、統一戦略文書と若手枠の義務化、結果志向から発達志向への転換を勧告）を置く（英語資料、10巡目深掘り） |
 | [gulf-sixty-eight-clubs-measured-thrice.md](gulf-sixty-eight-clubs-measured-thrice.md) | 68クラブを、3回測る | クラブ・アカデミー発展プロジェクト（68クラブをDouble Passと共に評価、領域は発見・発達・トップへの移行・環境・能力・デジタル分析・ガバナンスと投資、2030年まで3サイクル）と、Mahdの16支部とマドリード参戦を置く（アラビア語資料、10巡目深掘り） |
 | [levant-after-qualification-sustainability.md](levant-after-qualification-sustainability.md) | 出場の次に、何を建てるか | ヨルダンのワールドカップ初出場の後の持続可能性の議論（優先事項は指導者の資格・年代の機会・ピッチと大会・統合された仕組み、年代活動の継続性、印象でなくデータに基づく判断、明確な指標を持つ複数年計画）を置く（アラビア語資料、10巡目深掘り） |
+| [egypt-classified-by-size-licensed-by-rule.md](egypt-classified-by-size-licensed-by-rule.md) | 規模で分け、資格で縛る | アカデミーの新分類基準（登録選手数で分類A=350人超・B=150〜350人、分類ごとに施設と責任者・各年代指導者のライセンス下限と大会参加の年代数を連動）を置く（アラビア語資料、10巡目深掘り） |
 | [thailand-training-becomes-credit.md](thailand-training-becomes-credit.md) | 練習が、単位になる | 制度の外の子ども（60万人超、危険のある子130万人）を対象に、サッカーを基盤にした柔軟な教育カリキュラムと、練習・試合の経験を正式な教育の単位に振り替えるクレジット・バンクの仕組みを置く（タイ語資料、10巡目深掘り） |
 | [vietnam-teaching-the-teachers-at-home.md](vietnam-teaching-the-teachers-at-home.md) | 教える側も、自国で育てる | C級課程の全体（内容・教案・教授法）が初めてベトナム人講師のみで構築・運営された転換と、講師の国内化で外国専門家への依存を減らす設計、体育大学との共催の形を置く（ベトナム語資料、10巡目深掘り） |
 | [philippines-tutors-dont-lecture.md](philippines-tutors-dont-lecture.md) | 講師は、講義をしない | 指導者教育の方法の転換（教師中心から学習者中心へ、チューターは講義者でなく促進者とメンター、指導者は知識を発見・分析・応用する。A級は30日間180時間、評価は実技・理論・プロジェクト）を置く（英語資料、10巡目深掘り） |
