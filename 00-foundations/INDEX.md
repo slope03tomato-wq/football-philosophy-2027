@@ -790,6 +790,7 @@
 | [romania-same-club-eight-years.md](romania-same-club-eight-years.md) | 首位は、8年連続で同じクラブ | 130クラブ分類の上位の固定と配点改定、ライセンスの歯の2部への拡大、個別計画の義務化（ルーマニア語資料、8巡目深掘り） |
 | [bulgaria-federation-builds-own-academy.md](bulgaria-federation-builds-own-academy.md) | 連盟は、自分で寮を作った | 生態系分析（U-21の出場時間12%）を起点に、18クラブの分類開始と、有力アカデミー外の25人を集める連盟直営の寄宿（ブルガリア語資料、8巡目深掘り） |
 | [serbia-anti-hoarding-reform.md](serbia-anti-hoarding-reform.md) | 抱え込むな、という規則 | 登録上限と1クラブ1チームで会費型の抱え込みを断ち、ユースの外国人枠とBチームリーグで出番を作る改革（セルビア語資料、8巡目深掘り） |
+| [greece-one-youngster-always-on.md](greece-one-youngster-always-on.md) | 若い選手を、一人ずっと出せ | 全時間を通じて若手を1人置く義務がカップ→3部→2部へ登る拡大と、代表選考の偏りを数字で問う公開の議論（ギリシャ語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
