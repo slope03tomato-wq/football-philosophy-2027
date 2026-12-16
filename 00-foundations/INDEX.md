@@ -580,6 +580,9 @@
 | [usa-federation-absorbs-usys.md](usa-federation-absorbs-usys.md) | 連盟が最大の傘下団体を吸収する（アメリカ6巡目） | USYS統合の可決、パスウェイ戦略、中段の欠落 |
 | [canada-standards-become-mandatory.md](canada-standards-become-mandatory.md) | 基準を任意から義務へ（カナダ英語圏6巡目） | グラスルーツ基準の義務化、免除の手続き、大会ライセンス構想 |
 | [canada-fr-movement-rules.md](canada-fr-movement-rules.md) | 選手の移動を規則で囲う（カナダ仏語圏6巡目） | 移動の新規則、所属の契約、アカデミーへの警告 |
+| [australia-private-academies-two-answers.md](australia-private-academies-two-answers.md) | 民間アカデミーを囲むか締め出すか（オーストラリア6巡目） | NSWの共存とビクトリアの禁止、空白、指導者の賃金 |
+| [scotland-quota-stalls-at-the-vote.md](scotland-quota-stalls-at-the-vote.md) | 割り当ては投票で止まる（スコットランド6巡目） | U21割り当て案、クラブの抵抗、統治の構造 |
+| [wales-developers-unrewarded.md](wales-developers-unrewarded.md) | 育てた者が報われない（ウェールズ6巡目） | 補償0ポンドの批判、分類と資金、出口の経済 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
