@@ -840,6 +840,7 @@
 | [dr-congo-ninety-percent-lost.md](dr-congo-ninety-percent-lost.md) | 90%が失われる、という自己診断 | 新連盟が才能の約90%が指導の欠如で失われるという自己診断を示し、全州への州技術局長と全国学校選手権、年200万ドルの支援で応える2026–2030計画を置く（フランス語資料、8巡目深掘り） |
 | [mozambique-seventy-six-year-old-coach.md](mozambique-seventy-six-year-old-coach.md) | 76歳の指導者、国中を回る | 史上初のU-17W杯出場の方法（国中を回る観察、意思決定と空間の読みを含む評価軸、教育的な指導観）と、成果を恒常的な発掘構造への投資に変えるべきだという監督と大統領の一致を置く（ポルトガル語資料、8巡目深掘り） |
 | [south-africa-licensing-and-a-manual.md](south-africa-licensing-and-a-manual.md) | ライセンスと、町の指導者のための手引き | 連盟がアカデミーの全国ライセンスと経路の枠組み作りを州協議から始め、有名指導者の手引きはプロでなく町の指導者と教員のために7〜18歳の年齢別原則を置く（英語資料、8巡目深掘り） |
+| [south-africa-no-open-trials.md](south-africa-no-open-trials.md) | トライアルは、開かれていない | プロのアカデミーの入口は公開トライアルでなくスカウトと地域の網であり、公開の入口は連盟の構造に残り、「トライアルは無料」が詐欺から家族を守る線になる（アフリカーンス語で検索、実質資料は英語、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
