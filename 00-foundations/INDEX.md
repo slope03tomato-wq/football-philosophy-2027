@@ -897,6 +897,7 @@
 | [north-macedonia-milan-for-five-days.md](north-macedonia-milan-for-five-days.md) | 5日間、ミランが来る | 連盟のトレーニングセンターに外国の有力クラブの公式キャンプが5日間入り（5〜17歳約100人、公式指導者3人、大臣出席）、自国の段階的制度と外国の方法の窓が同居する形と、キャンプにできることの限界を置く（マケドニア語資料、9巡目深掘り） |
 | [slovenia-thousand-euros-for-a-coach.md](slovenia-thousand-euros-for-a-coach.md) | 中位クラブの指導者に月1,000ユーロ | 連盟が分類B2/C1の中位・基盤クラブの年少指導者の給与を月1,000ユーロ・3年間共同出資し、対価として連盟の発達プログラムとU-13までの統一カリキュラムをクラブの内側で実施させる設計を置く（スロベニア語資料、9巡目深掘り） |
 | [albania-pe-hour-becomes-football.md](albania-pe-hour-becomes-football.md) | 体育の時間を、サッカーの時間に | 小学校の体育を週2回のサッカーに変える事業が体育教員へのUEFA C付与で約20,000人・280校超へ広がり、連盟が審判・救急用具・ピッチ賃料と無料のボールで草の根の摩擦費用を引き受ける構図を置く（アルバニア語資料、9巡目深掘り） |
+| [lithuania-thousand-children-one-plan.md](lithuania-thousand-children-one-plan.md) | 千人の学校の3年計画 | 国内最大の公立フットボール学校（生徒1,000人超）が3年の戦略計画で指導者の増員（熟達チームに最低2人）とライセンス取得、学校内アカデミーと奨学契約を公開の人員表と共に置く形を記す（リトアニア語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
