@@ -547,6 +547,9 @@
 | [south-africa-free-trials-line.md](south-africa-free-trials-line.md) | 試練は無料であるという線引き（南アフリカ現地語圏5巡目） | 招待制の発掘、有料トライアル詐欺への対抗、学校の回路 |
 | [southern-africa-bring-europe-here.md](southern-africa-bring-europe-here.md) | 欧州をアフリカへ連れてくる（南部アフリカ5巡目） | コンバインと評価センター、ポルト提携の輸入、在外回路 |
 | [madagascar-best-against-best-funnel.md](madagascar-best-against-best-funnel.md) | 最良対最良を地域から漏斗にかける（マダガスカル5巡目） | TDSの3層漏斗、カリオン改修、学業の条件、FIFA Arena |
+| [mexico-mandatory-ladder-school-plan.md](mexico-mandatory-ladder-school-plan.md) | 義務のリーグと学校を苗床にする国家計画（メキシコ5巡目） | フエルサス・バシカスの義務化、発掘4段階、学校113万人の計画 |
+| [central-america-mine-ran-dry.md](central-america-mine-ran-dry.md) | 鉱山は枯れたという診断（中米5巡目） | 衰退の構造診断、MLSアカデミーへの依存、アラフエレンセの島 |
+| [caribbean-spanish-models-arrive-by-franchise.md](caribbean-spanish-models-arrive-by-franchise.md) | モデルは輸入され学校が受け皿になる（カリブ・スペイン語圏5巡目） | IDVモデルの加盟、学校サッカー協定、民間学校の到達 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
