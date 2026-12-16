@@ -631,6 +631,9 @@
 | [uzbekistan-transition-criteria-vary.md](uzbekistan-transition-criteria-vary.md) | 移行の基準が、地域で違う | 制度の3時代を比較すると残る課題は移行基準の地域差で、処方箋はデジタルパスポートと選抜の監査（ウズベク語資料、6巡目深掘り） |
 | [kazakhstan-strategy-counts-its-weaknesses.md](kazakhstan-strategy-counts-its-weaknesses.md) | 戦略は、自分の弱さを数える | 戦略文書は中央集権とデジタル基盤を掲げながら弱さをSWOTで数え、結果不振時のレビューまで公約する（ロシア語資料、6巡目深掘り） |
 | [central-asia-every-region-a-chance.md](central-asia-every-region-a-chance.md) | すべての地域に、機会を | FIFAの足場で全地域への同定と学校施設の共有を進め、タレンツ・カップが中央アジアを一つの育成圏に束ねる（ロシア語・英語資料、6巡目深掘り） |
+| [mongolia-start-right-continue-right.md](mongolia-start-right-continue-right.md) | 正しく始め、正しく続ける | 統一訓練システムの不在が停滞の原因で、年齢別の標準と試合での検証と入口資格が始まった（モンゴル語資料、6巡目深掘り） |
+| [new-zealand-counting-touches.md](new-zealand-counting-touches.md) | タッチ数で、設計を検証する | 小さい形式を長く続ける設計は平均3,800回のタッチ増で検証され、段階的実施と学校連携が続く（英語資料、6巡目深掘り） |
+| [ethiopia-diamonds-need-polishing.md](ethiopia-diamonds-need-polishing.md) | ダイヤは、磨かなければ光らない | 才能は原石として豊かで欠けているのは訓練と競争と組織、外部の関心を受け止める窓口も課題（アムハラ語資料、6巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
