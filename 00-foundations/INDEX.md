@@ -668,6 +668,9 @@
 | [portugal-coach-before-player.md](portugal-coach-before-player.md) | 選手の前に、指導者を | 育成の議論は指導者から始まり、大学の二重認証と方法論の共有が質の上流を設計する（ポルトガル語資料、7巡目深掘り） |
 | [brazil-talent-without-a-school.md](brazil-talent-without-a-school.md) | 才能はある、学校が無い | 個人は生まれるが学校は無く、育成指導者は5年後の到達で評価されるべきだという診断が改革を動かす（ポルトガル語資料、7巡目深掘り） |
 | [argentina-early-debuts-late-formation.md](argentina-early-debuts-late-formation.md) | 早いデビューと、遅れる育成 | 早期売却が完了なき昇格を生み、トップが基礎の補習に追われ、監査の不在が批判の柱になる（スペイン語資料、7巡目深掘り） |
+| [belgium-keeping-them-home.md](belgium-keeping-them-home.md) | 家に留めて、見守る | U-15/U-16代表を廃止し、クラブに留めて3つの柱で見守ることが帰属を守るという逆説の改革（オランダ語資料、7巡目深掘り） |
+| [belgium-fr-labels-as-politics.md](belgium-fr-labels-as-politics.md) | ラベルは、政治である | ラベルと星の換算で質に金を結ぶが、支払いの遅延と制度改革の交渉が制度を政治の対象にし続ける（フランス語資料、7巡目深掘り） |
+| [croatia-curriculum-outlives-people.md](croatia-curriculum-outlives-people.md) | カリキュラムは、人より長生きする | ザグレブの方法は文書化されて国の末端まで届き、技術文化と目標の順序が人の異動を超えて残る（英語・ドイツ語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
