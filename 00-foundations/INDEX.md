@@ -484,6 +484,9 @@
 | [canada-fr-sport-etudes-timetable.md](canada-fr-sport-etudes-timetable.md) | 学校の時間割が、育成の道具になる（カナダ・フランス語圏5巡目深掘り） | 1 |
 | [australia-strategy-without-implementation.md](australia-strategy-without-implementation.md) | 戦略はあるのに、同じ問いが戻ってくる（オーストラリア5巡目深掘り） | 1 |
 | [scotland-reform-names-discarded.md](scotland-reform-names-discarded.md) | 改革の名前が、次々に捨てられる（スコットランド5巡目深掘り） | 1 |
+| [wales-funding-follows-quality.md](wales-funding-follows-quality.md) | 資金は、トップの成功でなく育成の質に付ける（ウェールズ5巡目深掘り） | 1 |
+| [ireland-debt-decides-development.md](ireland-debt-decides-development.md) | 借金が、育成の設計を決める（アイルランド5巡目深掘り） | 1 |
+| [northern-ireland-jd-academy-residential-pathway.md](northern-ireland-jd-academy-residential-pathway.md) | 小さな協会の、一つの旗艦（北アイルランド5巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
