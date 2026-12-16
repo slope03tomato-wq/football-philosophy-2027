@@ -284,6 +284,9 @@
 | [australia-ais-centre-of-excellence.md](australia-ais-centre-of-excellence.md) | AISの36年（オーストラリア3巡目深掘り） | 1 |
 | [scotland-largs-mafia.md](scotland-largs-mafia.md) | ラーグスのマフィア（スコットランド3巡目深掘り） | 1 |
 | [wales-swansea-way.md](wales-swansea-way.md) | スウォンジー・ウェイ（ウェールズ3巡目深掘り） | 1 |
+| [ireland-brexit-dividend.md](ireland-brexit-dividend.md) | ブレグジットの配当（アイルランド3巡目深掘り） | 1 |
+| [northern-ireland-belfast-met.md](northern-ireland-belfast-met.md) | サッカーを通じた教育（北アイルランド3巡目深掘り） | 1 |
+| [poland-lech-independent-philosophy.md](poland-lech-independent-philosophy.md) | レフ・ポズナンのアカデミー（ポーランド3巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
