@@ -880,6 +880,7 @@
 | [scotland-beyond-the-tick-box.md](scotland-beyond-the-tick-box.md) | チェックボックスをやめる | 連盟レビューが27アカデミーへの基準型資金を「形式適合を報いるチェックボックス」と批判し、資源を12〜16歳から0〜12歳へ、代替として開かれた地域ハブと遅熟・田園部のためのフューチャーズを提案する構図を置く（英語資料、9巡目深掘り） |
 | [wales-girls-get-the-same-shape.md](wales-girls-get-the-same-shape.md) | 女子の経路を、男子と同じ形に | 女子の国家アカデミーを男子と同型（統一ライセンス、ビジネスとスポーツの2領域基準、11クラブ）で新設し、連盟直営の地域プログラムを所属不問の別の門として残す二重構造を置く（英語資料、9巡目深掘り） |
 | [ireland-buys-people-and-data-first.md](ireland-buys-people-and-data-first.md) | 常勤とデータを先に買う | 政府投資の最初の使い道がクラブごとの2つの常勤職（47職創出）とリーグ全体のデータ基盤（約2,800人の運動能力テストと年2回のベンチマーク）であり、遅熟への配慮が運用の言葉になる過程を置く（英語資料、9巡目深掘り） |
+| [northern-ireland-girls-pathway-redesigned.md](northern-ireland-girls-pathway-redesigned.md) | 女子の経路を、設計し直す | 女子の経路を地域NPP（11〜14歳・4地域・200人超）から地元クラブ登録を保つエリート・アカデミーへの2層で設計し直し、UEFAの再分配資金と選手情報の単一基盤で支える構図を置く（英語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
