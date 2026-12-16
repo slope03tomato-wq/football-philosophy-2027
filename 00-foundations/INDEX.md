@@ -431,6 +431,9 @@
 | [kazakhstan-late-system-private-money.md](kazakhstan-late-system-private-money.md) | 遅れて来た制度化、民間資金で加速する（カザフスタン4巡目深掘り） | 1 |
 | [kyrgyzstan-tajikistan-fifa-scaffolding.md](kyrgyzstan-tajikistan-fifa-scaffolding.md) | FIFAの枠組みが国の制度になる（キルギス・タジキスタン4巡目深掘り） | 1 |
 | [mongolia-air-dome-winter.md](mongolia-air-dome-winter.md) | 冬に勝つための建築（モンゴル4巡目深掘り） | 1 |
+| [new-zealand-phoenix-private-anchor.md](new-zealand-phoenix-private-anchor.md) | プロクラブは一つ、協会がその私費を国の制度に結ぶ（ニュージーランド4巡目深掘り） | 1 |
+| [ethiopia-private-academies-addis.md](ethiopia-private-academies-addis.md) | 民間アカデミーが首都に集まる（エチオピア4巡目深掘り） | 1 |
+| [east-africa-stadiums-without-engine.md](east-africa-stadiums-without-engine.md) | スタジアムは建ち、草の根のエンジンが無い（東アフリカ4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
