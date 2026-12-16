@@ -583,6 +583,9 @@
 | [australia-private-academies-two-answers.md](australia-private-academies-two-answers.md) | 民間アカデミーを囲むか締め出すか（オーストラリア6巡目） | NSWの共存とビクトリアの禁止、空白、指導者の賃金 |
 | [scotland-quota-stalls-at-the-vote.md](scotland-quota-stalls-at-the-vote.md) | 割り当ては投票で止まる（スコットランド6巡目） | U21割り当て案、クラブの抵抗、統治の構造 |
 | [wales-developers-unrewarded.md](wales-developers-unrewarded.md) | 育てた者が報われない（ウェールズ6巡目） | 補償0ポンドの批判、分類と資金、出口の経済 |
+| [ireland-money-with-governance.md](ireland-money-with-governance.md) | 金は統治の条件と一緒に来る（アイルランド6巡目） | 覚書の163条件、監査の後の投資、ブレグジット後の残留 |
+| [northern-ireland-twelve-boarders.md](northern-ireland-twelve-boarders.md) | 12人の寄宿学校（北アイルランド6巡目） | 年12人の集中、60人の観察層、資格の争奪と安全網 |
+| [poland-prize-money-for-minutes.md](poland-prize-money-for-minutes.md) | 出場に賞金をつける（ポーランド6巡目） | 若手選手2.0の賞金基金、国のプログラム、学校認証の平等 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
