@@ -272,6 +272,9 @@
 | [croatia-diaspora-network.md](croatia-diaspora-network.md) | ディアスポラの網（クロアチア3巡目深掘り） | 1 |
 | [denmark-ebedei-pipeline.md](denmark-ebedei-pipeline.md) | エベデイのパイプライン（デンマーク3巡目深掘り） | 1 |
 | [norway-godfot-theory.md](norway-godfot-theory.md) | ゴッドフォート理論（ノルウェー3巡目深掘り） | 1 |
+| [sweden-brommapojkarna-breadth.md](sweden-brommapojkarna-breadth.md) | ブロンマポイカルナ（スウェーデン3巡目深掘り） | 1 |
+| [austria-redbull-academy.md](austria-redbull-academy.md) | レッドブル・アカデミー（オーストリア3巡目深掘り） | 1 |
+| [switzerland-basel-campus.md](switzerland-basel-campus.md) | バーゼルのキャンパス（スイスDE 3巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
