@@ -389,6 +389,9 @@
 | [slovakia-trencin-philosophy-transplant.md](slovakia-trencin-philosophy-transplant.md) | 哲学の移植（スロバキア4巡目深掘り） | 1 |
 | [hungary-mtk-question-answer.md](hungary-mtk-question-answer.md) | 問いと答えの練習（ハンガリー4巡目深掘り） | 1 |
 | [romania-frf-classification-floor.md](romania-frf-classification-floor.md) | 点数で底上げする（ルーマニア4巡目深掘り） | 1 |
+| [bulgaria-ludogorets-small-town-magnet.md](bulgaria-ludogorets-small-town-magnet.md) | 小さな町から全国を集める（ブルガリア4巡目深掘り） | 1 |
+| [serbia-partizan-production-survival.md](serbia-partizan-production-survival.md) | 生産は生存の条件（セルビア4巡目深掘り） | 1 |
+| [greece-paok-football-prints.md](greece-paok-football-prints.md) | 契約でなく関係でつなぐ（ギリシャ4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
