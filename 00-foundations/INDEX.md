@@ -454,6 +454,9 @@
 | [caribbean-spanish-imported-models.md](caribbean-spanish-imported-models.md) | 野球の島々に、輸入される育成（カリブ海スペイン語圏4巡目深掘り） | 1 |
 | [andes-envigado-two-doors.md](andes-envigado-two-doors.md) | 英雄のカンテラと、二つの入口（アンデス北部4巡目深掘り） | 1 |
 | [peru-bolsa-minutos-debate.md](peru-bolsa-minutos-debate.md) | 義務の分と、自然なデビュー（ペルー・ボリビア4巡目深掘り） | 1 |
+| [chile-minutes-rule-inflation-reform.md](chile-minutes-rule-inflation-reform.md) | 分の水増しと、規則の直し方（チリ・ウルグアイ4巡目深掘り） | 1 |
+| [paraguay-cardif-shared-centre.md](paraguay-cardif-shared-centre.md) | 全クラブが通う、国の育成センター（パラグアイ4巡目深掘り） | 1 |
+| [jamaica-mount-pleasant-school-club.md](jamaica-mount-pleasant-school-club.md) | 一人の出資者が建てた、学校のあるクラブ（ジャマイカ・カリブ海英語圏4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
