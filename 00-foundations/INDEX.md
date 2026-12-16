@@ -972,6 +972,7 @@
 | [wales-sliding-scale-written-with-clubs.md](wales-sliding-scale-written-with-clubs.md) | 基準は、クラブと一緒に作る | 統一ライセンスの2部構造（義務基準の床と、全17クラブとの協働で作られた滑らかな尺度=標準2点・独自の売り3点）と、6作業部会のロードマップの第1段階としての位置、移行年の設計を置く（英語資料、10巡目深掘り） |
 | [ireland-two-hundred-fifty-at-camp.md](ireland-two-hundred-fifty-at-camp.md) | 250人を、夏に集める | ナショナル・パスウェイズ・プログラム（U-15/U-16男女の3日間全寮制合宿、夏8週間で250人超、アカデミーと草の根の両方から、エアピッチの3対3が新要素）を、選手プールを広げる器として置く（英語資料、10巡目深掘り） |
 | [northern-ireland-future-coaches-at-seventeen.md](northern-ireland-future-coaches-at-seventeen.md) | 代表の少女が、指導者を始める | Future Coaches Programme（女子U-17/U-19代表の選手が現役のうちに指導者資格を始める。FIFA奨学金が30人分を担い、国の証明からUEFAライセンスへ）を置く（英語資料、10巡目深掘り） |
+| [poland-licence-on-the-bench.md](poland-licence-on-the-bench.md) | ベンチにも、免許が要る | 資格要件の具体化（2026年9月からJunior Cの試合を率いる指導者にUEFA B必須、主指導者3人の有資格要件、初の指導者条約）と、認証の規模（約1,603校・112,348人、3段階）を置く（ポーランド語資料、10巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
