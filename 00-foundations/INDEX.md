@@ -395,6 +395,9 @@
 | [turkey-altinordu-good-person-first.md](turkey-altinordu-good-person-first.md) | 良い人、良い市民、良い選手（トルコ4巡目深掘り） | 1 |
 | [russia-krasnodar-endowment-academy.md](russia-krasnodar-endowment-academy.md) | 基金で回すアカデミー（ロシア4巡目深掘り） | 1 |
 | [ukraine-shakhtar-academy-in-exile.md](ukraine-shakhtar-academy-in-exile.md) | 亡命するアカデミー（ウクライナ4巡目深掘り） | 1 |
+| [israel-maccabi-haifa-boarding-investment.md](israel-maccabi-haifa-boarding-investment.md) | 寮費を投資に変える（イスラエル4巡目深掘り） | 1 |
+| [bosnia-sarajevo-two-tier-filter.md](bosnia-sarajevo-two-tier-filter.md) | 学校がフィルター、アカデミーが寮（ボスニア4巡目深掘り） | 1 |
+| [montenegro-fscg-generation-school.md](montenegro-fscg-generation-school.md) | 世代を丸ごと集める（モンテネグロ4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
