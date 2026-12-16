@@ -410,6 +410,9 @@
 | [georgia-gff-regional-academies-compete.md](georgia-gff-regional-academies-compete.md) | 協会のアカデミーが地方で競う（ジョージア4巡目深掘り） | 1 |
 | [armenia-benfica-borrowed-method.md](armenia-benfica-borrowed-method.md) | 国の器に世界の方法を借りる（アルメニア4巡目深掘り） | 1 |
 | [azerbaijan-gabala-fragile-light.md](azerbaijan-gabala-fragile-light.md) | 例外の灯が細る（アゼルバイジャン4巡目深掘り） | 1 |
+| [korea-dual-pathway-90-10.md](korea-dual-pathway-90-10.md) | 二つの道が合流する——90対10の原則（韓国4巡目深掘り） | 1 |
+| [china-campus-scale-coach-gap.md](china-campus-scale-coach-gap.md) | 規模が先に来て、指導者が追いつく（中国4巡目深掘り） | 1 |
+| [hongkong-accreditation-funding-link.md](hongkong-accreditation-funding-link.md) | 認定と資金を結ぶ（台湾・香港／香港4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
