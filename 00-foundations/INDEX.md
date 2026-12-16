@@ -802,6 +802,7 @@
 | [albania-substitute-must-be-young-too.md](albania-substitute-must-be-young-too.md) | 交代も、若者でなければならない | 若手先発義務に「交代も同条件の選手で」という条項を付け、ベンチの厚みまで要求する規則と測定可能な戦略（アルバニア語資料、8巡目深掘り） |
 | [lithuania-homegrown-minutes-count-double.md](lithuania-homegrown-minutes-count-double.md) | 自国育ちの1分は、2倍に数える | 若手の出場時間を倍率つきで買い取る統合プログラムと、認証・移動式指導者を束ねる技術部門の設計（リトアニア語資料、8巡目深掘り） |
 | [latvia-weekdays-together-weekends-home.md](latvia-weekdays-together-weekends-home.md) | 平日は集まり、週末は帰る | 選手をクラブから引き抜かない中央アカデミーの試行（平日は中央、週末はクラブ）を地方センターの網の上に載せる（ラトビア語資料、8巡目深掘り） |
+| [estonia-academy-as-pathfinder.md](estonia-academy-as-pathfinder.md) | 連盟のアカデミーは、見本である | 連盟アカデミーをクラブへの先導役として運営し、18〜20歳の奨学金の橋と共通哲学の策定で代表の年代をつなぐ（エストニア語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
