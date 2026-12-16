@@ -714,6 +714,7 @@
 | [armenia-benfica-academy-arrives.md](armenia-benfica-academy-arrives.md) | 借りた方法は、フランチャイズになった | ベンフィカ・アカデミーが連盟の土地に2027年開所、約1,000名・4〜17歳、2段階の建設と技術監督（アルメニア語資料、7巡目深掘り） |
 | [azerbaijan-sabah-future-talents.md](azerbaijan-sabah-future-talents.md) | 成功の賞金を、子どもの未来へ | CL成功の支援と拠出を1,000万マナトの育成資本に変え、連盟は全リーグ測定Aybolと指導者インストラクター増を進める（アゼルバイジャン語資料、7巡目深掘り） |
 | [korea-u12-integrated-future-team.md](korea-u12-integrated-future-team.md) | 12歳までは、分けない | U12は専門と生活を区別しない統合モデル、フューチャーチームと海外組トライアウト、天安の新拠点（韓国語資料、7巡目深掘り） |
+| [china-hongtu-blueprint.md](china-hongtu-blueprint.md) | 紅図計画――国が、技術の設計図を引く | 四つの優先と1-4-3-3の技術路線、五級青訓中心の網、自己推薦の窓と相対年齢への手当て（中国語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
