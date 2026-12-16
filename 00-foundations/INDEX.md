@@ -601,6 +601,9 @@
 | [montenegro-president-saw-the-ruin.md](montenegro-president-saw-the-ruin.md) | 会長自ら視察した、壊滅の現場 | 道具すらない現場を会長が公言し、連盟の学校で世代を育て、メンターの重なりで管理を届ける（モンテネグロ語資料、6巡目深掘り） |
 | [north-macedonia-playing-up-a-year.md](north-macedonia-playing-up-a-year.md) | 1学年上と、戦わせる | アカデミーの改革は継続の長さ、両アカデミーは1学年上と対戦し、国のアカデミーは学校制度の中に9つ（マケドニア語資料、6巡目深掘り） |
 | [slovenia-results-belong-to-clubs.md](slovenia-results-belong-to-clubs.md) | 結果は、クラブに任せる | サッカークラスは個人の発達だけに集中し、チームの結果はクラブの仕事、目的は人としての全体性（スロベニア語資料、6巡目深掘り） |
+| [albania-youth-on-the-bench-too.md](albania-youth-on-the-bench-too.md) | ベンチにも、若手を | 起用規則はベンチの層まで設計し、動機は収益の言葉で語られ、指導者教育は全地域で権利になる（アルバニア語資料、6巡目深掘り） |
+| [lithuania-mobile-coaches-academy.md](lithuania-mobile-coaches-academy.md) | 移動アカデミー | 連盟の指導者がアカデミーの日常に入り、認証は3,000から80,000ユーロの資金階段と一体（リトアニア語資料、6巡目深掘り） |
+| [latvia-weekdays-central-weekends-club.md](latvia-weekdays-central-weekends-club.md) | 週日は中央で、週末はクラブへ | U-14中央アカデミーの試験事業、試合形式は面積の計算で段階化し、推奨の実施は指導者と審判の教育で担う（ラトビア語資料、6巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
