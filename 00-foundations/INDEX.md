@@ -831,6 +831,7 @@
 | [kyrgyzstan-stars-went-up.md](kyrgyzstan-stars-went-up.md) | 星が、上がった | 連盟が二つ星、アカデミーが三つ星へ上がり、第二のアカデミーはスポーツカレッジに接ぎ木され、元代表が指導者課程に入る（キルギス語資料、8巡目深掘り） |
 | [mongolia-coaching-as-a-degree.md](mongolia-coaching-as-a-degree.md) | 指導者は、学士になる | 連盟と国立教育大学が指導者・マネージャーの学士課程を新設し、学位とライセンスと就職を一つの合意に束ねる（モンゴル語資料、8巡目深掘り） |
 | [new-zealand-plan-prepare-conduct-reflect.md](new-zealand-plan-prepare-conduct-reflect.md) | 計画し、準備し、行い、振り返る | 指導過程を四つの動詞で定義し、C級の認定を映像と自己評価で行う。全体枠組み2.0と新しい指導者経路が並走する（英語資料、8巡目深掘り） |
+| [ethiopia-pilot-to-system.md](ethiopia-pilot-to-system.md) | 試行を、制度に変える | 試行を実施したのが2地域だけだった事実を公表し、21都市のU-17リーグと都市ごとの発掘専門家と公表予算で恒常化を図る（アムハラ語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
