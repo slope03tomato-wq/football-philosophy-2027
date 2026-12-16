@@ -481,6 +481,9 @@
 | [japan-japans-way-versioning.md](japan-japans-way-versioning.md) | 100年計画の文書が、4年で書き換わる（日本5巡目深掘り） | 1 |
 | [usa-pay-to-play-structure.md](usa-pay-to-play-structure.md) | 払う者が残り、払えない者が消える（アメリカ5巡目深掘り） | 1 |
 | [canada-club-licensing-ladder.md](canada-club-licensing-ladder.md) | ライセンスは、階段である（カナダ英語圏5巡目深掘り） | 1 |
+| [canada-fr-sport-etudes-timetable.md](canada-fr-sport-etudes-timetable.md) | 学校の時間割が、育成の道具になる（カナダ・フランス語圏5巡目深掘り） | 1 |
+| [australia-strategy-without-implementation.md](australia-strategy-without-implementation.md) | 戦略はあるのに、同じ問いが戻ってくる（オーストラリア5巡目深掘り） | 1 |
+| [scotland-reform-names-discarded.md](scotland-reform-names-discarded.md) | 改革の名前が、次々に捨てられる（スコットランド5巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
