@@ -795,6 +795,7 @@
 | [russia-federation-pays-the-travel.md](russia-federation-pays-the-travel.md) | 連盟が、旅費を払う | ユースリーグ1,266試合の移動・宿泊・食事を連盟が中央負担する設計と、選手1人の育成費の公開、学校・幼稚園への展開（ロシア語資料、8巡目深掘り） |
 | [ukraine-family-at-thirteen.md](ukraine-family-at-thirteen.md) | 13歳で、代表の家族になる | 史上初のU-14代表を選抜のみ・名簿回転で創設し、国外に出た子どもをデータベースで追う戦争下の設計（ウクライナ語資料、8巡目深掘り） |
 | [israel-three-reports-before-a-callup.md](israel-three-reports-before-a-callup.md) | 招集の前に、報告書が3通 | 3通の報告書が積み上がるまで議論しないスカウティングの手続きと、選手をクラブから離さないセンター・寄宿の設計（ヘブライ語資料、8巡目深掘り） |
+| [bosnia-programme-three-to-seven-years.md](bosnia-programme-three-to-seven-years.md) | 育成計画書は、3年以上7年以内 | ライセンスの中核に書面の育成計画（必須項目と有効期間）を置き、ゼニツァのキャンプが濾過器として働く（ボスニア語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
