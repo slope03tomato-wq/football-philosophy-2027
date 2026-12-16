@@ -644,6 +644,7 @@
 | [angola-manifesto-mozambique-myth.md](angola-manifesto-mozambique-myth.md) | 宣言と、神話 | アンゴラの指導者の10原則は発達による評価を求め、モザンビークでは育成は指導者養成そのものだと言われる（ポルトガル語資料、6巡目深掘り） |
 | [south-africa-diski-not-fit-for-purpose.md](south-africa-diski-not-fit-for-purpose.md) | 橋は、目的に合っているか | リザーブリーグの年齢と管轄を巡る論争の裏で、無料アカデミーの持続は補償の執行に懸かる（英語資料、6巡目深掘り） |
 | [south-africa-no-follow-up.md](south-africa-no-follow-up.md) | 追跡のない育成は、育成ではない | 年代代表に6か月の空白がある追跡の不在を代表監督が名指しし、研究は指導と支援網を最重要と測る（英語資料、6巡目深掘り） |
+| [southern-africa-pathway-by-design.md](southern-africa-pathway-by-design.md) | 偶然でなく、設計で | ジンバブエは学校から全国までを標準化した経路と試合数の保証で、ザンビアは全州アカデミーとTDS専門職の公募で、才能の出現を設計の側へ寄せる（英語資料、6巡目深掘り） |
 | [zimbabwe-academies-or-structures.md](zimbabwe-academies-or-structures.md) | アカデミーか、構造か | 有料アカデミーの急増に規制と監視を求め、選考は構造を通じた同定へ、クォータはリザーブリーグへ姿を変える（英語資料、6巡目深掘り） |
 | [madagascar-selection-is-not-development.md](madagascar-selection-is-not-development.md) | 選抜は、育成ではない | TDSの漏斗は公表されたが選考の公正と漏れた者の行方が問われ、信頼は設計だけでは生まれない（フランス語資料、6巡目深掘り） |
 | [mexico-the-mine-ran-dry-again.md](mexico-the-mine-ran-dry-again.md) | 鉱山は、また枯れた | 競争の不在はクラブの計算の結果で、外国人枠と高額な売却価格が機会と出口を塞ぎ、国は学校に苗床を求める（スペイン語資料、6巡目深掘り） |

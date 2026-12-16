@@ -1422,6 +1422,7 @@
 | 2026-12-16 | 084 アンゴラ/モザンビーク（6巡目深掘り） | 00-foundations/angola-manifesto-mozambique-myth.md | ポルトガル語資料: 10原則の宣言、育成は神話、指導者養成 |
 | 2026-12-16 | 085 南アフリカ（6巡目深掘り） | 00-foundations/south-africa-diski-not-fit-for-purpose.md | 英語資料: DDC論争、年齢と管轄、補償の執行 |
 | 2026-12-16 | 086 南アフリカ（地域言語圏）（6巡目深掘り） | 00-foundations/south-africa-no-follow-up.md | 英語資料（アフリカーンス語検索実施）: 追跡の不在、経路研究 |
+| 2026-12-16 | 087 南部アフリカ英語圏（6巡目深掘り） | 00-foundations/southern-africa-pathway-by-design.md | 英語資料: ジンバブエのルーツ・インパクト（学校起点の標準化経路・最低18試合・セーフガーディング）、ザンビアFAZの5か年計画とTDS専門職公募、U-15優勝の位置づけ |
 | 2026-12-16 | 087 南部アフリカ（6巡目深掘り） | 00-foundations/zimbabwe-academies-or-structures.md | 英語資料: アカデミー規制論、選考の混沌、リザーブリーグ提案 |
 | 2026-12-16 | 088 マダガスカル（6巡目深掘り） | 00-foundations/madagascar-selection-is-not-development.md | フランス語資料: TDSの漏斗、選考の公正、落選者の行方 |
 | 2026-12-16 | 089 メキシコ（6巡目深掘り） | 00-foundations/mexico-the-mine-ran-dry-again.md | スペイン語資料: カンテラ危機、外国人枠、学校計画 |
