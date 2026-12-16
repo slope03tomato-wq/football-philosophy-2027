@@ -872,6 +872,7 @@
 | [switzerland-growth-at-record-numbers.md](switzerland-growth-at-record-numbers.md) | 記録の年に、成長を選ぶ | 連盟戦略2026-2030: 記録の数字（登録386,657人・指導者35,000人超）を土台に425,000人への成長を掲げ、隘路は指導者と審判の数だと名指しして教育の簡素化と女子U-23代表の新設を置く（ドイツ語資料、9巡目深掘り） |
 | [switzerland-flexible-admission-by-design.md](switzerland-flexible-admission-by-design.md) | 入口の条件を、意図的に曲げる | 指導者教育の入学条件に、女性指導者への2028年までの期限つき柔軟化（レガシー事業）と、現役トップ選手への円滑化された道（ただしA級の手前では12か月の主指導歴が必須に戻る）が例外として明記される設計を置く（フランス語資料、9巡目深掘り） |
 | [switzerland-ticino-centre-comes-to-the-district.md](switzerland-ticino-centre-comes-to-the-district.md) | 地域に残したまま、頂点へ近づける | 州パートナーシップの第2層として、エリートクラブが地区クラブの中に衛星センターを置き（季節26回・各回約20人、エリート側の方法論）、選手を地域に残したまま段階的に近づけ、地元指導者の教育も目的に併記する形を置く（イタリア語資料、9巡目深掘り） |
+| [japan-lower-the-coachs-door.md](japan-lower-the-coachs-door.md) | 監督の入口を一段下げる | J3監督の資格がProからAジェネラル以上へ下がり、昇格の結果を出した者はJ2で指揮しながらProを取りに行ける、結果と並走する資格の設計を置く（日本語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
