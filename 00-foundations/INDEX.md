@@ -413,6 +413,9 @@
 | [korea-dual-pathway-90-10.md](korea-dual-pathway-90-10.md) | 二つの道が合流する——90対10の原則（韓国4巡目深掘り） | 1 |
 | [china-campus-scale-coach-gap.md](china-campus-scale-coach-gap.md) | 規模が先に来て、指導者が追いつく（中国4巡目深掘り） | 1 |
 | [hongkong-accreditation-funding-link.md](hongkong-accreditation-funding-link.md) | 認定と資金を結ぶ（台湾・香港／香港4巡目深掘り） | 1 |
+| [indonesia-epa-league-spine.md](indonesia-epa-league-spine.md) | リーグを背骨にし、協会のチームを中に入れる（インドネシア4巡目深掘り） | 1 |
+| [malaysia-nfdp-national-tower.md](malaysia-nfdp-national-tower.md) | 国家が一本の塔を建てる（マレーシア4巡目深掘り） | 1 |
+| [singapore-sfa-schools-embedded.md](singapore-sfa-schools-embedded.md) | 学校の中にアカデミーを埋め込む（シンガポール4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
