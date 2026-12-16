@@ -743,6 +743,7 @@
 | [drc-monaco-method-and-first-qualification.md](drc-monaco-method-and-first-qualification.md) | 方法は輸入、選手は国産へ | U-17初の大陸予選通過とASモナコの方法論移植が並走し、発掘の公正さが国内で争われる（フランス語資料、7巡目深掘り） |
 | [mozambique-black-bulls-becomes-the-nation.md](mozambique-black-bulls-becomes-the-nation.md) | 一つのクラブが、国になる時 | ブラック・ブルズがモザンビークU-17の背骨となりポルトと結ばれる一方、アンゴラの全国選手権は基礎条件で躓く（ポルトガル語資料、7巡目深掘り） |
 | [south-africa-players-grew-chair-empty.md](south-africa-players-grew-chair-empty.md) | 選手は育ち、椅子は空だった | U-17がW杯でグループを突破する一方、技術局長の空席がTDS資金の申請を止めていた（英語資料、7巡目深掘り） |
+| [south-africa-base-built-by-brands.md](south-africa-base-built-by-brands.md) | 底辺は、ブランドが建てる | サンダウンズの全国スクール網とラ・リーガ×バフォケン共同体のアカデミーが、連盟の外で底辺と頂点を建てる（英語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
