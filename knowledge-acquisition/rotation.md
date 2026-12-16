@@ -1448,3 +1448,4 @@
 | 2026-12-16 | 097 ハイチ（6巡目追記） | 00-foundations/haiti-department-six-months-silence.md | フランス語資料: ライセンスC研修の開始と認可56団体への拡大、SLG学校アカデミーの公開選考の数字（U-13 44→25、U-15 127→33、U-17 283→33）、財団の全国発掘を既存ノートへ追記（新規ノートは作らず深掘りで対応） |
 | 2026-12-16 | 098 グリーンランド（6巡目深掘り） | 00-foundations/greenland-community-through-football.md | デンマーク語資料: KAK戦略2026-2029、共同体と指導者養成 |
 | 2026-12-16 | 090 中央アメリカ（6巡目深掘り） | 00-foundations/central-america-who-builds-the-missing-rungs.md | スペイン語資料: グアテマラの全国U-11/U-13大会とライセンス規則、エルサルバドルの基本計画（CAR・連盟アカデミー・エリート選抜）、ホンジュラスの合宿型過程、MLS回路への依存の併記 |
+| 2026-12-16 | 007 ポルトガル（4巡目ノート母国語補完） | 00-foundations/portugal-benfica-seixal-factory.md | ポルトガル語資料: FPF育成機関認証（9基準100点・2015年開始・Lei 54/2017）、Portugal Football Schoolの技術責任者教育（約600人）、セイシャル20周年の実数（選手192人・寮生76人・指導者47人・全国タイトル23）、指導者資格の二重経路とANTFの対立を追記 |
