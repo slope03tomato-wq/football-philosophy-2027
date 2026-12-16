@@ -25,6 +25,13 @@ status: active
 - ガンビア出身のジャッタはパイデを経てデンマークのヴィボーへ、サネーはチェコのバニーク・オストラヴァへ進んだ——二正面の外国側の実例
 - 女子トップチームは2025年に1部へ昇格し、男子、女子、U21、アカデミーの多層構造が一つの複合施設に同居する
 
+## エストニア語資料による補完（母国語補完）
+
+英語資料で作った本ノートに、エストニア語の原資料から国内側の仕組みの実像を足す。
+
+- 国内の正面は「買う・借りる」で回っている: パイデは国内最大のフローラから若手3名の選手権利を買い取り、フローラU-21の若手DFを期限付きで受け入れるなど、大都市のアカデミーが使い切れない若手の権利と出場機会を、小クラブが引き受ける形が繰り返し記録される。地元育成の正面は、自前の子どもを育てることと、大クラブの若手にシニアの時間を供給することの二つから成る。
+- 二正面の到達点も更新された: 2026年12月、パイデはプレミアムリーガを2位で終えたことが報じられ、新季に向けてガンビア人の若手MFと契約した——外国の正面は継続し、国内の正面の成果（上位定着）と同時に走っている。
+
 ## 競合する見解
 
 - 二正面の公言は正直だが、資源の配分では常に緊張する。外国人材の権利売却が順調な年は地元育成への投資が進み、不調な年は逆になる——持続可能性の前提そのものが、市場の波に連動する
@@ -42,4 +49,6 @@ status: active
 - Real de Banjul officially partners with Paide Linnameeskond（二正面の表明と早期スカウティングの設計）: http://realdebanjul.com/2021/06/22/real-de-banjul-officially-partners-with-paide-linnameeskond/
 - Paide Linnameeskond FC（アカデミーの発足、450名と7つの町、施設とEU資金）: https://akta.pro/company-profiles/002da35/paide-linnameeskond-fc
 - Sirje Kapper takes charge at Paide with aim to boost girls' football（女子の最初のグループと職業学校提携）: https://balticfootballnews.com/sirje-kapper-takes-charge-at-paide-with-aim-to-boost-girls-football/
+- エストニア／エストニア語。Soccernet.ee「Paide ostis Floralt kolm mängijat」（フローラから若手3名の権利を買取）: https://soccernet.ee/artikkel/paide-ostis-floralt-kolm-mangijat/teema/eesti-naiste-koondis/teema/eestlased-voorsil 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
+- エストニア／エストニア語。Soccernet.ee「Paide laenas veel ka noore floraka」（フローラU-21の若手の期限付き受け入れ）: https://soccernet.ee/artikkel/paide-laenas-veel-ka-noore-floraka/teema/eesti-naiste-koondis/teema/teema/eesti-naiste-koondis/ 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
 - ローテーション台帳 048 エストニア（4巡目深掘り）
