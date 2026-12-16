@@ -824,6 +824,7 @@
 | [iran-youngest-team-returns.md](iran-youngest-team-returns.md) | 一番下の代表が、戻ってきた | 2018年以降不在だった最年少代表を病理分析に基づいて再開し、基礎年代の指導を3年移行で専門ライセンス必須化する（ペルシア語資料、8巡目深掘り） |
 | [gulf-saudi-one-path-to-2034.md](gulf-saudi-one-path-to-2034.md) | 2034年への、一本の道 | 学校リーグ20万人から国外の仕上げまでを一本の経路として公表し、地域センター17か所と無料の段階的トライアウトで中間を埋める（アラビア語資料、8巡目深掘り） |
 | [levant-jordan-centres-three-owners.md](levant-jordan-centres-three-owners.md) | 65のセンター、3者の運営 | 有望選手センターを省・自治体・連盟の三者分担で再始動し、地域ごとの技術監督者でカリキュラムの実施を担保する一方、配置の公平が公に争われる（アラビア語資料、8巡目深掘り） |
+| [egypt-searching-for-the-next-salah.md](egypt-searching-for-the-next-salah.md) | 次のサラーを探す、国の仕組み | 省が国際的アカデミーモデルに技術を委託して5つの地域センター網を作り、連盟も8センター・10年の独自計画を並行させる（アラビア語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
