@@ -544,6 +544,9 @@
 | [dr-congo-barefoot-until-technical-test.md](dr-congo-barefoot-until-technical-test.md) | 裸足で技術試験に受かるまで（コンゴ民主共和国5巡目） | KFA：裸足の段階設計、生活の規律、後援者依存の脆さ |
 | [angola-school-without-first-team.md](angola-school-without-first-team.md) | トップチームを持たない学校（アンゴラ5巡目） | AFA：育成専門、4-3-3統一、指導者養成までが使命 |
 | [south-africa-broadcaster-built-bridge.md](south-africa-broadcaster-built-bridge.md) | 放送局が作ったリザーブリーグ（南アフリカ5巡目） | DDC：放送の商品としての接続、クラブ別の育成の個性 |
+| [south-africa-free-trials-line.md](south-africa-free-trials-line.md) | 試練は無料であるという線引き（南アフリカ現地語圏5巡目） | 招待制の発掘、有料トライアル詐欺への対抗、学校の回路 |
+| [southern-africa-bring-europe-here.md](southern-africa-bring-europe-here.md) | 欧州をアフリカへ連れてくる（南部アフリカ5巡目） | コンバインと評価センター、ポルト提携の輸入、在外回路 |
+| [madagascar-best-against-best-funnel.md](madagascar-best-against-best-funnel.md) | 最良対最良を地域から漏斗にかける（マダガスカル5巡目） | TDSの3層漏斗、カリオン改修、学業の条件、FIFA Arena |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
