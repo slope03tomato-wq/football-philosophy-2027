@@ -374,6 +374,9 @@
 | [austria-liefering-no-promotion-bridge.md](austria-liefering-no-promotion-bridge.md) | 昇格できない橋（オーストリア4巡目深掘り） | 1 |
 | [switzerland-gc-campus-vessel.md](switzerland-gc-campus-vessel.md) | キャンパスという器（スイス独語圏4巡目深掘り） | 1 |
 | [switzerland-lausanne-dual-vessel.md](switzerland-lausanne-dual-vessel.md) | クラブと州協会の二重の器（スイス仏語圏4巡目深掘り） | 1 |
+| [switzerland-partenariato-ticino-single-club.md](switzerland-partenariato-ticino-single-club.md) | 合議制から単独責任へ（スイス伊語圏4巡目深掘り） | 1 |
+| [japan-sanfrecce-mitsuya-dormitory.md](japan-sanfrecce-mitsuya-dormitory.md) | 生活を成長から分けない（日本4巡目深掘り） | 1 |
+| [usa-fc-dallas-pyramid.md](usa-fc-dallas-pyramid.md) | ピラミッドの頂点（アメリカ4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
