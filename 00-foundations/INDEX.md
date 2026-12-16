@@ -929,6 +929,7 @@
 | [ethiopia-forty-for-two-years.md](ethiopia-forty-for-two-years.md) | 40人を、2年預かる | FIFAの才能コーチが2年契約で常駐し、全国から選ばれた15歳未満の40人をCAFセンターに居住させ学校教育と並行して育てる設計（特定はリーグ連動、給与はFIFA・滞在費は連盟、アフリカで19番目）を置く（アムハラ語資料、9巡目深掘り） |
 | [tanzania-after-the-final.md](tanzania-after-the-final.md) | 決勝の後で、4つの宿題 | U-17初の決勝（セネガルにPK戦で敗北）を受けた国内紙の自己診断（基盤・国際提携・ユースリーグ・指導者教育）と、「部品はある、欠けているのは1つの仕組みへの接続」という統合の提案、外国人を道具にする3条件を置く（スワヒリ語資料、9巡目深掘り） |
 | [nigeria-no-more-thousand-boy-camps.md](nigeria-no-more-thousand-boy-camps.md) | 1000人のキャンプを、やめる | 連盟会長が公開キャンプ型の選別を名指しで否定し、U-15のゾーン選抜と14歳からの継続監視・年齢確認の厳格化へ転換する自己診断と、経路は1本の梯子ではないという明記を置く（英語資料、9巡目深掘り） |
+| [ghana-academy-inside-the-school.md](ghana-academy-inside-the-school.md) | アカデミーは、学校の中にある | エリートアカデミーを新設せず名門高校3校（北・中・南のゾーン）の中に置き、通常の時間割を先に訓練を周りに組む日常と、教育行政と協力する選抜・配置、年間約140万セディの支出の公表を置く（英語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
