@@ -254,6 +254,9 @@
 | [ecuador-idv-model.md](ecuador-idv-model.md) | IDVのモデル（エクアドル深掘り） | 1 |
 | [bolivia-tahuichi-academy.md](bolivia-tahuichi-academy.md) | タウイチ・アカデミー（ボリビア深掘り） | 1 |
 | [uruguay-baby-futbol-tabarez.md](uruguay-baby-futbol-tabarez.md) | ベビー・フットボールとタバレスの計画（ウルグアイ深掘り） | 1 |
+| [paraguay-cardif-centre.md](paraguay-cardif-centre.md) | CARDIF、競わない国のセンター（パラグアイ深掘り） | 1 |
+| [jamaica-schoolboy-football.md](jamaica-schoolboy-football.md) | スクールボーイ・フットボール（ジャマイカ深掘り） | 1 |
+| [haiti-exile-qualification.md](haiti-exile-qualification.md) | 亡命の予選（ハイチ深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
