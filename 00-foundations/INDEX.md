@@ -263,6 +263,9 @@
 | [netherlands-az-cognition-model.md](netherlands-az-cognition-model.md) | AZの認知モデル（オランダ3巡目深掘り） | 1 |
 | [england-bio-banding.md](england-bio-banding.md) | バイオバンディング（イングランド3巡目深掘り） | 1 |
 | [italy-coverciano-school.md](italy-coverciano-school.md) | コヴェルチャーノ（イタリア3巡目深掘り） | 1 |
+| [france-nantes-style.md](france-nantes-style.md) | ナントの流儀（フランス3巡目深掘り） | 1 |
+| [portugal-alcochete-one-v-one.md](portugal-alcochete-one-v-one.md) | アルコシェテ（ポルトガル3巡目深掘り） | 1 |
+| [brazil-ct-do-caju.md](brazil-ct-do-caju.md) | CT・ド・カジュー（ブラジル3巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
