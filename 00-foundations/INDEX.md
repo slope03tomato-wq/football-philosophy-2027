@@ -665,6 +665,9 @@
 | [italy-reform-in-three-phases.md](italy-reform-in-three-phases.md) | 改革は3つの段階で | 育成→橋→義務の順序で改革を設計し、低年齢の順位禁止と出場分50%保証と放映権の育成配分が並ぶ（イタリア語資料、7巡目深掘り） |
 | [germany-system-under-critique.md](germany-system-under-critique.md) | システムは、批判の下にある | NLZは際立つ選手を生まないという批判を受け、子どもフットボールの小人数形式改革で自らを作り替える（ドイツ語資料、7巡目深掘り） |
 | [germany-pipeline-kept-open.md](germany-pipeline-kept-open.md) | パイプラインは、開かれ続ける | 拠点は地元に残して上乗せし、協会の第二の層が落ちた選手を受け、評価は発達の経過で追う（ドイツ語資料、7巡目深掘り） |
+| [portugal-coach-before-player.md](portugal-coach-before-player.md) | 選手の前に、指導者を | 育成の議論は指導者から始まり、大学の二重認証と方法論の共有が質の上流を設計する（ポルトガル語資料、7巡目深掘り） |
+| [brazil-talent-without-a-school.md](brazil-talent-without-a-school.md) | 才能はある、学校が無い | 個人は生まれるが学校は無く、育成指導者は5年後の到達で評価されるべきだという診断が改革を動かす（ポルトガル語資料、7巡目深掘り） |
+| [argentina-early-debuts-late-formation.md](argentina-early-debuts-late-formation.md) | 早いデビューと、遅れる育成 | 早期売却が完了なき昇格を生み、トップが基礎の補習に追われ、監査の不在が批判の柱になる（スペイン語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
