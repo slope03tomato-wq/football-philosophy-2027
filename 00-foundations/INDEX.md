@@ -903,6 +903,7 @@
 | [finland-twenty-hours-three-thousand-minutes.md](finland-twenty-hours-three-thousand-minutes.md) | 週20時間、年3,000分 | クラブ支援の最上位区分が、アカデミー選手の週20時間以上の計画訓練と年3,000分の出場、特性テスト到達率80%（才能選手は66%）、男女各20人の指名枠、責任者の1人年分の配置までを数量の条件として買う形を置く（フィンランド語資料、9巡目深掘り） |
 | [iceland-fourteen-is-an-incentive.md](iceland-fourteen-is-an-incentive.md) | 14歳のデビューは、成功ではない | トップリーグの14〜15歳の出場が10年で4人から26人へ増えた景色を、育成の成功ではなく連帯金の年率と16歳の移籍可能年齢が生むクラブの誘因として読み、平均14分の交代出場という実態と成長期の身体の留保を併記する（英語資料、アイスランド語検索の実質資料が英語分析だった旨を明記、9巡目深掘り） |
 | [faroe-federation-builds-the-offer.md](faroe-federation-builds-the-offer.md) | 連盟が、エリートの受け皿を作る | 連盟直営の「エリート提供」が16〜20歳に国際水準の環境を2拠点で用意し、スポーツは連盟・教育は学校という分担と、代表で不在のときの両立までを協力の主題として書く形を置く（フェロー語資料、9巡目深掘り） |
+| [georgia-university-issues-the-first-licence.md](georgia-university-issues-the-first-licence.md) | 最初のライセンスは、大学が出す | 指導者教育の最初の段（D）を国立スポーツ大学が連盟との覚書で担い、射程を6〜9歳の指導に限り、UEFA Cへの接続と修了生全員の公の登録簿への掲載を制度として置く形を記す（ジョージア語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
