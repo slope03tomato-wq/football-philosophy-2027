@@ -890,6 +890,7 @@
 | [serbia-twenty-four-instructors.md](serbia-twenty-four-instructors.md) | 24人のインストラクターが国を見る | 連盟の発掘を24人の専任インストラクター組織が担い、選手像の定義、選抜試合、7日間60人・約30人スタッフの学校、名のついた発達大会の暦で観察し、ユースリーグは14→12クラブへ狭まる設計を置く（セルビア語資料、9巡目深掘り） |
 | [greece-imports-the-learning.md](greece-imports-the-learning.md) | 学び方を、輸入する | 子どもの学びの設計をアヤックスの元ユース指導者の組織と作り直し（U-8は3対3、U-10はダイヤモンドの5対5）、ベルギー式の二重のU-15代表で遅熟を受け止め、32地域連盟へ4か月で展開する構図を置く（ギリシャ語圏資料・連盟公式英語版、9巡目深掘り） |
 | [turkey-education-goes-to-the-provinces.md](turkey-education-goes-to-the-provinces.md) | 教育は地方へ出向く | 指導者教育が東部・南東部の県を巡回して周辺県の指導者を束ね、頂点ではアカデミー責任者が5モジュールの修了証課程（才能の同一性、移行）を受け、手引書が続く構図を置く（トルコ語資料、9巡目深掘り） |
+| [russia-paid-every-year.md](russia-paid-every-year.md) | 育てた指導者に、毎年届く | 育成への支払いがプロの年収への年次拠出（男子2%・女子5%）となり、公的機関では半分が指導者個人へ、退職後も請求でき毎年繰り返される設計と、学校の階層分類と段階モデルを置く（ロシア語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
