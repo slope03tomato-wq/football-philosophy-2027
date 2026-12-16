@@ -1004,6 +1004,7 @@
 | [singapore-accreditation-and-compensation.md](singapore-accreditation-and-compensation.md) | 草の根に、認定と補償を | アカデミー認定制度（3層制、基準は才能発見・指導・パフォーマンス・福利・年次評価、才能発見プログラムへの接続）と、国内移籍に適用される育成補償金（12〜21歳の年数で計算、23歳まで）を置く（英語資料、10巡目深掘り） |
 | [india-aed-and-insurance-mandatory.md](india-aed-and-insurance-mandatory.md) | AEDと保険が、必須になった | アカデミー認定で選手の福利が必須条件に格上げされた転換（AEDの備えと選手保険の義務化、安全保護・負傷予防の教育へのボーナス点、認定164申請・142認定、4〜5つ星が7から16へ倍増）を置く（英語資料、10巡目深掘り） |
 | [india-women-coaches-by-region.md](india-women-coaches-by-region.md) | 地域ごとに、女性指導者を量産する | 女性専用のAFC C級課程を地域分割で開く設計（北・東の推薦者22人をコルカタでFIFA奨学金の全額資金で実施、西・南の24人が続き、年内に約42〜44人の女性C級指導者が生まれる見込み）を置く（英語資料、10巡目深掘り） |
+| [bangladesh-registration-as-census.md](bangladesh-registration-as-census.md) | 登録が、国勢調査になる | アカデミー登録制度の蓄積（2020年開始、268の1つ星と17の2つ星、登録先の選手権に4,800人参加し35人がエリート・アカデミーへ、8管区の指導課程で550人の認定指導者）を置く（ベンガル語・英語資料、10巡目深掘り） |
 | [thailand-training-becomes-credit.md](thailand-training-becomes-credit.md) | 練習が、単位になる | 制度の外の子ども（60万人超、危険のある子130万人）を対象に、サッカーを基盤にした柔軟な教育カリキュラムと、練習・試合の経験を正式な教育の単位に振り替えるクレジット・バンクの仕組みを置く（タイ語資料、10巡目深掘り） |
 | [vietnam-teaching-the-teachers-at-home.md](vietnam-teaching-the-teachers-at-home.md) | 教える側も、自国で育てる | C級課程の全体（内容・教案・教授法）が初めてベトナム人講師のみで構築・運営された転換と、講師の国内化で外国専門家への依存を減らす設計、体育大学との共催の形を置く（ベトナム語資料、10巡目深掘り） |
 | [philippines-tutors-dont-lecture.md](philippines-tutors-dont-lecture.md) | 講師は、講義をしない | 指導者教育の方法の転換（教師中心から学習者中心へ、チューターは講義者でなく促進者とメンター、指導者は知識を発見・分析・応用する。A級は30日間180時間、評価は実技・理論・プロジェクト）を置く（英語資料、10巡目深掘り） |
