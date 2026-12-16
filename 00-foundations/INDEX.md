@@ -365,6 +365,9 @@
 | [portugal-benfica-seixal-factory.md](portugal-benfica-seixal-factory.md) | 才能工場の標準化（ポルトガル4巡目深掘り） | 1 |
 | [brazil-fluminense-xerem-futsal-gateway.md](brazil-fluminense-xerem-futsal-gateway.md) | フットサルが入口（ブラジル4巡目深掘り） | 1 |
 | [argentina-river-la-cantera-fast-track.md](argentina-river-la-cantera-fast-track.md) | 最速の昇級（アルゼンチン4巡目深掘り） | 1 |
+| [belgium-club-nxt-bridge.md](belgium-club-nxt-bridge.md) | 2部リーグという橋（ベルギー4巡目深掘り） | 1 |
+| [belgium-sl16-full-time-student.md](belgium-sl16-full-time-student.md) | フルタイムの生徒（ベルギー仏語圏4巡目深掘り） | 1 |
+| [croatia-hajduk-playgrounds.md](croatia-hajduk-playgrounds.md) | 子どもを遊び場へ返す（クロアチア4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
