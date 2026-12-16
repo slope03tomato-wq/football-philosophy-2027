@@ -404,6 +404,9 @@
 | [lithuania-zalgiris-full-pyramid.md](lithuania-zalgiris-full-pyramid.md) | 完全なピラミッドを自前で持つ（リトアニア4巡目深掘り） | 1 |
 | [latvia-rfs-school-becomes-club.md](latvia-rfs-school-becomes-club.md) | 先生と生徒がクラブになった（ラトビア4巡目深掘り） | 1 |
 | [estonia-paide-two-fronts.md](estonia-paide-two-fronts.md) | 小クラブの二正面（エストニア4巡目深掘り） | 1 |
+| [finland-ilves-mass-membership-club.md](finland-ilves-mass-membership-club.md) | 4,000人の会員制クラブ（フィンランド4巡目深掘り） | 1 |
+| [iceland-no-volunteer-coaches.md](iceland-no-volunteer-coaches.md) | ボランティア・コーチを廃止する（アイスランド4巡目深掘り） | 1 |
+| [faroe-volunteer-culture-pitches.md](faroe-volunteer-culture-pitches.md) | 村ごとにピッチ、人口の1割が選手（フェロー諸島4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
