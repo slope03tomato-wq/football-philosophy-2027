@@ -25,6 +25,14 @@ status: active
 - U17代表は2017年に欧州選手権本大会へ初出場した。UEFA加盟が1990年という若い協会にとって、世代の到達が国内の参加意欲を押し上げる
 - 2026-2030戦略は、参加の20%増（2021-2025）を土台に「量から質へ」の移行を掲げ、屋内ホールの新設と統一された育成経路を掲げる
 
+## フェロー語資料による補完（母国語補完）
+
+英語資料で作った本ノートに、フェロー語の原資料（協会公式）から、子どもの試合日の文化の層を足す。
+
+- 子どもの試合日には、観客への「読み聞かせ」がある: 協会の子ども大会の案内は、目的はプレーの喜び、仲間との結びつき、良い経験であり、学びと成長は「良く、安全で、ゆとりのある環境」で最も起きると書く。観客への注意は具体的である——子どもにプレーさせ、ピッチでの決定を子どもに委ねること。指導はコーチに任せること。失敗を許すこと、それが学び方であること。肯定的な調子でチーム全員を応援すること。そして「全員に出場時間の権利がある」こと。ボランティア文化は、親の振る舞いの規範として文章化されている。
+- 小さい試合の梯子は全国で規格化されている: 協会のピッチ寸法表では、U-7は4対4（交代3名）、小さいゴールと短い時間から始まり、U-11で7対7、U-13で8対8の半面、U-15/U-16で11対11へ上がる。人口の小さい国でも、年代ごとの形式の設計は協会が一元的に持つ。
+- 協会の運営ハンドブックには、育成計画（2021〜2026）、ユース責任者の役職、女子コーチへの支援、健康サッカーを持つクラブへの支援といった支援制度の章が並ぶ。参加率の国でも、支援の配り方は制度として書かれている。
+
 ## 競合する見解
 
 - ボランティア文化の維持と資格化の推進は、方向が逆の二つの力である。資格の要求水準を上げれば担い手が減りうる小社会で、その均衡点は制度の設計ではなく運用の知恵に委ねられる
@@ -43,4 +51,7 @@ status: active
 - How Women's U17 EURO 2025 will leave its mark in the Faroe Islands（レガシー計画と個別育成計画）: https://www.uefa.com/womensunder17/news/0299-1da8f61cd772-a8670218c0c5-1000--how-women-s-u17-euro-2025-will-leave-its-mark-in-the-far/
 - Faroe Islands savour 'dream that came earlier than expected'（人工芝の整備史とU17の初出場）: https://www.uefa.com/news-media/news/0239-0f8e51dbd5cc-7955aea43fb0-1000--faroe-islands-savour-dream-that-came-earlier-than-expected/
 - FSF Strategy 2026-2030 "Together Forward"（公式戦略。ボランティア文化の維持と質への移行）: https://www.fsf.fo/wp-content/uploads/2026/09/FSF_Strategy_2026-2030_UK_08-09-2026.pdf
+- フェロー諸島／フェロー語。FSF公式「At lesa upp til barnafótbóltskappingar」（子ども大会の案内。観客の規範と全員の出場時間）: https://www.fsf.fo/wp-content/uploads/2026/04/At-lesa-upp-til-barnafotboltskappingar.pdf 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
+- フェロー諸島／フェロー語。FSF公式「Yvirlit yvir vallarstødd」（年代別のピッチ寸法と人数の規格表）: https://www.fsf.fo/wp-content/uploads/2025/04/Vallarstoddir_Yvirlit_16-04-2025.pdf#new_tab 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
+- フェロー諸島／フェロー語。FSF「Leiðsluhandbók 2023」（運営ハンドブック。育成計画と支援制度）: https://www.fsf.fo/wp-content/uploads/2023/03/Leidsluhandbok_FSF_08-03-2023_WEB.pdf 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
 - ローテーション台帳 051 フェロー諸島（4巡目深掘り）
