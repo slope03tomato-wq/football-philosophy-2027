@@ -344,6 +344,9 @@
 | [mozambique-black-bulls-dragon-force.md](mozambique-black-bulls-dragon-force.md) | ドラゴン・フォースの再来（モザンビーク3巡目深掘り） | 1 |
 | [south-africa-stellenbosch-ten-keys.md](south-africa-stellenbosch-ten-keys.md) | 10の鍵（南アフリカ英語圏3巡目深掘り） | 1 |
 | [south-africa-ubuntu-dual-dream.md](south-africa-ubuntu-dual-dream.md) | 二重の夢（南アフリカ現地語圏3巡目深掘り） | 1 |
+| [zimbabwe-aces-education-condition.md](zimbabwe-aces-education-condition.md) | 教育は条件である（ジンバブエ3巡目深掘り） | 1 |
+| [madagascar-antsika-closure-bilan.md](madagascar-antsika-closure-bilan.md) | 閉校の収支（マダガスカル3巡目深掘り） | 1 |
+| [mexico-atlas-academia-captains.md](mexico-atlas-academia-captains.md) | アカデミーはキャプテンを作る（メキシコ3巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
