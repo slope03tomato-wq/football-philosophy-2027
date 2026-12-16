@@ -25,6 +25,14 @@ status: active
 - HAGLは最初の入校生のほぼ全員をトップチームに昇格させてリーグで起用した（2015年頃）——アカデミーの世代を丸ごとトップに載せる大胆な接続の実験だった
 - 年代別代表の顔ぶれの約6割は、PVF、HAGL、ベッテル、ハノイのいずれかの出身で占められる
 
+## ベトナム語資料による補完（母国語補完）
+
+英語資料で作った本ノートに、ベトナム語の分析から詰まりの測定を足す。
+
+- 卒業生の追跡が、詰まりを数字にした: ベトナム語の10年分析は、主要アカデミーの卒業生320名（正規の訓練2年以上、18歳以降に卒業）を追跡した。Vリーグ1で50試合に届いたのは18%だけ、34%はVリーグ2や1部相当でプレーし、41%は24歳前にプロサッカーを離れた。100試合に届いたのは7名（2.2%）である。
+- 投資の偏りは年齢にある: 4つの制度はいずれも12〜16歳に厚く投資し、17〜21歳には薄い、と同分析は指摘する。17〜20歳で6か月を超える実戦の中断があった選手は、50試合到達の確率が27%下がった。卒業生はベンチに座るか、競争の質の低いユース大会でプレーし、キャリアの最も重要な2〜3年を「来ない機会を待って」過ごす。全国ユース選手権は3段階（U17・U19・U21）で、1シーズン10〜14試合である。
+- 訓練量の差も測られている: PVFの訓練生は1日平均5.5時間ピッチに立つのに対し、HAGL-JMGは伝統的なフランス式で約4.2時間——差は年約400時間、7年の周期で約2,800時間に積み上がる。別の追跡では、主要アカデミーのU19選手42名のうち、2シーズン後にVリーグ1・2で500分以上の出場があったのは11名（26%）、レギュラーの目安とされる1,500分を超えたのは4名（9.5%）だった。Vリーグ1の監督の平均在任は約14か月で、若手を待つ時間の短さも背景にある。
+
 ## 競合する見解
 
 - 詰まりの原因として、外国籍選手の枠が得点を決めるポジション（CF、攻撃的MF、CB）に使われ若手の席を塞ぐこと、実戦的なリザーブリーグの不在が挙げられる。アカデミーの質の問題でなく、出口の設計の問題だという見方である
@@ -43,4 +51,6 @@ status: active
 - Excavating Talent: An In-Depth Analysis of Vietnam's Youth Football Development System（継続率の比較、様式の数値）: https://www.designwithabandon.com/en/quanvot/e1bc09eab84f2246.html
 - Youth Development in Vietnam: Academies and the Pathway to the National Team（PVFの雛形効果、ソンラム・ゲアンの型）: https://www.dullr.com/youth-development-vietnam-academies.html
 - Beneath the V.League Table: Vietnam's Academy System and the Missing Minutes（出場時間の曲線と3つの関門）: https://www.designwithabandon.com/en/bongda/cdf12b7b94210f66.html
+- ベトナム／ベトナム語。「Bóng đá trẻ Việt Nam: Mười năm nhìn lại những mảnh ghép chưa thành hình」（卒業生320名の追跡、17〜21歳への投資の薄さ、中断の影響）: https://www.lenoxsalons.com/bongda/3452292d1d64cdb0.html 、取得日 2026-12-16。出典の別: 理論解説（母国語補完）
+- ベトナム／ベトナム語。「Archaeology of Vietnamese Academies: The Dark Tunnels from PVF to the V.League Spotlight」（訓練時間の差、U19選手42名の追跡、監督の在任）: https://www.ussrangercv61.org/en/c/a51cbde45b9a53b6.html 、取得日 2026-12-16。出典の別: 理論解説（母国語補完）
 - ローテーション台帳 062 ベトナム（4巡目深掘り）
