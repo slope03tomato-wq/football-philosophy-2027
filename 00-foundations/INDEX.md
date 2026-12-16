@@ -487,6 +487,9 @@
 | [wales-funding-follows-quality.md](wales-funding-follows-quality.md) | 資金は、トップの成功でなく育成の質に付ける（ウェールズ5巡目深掘り） | 1 |
 | [ireland-debt-decides-development.md](ireland-debt-decides-development.md) | 借金が、育成の設計を決める（アイルランド5巡目深掘り） | 1 |
 | [northern-ireland-jd-academy-residential-pathway.md](northern-ireland-jd-academy-residential-pathway.md) | 小さな協会の、一つの旗艦（北アイルランド5巡目深掘り） | 1 |
+| [poland-stars-move-state-money.md](poland-stars-move-state-money.md) | 星が、国の金を動かす（ポーランド5巡目深掘り） | 1 |
+| [czechia-borrowed-years-return.md](czechia-borrowed-years-return.md) | 14歳で借りられ、16歳で戻る（チェコ5巡目深掘り） | 1 |
+| [slovakia-data-profile-selection.md](slovakia-data-profile-selection.md) | 選手の姿を、データの輪郭で描く（スロバキア5巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
