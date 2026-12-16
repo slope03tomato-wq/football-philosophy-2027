@@ -535,6 +535,9 @@
 | [central-asia-fifa-scaffold-deepens.md](central-asia-fifa-scaffold-deepens.md) | FIFAの足場が国の才能識別を置き換える（中央アジア5巡目） | キルギスFIFA認定アカデミー、タジキスタン地域寄宿制の目標、機会の平等 |
 | [mongolia-team-in-every-school.md](mongolia-team-in-every-school.md) | 全ての学校にチームをという順序（モンゴル5巡目） | AFCシルバー認定、教師を指導者に、国家事業Public Football |
 | [new-zealand-sell-to-sustain.md](new-zealand-sell-to-sustain.md) | 育てて売るがクラブの土台である（ニュージーランド5巡目） | フェニックス：出場時間の3割超、突破前の準備期間、協会との提携 |
+| [ethiopia-academies-without-model.md](ethiopia-academies-without-model.md) | アカデミーはあるがモデルがない（エチオピア5巡目） | 国家モデルの不在という専門家診断、旅2029事業、U-17の22年ぶり出場 |
+| [east-africa-fee-academy-and-game-teacher.md](east-africa-fee-academy-and-game-teacher.md) | 有料の国際アカデミーとゲームが先生の草の根（東アフリカ5巡目） | TTAの4コーナー設計、ムワンザの草の根、出口の商品化 |
+| [nigeria-age-honesty-foundation.md](nigeria-age-honesty-foundation.md) | 年齢の正直さが育成の土台である（ナイジェリア5巡目） | アカデミカルズの資格設計、MRIとNIN検証、良いアカデミーの見分け方 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
