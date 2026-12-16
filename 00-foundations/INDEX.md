@@ -466,6 +466,9 @@
 | [germany-forms-grow-like-shoes.md](germany-forms-grow-like-shoes.md) | 靴のように、子と育つ形式（ドイツ5巡目深掘り） | 1 |
 | [germany-volunteer-coach-economy.md](germany-volunteer-coach-economy.md) | 21.8億ユーロの無償労働と、指導者不足（ドイツ地域圏5巡目深掘り） | 1 |
 | [portugal-courage-not-taught.md](portugal-courage-not-taught.md) | 抜く勇気を、教えないものとして守る（ポルトガル5巡目深掘り） | 1 |
+| [brazil-ideal-profile-who-decides.md](brazil-ideal-profile-who-decides.md) | 理想の型を、誰が決めるのか（ブラジル5巡目深掘り） | 1 |
+| [argentina-selling-fast-rushes-formation.md](argentina-selling-fast-rushes-formation.md) | 早く売ることが、育成を急がせる（アルゼンチン5巡目深掘り） | 1 |
+| [belgium-reform-from-data.md](belgium-reform-from-data.md) | データから始まった改革（ベルギー・オランダ語圏5巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
