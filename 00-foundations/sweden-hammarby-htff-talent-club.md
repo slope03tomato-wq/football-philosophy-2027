@@ -18,6 +18,15 @@ status: active
 - 親クラブ側の編成は、役割の型で設計される。技術責任者の言葉では、編成は「経済的な産出を必要としない核の選手」「スポーツと経済の両方の価値を持つ成長選手」「将来の選手」「控えの選手」に分けられ、若手に前年ベンチだった選手へ機会を与えることが戦略とされる。HTFFはその「将来の選手」が試合経験を得る場所として接続する
 - プロセスは、それに従うことでのみ評価できる、が親クラブの標語である。指標が悪く見える時期（2024年序盤の5試合で3敗）でも、若手へ機会を与える方針を崩さず、そのシーズンを2位で終えた経緯が記録される
 
+## スウェーデン語資料による補完（母国語補完）
+
+英語資料で作った本ノートに、スウェーデン語の原資料から来歴と現況を足す。
+
+- 橋は三代目である: 初代は2002年、下部リーグのクラブの参加枠の譲渡で生まれ（他クラブの抗議は協会に退けられた）、2011年に解散してU-21へ置き換わった。二代目は2016年にユースの延長として復活し（各年代にアカデミーチームを2つ持てるようにする狙い）、シニアチームは2019年に下部クラブの枠を引き継いで再開した。現在の三代目は2021年、経営難のIKフレイとの取り決め（スポンサーが債務を肩代わりし、運営法人の主導権を得る。フレイ側は旧HTFFの枠を受け継ぐ）で成立し、名称はストックホルム協会との調整を経て確定した。別法人の橋は、発明というより、枠の譲渡と法人の組み替えを重ねてきた歴史の産物である。
+- 親クラブの育成は物差しでも測られる: スウェーデン・エリートサッカー（SEF）のアカデミー認証2025年で、ハンマルビーは7つ星中6つ星、総合点は7,334点から8,055点へ上がり、参加31クラブ中4位だった（2026年1月公表）。
+- 橋の先の接続が組織の課題として残る: 2027年に向けた再編では、男子アカデミーの責任者が男子トップ側の発達責任者へ移り、アカデミーからトップリーグへの移行の改善が明示の任務になった。橋（HTFF）を作ることと、アカデミー→HTFF→トップの接続を一人の責任で見ることは、別の設計として積み重なっている。
+- 学業との両立の器は古くからある: 2007年にはハーニンゲの高校と組んだ「ハンマルビー・アカデミ」が始まり、13の高校課程とエリート練習を組み合わせ、各選手に個別計画で学業とサッカーの均衡を取らせる設計が公表されていた。
+
 ## 競合する見解
 
 この形は「クローンクラブ」論争の中心にある。サポーター団体はIKフレイの改名とハンマルビーとの結びつきに反対を表明した。スウェーデン協会の調査は2025年の中間報告で、クローンクラブは国内外の規則と矛盾すると結論し、段階的な廃止を提案した（規則に適合する代替としてセカンドチームも検討され、最終報告は2026年とされる）。橋としての有効性（3部での実戦、ローンの柔軟性）と、競技の公正・クラブの独立性という原則は、ここでは決着させず併記する。設計の存続そのものが制度の判断に委ねられている点が、この停車地の留保である。
@@ -33,4 +42,8 @@ status: active
 - スウェーデン／英語。Wikipedia「Hammarby Talang FF」: https://en.wikipedia.org/wiki/Hammarby_Talang_FF 、取得日 2026-12-16。出典の別: 実践解説
 - スウェーデン／英語。Edgepedia「Hammarby Fotboll（HTFF and the clone-club question）」: https://www.edgepedia.org/hammarby-fotboll 、取得日 2026-12-16。出典の別: 実践解説
 - スウェーデン／英語。Soccermatics「The only way to evaluate your process is to follow it（Adrian von Heijne, Hammarby）」: https://soccermatics.medium.com/the-only-way-to-evaluate-your-process-is-to-follow-it-d1605a75cdfd 、取得日 2026-12-16。出典の別: 実践解説
+- スウェーデン／スウェーデン語。スウェーデン語版ウィキペディア「Hammarby TFF」（三代の来歴）: https://sv.wikipedia.org/wiki/Hammarby_TFF 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
+- スウェーデン／スウェーデン語。Nyfiken På「Hammarby TFF: lag och tävlingar, fakta och historia」: https://kaspersennyfikenpa.se/wiki/lag-och-tavlingar/hammarby-tff/ 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
+- スウェーデン／スウェーデン語。Fotbollnews「KLART: Hammarby gör stora förändringar」（2027年再編とSEF認証6つ星）: https://www.fotbollnews.se/nyhet/1381231/klart-hammarby-gor-stora-forandringar/ 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
+- スウェーデン／スウェーデン語。ハーニンゲ市プレスリリース「Nu startar Hammarby Akademi i Haninge kommun」（2007年）: https://www.mynewsdesk.com/se/haninge_kommun/pressreleases/nu-startar-hammarby-akademi-i-haninge-kommun-126283 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
 - ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地015 スウェーデン 4巡目深掘り、型②実践解説）
