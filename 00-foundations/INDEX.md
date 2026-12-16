@@ -761,6 +761,7 @@
 | [italy-world-champions-no-seats.md](italy-world-champions-no-seats.md) | 17歳で世界一、20歳で居場所なし | U-17W杯優勝とセリエAでの席のなさの同居は、生産でなく変換（契約・会計・大会の入口）の失敗である（イタリア語資料、8巡目深掘り） |
 | [germany-competition-by-design.md](germany-competition-by-design.md) | 競争は、設計で足す | U-17カップ新設（非NLZクラブのホーム権）とCL型リーグ、移籍・補償ルールによる滞留の誘導が、競争と安定を使い分ける（ドイツ語資料、8巡目深掘り） |
 | [germany-association-keeps-structure.md](germany-association-keeps-structure.md) | 協会は、構造を変えないと言った | BFVが16の協会センターの継続を宣言し、二度目の入口と二層の州選抜、審判NLZまで同じ機械で回す（ドイツ語資料、8巡目深掘り） |
+| [portugal-coaches-climb-with-generation.md](portugal-coaches-climb-with-generation.md) | 監督は、世代と一緒に上がる | FPFの下部代表監督人事は、成果での昇格・世代への伴走・プールへの残留・機能する部分の続投で読める（ポルトガル語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
