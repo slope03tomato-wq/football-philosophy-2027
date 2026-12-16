@@ -819,6 +819,7 @@
 | [vietnam-foreign-hands-patience.md](vietnam-foreign-hands-patience.md) | 外国人への委託は、辛抱とセットで | 年代別代表と育成センターの技術責任者を外国人専門家に長く託し、地元とのペアと連盟自身の辛抱を戦略とする（ベトナム語資料、8巡目深掘り） |
 | [philippines-build-pitches-first.md](philippines-build-pitches-first.md) | まず、ピッチを建てる | 草の根の最大の課題はインフラという診断の下、単価を公表した全国ピッチ建設と、記録の習慣を作る初の全国ユースリーグを進める（英語資料、8巡目深掘り） |
 | [india-thirty-five-million-denominator.md](india-thirty-five-million-denominator.md) | 3,500万人という分母 | 草の根の関与目標3,500万人と発掘の評価実数12,000人の落差を漏斗として読み、民間財団の公式育成パートナー参入を記録する（英語資料、8巡目深掘り） |
+| [india-bengal-no-recommendations.md](india-bengal-no-recommendations.md) | 推薦は、禁止である | 私人発意の寄宿制アカデミーが縁故と推薦の禁止を設立原則に置き、州の周縁から60人を元代表のスカウト網で掘る（ベンガル語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
