@@ -592,6 +592,9 @@
 | [romania-where-the-child-gets-lost.md](romania-where-the-child-gets-lost.md) | 子どもは、どこで失われるか | 分類は58から130クラブへ成熟、それでも親が資金を出す民間アカデミーの正直さと早期流出が問われる（ルーマニア語資料、6巡目深掘り） |
 | [bulgaria-registered-but-unused.md](bulgaria-registered-but-unused.md) | 登録はされても、使われない | U21は登録の22%で出場の12%、初の全国分類監査は哲学まで見て、現場は統一プログラムの不在を訴える（ブルガリア語資料、6巡目深掘り） |
 | [serbia-coaches-cannot-live.md](serbia-coaches-cannot-live.md) | 指導者が、生活できない | ユース指導者は無登録・掛け持ちで先生は忘れられた職業、戦略は月例の合同訓練と配分の処方で実装する（セルビア語資料、6巡目深掘り） |
+| [greece-rebirth-implemented-locally.md](greece-rebirth-implemented-locally.md) | 再生は、地方から実装する | アナゲニシは発表前に32協会・20都市で実施済み、実装者はベルギーから、運営原則は役割と規範の規則書で降りる（ギリシャ語資料、6巡目深掘り） |
+| [turkey-federation-pays-the-coaches.md](turkey-federation-pays-the-coaches.md) | 義務化の次は、指導者を連盟が雇う | アカデミー義務化に220人の指導者養成と6か月の給与負担、底辺は教師を指導者にする（トルコ語資料、6巡目深掘り） |
+| [russia-eight-million-from-kindergarten.md](russia-eight-million-from-kindergarten.md) | 幼稚園から始める800万人 | 戦略は人口の数字で書かれ、入口は幼稚園、指導者ライセンス13,000件が国の指標になる（ロシア語資料、6巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
