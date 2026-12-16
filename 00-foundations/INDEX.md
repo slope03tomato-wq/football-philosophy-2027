@@ -904,6 +904,7 @@
 | [iceland-fourteen-is-an-incentive.md](iceland-fourteen-is-an-incentive.md) | 14歳のデビューは、成功ではない | トップリーグの14〜15歳の出場が10年で4人から26人へ増えた景色を、育成の成功ではなく連帯金の年率と16歳の移籍可能年齢が生むクラブの誘因として読み、平均14分の交代出場という実態と成長期の身体の留保を併記する（英語資料、アイスランド語検索の実質資料が英語分析だった旨を明記、9巡目深掘り） |
 | [faroe-federation-builds-the-offer.md](faroe-federation-builds-the-offer.md) | 連盟が、エリートの受け皿を作る | 連盟直営の「エリート提供」が16〜20歳に国際水準の環境を2拠点で用意し、スポーツは連盟・教育は学校という分担と、代表で不在のときの両立までを協力の主題として書く形を置く（フェロー語資料、9巡目深掘り） |
 | [georgia-university-issues-the-first-licence.md](georgia-university-issues-the-first-licence.md) | 最初のライセンスは、大学が出す | 指導者教育の最初の段（D）を国立スポーツ大学が連盟との覚書で担い、射程を6〜9歳の指導に限り、UEFA Cへの接続と修了生全員の公の登録簿への掲載を制度として置く形を記す（ジョージア語資料、9巡目深掘り） |
+| [armenia-numbers-contested.md](armenia-numbers-contested.md) | 選挙で、数字が競われる | 連盟会長選挙で両候補が現状値つきの数値公約（子ども16,000→20,000人、ピッチ300面、国外でプレーする自国育ち7〜8人の4倍など）と毎年の報告を競い、争点が検証可能性へ移る景色を置く（アルメニア語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
