@@ -838,6 +838,7 @@
 | [cameroon-nineteen-sixty-seven-coaches.md](cameroon-nineteen-sixty-seven-coaches.md) | 1,967人の指導者、3年ごとの更新 | 指導者養成の実績を数で公表し（2023–26年1,967人）、C級の地方開催と2030年3,000人の目標、2027年からの再研修義務化と教員への拡張を置く（フランス語資料、8巡目深掘り） |
 | [senegal-womens-roadmap-885-million.md](senegal-womens-roadmap-885-million.md) | 8億8,500万の、女子の設計図 | 女子の3年ロードマップが内訳つき予算と人数目標（養成415人・発掘1,500人）、5地域から全14地域への段階展開で示され、アカデミーの民間リーグが競争の量を供給する（フランス語資料、8巡目深掘り） |
 | [dr-congo-ninety-percent-lost.md](dr-congo-ninety-percent-lost.md) | 90%が失われる、という自己診断 | 新連盟が才能の約90%が指導の欠如で失われるという自己診断を示し、全州への州技術局長と全国学校選手権、年200万ドルの支援で応える2026–2030計画を置く（フランス語資料、8巡目深掘り） |
+| [mozambique-seventy-six-year-old-coach.md](mozambique-seventy-six-year-old-coach.md) | 76歳の指導者、国中を回る | 史上初のU-17W杯出場の方法（国中を回る観察、意思決定と空間の読みを含む評価軸、教育的な指導観）と、成果を恒常的な発掘構造への投資に変えるべきだという監督と大統領の一致を置く（ポルトガル語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
