@@ -329,6 +329,9 @@
 | [egypt-mokawloon-star-making.md](egypt-mokawloon-star-making.md) | 星を作る（エジプト3巡目深掘り） | 1 |
 | [morocco-womens-system.md](morocco-womens-system.md) | 女子のシステム（モロッコ3巡目深掘り） | 1 |
 | [israel-maccabi-haifa-kfar-galim.md](israel-maccabi-haifa-kfar-galim.md) | 50%は自前（イスラエル3巡目深掘り） | 1 |
+| [uzbekistan-pakhtakor-factory.md](uzbekistan-pakhtakor-factory.md) | サッカー工場（ウズベキスタン3巡目深掘り） | 1 |
+| [kazakhstan-kairat-two-way.md](kazakhstan-kairat-two-way.md) | カイラト・アカデミー（カザフスタン3巡目深掘り） | 1 |
+| [kyrgyzstan-dordoi-dusty-pitch.md](kyrgyzstan-dordoi-dusty-pitch.md) | ドルドイの土のピッチ（キルギス3巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
