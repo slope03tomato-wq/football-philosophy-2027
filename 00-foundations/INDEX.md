@@ -595,6 +595,9 @@
 | [greece-rebirth-implemented-locally.md](greece-rebirth-implemented-locally.md) | 再生は、地方から実装する | アナゲニシは発表前に32協会・20都市で実施済み、実装者はベルギーから、運営原則は役割と規範の規則書で降りる（ギリシャ語資料、6巡目深掘り） |
 | [turkey-federation-pays-the-coaches.md](turkey-federation-pays-the-coaches.md) | 義務化の次は、指導者を連盟が雇う | アカデミー義務化に220人の指導者養成と6か月の給与負担、底辺は教師を指導者にする（トルコ語資料、6巡目深掘り） |
 | [russia-eight-million-from-kindergarten.md](russia-eight-million-from-kindergarten.md) | 幼稚園から始める800万人 | 戦略は人口の数字で書かれ、入口は幼稚園、指導者ライセンス13,000件が国の指標になる（ロシア語資料、6巡目深掘り） |
+| [ukraine-two-hundred-reviewed.md](ukraine-two-hundred-reviewed.md) | 200人を見た冬 | U-14を加えた3年齢同時の選抜合宿、身体で劣る選手を追い続ける方針、哲学と研修で作る統一システム（ウクライナ語資料、6巡目深掘り） |
+| [israel-eyes-to-the-periphery.md](israel-eyes-to-the-periphery.md) | 国の端まで、目を行き届かせる | 選抜は人脈から報告3本の手続きへ、スカウト網は周辺地域とアラブ社会へ、短期と寄宿の二段の育成（ヘブライ語資料、6巡目深掘り） |
+| [bosnia-licence-staircase.md](bosnia-licence-staircase.md) | 資格の階段を、毎年上げる | 指導者資格を予告つきで年度ごとに引き上げ、国外育ちの代表が国内への鏡になる（ボスニア語資料、6巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
