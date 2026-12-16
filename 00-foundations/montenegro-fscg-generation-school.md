@@ -25,6 +25,14 @@ status: active
 - 第2世代（2008年生まれ）の招集は27名で、カデット代表の候補として編成された。第1世代は欧州カデット選手権の出場権にあと一歩まで迫った
 - スタリ・アエロドロムの卒業生はツルヴェナ・ズヴェズダ、ディナモ・ザグレブ、ブドゥチノスト等へ進み、地域の大クラブとの協力関係がスカウトの目と共に機能している
 
+## モンテネグロ語資料による補完（母国語補完）
+
+英語資料で作った本ノートに、現地語の原資料から到達点の層を足す。
+
+- 世代集中の成果が、数字でなく名簿で示された: U-17欧州選手権とカタールでのU-17ワールドカップに臨んだ代表の名簿には、郊外のFKスタリ・アエロドロムのパイオニアチーム（2年前に国内優勝）で共に育った8名が入った。うち3名は今も同クラブに属し、5名はツルヴェナ・ズヴェズダ、ディナモ・ザグレブ、ブドゥチノスト等へ進んだ。協会の世代スクールと郊外の小さな学校が、同じ世代の上で重なって機能したことが、代表の編成で確認できる。
+- 協会スクールの包みは代表チームの仕様である: 第2世代のスタッフは、セレクターの下にアシスタント2名、GKコーチ、コンディショニングコーチ、医師、フィジオ、用具担当、チームマネージャーを置く。平日に協会、試合はクラブという二重所属の内側で、子どもは代表の専門職の束に触れる。
+- 郊外の学校はさらに広がった: 在籍は約600名の少年に加えて、昨夏から女子の部門が始まり（著名な元代表選手が率い、すでに約40名）、子どもは国内各地から通う。創設者は「協会からは最大限の支援を受けた。次は市と国が私たちの道のり——郊外のクラブから首都の主要クラブへ——を認め、1面のピッチからの拡張を助けてほしい」と述べ、トップチームは「今はやや後回し」と認める。成果の次の制約は、やはり施設と公的な認知である。
+
 ## 競合する見解
 
 - 世代集中型は、人口の小さい国では合理的な一方、「選ばれた世代」の外側の選手の動機と機会を痩せさせる。代表の成果が出れば正当化されるが、出なければ集中の失敗は国全体の失敗になる
@@ -43,4 +51,6 @@ status: active
 - FK Stari Aerodrom: From suburbs to the world football stage in 11 years（郊外クラブの到達と1面のピッチ）: https://en.vijesti.me/amp/835829/fk-old-airport-in-11-years-from-suburbs-to-world-football-stage
 - Developing football in Montenegro（UEFA。HatTrickのピッチ供給とスクールの位置づけ）: https://www.uefa.com/nationalassociations/mne
 - Camp FSCG（協会キャンプの共有基盤）: https://en.wikipedia.org/wiki/Camp_FSCG
+- モンテネグロ／モンテネグロ語。Vijesti「FK Stari aerodrom: Za 11 godina od predgrađa do svjetske fudbalske pozornice」（同じパイオニアチームから8名が代表へ、女子部門の開始、拡張の要望）: https://www.vijesti.me/amp/835829/fk-stari-aerodrom-za-11-godina-od-predgradja-do-svjetske-fudbalske-pozornice 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
+- モンテネグロ／モンテネグロ語。CdM「Druga generacija Škole fudbala FSCG počela sa treninzima」（第2世代27名とスタッフの構成）: https://www.cdm.me/sport/fudbal/druga-generacija-skole-fudbala-fscg-pocela-sa-treninzima/ 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
 - ローテーション台帳 042 モンテネグロ（4巡目深掘り）
