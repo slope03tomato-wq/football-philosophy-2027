@@ -359,6 +359,9 @@
 | [spain-villarreal-cornerstone.md](spain-villarreal-cornerstone.md) | プロジェクトの礎石（スペイン4巡目深掘り） | 1 |
 | [germany-freiburg-continuity-school.md](germany-freiburg-continuity-school.md) | 継続性という方法（ドイツ4巡目深掘り） | 1 |
 | [netherlands-sparta-people-first.md](netherlands-sparta-people-first.md) | 人を育てる、専門はサッカー（オランダ4巡目深掘り） | 1 |
+| [england-crewe-virtuous-circle.md](england-crewe-virtuous-circle.md) | 好循環の設計（イングランド4巡目深掘り） | 1 |
+| [italy-empoli-much-with-little.md](italy-empoli-much-with-little.md) | 少ないもので多くを行う（イタリア4巡目深掘り） | 1 |
+| [france-rennes-ranked-first.md](france-rennes-ranked-first.md) | 3年連続1位の物差し（フランス4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
