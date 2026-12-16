@@ -935,6 +935,7 @@
 | [south-africa-state-three-pillars.md](south-africa-state-three-pillars.md) | 国家は、3つの柱で支える | スポーツ省が議会答弁で示す国のパイプライン（学校スポーツ＝大衆参加の土台、州アカデミー＝約4,000人の支援、地域クラブ1,608の持続の層）と、農村への焦点、連盟の層との重なりを置く（アフリカーンス語検索・英語資料、9巡目深掘り） |
 | [zimbabwe-by-design-not-chance.md](zimbabwe-by-design-not-chance.md) | 偶然でなく、設計で | 銀行の20万ドルで作られた全国標準化ジュニアリーグ（U-14/U-16男女、全州）の設計＝5か月の事前特定、学校を才能の孵化センターとする教育省との覚書、教員へのCAF D課程と審判研修を置く（英語資料、9巡目深掘り） |
 | [madagascar-school-intelligence-feeds-game.md](madagascar-school-intelligence-feeds-game.md) | 学校の知性が、ゲームの知性を養う | カリオンのTDSにおける教育の doctrine（学業のまじめさが選考基準、退所後の追跡の約束、約200セッション・37試合の量を理解の手段とする考え方）を置く（フランス語資料、9巡目深掘り） |
+| [mexico-legacy-not-in-stadiums.md](mexico-legacy-not-in-stadiums.md) | 遺産は、スタジアムに残らない | W杯2026の遺産を育成の網と定義して大統領の前で正式化した全国計画（1本の育成の道の公表、プロ構造の実数＝290の下部クラブ・育成選手15,900人超・723アカデミー、経済的離脱への奨学金）を置く（スペイン語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
