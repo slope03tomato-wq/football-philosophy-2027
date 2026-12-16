@@ -757,6 +757,7 @@
 | [greenland-dream-dead-end-development-continues.md](greenland-dream-dead-end-development-continues.md) | 夢の行き止まりで、育成は続く | CONCACAF加盟が満場一致で却下されても、人口の1割が選手登録しフットサルとホールで日常が厚くなる（英語資料、7巡目深掘り） |
 | [spain-earlier-detection-u14-circle.md](spain-earlier-detection-u14-circle.md) | 弱点は、下のカテゴリーにあった | RFEFがU-17の準備不足を診断し、U-14で50人の圏と下部カテゴリーの量増で直す（スペイン語資料、8巡目深掘り） |
 | [france-stars-for-schooling.md](france-stars-for-schooling.md) | 星は、学業にもつく | 大臣認可とDTNの5基準格付け（学業を含む）、憲章による契約とCAP、子どもの移動制限が制度の骨格になる（フランス語資料、8巡目深掘り） |
+| [france-volunteer-licence-economy.md](france-volunteer-licence-economy.md) | ボランティアには、ライセンスがある | 手伝う人のための安いライセンスと取得競争、連盟→地区→クラブの連帯金、地区負担の初回資格が草の根を制度化する（フランス語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
