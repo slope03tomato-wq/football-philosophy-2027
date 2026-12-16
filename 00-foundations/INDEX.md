@@ -383,6 +383,9 @@
 | [scotland-celtic-school-partnership.md](scotland-celtic-school-partnership.md) | 学校に練習を持ち込む（スコットランド4巡目深掘り） | 1 |
 | [wales-swansea-school-learning-club.md](wales-swansea-school-learning-club.md) | 学校から学ぶクラブ（ウェールズ4巡目深掘り） | 1 |
 | [ireland-rovers-funding-invention.md](ireland-rovers-funding-invention.md) | 資金の発明とその境界（アイルランド4巡目深掘り） | 1 |
+| [northern-ireland-ifa-leaving-pathway.md](northern-ireland-ifa-leaving-pathway.md) | 離れるための育成（北アイルランド4巡目深掘り） | 1 |
+| [poland-lech-measure-and-promote.md](poland-lech-measure-and-promote.md) | 測って、上げる（ポーランド4巡目深掘り） | 1 |
+| [czechia-slavia-education-ladder.md](czechia-slavia-education-ladder.md) | 教育のはしご（チェコ4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
