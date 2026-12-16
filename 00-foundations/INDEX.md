@@ -689,6 +689,9 @@
 | [northern-ireland-we-dont-release-him.md](northern-ireland-we-dont-release-him.md) | 「彼を手放さない」 | クラブに放出されても代表の経路からは放出せず、小さな協会の近さと忠誠で選手を保持する（英語資料、7巡目深掘り） |
 | [poland-system-without-common-indicators.md](poland-system-without-common-indicators.md) | 積み上がった制度、共通の物差しなし | 認証・CLJ・若手賞金の積層に、共通指標と公開報告の不在を市民提案が名指しする（ポーランド語資料、7巡目深掘り） |
 | [czechia-pyramid-without-cooperation.md](czechia-pyramid-without-cooperation.md) | ピラミッドは建った、協力はまだ | 層の建設は進んだが地域の連動と人事の継続性が欠け、急進案と現場の改訂が併存する（チェコ語資料、7巡目深掘り） |
+| [slovakia-arithmetic-of-promises.md](slovakia-arithmetic-of-promises.md) | 約束の算数 | 選手1人50ユーロの実額が政治の約束を検証し、クレジット配分と資金留保の争いが現場を揺らす（スロバキア語資料、7巡目深掘り） |
+| [hungary-money-shrinks-rules-stay.md](hungary-money-shrinks-rules-stay.md) | 金は痩せ、規則は残る | TAO終了と資金削減の中で、戦略は非効率を自認し若手の出場義務は倍増する（ハンガリー語資料、7巡目深掘り） |
+| [romania-produced-player-over-showcase.md](romania-produced-player-over-showcase.md) | 飾り棚でなく、育った選手を数える | 分類は管理の見栄えから育った選手と移行へ重心を移し、現場の実在の照合が問われる（ルーマニア語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
