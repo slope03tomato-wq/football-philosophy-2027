@@ -942,6 +942,7 @@
 | [peru-route-ends-international.md](peru-route-ends-international.md) | 終点は、国際大会である | 地域スカウティングの道（内陸部3,000人超）が国際スーパー杯U-14を終点に持つ設計と、「捕らえて、濾して、クラブに晒す」という発掘の動詞、隣国ボリビアのアカデミーの参加を置く（スペイン語資料、9巡目深掘り） |
 | [chile-academy-that-does-not-retain.md](chile-academy-that-does-not-retain.md) | 保持しないアカデミー | 選抜制の私立アカデミーが自らを跳躍板と定義し選手を保持しない設計（自然なポジションで25〜30分の観察＋1週間の練習という選考、縁故と短い観察への批判、出口25人超とウルグアイ杯優勝）を置く（スペイン語資料、9巡目深掘り） |
 | [paraguay-schooling-as-eligibility.md](paraguay-schooling-as-eligibility.md) | 学校に行くことが、代表の条件 | CARDIFにおける就学の設計（不在率27%の検出から就学率100%へ、学校をセンター内に持ち込む教員派遣と食事、基礎教育の修了を若年代表の資格要件とすること、12クラブから1日約2,500人の日常）を置く（スペイン語資料、9巡目深掘り） |
+| [jamaica-federation-endorses-the-league.md](jamaica-federation-endorses-the-league.md) | 連盟は、民間のリーグを公認する | 連盟が民間のグラスルーツリーグ（年4大会）を公認・提携しスカウトを派遣する統合の形と、カテゴリ横断ポイント制の総合優勝、女子U-14へのU-15選手2人の柔軟化を置く（英語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
