@@ -695,6 +695,9 @@
 | [bulgaria-fees-feed-headcount.md](bulgaria-fees-feed-headcount.md) | 月謝が、頭数を呼ぶ | 月謝依存が人数集めを誘い移行で糸が切れる診断に、カテゴリー化の資金で応える設計が始まる（ブルガリア語資料、7巡目深掘り） |
 | [serbia-key-person-is-the-coach.md](serbia-key-person-is-the-coach.md) | 鍵となる人物は、指導者である | 忘れられた職業としてのユース指導者の生活が改革の中心に置かれ、戦略の成功は定着率で測られる（セルビア語資料、7巡目深掘り） |
 | [greece-rulebook-before-results.md](greece-rulebook-before-results.md) | 結果の前に、ルールブックを置く | 再生プログラムは役割と規範の条文を全国の現場へ先に届け、最初の接触の質を保持の根拠にする（ギリシャ語資料、7巡目深掘り） |
+| [turkey-federation-pays-first.md](turkey-federation-pays-first.md) | まず、連盟が払う | アカデミー義務と同時に指導者220人の訓練と6か月の給与を連盟が担い、学校の経路を20万人へ開く（トルコ語資料、7巡目深掘り） |
+| [russia-scale-as-strategy.md](russia-scale-as-strategy.md) | 規模そのものが、戦略である | 学校サッカー数千校とユースリーグの拡大を公の指標とし、育てた指導者への支払いを改革する（ロシア語資料、7巡目深掘り） |
+| [ukraine-vertical-under-construction.md](ukraine-vertical-under-construction.md) | 建設中の垂直 | 3カテゴリー同時の選抜キャンプで一人も失わない網を作り、育成選手の枠が制度の議論となる（ウクライナ語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
