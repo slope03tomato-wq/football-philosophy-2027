@@ -995,6 +995,7 @@
 | [iceland-parents-dont-coach.md](iceland-parents-dont-coach.md) | 親は、コーチをしない | 全ての指導者が有給のプロであるモデル（4〜5歳でも親が指導しない）と、クラブの社会所有・自治体の施設負担・会費による指導者給与の構造、平等の物差し（女性選手30%、練習回数の平等）を置く（英語資料、10巡目深掘り） |
 | [faroe-host-the-tournament.md](faroe-host-the-tournament.md) | 大会を、家に呼ぶ | 小さな連盟がUEFA育成大会と欧州予選グループを自国開催する設計（U-17育成大会の自国開催、U-19女子予選の子ども無料）と、全年代の代表暦を自国語の年鑑で公開する形を置く（フェロー語資料、10巡目深掘り） |
 | [georgia-the-first-doors-blueprint.md](georgia-the-first-doors-blueprint.md) | 最初のドアの設計図 | 指導者教育の入口段（Dカテゴリー）の仕様（42時間・7日間、資格要件なし＋面接、各都市25人まで、受講料400ラリ、修了証は3年有効、UEFA Cへの進学は自動でない）を置く（ジョージア語資料、10巡目深掘り） |
+| [azerbaijan-a-separate-door-for-women.md](azerbaijan-a-separate-door-for-women.md) | 女性指導者のための、別の入口 | UEFA支援の女性指導者開発プログラム（UEFA Cの最初の課程に首都と地方から21人、申請はC・B・A・フィットネスBの階段全体に開かれ2027年も継続）を置く（アゼルバイジャン語資料、10巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
