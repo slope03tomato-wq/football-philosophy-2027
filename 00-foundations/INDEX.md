@@ -742,6 +742,7 @@
 | [senegal-accreditation-frame.md](senegal-accreditation-frame.md) | 機関車の次は、線路である | アカデミーが代表の75%を供給する国で、FIFAアカデミー・システムの認定枠組みとDTN再建が始まる（フランス語資料、7巡目深掘り） |
 | [drc-monaco-method-and-first-qualification.md](drc-monaco-method-and-first-qualification.md) | 方法は輸入、選手は国産へ | U-17初の大陸予選通過とASモナコの方法論移植が並走し、発掘の公正さが国内で争われる（フランス語資料、7巡目深掘り） |
 | [mozambique-black-bulls-becomes-the-nation.md](mozambique-black-bulls-becomes-the-nation.md) | 一つのクラブが、国になる時 | ブラック・ブルズがモザンビークU-17の背骨となりポルトと結ばれる一方、アンゴラの全国選手権は基礎条件で躓く（ポルトガル語資料、7巡目深掘り） |
+| [south-africa-players-grew-chair-empty.md](south-africa-players-grew-chair-empty.md) | 選手は育ち、椅子は空だった | U-17がW杯でグループを突破する一方、技術局長の空席がTDS資金の申請を止めていた（英語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
