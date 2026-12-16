@@ -721,6 +721,7 @@
 | [singapore-scholarship-export-matures.md](singapore-scholarship-export-matures.md) | 才能は、奨学金で輸出する | UTR海外奨学金は28名に達し、女子代表への還流が先に見え、指導者の海外派遣が両輪で回る（英語資料、7巡目深掘り） |
 | [thailand-pitchside-classroom.md](thailand-pitchside-classroom.md) | ピッチサイドは、教室である | 登録した学校・アカデミーへ代表戦の無料招待を繰り返し、憧れの供給が登録制度への誘因になる（タイ語資料、7巡目深掘り） |
 | [vietnam-two-models-converge.md](vietnam-two-models-converge.md) | 二つのモデルは、真ん中で出会う | データのPVFと自由のHAGLが互いの欠けを取り込み、共通の詰まりはトップチームへの移行にある（ベトナム語資料、7巡目深掘り） |
+| [philippines-after-gold-the-bridge.md](philippines-after-gold-the-bridge.md) | 金メダルの次は、橋である | SEA Games金直後にU-17女子の「次の黄金世代」発掘が両岸（国内とカリフォルニア）で始まり、指導者教育と地方大会が橋を支える（英語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
