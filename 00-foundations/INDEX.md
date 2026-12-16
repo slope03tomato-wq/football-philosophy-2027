@@ -852,6 +852,7 @@
 | [paraguay-cup-and-data-layer.md](paraguay-cup-and-data-layer.md) | センターに、大会とデータが増える | 共有センターCARDIFにU-12/U-13男女の発展カップ（9対9、優勝は国際大会へ）と、育成全試合を国際スカウティング基盤に載せる映像データの層が積まれる（スペイン語資料、8巡目深掘り） |
 | [jamaica-coach-educators.md](jamaica-coach-educators.md) | 指導者を教える人を、作る | 指導者のピラミッドが9年で変形し（C級0人→400人超、D級1,500人）、3年ごとの更新制度の上に、成人学習を理解する指導者教育者の層を意図的に作る（英語資料、8巡目深掘り） |
 | [haiti-detection-by-nomination.md](haiti-detection-by-nomination.md) | 発掘は、推薦制で回る | 国内の発掘は個人登録を受け付けずライセンス団体の推薦（最大4人）に限られ、国外ではディアスポラのキャンプが回り、その設計への批判が競争の不在と地理と言語の論点を照らす（フランス語資料、8巡目深掘り） |
+| [greenland-youth-teach-youth.md](greenland-youth-teach-youth.md) | 若者が、若者を教える | 連盟が10代の離脱と担い手不足を診断する国で、若者を毎週の練習を率いる指導者に養成するピア型がトレイン・ザ・トレーナーの順序で回る（デンマーク語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
