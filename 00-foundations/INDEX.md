@@ -338,6 +338,9 @@
 | [kenya-ligi-ndogo-planets.md](kenya-ligi-ndogo-planets.md) | 惑星たち（ケニア3巡目深掘り） | 1 |
 | [nigeria-beyond-limits-process.md](nigeria-beyond-limits-process.md) | 勝つために大会へ行かない（ナイジェリア3巡目深掘り） | 1 |
 | [ghana-wafa-side-by-side.md](ghana-wafa-side-by-side.md) | 勝利と育成は並んで進む（ガーナ3巡目深掘り） | 1 |
+| [cameroon-efbc-eleven-chosen.md](cameroon-efbc-eleven-chosen.md) | 選ばれし11人（カメルーン3巡目深掘り） | 1 |
+| [ivory-coast-guillou-barefoot-degrees.md](ivory-coast-guillou-barefoot-degrees.md) | 裸足と技術の学位（コートジボワール3巡目深掘り） | 1 |
+| [dr-congo-ujana-thousand-a-month.md](dr-congo-ujana-thousand-a-month.md) | 月に1,000人の登録（コンゴ民主共和国3巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
