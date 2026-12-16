@@ -610,6 +610,9 @@
 | [faroe-world-champions-of-participation.md](faroe-world-champions-of-participation.md) | 参加で、世界王者になる | 目標は参加の世界王者、5年で参加20%増を達成し、哲学は内訳を数える点検の問いになる（フェロー語資料、6巡目深掘り） |
 | [georgia-philosophy-in-the-genes.md](georgia-philosophy-in-the-genes.md) | 遺伝子に、哲学を求める | 26年ぶりの哲学づくりと統一方法論、UEFA事業のアカデミーに自前のU-16を1年足す（ジョージア語資料、6巡目深掘り） |
 | [armenia-measurable-promises.md](armenia-measurable-promises.md) | 候補者の、測定できる約束 | 戦略は現在の値と目標値を対で示す八つの公約、ベンフィカのアカデミーは連盟の土地で始まる（アルメニア語資料、6巡目深掘り） |
+| [azerbaijan-paper-programme-pitch-reality.md](azerbaijan-paper-programme-pitch-reality.md) | 紙の上のプログラムと、ピッチの現実 | 5つ星モデルは100超の指標で実践を測り、移行は書面の基準へ、給与の地域格差が土台に残る（アゼルバイジャン語資料、6巡目深掘り） |
+| [korea-great-coaches-from-youth-coaching.md](korea-great-coaches-from-youth-coaching.md) | 名将は、ユース指導から生まれる | 上位資格の審査にユース指導の経歴を、輸入は複写でなく適合、ゴールデンエイジは一つの方向と遅れて伸びる選手の隊列（韓国語資料、6巡目深掘り） |
+| [china-from-franchise-to-direct.md](china-from-franchise-to-direct.md) | 加盟店から、直営店へ | 五級の育成中心は役割を分け、大区は統一基準の直営に、指導者は考培分離で入口を広げる（中国語資料、6巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
