@@ -21,3 +21,5 @@
 | [corner-defending.md](corner-defending.md) | コーナーキックの守備。点になる帯にゾーンの選手を置き、危ない相手にマークを付ける併用の形（YouTube「サッカー解剖図」） | 1 |
 | [beating-stronger-opponents.md](beating-stronger-opponents.md) | 格上相手の試合運び。勝つ力の多くは後半の45分にあり、交代の質と形の変更で後半に引き離されない（YouTube「サッカー解剖図」） | 1 |
 | [long-throw.md](long-throw.md) | ロングスロー。保持率では悪い投げ方だが、同じ場所の通常のスローよりシュートが増え、こぼれ球が中心（YouTube「サッカー解剖図」） | 1 |
+| [throw-ins.md](throw-ins.md) | スローインの保持。失う理由は手で投げることではなく投げる向きで、前へ投げても得点の差し引きはほぼ変わらない（YouTube「サッカー解剖図」） | 1 |
+| [short-corners.md](short-corners.md) | ショートコーナー。短く出した瞬間に止まったボールの上乗せを手放し、得点は直接より約4割少ない（YouTube「サッカー解剖図」） | 1 |

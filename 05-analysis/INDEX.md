@@ -16,5 +16,7 @@
 | [shoot-or-pass-boundary.md](shoot-or-pass-boundary.md) | エリア内で打つかパスかの境界。両ポストを通る約17度の円で、得点力では動かず味方と相手で動く。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
 | [losing-possession-offside-vs-interception.md](losing-possession-offside-vs-interception.md) | 失い方の損得。止まるオフサイドより、カットされたボールの方がその後1分では得だった。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
 | [long-ball-duels.md](long-ball-duels.md) | ロングボールの競り合い。浅い場所では競り負ける方が保持しやすく、競り勝つ得はゴール前で大きくなる。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
+| [goalkeeper-one-on-one.md](goalkeeper-one-on-one.md) | GKと1対1。近ければ打つ／かわすは互角、遠ければかわす方が点になりやすく、その価値の中心はPK。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
+| [direct-shots-and-blocks.md](direct-shots-and-blocks.md) | ダイレクトシュートとブロック。寄せる相手には勝てるが、コースを塞ぐ相手は速さでどかせない。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
 | ppda.md（予定） | PPDA。相手のパス何本に対して守備アクションが起きたかでプレスの強度を表す指標 | 1 |
 | field-tilt.md（予定） | フィールドティルト。ファイナルサードでのボール支配の偏り | 1 |
