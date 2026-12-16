@@ -752,6 +752,7 @@
 | [idv-selling-promises-deferred-delivery.md](idv-selling-promises-deferred-delivery.md) | 売るのは、完成品でなく約束である | IDVが52校の網・寄宿・独自学校で鎖を支配し、16歳で契約し18歳で渡す売却へ進化する（スペイン語資料、7巡目深掘り） |
 | [peru-plan-2027-2030.md](peru-plan-2027-2030.md) | 計画2027–2030（ペルー） | FPF計画の運用の細部（分の上限、U-18ボーナス、自前の定義と段階制、放映権の配点）を追記（スペイン語資料、7巡目追記） |
 | [chile-seventy-percent-ruler.md](chile-seventy-percent-ruler.md) | 物差しは、割合でできている | チリの若手分規則は総分の70%（1,890分）・段階的制裁・年齢窓の年次引き下げで書かれる（スペイン語資料、7巡目深掘り） |
+| [jamaica-qualified-but-unprepared.md](jamaica-qualified-but-unprepared.md) | 予選は突破した、準備はできなかった | U-17監督が学校サッカーとの競合と試合数（5対40）を敗戦の総括として公に語る（英語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
