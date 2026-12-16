@@ -401,6 +401,9 @@
 | [north-macedonia-uefa-pilot-growth.md](north-macedonia-uefa-pilot-growth.md) | パイロット国として育つ（北マケドニア4巡目深掘り） | 1 |
 | [slovenia-domzale-solidarity-cycle.md](slovenia-domzale-solidarity-cycle.md) | 連帯金で寮を増やす（スロベニア4巡目深掘り） | 1 |
 | [albania-diaspora-second-territory.md](albania-diaspora-second-territory.md) | ディアスポラはもう一つの育成圏（アルバニア／コソボ4巡目深掘り） | 1 |
+| [lithuania-zalgiris-full-pyramid.md](lithuania-zalgiris-full-pyramid.md) | 完全なピラミッドを自前で持つ（リトアニア4巡目深掘り） | 1 |
+| [latvia-rfs-school-becomes-club.md](latvia-rfs-school-becomes-club.md) | 先生と生徒がクラブになった（ラトビア4巡目深掘り） | 1 |
+| [estonia-paide-two-fronts.md](estonia-paide-two-fronts.md) | 小クラブの二正面（エストニア4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
