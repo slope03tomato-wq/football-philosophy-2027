@@ -990,6 +990,7 @@
 | [albania-inter-academy-in-tirana.md](albania-inter-academy-in-tirana.md) | インテルのアカデミーが、ティラナに来る | 外国クラブの公式アカデミーを三者覚書（省＝制度的支援、連盟＝インフラ提供）で国内に置く形と、地元指導者の訓練・奨学金・学校の成績と規律の評価を組み込んだ設計を置く（アルバニア語資料、10巡目深掘り） |
 | [lithuania-six-hundred-eighty-four-licences.md](lithuania-six-hundred-eighty-four-licences.md) | 684人の、UEFAライセンス | 連盟の年次報告が示す指導者の在庫（2025年にUEFAライセンス保持者684人、年190件の発行）と、技術部門の束（アカデミー認証・地域才能センター・指導者養成）、自治体の投資と2028年U-17欧州選手権の文脈を置く（リトアニア語資料、10巡目深掘り） |
 | [latvia-age-groups-follow-the-world.md](latvia-age-groups-follow-the-world.md) | 年代の区切りを、国際周期に合わせる | ユース大会の年代区分の組み替え（U-16/U-18→U-17/U-19、国際周期への適合）と、ユース・クラブの構造化された分類制度、国外でプレーする才能の二世代にわたる監視を置く（ラトビア語資料、10巡目深掘り） |
+| [estonia-trained-in-estonia.md](estonia-trained-in-estonia.md) | 「エストニアで育った」の定義 | ETM（エストニアで育った選手）の定義（国籍未定の住民を含む4条件と7シーズンの道）と、階層ごとに厳しくなる枠（1部は非ETM12人まで、2部は25人以上、3部は27人以上がETM、非ETMはプロ契約必須）を置く（日本語資料、10巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
