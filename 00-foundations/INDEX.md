@@ -419,6 +419,9 @@
 | [thailand-clubs-grow-league-binds.md](thailand-clubs-grow-league-binds.md) | クラブが育て、リーグが束ねる（タイ4巡目深掘り） | 1 |
 | [vietnam-four-systems-minutes-gap.md](vietnam-four-systems-minutes-gap.md) | 4つの制度が並走し、出場時間で詰まる（ベトナム4巡目深掘り） | 1 |
 | [philippines-private-mix-checkpoints.md](philippines-private-mix-checkpoints.md) | 民間の寄せ集めに、協会が検問所を置く（フィリピン4巡目深掘り） | 1 |
+| [india-late-start-few-survive.md](india-late-start-few-survive.md) | 始めるのが遅く、続ける者が少ない（インド英語4巡目深掘り） | 1 |
+| [india-regional-cultures-continuity.md](india-regional-cultures-continuity.md) | 文化のある場所にだけ、続きがある（インド地方言語4巡目深掘り） | 1 |
+| [bangladesh-academies-grow-leagues-lag.md](bangladesh-academies-grow-leagues-lag.md) | アカデミーは増え、リーグが追いつかない（バングラデシュ4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
