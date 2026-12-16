@@ -317,6 +317,9 @@
 | [indonesia-elite-pro-academy.md](indonesia-elite-pro-academy.md) | エリート・プロ・アカデミー（インドネシア3巡目深掘り） | 1 |
 | [malaysia-jdt-academy.md](malaysia-jdt-academy.md) | JDTアカデミー（マレーシア3巡目深掘り） | 1 |
 | [singapore-lion-city-sailors-academy.md](singapore-lion-city-sailors-academy.md) | ライオン・シティ・セーラーズのアカデミー（シンガポール3巡目深掘り） | 1 |
+| [thailand-chonburi-baby-sharks.md](thailand-chonburi-baby-sharks.md) | ベビーシャークス（タイ3巡目深掘り） | 1 |
+| [vietnam-hagl-barefoot.md](vietnam-hagl-barefoot.md) | 裸足の4年間（ベトナム3巡目深掘り） | 1 |
+| [philippines-diaspora-ceiling.md](philippines-diaspora-ceiling.md) | ディアスポラの天井（フィリピン3巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
