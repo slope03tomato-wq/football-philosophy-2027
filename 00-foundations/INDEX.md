@@ -434,6 +434,9 @@
 | [new-zealand-phoenix-private-anchor.md](new-zealand-phoenix-private-anchor.md) | プロクラブは一つ、協会がその私費を国の制度に結ぶ（ニュージーランド4巡目深掘り） | 1 |
 | [ethiopia-private-academies-addis.md](ethiopia-private-academies-addis.md) | 民間アカデミーが首都に集まる（エチオピア4巡目深掘り） | 1 |
 | [east-africa-stadiums-without-engine.md](east-africa-stadiums-without-engine.md) | スタジアムは建ち、草の根のエンジンが無い（東アフリカ4巡目深掘り） | 1 |
+| [nigeria-expectations-industry.md](nigeria-expectations-industry.md) | 期待を売る産業（ナイジェリア4巡目深掘り） | 1 |
+| [ghana-right-to-dream-commitment.md](ghana-right-to-dream-commitment.md) | 入れた子は、切らない（ガーナ4巡目深掘り） | 1 |
+| [cameroon-brewery-academies-unregulated.md](cameroon-brewery-academies-unregulated.md) | 醸造会社が育て、規制が無い（カメルーン4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
