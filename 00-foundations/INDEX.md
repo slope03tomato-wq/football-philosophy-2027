@@ -350,6 +350,9 @@
 | [panama-tauro-cantera-cartera.md](panama-tauro-cantera-cartera.md) | カンテラか財布か（パナマ3巡目深掘り） | 1 |
 | [cuba-eide-continuous-selection.md](cuba-eide-continuous-selection.md) | 選抜は継続である（キューバ3巡目深掘り） | 1 |
 | [colombia-envigado-radical-trust.md](colombia-envigado-radical-trust.md) | 10代への徹底的な信頼（コロンビア3巡目深掘り） | 1 |
+| [peru-cristal-metodo-celeste.md](peru-cristal-metodo-celeste.md) | まず人、次に選手（ペルー3巡目深掘り） | 1 |
+| [chile-catolica-french-school.md](chile-catolica-french-school.md) | フランスの学校（チリ3巡目深掘り） | 1 |
+| [paraguay-libertad-player-factory.md](paraguay-libertad-player-factory.md) | 選手工場（パラグアイ3巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
