@@ -976,6 +976,7 @@
 | [czechia-pitches-for-the-future.md](czechia-pitches-for-the-future.md) | ピッチに、1億4,000万コルナ | 加盟クラブのインフラ近代化への公募助成「未来へのピッチ」（第2回公募で307件承認、支援総額1億4,040万コルナ超）を、育成の物理的な土台への分散投資として置く（チェコ語資料、10巡目深掘り） |
 | [slovakia-thirty-euros-at-the-door.md](slovakia-thirty-euros-at-the-door.md) | 入口は30ユーロ、更新の遅れは割増し | 入口ライセンスの設計（オンライン20時間・30ユーロでU-7〜U-11を率いる資格）と、継続教育の仕組み（更新の遅れは3年ごとに+5時間の割増し、子どもの保護講座はほぼ全ライセンスで必須）を置く（スロバキア語資料、10巡目深掘り） |
 | [hungary-twelve-hundred-pitches.md](hungary-twelve-hundred-pitches.md) | ピッチを1,200面、最も貧しい地域に100面 | 大衆化の物理的な土台（草の根ピッチ1,200面以上の新設、うち100面は最も貧しい地域へ、2,700面の改修）と、参加プログラム・指導者の知識共有基盤との対を置く（英語資料、10巡目深掘り） |
+| [romania-four-more-sessions-a-week.md](romania-four-more-sessions-a-week.md) | 週4回、クラブの外でもう一つの育成を | 連盟事業「トップ・フットボール・アカデミーズ」（最良のアカデミーの選手へ週4回の追加練習と年間250時間超、個別発達計画、選手自身のUEFA C取得、高校・大学との提携）を二層の育成として置く（ルーマニア語資料、10巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
