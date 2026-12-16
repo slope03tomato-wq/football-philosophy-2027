@@ -870,6 +870,7 @@
 | [sweden-plan-lives-through-people.md](sweden-plan-lives-through-people.md) | 計画はPDFでは生きない | 国の育成計画は採用か調整かをクラブが選ぶ雛形として出され（形式ごとの比率つき）、計画を現場で生かす役職「フットボール開発者＝指導者の指導者」に専用教育（2023年創設）が用意される構造を置く（スウェーデン語資料、9巡目深掘り） |
 | [austria-against-little-peps.md](austria-against-little-peps.md) | 小さなペップへの警告 | 連盟責任者が「U-13〜U-16はチームの発達でなく個人の発達」と公言し、代表139人の出生四半期の偏り（43.9%対7.2%）を自ら公表して、フューチャー合宿とアカデミー期間の延伸で応える構図を置く（ドイツ語資料、9巡目深掘り） |
 | [switzerland-growth-at-record-numbers.md](switzerland-growth-at-record-numbers.md) | 記録の年に、成長を選ぶ | 連盟戦略2026-2030: 記録の数字（登録386,657人・指導者35,000人超）を土台に425,000人への成長を掲げ、隘路は指導者と審判の数だと名指しして教育の簡素化と女子U-23代表の新設を置く（ドイツ語資料、9巡目深掘り） |
+| [switzerland-flexible-admission-by-design.md](switzerland-flexible-admission-by-design.md) | 入口の条件を、意図的に曲げる | 指導者教育の入学条件に、女性指導者への2028年までの期限つき柔軟化（レガシー事業）と、現役トップ選手への円滑化された道（ただしA級の手前では12か月の主指導歴が必須に戻る）が例外として明記される設計を置く（フランス語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
