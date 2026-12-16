@@ -701,6 +701,9 @@
 | [israel-three-reports-and-a-college.md](israel-three-reports-and-a-college.md) | 3本のレポートと、指導者の大学 | 選抜は3本の詳細なレポートと議論の手続きとなり、周辺へのスカウティングと指導者養成の専管化が進む（ヘブライ語資料、7巡目深掘り） |
 | [bosnia-staircase-written-in-a-rulebook.md](bosnia-staircase-written-in-a-rulebook.md) | 規則書に書かれた階段 | 資格の引き上げは期限つきの段階制で宣言され、育成プログラムの承認と選手の教育保障が条文になる（ボスニア語資料、7巡目深掘り） |
 | [montenegro-school-before-the-system.md](montenegro-school-before-the-system.md) | 制度の前に、学校があった | 指導の継続とミニ・アカデミーの建設と並行し、郊外の学校が送り出す機能で地図を変えた（モンテネグロ語資料、7巡目深掘り） |
+| [north-macedonia-continuity-to-first-qualifiers.md](north-macedonia-continuity-to-first-qualifiers.md) | 継続は、最初の予選まで | アカデミーの継続を世代の最初の予選まで延ばし、一つ上の世代との対戦を負荷の設計にする（マケドニア語資料、7巡目深掘り） |
+| [slovenia-individual-development-only.md](slovenia-individual-development-only.md) | クラスは、個人だけを育てる | サッカークラスは結果の責任をクラブに残し個人の発達だけを担い、二重のキャリアを学校が支える（スロベニア語資料、7巡目深掘り） |
+| [albania-bench-must-carry-youth-too.md](albania-bench-must-carry-youth-too.md) | ベンチにも、若者を載せよ | 起用義務はベンチの厚みに及び、コソボではディアスポラの追跡がもう一つの網となる（アルバニア語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
