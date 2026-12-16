@@ -1445,5 +1445,6 @@
 | 2026-12-16 | 095 パラグアイ（6巡目深掘り） | 00-foundations/paraguay-factory-under-debate.md | スペイン語資料: CARDIFの方法統一と論争 |
 | 2026-12-16 | 096 ジャマイカ・カリブ海英語圏（6巡目深掘り） | 00-foundations/jamaica-schoolboy-or-pathway.md | 英語資料: 学校フットボールの限界、二重登録、クラブ型転換論 |
 | 2026-12-16 | 097 ハイチ（6巡目深掘り） | 00-foundations/haiti-department-without-a-report.md | フランス語資料: 若年部門の実施の不在、ビジョンの危機 |
+| 2026-12-16 | 097 ハイチ（6巡目追記） | 00-foundations/haiti-department-six-months-silence.md | フランス語資料: ライセンスC研修の開始と認可56団体への拡大、SLG学校アカデミーの公開選考の数字（U-13 44→25、U-15 127→33、U-17 283→33）、財団の全国発掘を既存ノートへ追記（新規ノートは作らず深掘りで対応） |
 | 2026-12-16 | 098 グリーンランド（6巡目深掘り） | 00-foundations/greenland-community-through-football.md | デンマーク語資料: KAK戦略2026-2029、共同体と指導者養成 |
 | 2026-12-16 | 090 中央アメリカ（6巡目深掘り） | 00-foundations/central-america-who-builds-the-missing-rungs.md | スペイン語資料: グアテマラの全国U-11/U-13大会とライセンス規則、エルサルバドルの基本計画（CAR・連盟アカデミー・エリート選抜）、ホンジュラスの合宿型過程、MLS回路への依存の併記 |

@@ -24,6 +24,12 @@ status: active
 - 民間の側の動き: 国内の私設アカデミーは、部門の創設を歓迎する声明を出した。制度の受け手側には、連携への期待が存在する。
 - 検証の形式: 半年後の検証記事そのものが、この地域の育成の統治の一部である。報告がないことを報じるメディアの存在が、次の説明責任を生む。
 
+## その後の動きと、日常を担う層（6巡目追記）
+
+- 指導者の側から実装が始まった: FHFは2026年12月、ConcacafライセンスCの研修を開始すると告知し、修了して評価に合格した指導者だけが1部・2部で指導できる規則を予告した。部門の5任務の外側で、「指導できる者の条件」という実装が進んだ形である。あわせてクラブとアカデミーの認可は新たに22団体が加わり、認可団体は56になった。
+- 日常の育成は学校の層が担う: 学校アカデミーのサン＝ルイ・ド・ゴンザーグ（SLG）は「スポーツと学業は切り離さない」を掲げ、2025年6月の公開選考ではU-13が44人から25人、U-15が127人から33人、U-17が283人から33人に絞られた。選考にはU-16代表のスタッフが参加し、学校の選考と代表の目が接続している。卒業生には海外でプロになった代表選手がおり、学業との両立は家庭への説得材料として明示される。
+- 連盟の外の同定も並行する: キリスト教系の財団はスポーツ省と組み、14〜17歳を対象に全県でトライアウトを行う全国発掘を始め、ブラジルのグレミオとの提携で海外研修へつなぐ。連盟の同定の仕組みとは別系統であり、接続の有無が次の論点になる。
+
 ## 競合する見解
 
 - 半年は、制度作りの時間としては短い。沈黙を失敗と断じるのは早いという読みも可能だが、最初の診断や協議の公表すらなかった点が批判の核である。
@@ -33,6 +39,7 @@ status: active
 ## 関連ノート
 
 - [haiti-department-external-scaffolding.md](haiti-department-external-scaffolding.md) — 部門と外部足場の先行ノート
+- [haiti-department-without-a-report.md](haiti-department-without-a-report.md) — 6巡目の続報（実施の不在とビジョンの危機）
 - [levant-strategy-implementation-gap.md](levant-strategy-implementation-gap.md) — 戦略と実装の落差の比較
 - [central-america-mine-ran-dry.md](central-america-mine-ran-dry.md) — 近隣地域の診断の比較
 
@@ -42,4 +49,7 @@ status: active
 - HaitiLibre「Official creation of the Youth Football Department in Haiti」: https://www.haitilibre.com/en/news-47440-official-creation-of-the-youth-football-department-in-haiti.html
 - Dynamique Info Sport「Football jeune: six mois après sa création, le département toujours sans bilan!」: https://www.dynamiqueinfosport.com/football-jeune-six-mois-apres-sa-creation-le-departement-toujours-sans-bilan/
 - Rezo Nòdwès「Foot – Haïti: la FHF crée un département dédié aux jeunes」: https://rezonodwes.com/2026/05/foot-haiti-la-fhf-cree-un-departement-dedie-aux-jeunes-pour-relancer-sa-formation/
-- ローテーション台帳: 5巡目深掘り 097 ハイチ
+- Le Nouvelliste「SLG Académie : Détections pour trois catégories, plusieurs talents retenus」（フランス語、6巡目追記の出典）: https://lenouvelliste.com/article/257015/slg-academie-detections-pour-trois-categories-plusieurs-talents-retenus
+- Fondation Matana「Programme de Détection de Talents – Football」（フランス語、6巡目追記の出典）: https://fondationmatana.in/
+- Sport Passion Info「Un ancien joueur haïtien de l'Atlético Madrid et de Leganés relance une académie」（フランス語、6巡目追記の出典）: https://sportpassioninfo.com/un-ancien-joueur-haitien-de-latletico-madrid-et-de-leganes-relance-une-academie-pour-reveler-les-talents-du-football-haitien
+- ローテーション台帳: 5巡目深掘り 097 ハイチ／6巡目追記
