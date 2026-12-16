@@ -692,6 +692,9 @@
 | [slovakia-arithmetic-of-promises.md](slovakia-arithmetic-of-promises.md) | 約束の算数 | 選手1人50ユーロの実額が政治の約束を検証し、クレジット配分と資金留保の争いが現場を揺らす（スロバキア語資料、7巡目深掘り） |
 | [hungary-money-shrinks-rules-stay.md](hungary-money-shrinks-rules-stay.md) | 金は痩せ、規則は残る | TAO終了と資金削減の中で、戦略は非効率を自認し若手の出場義務は倍増する（ハンガリー語資料、7巡目深掘り） |
 | [romania-produced-player-over-showcase.md](romania-produced-player-over-showcase.md) | 飾り棚でなく、育った選手を数える | 分類は管理の見栄えから育った選手と移行へ重心を移し、現場の実在の照合が問われる（ルーマニア語資料、7巡目深掘り） |
+| [bulgaria-fees-feed-headcount.md](bulgaria-fees-feed-headcount.md) | 月謝が、頭数を呼ぶ | 月謝依存が人数集めを誘い移行で糸が切れる診断に、カテゴリー化の資金で応える設計が始まる（ブルガリア語資料、7巡目深掘り） |
+| [serbia-key-person-is-the-coach.md](serbia-key-person-is-the-coach.md) | 鍵となる人物は、指導者である | 忘れられた職業としてのユース指導者の生活が改革の中心に置かれ、戦略の成功は定着率で測られる（セルビア語資料、7巡目深掘り） |
+| [greece-rulebook-before-results.md](greece-rulebook-before-results.md) | 結果の前に、ルールブックを置く | 再生プログラムは役割と規範の条文を全国の現場へ先に届け、最初の接触の質を保持の根拠にする（ギリシャ語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
