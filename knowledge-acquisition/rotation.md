@@ -1415,6 +1415,7 @@
 | 2026-12-16 | 081 カメルーン（6巡目深掘り） | 00-foundations/cameroon-traceability-without-competition.md | フランス語資料: DTNの追跡可能性、競争の不在、指導者の地位論争 |
 | 2026-12-16 | 082 セネガル（6巡目深掘り） | 00-foundations/senegal-two-models-and-informal-schools.md | フランス語資料: 二つのモデル、非公式学校の形式化、CODEF |
 | 2026-12-16 | 083 コンゴ民主共和国（6巡目深掘り） | 00-foundations/dr-congo-apparent-success-fragile-foundations.md | フランス語資料: 脆い土台、モナコ提携、正常化 |
+| 2026-12-16 | 084 アンゴラ/モザンビーク（6巡目深掘り） | 00-foundations/angola-mozambique-touring-identification-concentrated-supply.md | ポルトガル語資料: FAFの巡回型同定スキーム（州ごとに80人登録と指導者講習）、ブラック・ブルズへの供給集中と指導者昇格による継続性 |
 | 2026-12-16 | 084 アンゴラ/モザンビーク（6巡目深掘り） | 00-foundations/angola-manifesto-mozambique-myth.md | ポルトガル語資料: 10原則の宣言、育成は神話、指導者養成 |
 | 2026-12-16 | 085 南アフリカ（6巡目深掘り） | 00-foundations/south-africa-diski-not-fit-for-purpose.md | 英語資料: DDC論争、年齢と管轄、補償の執行 |
 | 2026-12-16 | 086 南アフリカ（地域言語圏）（6巡目深掘り） | 00-foundations/south-africa-no-follow-up.md | 英語資料（アフリカーンス語検索実施）: 追跡の不在、経路研究 |
