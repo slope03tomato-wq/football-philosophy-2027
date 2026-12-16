@@ -725,6 +725,7 @@
 | [india-accreditation-pays-for-behaviour.md](india-accreditation-pays-for-behaviour.md) | 星は、行動への報酬である | AIFF認定が自前育成・地元選手の時間・記録された試合に点を払う仕組みへ変わり、Blue Cubsと歯車で噛み合う（英語資料、7巡目深掘り） |
 | [india-bengal-youth-derby.md](india-bengal-youth-derby.md) | ダービーは、17歳にもある | U-18エリートリーグの地区組にコルカタ・ダービーが内包され、ベンガル語メディアが大人の文法で報じる（ベンガル語資料、7巡目深掘り） |
 | [bangladesh-losing-team-players-stay.md](bangladesh-losing-team-players-stay.md) | 負けたチームの選手は、まだ帰らない | BFFアカデミー選手権は敗退チームの有望選手が他チームで続ける規則を持ち、二重の全国大会が発掘の網になる（ベンガル語資料、7巡目深掘り） |
+| [iran-kia-greenhouse-or-seed.md](iran-kia-greenhouse-or-seed.md) | この子たちと、1部へ行く | 連盟から独立したKIAは無料・超選抜でホッフェンハイム型に梯子を登り、「温室か種か」の問いが立つ（ペルシア語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
