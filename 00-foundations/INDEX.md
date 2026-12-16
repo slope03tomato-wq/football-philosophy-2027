@@ -460,6 +460,9 @@
 | [haiti-department-external-scaffolding.md](haiti-department-external-scaffolding.md) | 部門の創設と、外からの足場（ハイチ4巡目深掘り） | 1 |
 | [greenland-retention-density.md](greenland-retention-density.md) | 人口あたり世界2位の国が、続けることに悩む（グリーンランド4巡目深掘り） | 1 |
 | [spain-formation-constant-style-changes.md](spain-formation-constant-style-changes.md) | 育成は変わらず、スタイルが変わる（スペイン5巡目深掘り） | 1 |
+| [france-systemic-model-economic-asset.md](france-systemic-model-economic-asset.md) | システムとしての育成と、経済資産化（フランス5巡目深掘り） | 1 |
+| [france-volunteer-educator-ladder.md](france-volunteer-educator-ladder.md) | ボランティアの梯子を、制度が支える（フランス地域圏5巡目深掘り） | 1 |
+| [italy-lost-street-reform-order.md](italy-lost-street-reform-order.md) | 路地を失った国の、改革の順序（イタリア5巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
