@@ -242,6 +242,9 @@
 | [ghana-right-to-dream.md](ghana-right-to-dream.md) | ライト・トゥ・ドリーム（ガーナ深掘り） | 1 |
 | [cameroon-douala-corporate-academies.md](cameroon-douala-corporate-academies.md) | ドゥアラの企業アカデミー（カメルーン深掘り） | 1 |
 | [west-africa-academy-archipelago.md](west-africa-academy-archipelago.md) | 西アフリカのアカデミー群島（仏語圏深掘り） | 1 |
+| [dr-congo-diaspora-pipeline.md](dr-congo-diaspora-pipeline.md) | ディアスポラを経路にする（コンゴ民主共和国深掘り） | 1 |
+| [angola-afa-formation-school.md](angola-afa-formation-school.md) | AFA、シニアを持たない育成学校（アンゴラ深掘り） | 1 |
+| [south-africa-school-of-excellence.md](south-africa-school-of-excellence.md) | スクール・オブ・エクセレンス（南アフリカ深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
