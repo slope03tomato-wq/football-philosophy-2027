@@ -556,6 +556,9 @@
 | [paraguay-one-roof-for-all-clubs.md](paraguay-one-roof-for-all-clubs.md) | 全クラブが使う協会の一つの屋根（パラグアイ5巡目） | CARDIF：共有基盤、就学率100%、食事の義務、FIFA金賞 |
 | [jamaica-school-first-of-its-kind.md](jamaica-school-first-of-its-kind.md) | 学校であることが最初で唯一であること（ジャマイカ5巡目） | マウント・プレザント：全額奨学金、学校とクラブ、チャールトン提携 |
 | [haiti-department-six-months-silence.md](haiti-department-six-months-silence.md) | 部門は作られた半年後に問われた（ハイチ5巡目） | 若年部門の新設と半年後の検証、実装の落差 |
+| [greenland-strategy-without-membership.md](greenland-strategy-without-membership.md) | 加盟できない国の戦略は共同体である（グリーンランド5巡目） | KAK戦略2026-2029、人口の1割、人工芝とフットサル、CONCACAF申請 |
+| [spain-form-players-not-systems.md](spain-form-players-not-systems.md) | 選手を育てよシステムを育てるな（スペイン6巡目） | 育成の不変とスタイルの変化、技術→戦術→身体の順序、近隣学校 |
+| [france-clockwork-under-strain.md](france-clockwork-under-strain.md) | 時計仕掛けの制度と売る経済の緊張（フランス6巡目） | DTNと前育成の分業、義務廃止の論争、輸出40億ユーロ |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
