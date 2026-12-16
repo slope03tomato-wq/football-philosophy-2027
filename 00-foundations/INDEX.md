@@ -326,6 +326,9 @@
 | [iran-foolad-la-masia.md](iran-foolad-la-masia.md) | イランのラ・マシア（イラン3巡目深掘り） | 1 |
 | [saudi-mahd-academy.md](saudi-mahd-academy.md) | マフド・アカデミー（湾岸アラビア語3巡目深掘り） | 1 |
 | [lebanon-athletico-lyon.md](lebanon-athletico-lyon.md) | アトレティコとリヨン（レバント3巡目深掘り） | 1 |
+| [egypt-mokawloon-star-making.md](egypt-mokawloon-star-making.md) | 星を作る（エジプト3巡目深掘り） | 1 |
+| [morocco-womens-system.md](morocco-womens-system.md) | 女子のシステム（モロッコ3巡目深掘り） | 1 |
+| [israel-maccabi-haifa-kfar-galim.md](israel-maccabi-haifa-kfar-galim.md) | 50%は自前（イスラエル3巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
