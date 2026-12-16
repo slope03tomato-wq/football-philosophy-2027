@@ -907,6 +907,7 @@
 | [armenia-numbers-contested.md](armenia-numbers-contested.md) | 選挙で、数字が競われる | 連盟会長選挙で両候補が現状値つきの数値公約（子ども16,000→20,000人、ピッチ300面、国外でプレーする自国育ち7〜8人の4倍など）と毎年の報告を競い、争点が検証可能性へ移る景色を置く（アルメニア語資料、9巡目深掘り） |
 | [azerbaijan-educating-the-directors.md](azerbaijan-educating-the-directors.md) | アカデミーの校長を、育てる | 連盟がアカデミー責任者・運営者のためのリーダーシップ教育（7か月・9モジュール・定員20人、職場課題とCPD 15ポイント、5つ星モデルとの統合）を開き、運営の質そのものを育成の対象にする形を置く（アゼルバイジャン語資料、9巡目深掘り） |
 | [korea-licence-price-and-waiting.md](korea-licence-price-and-waiting.md) | ライセンスの値段と、待つ時間 | 指導者資格の階段に公開された価格（D級合計40万ウォンからA級260万ウォン）と期間、オンライン先行の門、進級の待ち時間と2026年からの指導経歴要件の実適用、級別の指導可能年齢、3年の補修義務が付く形を置く（韓国語資料、9巡目深掘り） |
+| [china-separate-training-from-the-exam.md](china-separate-training-from-the-exam.md) | 教える者と、試す者を分ける | 指導者養成の「考培分離」改革が訓練の提供を社会の機関へ開き、連盟は統一考核だけを握る形を取り、幼稚園教師や企業職員が入口に立つ多様化と「8歳以下には子どもの心理が要る」という現場の言葉を置く（中国語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
