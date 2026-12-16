@@ -472,6 +472,9 @@
 | [belgium-fr-label-and-second-door.md](belgium-fr-label-and-second-door.md) | 品質ラベルと、開かれた第2の入口（ベルギー・フランス語圏5巡目深掘り） | 1 |
 | [croatia-half-homegrown-target.md](croatia-half-homegrown-target.md) | トップの半分を、自前で作る（クロアチア5巡目深掘り） | 1 |
 | [denmark-future-second-pathway.md](denmark-future-second-pathway.md) | 遅れて育つ選手のための、もう一本の道（デンマーク5巡目深掘り） | 1 |
+| [norway-most-longest-best.md](norway-most-longest-best.md) | できるだけ多く、できるだけ長く、できるだけ良く（ノルウェー5巡目深掘り） | 1 |
+| [sweden-level-grouping-evidence-debate.md](sweden-level-grouping-evidence-debate.md) | 水準分けをめぐる、証拠の争い（スウェーデン5巡目深掘り） | 1 |
+| [austria-dynamic-courageous-player.md](austria-dynamic-courageous-player.md) | 動的で、勇敢な選手（オーストリア5巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
