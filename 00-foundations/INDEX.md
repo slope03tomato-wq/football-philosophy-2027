@@ -861,6 +861,7 @@
 | [germany-girls-path-through-the-states.md](germany-girls-path-through-the-states.md) | 応募できない代表への道 | 女子U-15代表への固定の階段（クラブ→拠点→州選抜→年1回の発掘大会→合宿）を州協会の門番の役割として示し、2026年に大会が生物学的年齢の測定を始めたことを置く（ドイツ語資料、9巡目深掘り） |
 | [portugal-eighty-eight-points-self-assessed.md](portugal-eighty-eight-points-self-assessed.md) | 88点は自己評価、12点は訪問 | 連盟認証の配点構造（9基準100点、自己評価88・訪問12、配点自体が価値宣言）と、認証水準が大会参加の条件になりつつある転換を、参加1,579・認証1,161の実数とともに置く（ポルトガル語資料、9巡目深掘り） |
 | [brazil-forming-club-is-a-legal-status.md](brazil-forming-club-is-a-legal-status.md) | 育成クラブは、法律上の地位 | 「育成中」を14〜20歳と法律が定義し、育成クラブ証明（インフラ・運営・健康・社会・スポーツの5領域、就学が権利の条件）が育成契約の権利の鍵になる構造を置く（ポルトガル語資料、9巡目深掘り） |
+| [argentina-forty-thousand-to-fifty.md](argentina-forty-thousand-to-fifty.md) | 4万人見て、50人取る | 大クラブの発掘の漏斗（年35,000〜40,000人を観察→約400人を追跡→約50人を採用）と、CIESの育成クラブ世界順位で自国3クラブが2〜4位に並ぶ外部の物差しを置く（スペイン語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
