@@ -775,6 +775,7 @@
 | [switzerland-record-year-bridge-strategy.md](switzerland-record-year-bridge-strategy.md) | 記録の年の、戦略は橋のこと | 登録者記録の年にASF戦略2026-2030が移行の改善を中心に置き、ラベルの助成は専門職の雇用時間を買う（フランス語資料、8巡目深掘り） |
 | [switzerland-ticino-forced-marriage.md](switzerland-ticino-forced-marriage.md) | （8巡目追記） | 協定型パートナーシップの発足（2026年7月）と、二つのモデルの明示、Footuro財団という資金の器を追記（イタリア語資料、8巡目深掘り） |
 | [japan-squad-as-map.md](japan-squad-as-map.md) | 21人の名簿が、国の地図である | U-17代表21人がプロ登録・Jアカデミー・高校の三経路から合流し、二重のピラミッドが名簿の断面に現れる（日本語資料、8巡目深掘り） |
+| [usa-ninety-percent-families-pay.md](usa-ninety-percent-families-pay.md) | 90%は、家庭が払う | 育成予算の90%を家庭が担う構造に対し、MLSの無料層と連盟のハブ・アンド・スポーク設計が対置される（英語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
