@@ -9,12 +9,12 @@
 
 | # | 公開日 | 動画 | 状態 | ストック先 |
 |---|---|---|---|---|
-| 1 | 2026-12-16 | [無回転のフリーキックを見なくなったのは、ボールのせいなのか](https://www.youtube.com/watch?v=6eBPBVRCZMU) | 未処理 |  |
-| 2 | 2026-12-14 | [ボールを60%持っても、なぜ勝てなくなったのか](https://www.youtube.com/watch?v=WdfbotAIbaI) | 未処理 |  |
-| 3 | 2026-12-12 | [なぜ今のコーナーキックは、マンツーマンだけで守らないのか](https://www.youtube.com/watch?v=vwbkeUME1dI) | 未処理 |  |
-| 4 | 2026-12-10 | [4-2-3-1と4-3-3、試合の中では何が違うのか](https://www.youtube.com/watch?v=HXS03j1-3NA) | 未処理 |  |
-| 5 | 2026-12-09 | [W杯公式ボール、不満が大きかった5選](https://www.youtube.com/watch?v=lT15ACvYXLM) | 未処理 |  |
-| 6 | 2026-12-08 | [xGとは？本当にシュート数より当てになるのか](https://www.youtube.com/watch?v=BUPgSnpADtQ) | 未処理 |  |
+| 1 | 2026-12-16 | [無回転のフリーキックを見なくなったのは、ボールのせいなのか](https://www.youtube.com/watch?v=6eBPBVRCZMU) | 処理済み（新規） | 00-foundations/ball-aerodynamics-knuckleball.md |
+| 2 | 2026-12-14 | [ボールを60%持っても、なぜ勝てなくなったのか](https://www.youtube.com/watch?v=WdfbotAIbaI) | 処理済み（新規） | 05-analysis/possession-and-winning.md |
+| 3 | 2026-12-12 | [なぜ今のコーナーキックは、マンツーマンだけで守らないのか](https://www.youtube.com/watch?v=vwbkeUME1dI) | 処理済み（新規） | 01-phases/corner-defending.md |
+| 4 | 2026-12-10 | [4-2-3-1と4-3-3、試合の中では何が違うのか](https://www.youtube.com/watch?v=HXS03j1-3NA) | 処理済み（新規） | 03-systems/matchups/4-2-3-1-vs-4-3-3.md |
+| 5 | 2026-12-09 | [W杯公式ボール、不満が大きかった5選](https://www.youtube.com/watch?v=lT15ACvYXLM) | 処理済み（新規） | 00-foundations/world-cup-match-balls.md |
+| 6 | 2026-12-08 | [xGとは？本当にシュート数より当てになるのか](https://www.youtube.com/watch?v=BUPgSnpADtQ) | 処理済み（追記） | 05-analysis/xg.md |
 | 7 | 2026-12-06 | [なぜウイングバックは、逆サイドから点を取りに来るのか](https://www.youtube.com/watch?v=Mu0tYcx3za4) | 未処理 |  |
 | 8 | 2026-12-05 | [48チームに増えたW杯で、なぜ番狂わせは減ったのか](https://www.youtube.com/watch?v=TFum9sipjqk) | 未処理 |  |
 | 9 | 2026-12-04 | [森保ジャパンは、なぜ格上に勝てるようになったのか](https://www.youtube.com/watch?v=Eahmn2oiAKA) | 未処理 |  |
