@@ -19,3 +19,4 @@
 | [width-and-cutbacks-uefa.md](width-and-cutbacks-uefa.md) | 本物の幅とカットバック。ウイングの幅が得点経路の首位を作る（UEFA EURO 2024／UCLテクニカルレポート） | 1 |
 | [box-midfield-uefa.md](box-midfield-uefa.md) | ボックス・ミッドフィールド。中央の箱で高い位置の受け手を増やす（UEFA EURO 2024テクニカルレポート） | 1 |
 | [corner-defending.md](corner-defending.md) | コーナーキックの守備。点になる帯にゾーンの選手を置き、危ない相手にマークを付ける併用の形（YouTube「サッカー解剖図」） | 1 |
+| [beating-stronger-opponents.md](beating-stronger-opponents.md) | 格上相手の試合運び。勝つ力の多くは後半の45分にあり、交代の質と形の変更で後半に引き離されない（YouTube「サッカー解剖図」） | 1 |

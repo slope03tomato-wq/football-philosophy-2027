@@ -11,3 +11,4 @@
 | [rest-defence-structure.md](rest-defence-structure.md) | レストディフェンスの構造。人数と配置（KNVB／ブンデスリーガ研究） | 1 |
 | [man-orientation.md](man-orientation.md) | 人への志向。イタリア式の参照点の置き方（L'Ultimo Uomo） | 1 |
 | [wide-area-control-uefa.md](wide-area-control-uefa.md) | ワイドエリアの管理。ミドル／ローブロックで中央を開けずにサイドを受ける（UEFA UCL 2024/25テクニカルレポート） | 1 |
+| [sliding-tackle.md](sliding-tackle.md) | スライディングの損得。損が大きいのはゴール前でまだ後がある場面の滑り（YouTube「サッカー解剖図」） | 1 |

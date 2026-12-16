@@ -1023,6 +1023,8 @@
 | [philippines-tutors-dont-lecture.md](philippines-tutors-dont-lecture.md) | 講師は、講義をしない | 指導者教育の方法の転換（教師中心から学習者中心へ、チューターは講義者でなく促進者とメンター、指導者は知識を発見・分析・応用する。A級は30日間180時間、評価は実技・理論・プロジェクト）を置く（英語資料、10巡目深掘り） |
 | [ball-aerodynamics-knuckleball.md](ball-aerodynamics-knuckleball.md) | ボールの空気力学と無回転シュートの減少。揺れる力は残っており、減ったのは直接狙えるフリーキックの場面（YouTube「サッカー解剖図」） | 1 |
 | [world-cup-match-balls.md](world-cup-match-balls.md) | W杯公式ボールへの不満の系譜。規則が飛び方と手触りを揃えていないことが出発点（YouTube「サッカー解剖図」） | 1 |
+| [world-cup-expansion-upsets.md](world-cup-expansion-upsets.md) | 出場枠の拡大と番狂わせ。減った理由は力の差の分布でなく、格下がリードを守り切る終盤の力（YouTube「サッカー解剖図」） | 1 |
+| [stoppage-time.md](stoppage-time.md) | アディショナルタイムの長期化。止まった時間の足し方が「決まった分」から「測って足す」へ変わった（YouTube「サッカー解剖図」） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
