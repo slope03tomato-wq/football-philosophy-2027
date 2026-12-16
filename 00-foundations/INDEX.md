@@ -978,6 +978,7 @@
 | [hungary-twelve-hundred-pitches.md](hungary-twelve-hundred-pitches.md) | ピッチを1,200面、最も貧しい地域に100面 | 大衆化の物理的な土台（草の根ピッチ1,200面以上の新設、うち100面は最も貧しい地域へ、2,700面の改修）と、参加プログラム・指導者の知識共有基盤との対を置く（英語資料、10巡目深掘り） |
 | [romania-four-more-sessions-a-week.md](romania-four-more-sessions-a-week.md) | 週4回、クラブの外でもう一つの育成を | 連盟事業「トップ・フットボール・アカデミーズ」（最良のアカデミーの選手へ週4回の追加練習と年間250時間超、個別発達計画、選手自身のUEFA C取得、高校・大学との提携）を二層の育成として置く（ルーマニア語資料、10巡目深掘り） |
 | [serbia-model-and-the-gap.md](serbia-model-and-the-gap.md) | 理想のモデルと、現実の距離 | 外部コンサルティングの分析が描く選抜の理想モデル（4段階の過程、選抜者は最低Elite Youth A、学際的評価）と、現実との落差（テストの非標準化、心理・医療評価の限定）を併記する（セルビア語資料、10巡目深掘り） |
+| [greece-width-of-participation.md](greece-width-of-participation.md) | 参加の幅が、再建の物差し | 「サッカーの再建」の下での参加拡大の実測（学校サッカー1,000超の会場・10,000人超の児童生徒・1,000人の教育者、包摂の参加は毎年1,000人超）と、発達年代の運営原則（分離のない参加の明記）を置く（ギリシャ語資料、10巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
