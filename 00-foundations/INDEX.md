@@ -1030,6 +1030,7 @@
 | [monaco-cross-border-league.md](monaco-cross-border-league.md) | モナコの越境参加。お金での決着は取り消され、1924年からの加盟の積み重ねが特別な扱いの理由になった（YouTube「サッカー解剖図」） | 1 |
 | [offside-law-1925.md](offside-law-1925.md) | 1925年のオフサイド改正。3人が2人になり点が4割増え、守る側は3人目のバックと揃う線で答えた（YouTube「サッカー解剖図」） | 1 |
 | [golden-goal.md](golden-goal.md) | ゴールデンゴールの廃止。先に取られれば終わる規則が追いかける時間を消し、守備的にした（YouTube「サッカー解剖図」） | 1 |
+| [three-points-for-a-win.md](three-points-for-a-win.md) | 勝ち点3制度。先制するまでは攻撃的にするが、先制した側は失うものも倍になり凍らせる（YouTube「サッカー解剖図」） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について

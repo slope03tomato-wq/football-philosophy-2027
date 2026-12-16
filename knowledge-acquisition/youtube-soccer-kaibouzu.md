@@ -57,8 +57,8 @@
 | 46 | 2026-10-14 | [オフサイドが1人減った年、点は4割増えた](https://www.youtube.com/watch?v=f4dSu97V29c) | 処理済み（新規） | 00-foundations/offside-law-1925.md |
 | 47 | 2026-10-13 | [ゴールデンゴールは、なぜ消えたのか](https://www.youtube.com/watch?v=5cWDkfK4bvM) | 処理済み（新規） | 00-foundations/golden-goal.md |
 | 48 | 2026-10-12 | [ゲーゲンプレスの生みの親は、クロップではなかった](https://www.youtube.com/watch?v=B0c8bEcTuPQ) | 処理済み（追記） | 02-principles/defending/gegenpressing.md |
-| 49 | 2026-10-10 | [勝ち点3は、サッカーを攻撃的にしたのか](https://www.youtube.com/watch?v=FhdwZdbSB3c) | 未処理 |  |
-| 50 | 2026-10-08 | [蹴ればいいのに。なぜGKは危険を冒してつなぐのか](https://www.youtube.com/watch?v=USwqV63K6lw) | 未処理 |  |
-| 51 | 2026-10-07 | [なぜサッカーは、番狂わせが一番多いスポーツなのか](https://www.youtube.com/watch?v=M5ioHd_-ZJs) | 未処理 |  |
+| 49 | 2026-10-10 | [勝ち点3は、サッカーを攻撃的にしたのか](https://www.youtube.com/watch?v=FhdwZdbSB3c) | 処理済み（新規） | 00-foundations/three-points-for-a-win.md |
+| 50 | 2026-10-08 | [蹴ればいいのに。なぜGKは危険を冒してつなぐのか](https://www.youtube.com/watch?v=USwqV63K6lw) | 処理済み（追記） | 01-phases/build-up.md |
+| 51 | 2026-10-07 | [なぜサッカーは、番狂わせが一番多いスポーツなのか](https://www.youtube.com/watch?v=M5ioHd_-ZJs) | 処理済み（新規） | 05-analysis/upsets-and-randomness.md |
 
 状態は「未処理／処理済み（新規）／処理済み（追記）／内容取得不十分」で管理する。
