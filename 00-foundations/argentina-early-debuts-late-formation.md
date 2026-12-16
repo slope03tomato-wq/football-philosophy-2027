@@ -36,7 +36,7 @@ status: active
 
 - [argentina-factories-of-running.md](argentina-factories-of-running.md)
 - [brazil-talent-without-a-school.md](brazil-talent-without-a-school.md)
-- [belgium-pathway-widened.md](belgium-pathway-widened.md)
+- [belgium-pre-pathway-no-youth-teams.md](belgium-pathway-widened.md)
 
 ## 参照
 
