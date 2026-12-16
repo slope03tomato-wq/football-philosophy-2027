@@ -649,6 +649,9 @@
 | [madagascar-selection-is-not-development.md](madagascar-selection-is-not-development.md) | 選抜は、育成ではない | TDSの漏斗は公表されたが選考の公正と漏れた者の行方が問われ、信頼は設計だけでは生まれない（フランス語資料、6巡目深掘り） |
 | [mexico-the-mine-ran-dry-again.md](mexico-the-mine-ran-dry-again.md) | 鉱山は、また枯れた | 競争の不在はクラブの計算の結果で、外国人枠と高額な売却価格が機会と出口を塞ぎ、国は学校に苗床を求める（スペイン語資料、6巡目深掘り） |
 | [central-america-who-builds-the-missing-rungs.md](central-america-who-builds-the-missing-rungs.md) | 欠けた段を、誰が足すか | グアテマラは連盟が全国U-11/U-13大会で入口の段を作り、エルサルバドルは連盟アカデミーとエリート選抜で中間の段を足し、地域ではMLSの網がもう一つの下部組織になる（スペイン語資料、6巡目深掘り） |
+| [central-america-time-stood-still.md](central-america-time-stood-still.md) | 時間が止まった地域 | 下部育成の放置と監督交代の繰り返しが退行を招き、在外育成で伸びたカリブに追い越される（スペイン語資料、6巡目深掘り） |
+| [caribbean-spanish-franchise-or-foundation.md](caribbean-spanish-franchise-or-foundation.md) | フランチャイズか、土台か | 輸入モデルは方法と信頼を運ぶが、大会構造と指導者養成の土台は輸入できず移転の設計が持続を分ける（スペイン語資料、6巡目深掘り） |
+| [andes-system-or-islands.md](andes-system-or-islands.md) | システムか、島か | IDVという島の成功は国の証明にならず、コロンビアの自己診断は才能でなくシステムの不在を指す（スペイン語資料、6巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
