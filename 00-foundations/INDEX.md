@@ -499,6 +499,9 @@
 | [russia-ladder-of-2200-schools.md](russia-ladder-of-2200-schools.md) | 2,200校を、一つの階梯に並べ直す（ロシア5巡目深掘り） | 1 |
 | [ukraine-homegrown-quota-asset.md](ukraine-homegrown-quota-asset.md) | 育成選手枠が、アカデミーを資産に変える（ウクライナ5巡目深掘り） | 1 |
 | [israel-three-reports-before-callup.md](israel-three-reports-before-callup.md) | 召集の前に、報告書が三つ要る（イスラエル5巡目深掘り） | 1 |
+| [bosnia-minutes-rule-weakening.md](bosnia-minutes-rule-weakening.md) | 分の規則は、緩めるほど弱くなる（ボスニア・ヘルツェゴビナ5巡目深掘り） | 1 |
+| [montenegro-coach-education-first.md](montenegro-coach-education-first.md) | 小さな国の学校は、指導者教育から作る（モンテネグロ5巡目深掘り） | 1 |
+| [north-macedonia-hybrid-academy.md](north-macedonia-hybrid-academy.md) | ハイブリッドのアカデミーは、一学年上と戦う（北マケドニア5巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
