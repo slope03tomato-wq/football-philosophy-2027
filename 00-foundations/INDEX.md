@@ -777,6 +777,7 @@
 | [japan-squad-as-map.md](japan-squad-as-map.md) | 21人の名簿が、国の地図である | U-17代表21人がプロ登録・Jアカデミー・高校の三経路から合流し、二重のピラミッドが名簿の断面に現れる（日本語資料、8巡目深掘り） |
 | [usa-ninety-percent-families-pay.md](usa-ninety-percent-families-pay.md) | 90%は、家庭が払う | 育成予算の90%を家庭が担う構造に対し、MLSの無料層と連盟のハブ・アンド・スポーク設計が対置される（英語資料、8巡目深掘り） |
 | [canada-imports-clairefontaine.md](canada-imports-clairefontaine.md) | クレールフォンテーヌを、輸入する | 自国W杯の遺産として15〜17歳の国家寄宿プログラムを構想し、同時に連盟のセンターはクラブに吸収されていく（英語資料、8巡目深掘り） |
+| [canada-fr-afternoon-alternates.md](canada-fr-afternoon-alternates.md) | 午後は、練習と勉強が交代する | スポール・エチュードの時間割工学（練習と義務自習の交互配置）と、地域からクラブへの接続、女子プログラムの引き継ぎ（フランス語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
