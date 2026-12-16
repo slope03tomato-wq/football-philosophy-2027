@@ -25,6 +25,15 @@ status: active
 - エン＝ネシリ、アゲルド、ウナヒ等のアカデミー卒業生が代表の中核を担い、「AMFブランド」と呼ばれる認識可能なアイデンティティが語られる。2年目にはすでにアカデミーの選手がU17・U20・オリンピック代表に入っていた
 - モロッコの方式は、他のアフリカの協会が研究する対象になっている
 
+## フランス語資料による補完（母国語補完）
+
+英語資料で作った本ノートに、フランス語の原資料から制度の第2層——クラブの育成を外部に委託する新しいモデル——を足す。
+
+- 問題の名指しから始まった: 協会は、クラブの資金はほぼトップチームへ流れ、ユースの育成は事実上置き去りにされる、と判断した。処方として生まれたのが「フット・マイン」である。国の育成基金が資金を出し、ムハンマド6世工科大学の子会社エヴォスポールが運営する。クラブは自らの育成センターの運営（組織と財務）をエヴォスポールへ委託し、選手がプロ契約を結ぶときに補償金を払う。網は15の育成センター（うち3つは連邦のもの）、約2,000名の選手、760名を超える寄宿生でできている。
+- センターの運営は三つの軸で統一される: 技術の卓越（技術局の監督と調和された教育内容）、パフォーマンス（連邦の機関が舵を取る）、そしてスポーツと学業を両立させるモデル（宿舎、適した食事、移動の手配を含む）。管理と財務は中央の組織が監督し、国内の新興企業と作ったデジタルツールが支える。
+- 発掘は技術局が地域へ出向く仕事になった: 従来は各クラブが季末に行っていた発掘を、今は技術局が責任を持ち、直接地域へ赴いて最良の才能を見つけ、「自宅の近く」の参加クラブへ入れる。発掘は毎年4月、U13から始めてU18にも開かれ、第一の選抜基準は「モロッコの選手を際立たせる技術」だとされる。アマチュアのクラブで際立てば、参加する構造の中に席が見つかる、と設計者は語る。11のクラブ（1部10、2部1）が参加した。
+- 頂点のアカデミー自身の形も、フランス語資料で具体になる: 発掘は11の地域センターで組み立てられ、7〜13歳の450名超が毎年追跡され、約20名が選ばれて入る。アカデミーは公益の非営利団体で、選手の売却益は全額がアカデミーへ再投資される。6〜12歳のスクールには800名が通い、育成は7年を3つの区間（12〜14歳の予備、14〜16歳の専門化、16〜18歳のプロ化）に分ける。育成責任者は「代表選手の60%は私たちから出ている」と語る。協会はさらに5つの連邦センター（サイディア、ベニ・メラル、イフラネ、クサール・エル・ケビール、アガディール）を建てている。
+
 ## 競合する見解
 
 - 成功の帰属は分かれる。国内制度の成果として語る立場と、ディアスポラの選手の比重（欧州で育った選手が代表の中核の一部を占める）を重視する立場である。両者は排他ではなく、アカデミー自身も「全ての代表を生んだわけではない、その貢献は個人と同程度に制度的だ」と位置づけている
@@ -42,4 +51,7 @@ status: active
 - Inside Morocco's football revolution: The academy producing AFCON stars（制度の設計、37名の選抜、定着の物差し、47/57の到達）: https://www.cafonline.com/afcon2025/news/inside-morocco-s-football-revolution-the-academy-producing-afcon-stars/
 - The Atlas Lions Doctrine: How Sporting Institutions Compound（2008年の憲章からの積み上げと継続）: https://thebuysidelens.com/articles/the-atlas-lions-doctrine-how-sporting-institutions-compound
 - How Morocco Develops Football Talent for the Atlas Lions（12地域の構造と協会の3つの優先事項）: https://www.atlaslionsinsider.com/team-guide/morocco-football-talent-development/
+- モロッコ／フランス語。Médias24「Académies, détection, compétitions… les fondements du modèle marocain de formation en football」（フット・マインの委託モデル、15センターと三つの軸）: https://medias24.com/2026/04/15/academies-detection-competitions-les-fondements-du-modele-marocain-de-formation-en-football-1660039/ 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
+- モロッコ／フランス語。Médias24「Football. Formation, scolarité, excellence : la méthode marocaine selon Fathi Jamal」（技術局による地域での発掘、技術が第一基準）: https://medias24.com/2025/05/22/football-formation-scolarite-excellence-la-methode-marocaine-selon-fathi-jamal/ 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
+- モロッコ／フランス語。La Vie Éco「«All eyes on us»」（11の地域センターと450名の追跡、5つの連邦センター）: https://www.lavieeco.com/sport/all-eyes-on-us/ 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
 - ローテーション台帳 071 マグリブ（4巡目深掘り、モロッコを中心に）
