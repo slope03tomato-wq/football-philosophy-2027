@@ -511,6 +511,9 @@
 | [iceland-debut-as-shop-window.md](iceland-debut-as-shop-window.md) | 14歳のデビューは、見本市かもしれない（アイスランド5巡目深掘り） | 1 |
 | [faroe-golden-age-practice-book.md](faroe-golden-age-practice-book.md) | 黄金期の練習は、本になって届く（フェロー諸島5巡目深掘り） | 1 |
 | [georgia-sixty-to-twentytwo.md](georgia-sixty-to-twentytwo.md) | 60人から22人を、毎年選ぶ（ジョージア5巡目深掘り） | 1 |
+| [armenia-plan-with-conscription.md](armenia-plan-with-conscription.md) | 兵役と資金を、計画の前提に置く（アルメニア5巡目深掘り） | 1 |
+| [azerbaijan-strategy-and-grass.md](azerbaijan-strategy-and-grass.md) | 戦略の次に、足りないのは芝である（アゼルバイジャン5巡目深掘り） | 1 |
+| [korea-golden-age-pyramid.md](korea-golden-age-pyramid.md) | ゴールデンエイジは、ピラミッドで測る（韓国5巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
