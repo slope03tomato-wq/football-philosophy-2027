@@ -834,6 +834,7 @@
 | [ethiopia-pilot-to-system.md](ethiopia-pilot-to-system.md) | 試行を、制度に変える | 試行を実施したのが2地域だけだった事実を公表し、21都市のU-17リーグと都市ごとの発掘専門家と公表予算で恒常化を図る（アムハラ語資料、8巡目深掘り） |
 | [east-africa-kenya-national-team-lives-at-a-private-academy.md](east-africa-kenya-national-team-lives-at-a-private-academy.md) | 代表の経路は、私立アカデミーの中を通る | 年代別代表の土台を私立の寄宿制アカデミーに全額奨学金で置き、連盟は経路の監督と無許可トライアルへの警告を担う（英語資料、8巡目深掘り） |
 | [nigeria-fifteen-billion-roadmap.md](nigeria-fifteen-billion-roadmap.md) | 150億ナイラの、配分の設計 | 5か年計画が柱ごとの配分と進捗報告の日付つきで総会承認され、A級ライセンスの経路が9年ぶりに25人の枠で開く（英語資料、8巡目深掘り） |
+| [ghana-eight-five-nine-clubs.md](ghana-eight-five-nine-clubs.md) | 859のクラブ、155人の頂点 | コルツ制度の実数（859クラブ、指導者600人養成と審判の若手育成への投資、学校母体の3アカデミー155人と女子の地理的集中）を置く（英語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
