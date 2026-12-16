@@ -809,6 +809,7 @@
 | [georgia-coaches-rotate-with-generation.md](georgia-coaches-rotate-with-generation.md) | 監督は、世代と一緒に回る | 1歳刻み7つの年代別代表と監督の年次回転で選手の知識を保存し、連盟アカデミーは資金終了後も広げる（ジョージア語資料、8巡目深掘り） |
 | [armenia-unfulfilled-published.md](armenia-unfulfilled-published.md) | 未達成は、公表される | 連盟が戦略の未達成（統一プログラムは2〜3クラブのみ等）を自ら列挙し、対抗馬は8つの数値公約で競う（アルメニア語資料、8巡目深掘り） |
 | [azerbaijan-hovsan-legacy-runs-weekly.md](azerbaijan-hovsan-legacy-runs-weekly.md) | 大会の遺産は、毎週動く | U-15世界大会のために3か月で建てた施設を、学校大会からアカデミーまで重ねる常時活動の国家センターに変える計画（アゼルバイジャン語資料、8巡目深掘り） |
+| [korea-youth-money-audited.md](korea-youth-money-audited.md) | ユースの金は、ユースに使われたか | 国家センターの完成と移転の一方で、ユース指定の大会残余財産の使途が国家監査の対象になり、地方拠点とリーグ標準体系が並走する（韓国語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
