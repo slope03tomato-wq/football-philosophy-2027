@@ -739,6 +739,7 @@
 | [nigeria-flamingos-and-rebuild.md](nigeria-flamingos-and-rebuild.md) | 優勝の翌朝、宿舎を建てる | U-17女子W杯優勝の世代保持と、男子のU-15ゾーン選抜＋宿舎による再建が「継続の基盤」で一致する（英語資料、7巡目深掘り） |
 | [ghana-colts-revival.md](ghana-colts-revival.md) | コルツは、死んでいなかった | GFAが2026-27にコルツを経路として復活させ、ボール・無償ライセンス・大会束・エリートアカデミーで底を再建する（英語資料、7巡目深掘り） |
 | [cameroon-federation-builds-competition.md](cameroon-federation-builds-competition.md) | 競争は、作られた | FECAFOOTがFIFA-TDS U17エリート選手権でアカデミー間の競争を設計し、プロクラブにユース保有を義務づける（フランス語資料、7巡目深掘り） |
+| [senegal-accreditation-frame.md](senegal-accreditation-frame.md) | 機関車の次は、線路である | アカデミーが代表の75%を供給する国で、FIFAアカデミー・システムの認定枠組みとDTN再建が始まる（フランス語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
