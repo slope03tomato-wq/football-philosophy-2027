@@ -911,6 +911,7 @@
 | [taiwan-four-hundred-same-conditions.md](taiwan-four-hundred-same-conditions.md) | 400人を、同じ条件で見る | U-15代表の公開選考に全国400人超が応募し、地域別に1日100〜150人を全員同じ手順・時間・条件でテストし、高テンポの配置で集中と判断を見て人材プールを作る設計を置く（繁体字中国語資料、9巡目深掘り） |
 | [indonesia-half-from-outside-clubs.md](indonesia-half-from-outside-clubs.md) | 代表の半分は、クラブの外から来る | U-17代表23人のうち13人がプロクラブ非所属の独立系アカデミー出身（パプアとアジアナが各4人）という供給の実数を置き、連盟の仕事が経路の統一でなく複数経路の接続（ALL-SCOUTの自己申告と4側面評価）へ寄る形を記す（インドネシア語資料、9巡目深掘り） |
 | [singapore-align-the-philosophies.md](singapore-align-the-philosophies.md) | 哲学を、揃えに来る | 連盟がFIFA枠組みの5日間ワークショップに生態系の各所から32人のエリート年少・GK指導者を集め、目的を知識でなく年少発達の哲学と実践の一致と明記した形を置く（英語資料、9巡目深掘り） |
+| [thailand-tournament-is-the-trial.md](thailand-tournament-is-the-trial.md) | 大会が、そのまま選考会である | 提携で復活したU-17全国大会が367チームの応募から認定校192チーム・195試合の形を取り、全試合が協会モデルT-MASCによるU-17代表の発掘と追跡の回路として設計される形を置く（タイ語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
