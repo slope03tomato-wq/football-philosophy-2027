@@ -898,6 +898,7 @@
 | [slovenia-thousand-euros-for-a-coach.md](slovenia-thousand-euros-for-a-coach.md) | 中位クラブの指導者に月1,000ユーロ | 連盟が分類B2/C1の中位・基盤クラブの年少指導者の給与を月1,000ユーロ・3年間共同出資し、対価として連盟の発達プログラムとU-13までの統一カリキュラムをクラブの内側で実施させる設計を置く（スロベニア語資料、9巡目深掘り） |
 | [albania-pe-hour-becomes-football.md](albania-pe-hour-becomes-football.md) | 体育の時間を、サッカーの時間に | 小学校の体育を週2回のサッカーに変える事業が体育教員へのUEFA C付与で約20,000人・280校超へ広がり、連盟が審判・救急用具・ピッチ賃料と無料のボールで草の根の摩擦費用を引き受ける構図を置く（アルバニア語資料、9巡目深掘り） |
 | [lithuania-thousand-children-one-plan.md](lithuania-thousand-children-one-plan.md) | 千人の学校の3年計画 | 国内最大の公立フットボール学校（生徒1,000人超）が3年の戦略計画で指導者の増員（熟達チームに最低2人）とライセンス取得、学校内アカデミーと奨学契約を公開の人員表と共に置く形を記す（リトアニア語資料、9巡目深掘り） |
+| [latvia-accredit-the-youngest.md](latvia-accredit-the-youngest.md) | 12歳以下を、認定する | 戦略2025〜2030がU-12以下のクラブの評価・認定制度、U-13〜U-21の統一デジタル成長記録、国の哲学による経路の標準化、国外選手のデータベースを道具として掲げる順序を置く（ラトビア語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
