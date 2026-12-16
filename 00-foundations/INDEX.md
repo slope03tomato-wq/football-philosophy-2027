@@ -523,6 +523,9 @@
 | [vietnam-supply-chain-academies.md](vietnam-supply-chain-academies.md) | 育成は、サプライチェーンである（ベトナム5巡目深掘り） | 1 |
 | [philippines-talent-not-by-chance.md](philippines-talent-not-by-chance.md) | 機会は、偶然に任せない（フィリピン5巡目深掘り） | 1 |
 | [india-vision-2047-in-stages.md](india-vision-2047-in-stages.md) | 2047年への道は、4年ごとに区切る（インド（英語圏）5巡目深掘り） | 1 |
+| [india-kolkata-club-culture.md](india-kolkata-club-culture.md) | クラブの消長が、アカデミーの運命になる（インド（地域言語）5巡目深掘り） | 1 |
+| [bangladesh-academy-in-second-division.md](bangladesh-academy-in-second-division.md) | アカデミーは、二部のリーグで戦う（バングラデシュ5巡目深掘り） | 1 |
+| [iran-roadmap-from-research.md](iran-roadmap-from-research.md) | 才能は、路地からシステムへ（イラン5巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
