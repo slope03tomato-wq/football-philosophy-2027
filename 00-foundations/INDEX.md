@@ -686,6 +686,9 @@
 | [scotland-minutes-at-the-vote.md](scotland-minutes-at-the-vote.md) | 出場時間は、投票の前で止まる | 4.1%の現実への義務と誘因の提案は11対1の壁に当たり、協力制度が静かに時間を生んだ（英語資料、7巡目深掘り） |
 | [wales-the-word-academy-is-licensed.md](wales-the-word-academy-is-licensed.md) | 「アカデミー」という言葉は、ライセンスである | 資金は質のカテゴリーに従い、名称の使用は認定と結びつけられた（英語資料、7巡目深掘り） |
 | [ireland-audit-before-money.md](ireland-audit-before-money.md) | 金の前に、監査がある | 全アカデミーの監査が複数年資金の根拠となり、Brexit後の痩せるプールへの処方箋となった（英語資料、7巡目深掘り） |
+| [northern-ireland-we-dont-release-him.md](northern-ireland-we-dont-release-him.md) | 「彼を手放さない」 | クラブに放出されても代表の経路からは放出せず、小さな協会の近さと忠誠で選手を保持する（英語資料、7巡目深掘り） |
+| [poland-system-without-common-indicators.md](poland-system-without-common-indicators.md) | 積み上がった制度、共通の物差しなし | 認証・CLJ・若手賞金の積層に、共通指標と公開報告の不在を市民提案が名指しする（ポーランド語資料、7巡目深掘り） |
+| [czechia-pyramid-without-cooperation.md](czechia-pyramid-without-cooperation.md) | ピラミッドは建った、協力はまだ | 層の建設は進んだが地域の連動と人事の継続性が欠け、急進案と現場の改訂が併存する（チェコ語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
