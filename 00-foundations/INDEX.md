@@ -659,6 +659,9 @@
 | [jamaica-schoolboy-or-pathway.md](jamaica-schoolboy-or-pathway.md) | スクールボーイか、経路か | 学校フットボールは世界の経路に変換できず、試合数と継続と回復を備えた設計とクラブ型への転換が議論になる（英語資料、6巡目深掘り） |
 | [haiti-department-without-a-report.md](haiti-department-without-a-report.md) | 部門はできた、報告はまだ無い | 若年部門の創設から6か月、活動も報告も無く、制度の実在は公開という最も安い透明性で試される（フランス語資料、6巡目深掘り） |
 | [greenland-community-through-football.md](greenland-community-through-football.md) | フットボールを通じた共同体 | KAKの戦略は目的を共同体と幸福に置き、指導者養成を因果の中心に据えて一年中・全国の環境を作る（デンマーク語資料、6巡目深掘り） |
+| [spain-uniformity-without-a-plan.md](spain-uniformity-without-a-plan.md) | 計画なき均一性 | 技術の均一性は連盟の計画でなく文化の再生産の結果で、カンテラは厳しいフィルターとして測り直される（スペイン語資料、7巡目深掘り） |
+| [france-mesh-and-continuity.md](france-mesh-and-continuity.md) | 網の目と、継続 | 検出の網は才能を見つけるが、育て切るのは3〜5年保持される指導原理であり、責任者の交代がそれを断つ（フランス語資料、7巡目深掘り） |
+| [france-volunteers-inside-the-system.md](france-volunteers-inside-the-system.md) | ボランティアは、システムの中にいる | 40万人の無給の担い手を、資格の階段と養成助成と地位の設計で正式な担い手にする（フランス語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
