@@ -574,6 +574,9 @@
 | [sweden-policy-against-the-talent-trap.md](sweden-policy-against-the-talent-trap.md) | 方針文書が才能の罠を止める（スウェーデン6巡目） | 調整と振り分けの区別、クラブ方針の禁止事項、相対年齢効果 |
 | [austria-academy-shared-with-association.md](austria-academy-shared-with-association.md) | 協会と分かち合うアカデミー（オーストリア6巡目） | 4年ごとの点数評価と12席、州協会・学校との共同運営 |
 | [switzerland-footeco-test-phase.md](switzerland-footeco-test-phase.md) | 所属を変えない選抜、3年間のテスト期間（スイス独語圏6巡目） | Footecoの推薦経路、半年ごとの継続選抜、人数の階段 |
+| [switzerland-incentive-gamed.md](switzerland-incentive-gamed.md) | 誘因はすり抜けられる（スイス仏語圏6巡目） | 出場報奨の設計、U19大量投入、360分の上限 |
+| [switzerland-ticino-leadership-moves.md](switzerland-ticino-leadership-moves.md) | パートナーシップの主導権は移る（スイス伊語圏6巡目） | ルガーノへの主導移転、ベッリンツォーナの沈黙、最小の予算 |
+| [japan-two-pyramids.md](japan-two-pyramids.md) | 二つのピラミッド（日本6巡目） | アマとプロの分岐、裾野と頂点の相関、四位一体 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
