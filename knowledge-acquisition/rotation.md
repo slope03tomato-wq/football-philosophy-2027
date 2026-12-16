@@ -1434,6 +1434,7 @@
 | 2026-12-16 | 089 メキシコ（6巡目深掘り） | 00-foundations/mexico-the-mine-ran-dry-again.md | スペイン語資料: カンテラ危機、外国人枠、学校計画 |
 | 2026-12-16 | 090 中央アメリカ（6巡目深掘り） | 00-foundations/central-america-time-stood-still.md | スペイン語資料: 退行の診断、下部カテゴリーの放置 |
 | 2026-12-16 | 091 カリブ海（スペイン語圏）（6巡目深掘り） | 00-foundations/caribbean-spanish-franchise-or-foundation.md | スペイン語資料: モデル輸入と土台、学校計画 |
+| 2026-12-16 | 091 カリブ海（スペイン語圏）（6巡目深掘り第2ノート） | 00-foundations/spanish-caribbean-from-voluntarism-to-system.md | スペイン語資料: ドミニカ共和国の代表委員会の恒常化とTDS試験運用6県、U-23橋リーグ、プエルトリコの5本柱と学校普及・米国依存8割の併記 |
 | 2026-12-16 | 092 アンデス北部（6巡目深掘り） | 00-foundations/andes-system-or-islands.md | スペイン語資料: IDVの島、コロンビアのシステム不在 |
 | 2026-12-16 | 093 ペルー・ボリビア（6巡目深掘り） | 00-foundations/peru-bag-with-enforcement.md | スペイン語資料: 分の袋の執行、段階飛ばし論争 |
 | 2026-12-16 | 094 チリ・ウルグアイ（6巡目深掘り） | 00-foundations/chile-old-league-young-rule.md | スペイン語資料: 平均年齢28.7歳、規則のU-20化 |
