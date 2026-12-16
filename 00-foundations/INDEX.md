@@ -550,6 +550,9 @@
 | [mexico-mandatory-ladder-school-plan.md](mexico-mandatory-ladder-school-plan.md) | 義務のリーグと学校を苗床にする国家計画（メキシコ5巡目） | フエルサス・バシカスの義務化、発掘4段階、学校113万人の計画 |
 | [central-america-mine-ran-dry.md](central-america-mine-ran-dry.md) | 鉱山は枯れたという診断（中米5巡目） | 衰退の構造診断、MLSアカデミーへの依存、アラフエレンセの島 |
 | [caribbean-spanish-models-arrive-by-franchise.md](caribbean-spanish-models-arrive-by-franchise.md) | モデルは輸入され学校が受け皿になる（カリブ・スペイン語圏5巡目） | IDVモデルの加盟、学校サッカー協定、民間学校の到達 |
+| [andes-idv-person-before-player.md](andes-idv-person-before-player.md) | 方法は個人に宿り学校は生徒に合わせる（アンデス北部5巡目） | IDV：個人中心の方法論、4面評価、ReinventED、エンビガドの2層 |
+| [peru-minutes-bag-returns-with-teeth.md](peru-minutes-bag-returns-with-teeth.md) | 分の袋は戻ってきたが信念は戻ったか（ペルー5巡目） | ボルサ復活2027、自前育成条件、執行と信念の議論 |
+| [chile-oldest-league-youth-minutes.md](chile-oldest-league-youth-minutes.md) | 世界で最も年長のリーグの若手分の義務（チリ5巡目） | U-21分1,890分と段階的制裁、ウルグアイ基盤型との対極 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
