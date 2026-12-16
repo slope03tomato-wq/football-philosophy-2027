@@ -997,6 +997,7 @@
 | [georgia-the-first-doors-blueprint.md](georgia-the-first-doors-blueprint.md) | 最初のドアの設計図 | 指導者教育の入口段（Dカテゴリー）の仕様（42時間・7日間、資格要件なし＋面接、各都市25人まで、受講料400ラリ、修了証は3年有効、UEFA Cへの進学は自動でない）を置く（ジョージア語資料、10巡目深掘り） |
 | [azerbaijan-a-separate-door-for-women.md](azerbaijan-a-separate-door-for-women.md) | 女性指導者のための、別の入口 | UEFA支援の女性指導者開発プログラム（UEFA Cの最初の課程に首都と地方から21人、申請はC・B・A・フィットネスBの階段全体に開かれ2027年も継続）を置く（アゼルバイジャン語資料、10巡目深掘り） |
 | [korea-retired-players-go-to-school.md](korea-retired-players-go-to-school.md) | 引退選手が、学校へ行く | プロリーグが引退選手を小学校訪問の指導者に公募する仕組み（300回・約5,500人の実績、学年別プログラムと難易度調整を持つマニュアル、募集に明記された子どもの保護の除外条件）を置く（英語資料、10巡目深掘り） |
+| [china-two-families-decide.md](china-two-families-decide.md) | 一家でなく、二家で決める | 育成の主導が協会単独から政府主導へ移った転換（体育と教育の両部門が作業・大会・教師研修の計画を毎年共同公表、政府の役割は統・建・定、学校大会と協会大会の暦と登録の衝突の解消）を置く（中国語資料、10巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
