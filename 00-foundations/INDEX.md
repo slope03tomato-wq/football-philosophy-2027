@@ -562,6 +562,9 @@
 | [france-diploma-defines-the-role.md](france-diploma-defines-the-role.md) | 資格がクラブの役職を定義する（フランス地域圏6巡目） | 三つの連盟資格と役職、選考と位置づけ、IR2Fの交付 |
 | [italy-bridge-after-primavera.md](italy-bridge-after-primavera.md) | プリマヴェーラの後の橋とテニス式の専門化（イタリア6巡目） | 18〜21歳の断絶、指導者の専門分化、起用への経済的誘因 |
 | [germany-correcting-misunderstandings.md](germany-correcting-misunderstandings.md) | 誤解を正すことが改革の実装である（ドイツ6巡目） | 連盟の誤解訂正、勝敗の置き場所、子どもの自己判定 |
+| [germany-association-as-second-academy.md](germany-association-as-second-academy.md) | 州協会が第二のアカデミーを持つ（ドイツ地域6巡目） | BFVの63拠点と16育成センター、週1回の補完、ライセンス提携 |
+| [portugal-who-teaches-the-teachers.md](portugal-who-teaches-the-teachers.md) | 教える者を誰が教えるのか（ポルトガル6巡目） | 上位資格の連盟独占、国の認定、既習認定の細道 |
+| [brazil-match-volume-ceiling.md](brazil-match-volume-ceiling.md) | 試合の数に天井がある（ブラジル6巡目） | 年45試合の仮説、方法論コーディネーター、開始年齢の標準化 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
