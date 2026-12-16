@@ -508,6 +508,9 @@
 | [latvia-square-metres-per-player.md](latvia-square-metres-per-player.md) | 一人当たりの平方メートルを数える（ラトビア5巡目深掘り） | 1 |
 | [estonia-scholarship-at-the-cliff.md](estonia-scholarship-at-the-cliff.md) | 離脱の崖に、奨学金を置く（エストニア5巡目深掘り） | 1 |
 | [finland-hybrid-academy-ownership.md](finland-hybrid-academy-ownership.md) | ハイブリッドの所有権は、クラブに置く（フィンランド5巡目深掘り） | 1 |
+| [iceland-debut-as-shop-window.md](iceland-debut-as-shop-window.md) | 14歳のデビューは、見本市かもしれない（アイスランド5巡目深掘り） | 1 |
+| [faroe-golden-age-practice-book.md](faroe-golden-age-practice-book.md) | 黄金期の練習は、本になって届く（フェロー諸島5巡目深掘り） | 1 |
+| [georgia-sixty-to-twentytwo.md](georgia-sixty-to-twentytwo.md) | 60人から22人を、毎年選ぶ（ジョージア5巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
