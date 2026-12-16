@@ -916,6 +916,7 @@
 | [philippines-seventy-thousand-balls.md](philippines-seventy-thousand-balls.md) | 7万個のボールと、2,043人の記録 | 連盟の年が、261の公立学校への70,000個超のボール配布、82人の地元指導者による発掘網の2,043人の記録、有資格指導者2,209人という総数の公表として表れる段階の育成を置く（英語資料、9巡目深掘り） |
 | [india-accreditation-floor.md](india-accreditation-floor.md) | 認定の最低線 | アカデミー認定の1つ星の最低9項目に書面の子どもの安全保護方針と草の根チームが入り、認定校には最低8チーム・14週間の草の根リーグ運営が義務づけられ、3年以上の在籍継続と試合数に点が付く形を置く（英語資料、9巡目深掘り） |
 | [india-bengal-newcomer-tops-the-giants.md](india-bengal-newcomer-tops-the-giants.md) | 4、5年のクラブが、巨人を抜く | 創設4〜5年のクラブのユースが発達リーグの地域ラウンドで100年の巨人2クラブを上回り、「ベンガルの星を生む」という使命の明言（地元選手20人、先発に9人）とトライアル経由の選出が報じられる景色を置く（ベンガル語資料、9巡目深掘り） |
+| [iran-school-is-not-an-academy.md](iran-school-is-not-an-academy.md) | 学校とアカデミーは、違う言葉だ | 専門家会議がフットボールスクール（有料・開放・週数回）とアカデミー（クラブ内・選抜・給与・定期競争）の概念の区別を明言し、完全な選手の3要素（才能・知性・責任感）と3Cモデル、才能の浪費という診断を並べる形を置く（ペルシャ語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
