@@ -789,6 +789,7 @@
 | [hungary-village-club-feeds-upward.md](hungary-village-club-feeds-upward.md) | 村のクラブの仕事は、上へ送ること | 支援申請の実務から見える層構造（草の根・地区センター・アカデミー）と、底辺の「送る」役割、生産性ボーナス（ハンガリー語資料、8巡目深掘り） |
 | [romania-same-club-eight-years.md](romania-same-club-eight-years.md) | 首位は、8年連続で同じクラブ | 130クラブ分類の上位の固定と配点改定、ライセンスの歯の2部への拡大、個別計画の義務化（ルーマニア語資料、8巡目深掘り） |
 | [bulgaria-federation-builds-own-academy.md](bulgaria-federation-builds-own-academy.md) | 連盟は、自分で寮を作った | 生態系分析（U-21の出場時間12%）を起点に、18クラブの分類開始と、有力アカデミー外の25人を集める連盟直営の寄宿（ブルガリア語資料、8巡目深掘り） |
+| [serbia-anti-hoarding-reform.md](serbia-anti-hoarding-reform.md) | 抱え込むな、という規則 | 登録上限と1クラブ1チームで会費型の抱え込みを断ち、ユースの外国人枠とBチームリーグで出番を作る改革（セルビア語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
