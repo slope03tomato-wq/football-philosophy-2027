@@ -553,6 +553,9 @@
 | [andes-idv-person-before-player.md](andes-idv-person-before-player.md) | 方法は個人に宿り学校は生徒に合わせる（アンデス北部5巡目） | IDV：個人中心の方法論、4面評価、ReinventED、エンビガドの2層 |
 | [peru-minutes-bag-returns-with-teeth.md](peru-minutes-bag-returns-with-teeth.md) | 分の袋は戻ってきたが信念は戻ったか（ペルー5巡目） | ボルサ復活2027、自前育成条件、執行と信念の議論 |
 | [chile-oldest-league-youth-minutes.md](chile-oldest-league-youth-minutes.md) | 世界で最も年長のリーグの若手分の義務（チリ5巡目） | U-21分1,890分と段階的制裁、ウルグアイ基盤型との対極 |
+| [paraguay-one-roof-for-all-clubs.md](paraguay-one-roof-for-all-clubs.md) | 全クラブが使う協会の一つの屋根（パラグアイ5巡目） | CARDIF：共有基盤、就学率100%、食事の義務、FIFA金賞 |
+| [jamaica-school-first-of-its-kind.md](jamaica-school-first-of-its-kind.md) | 学校であることが最初で唯一であること（ジャマイカ5巡目） | マウント・プレザント：全額奨学金、学校とクラブ、チャールトン提携 |
+| [haiti-department-six-months-silence.md](haiti-department-six-months-silence.md) | 部門は作られた半年後に問われた（ハイチ5巡目） | 若年部門の新設と半年後の検証、実装の落差 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
