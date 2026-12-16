@@ -913,6 +913,7 @@
 | [singapore-align-the-philosophies.md](singapore-align-the-philosophies.md) | 哲学を、揃えに来る | 連盟がFIFA枠組みの5日間ワークショップに生態系の各所から32人のエリート年少・GK指導者を集め、目的を知識でなく年少発達の哲学と実践の一致と明記した形を置く（英語資料、9巡目深掘り） |
 | [thailand-tournament-is-the-trial.md](thailand-tournament-is-the-trial.md) | 大会が、そのまま選考会である | 提携で復活したU-17全国大会が367チームの応募から認定校192チーム・195試合の形を取り、全試合が協会モデルT-MASCによるU-17代表の発掘と追跡の回路として設計される形を置く（タイ語資料、9巡目深掘り） |
 | [vietnam-exam-at-the-gate-and-the-club.md](vietnam-exam-at-the-gate-and-the-club.md) | 試験は、入口と現場に置かれる | A級課程に初めて入学評価試験による受講者選抜が入り、2段階の間に受講者の勤務先クラブ・センターでの実地評価が挟まれる形と、講師の地元化（C級を独立実施）が並行する景色を置く（ベトナム語資料、9巡目深掘り） |
+| [philippines-seventy-thousand-balls.md](philippines-seventy-thousand-balls.md) | 7万個のボールと、2,043人の記録 | 連盟の年が、261の公立学校への70,000個超のボール配布、82人の地元指導者による発掘網の2,043人の記録、有資格指導者2,209人という総数の公表として表れる段階の育成を置く（英語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
