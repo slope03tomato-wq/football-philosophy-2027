@@ -968,6 +968,7 @@
 | [canada-fests-build-the-door.md](canada-fests-build-the-door.md) | フェストが、入口を作る | 草の根フェスト（2026年に120回超・5〜12歳75,000人超）と学校への無償の持ち込み、年代別代表合宿の倍増（8回→18回）、女性だけのCディプロマ4州96人を置く（英語資料、10巡目深掘り） |
 | [canada-fr-school-success-first-in-writing.md](canada-fr-school-success-first-in-writing.md) | 学業の優位が、仕様書に書かれている | スポール・エチュードの仕様書（州連盟、2025年9月）が存在理由を「学業の成功への優位を保つ両立」と定義し、同時にプログラムを州の特定の道具・パフォーマンスへのレバーと明記する二重の定義を置く（フランス語資料、10巡目深掘り） |
 | [australia-one-academy-four-states.md](australia-one-academy-four-states.md) | 国と州が、同じアカデミーを試す | 全国で整合した連盟アカデミーを4つの州連盟との共同パイロットとして試行する形（対象は州NTC内の男子12〜15歳・女子12〜18歳、指導者のメンタリングと資格の国際形式化も束になる）を置く（英語資料、10巡目深掘り） |
+| [scotland-cheap-places-to-play.md](scotland-cheap-places-to-play.md) | 遊ぶ場所を、安く作る | 育成転換の施設の側面（プレー費用の3分の1上昇、低コストのコンクリート施設を小国に倣って展開する協議、施設改善へ5年で5,000万ポンドを集める共同事業Pitching In）を置く（英語資料、10巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
