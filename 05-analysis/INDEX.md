@@ -11,5 +11,10 @@
 | [technical-observer-method-uefa.md](technical-observer-method-uefa.md) | テクニカルオブザーバー方式。専門家の観察とデータ分析を束ねるUEFAの大会分析の方法と、その証拠としての限界 | 1 |
 | [possession-and-winning.md](possession-and-winning.md) | ポゼッションと勝利の関係。相関は強さと先制点が作り、負けている側にボールが集まる。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
 | [late-power-play.md](late-power-play.md) | 終盤のパワープレー。放り込みで増えるのはヘディング得点で、足の得点と相殺される。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
+| [high-press-sustainability.md](high-press-sustainability.md) | ハイプレスの持続。個人の足は落ちてもチームの高さは時計で落ちず、点差で動く。PPDAの限界を含む（YouTube「サッカー解剖図」） | 1 |
+| [conceding-first-and-counters.md](conceding-first-and-counters.md) | 先制された後のカウンター。カウンターのシュートは増えるが他のシュートが減り、失点は増えない。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
+| [shoot-or-pass-boundary.md](shoot-or-pass-boundary.md) | エリア内で打つかパスかの境界。両ポストを通る約17度の円で、得点力では動かず味方と相手で動く。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
+| [losing-possession-offside-vs-interception.md](losing-possession-offside-vs-interception.md) | 失い方の損得。止まるオフサイドより、カットされたボールの方がその後1分では得だった。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
+| [long-ball-duels.md](long-ball-duels.md) | ロングボールの競り合い。浅い場所では競り負ける方が保持しやすく、競り勝つ得はゴール前で大きくなる。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
 | ppda.md（予定） | PPDA。相手のパス何本に対して守備アクションが起きたかでプレスの強度を表す指標 | 1 |
 | field-tilt.md（予定） | フィールドティルト。ファイナルサードでのボール支配の偏り | 1 |
