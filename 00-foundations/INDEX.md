@@ -735,6 +735,7 @@
 | [central-asia-scaffolding-circuit.md](central-asia-scaffolding-circuit.md) | 足場同士が、試合を始めた | 中央アジア4か国のFIFAタレントアカデミーがタレンツ・カップで接続し、タジクのアカデミー生が15歳でW杯代表に入る（タジク語・英語資料、7巡目深掘り） |
 | [mongolia-thirty-two-from-twenty-one.md](mongolia-thirty-two-from-twenty-one.md) | 32人は、21県から来た | 国家アカデミーが全21県からU-16の32名を集め、子どものサッカーの討論会とバルサ・アカデミーの到来が重なる（モンゴル語資料、7巡目深掘り） |
 | [new-zealand-clubs-bundle-pathway.md](new-zealand-clubs-bundle-pathway.md) | クラブは、競い合わずに束ねる | 8クラブ連合Te Ara Wāhineが「離れなくていい女子の経路」を作り、NZFのTDP認定が物差しになる（英語資料、7巡目深掘り） |
+| [east-africa-kenya-drop-off-bridge.md](east-africa-kenya-drop-off-bridge.md) | 消える場所に、橋を架ける | ケニア女子戦略2026-29は学校とシニアの間のドロップオフを名指しし、U-17リーグとU-15フェスティバルで橋を架ける（英語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
