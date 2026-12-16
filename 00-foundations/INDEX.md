@@ -863,6 +863,7 @@
 | [brazil-forming-club-is-a-legal-status.md](brazil-forming-club-is-a-legal-status.md) | 育成クラブは、法律上の地位 | 「育成中」を14〜20歳と法律が定義し、育成クラブ証明（インフラ・運営・健康・社会・スポーツの5領域、就学が権利の条件）が育成契約の権利の鍵になる構造を置く（ポルトガル語資料、9巡目深掘り） |
 | [argentina-forty-thousand-to-fifty.md](argentina-forty-thousand-to-fifty.md) | 4万人見て、50人取る | 大クラブの発掘の漏斗（年35,000〜40,000人を観察→約400人を追跡→約50人を採用）と、CIESの育成クラブ世界順位で自国3クラブが2〜4位に並ぶ外部の物差しを置く（スペイン語資料、9巡目深掘り） |
 | [belgium-schools-as-second-academy.md](belgium-schools-as-second-academy.md) | 学校が、もう一つの育成機関 | 年齢別の形式の階段（2対2→11対11）の上に、エリートスポーツ校5校への二つの門（クラブのラベル／公開の才能の日の25%基準）と、開かれたエデュフット校（年132時間、審判・指導者教育つき）を置く（オランダ語資料、9巡目深掘り） |
+| [belgium-fr-detection-by-post.md](belgium-fr-detection-by-post.md) | 全員に郵便で届く発掘 | 女子タレントセンターの第一段は、2013〜2017年生まれの登録全員への郵便招待による州の発掘であり、クラブへの上乗せとして代表とエリート学習へつなぐ設計を置く（フランス語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
