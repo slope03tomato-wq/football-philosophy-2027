@@ -586,6 +586,9 @@
 | [ireland-money-with-governance.md](ireland-money-with-governance.md) | 金は統治の条件と一緒に来る（アイルランド6巡目） | 覚書の163条件、監査の後の投資、ブレグジット後の残留 |
 | [northern-ireland-twelve-boarders.md](northern-ireland-twelve-boarders.md) | 12人の寄宿学校（北アイルランド6巡目） | 年12人の集中、60人の観察層、資格の争奪と安全網 |
 | [poland-prize-money-for-minutes.md](poland-prize-money-for-minutes.md) | 出場に賞金をつける（ポーランド6巡目） | 若手選手2.0の賞金基金、国のプログラム、学校認証の平等 |
+| [czechia-fewer-deeper-academies.md](czechia-fewer-deeper-academies.md) | 才能を、少なく深く | 53センター＋78拠点を11のクラブアカデミーへ集中、ライセンスの階層と出張指導で周囲を支える（チェコ語資料、6巡目深掘り） |
+| [slovakia-fifty-euros-per-player.md](slovakia-fifty-euros-per-player.md) | 1人あたり50ユーロの現実 | 広く薄い封筒aと狭く厚い封筒b、指導者の報酬を法律は語らない、政策は1人あたりの金額で読む（スロバキア語資料、6巡目深掘り） |
+| [hungary-what-to-protect-when-money-shrinks.md](hungary-what-to-protect-when-money-shrinks.md) | 財源が細る時、何を守るか | 国の資金19%減に連盟は積立金と守る順序の明示で応える、入口の費用負担は参加の防衛（ハンガリー語資料、6巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
