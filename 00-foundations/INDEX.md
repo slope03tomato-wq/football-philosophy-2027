@@ -719,6 +719,7 @@
 | [indonesia-price-tag-at-the-gate.md](indonesia-price-tag-at-the-gate.md) | 入口には、値札がある | SSBの月謝市場の実数、EPA選抜合格後の費用辞退と内訳公開の論争、公的ピラミッドとの並存（インドネシア語資料、7巡目深掘り） |
 | [malaysia-rebuild-in-local-hands.md](malaysia-rebuild-in-local-hands.md) | 建て直しの顔は、全員地元である | NFDP刷新で技術の全ポストを地元の元代表が担い、「コネ」批判と透明性の要求が国の議論になる（マレー語資料、7巡目深掘り） |
 | [singapore-scholarship-export-matures.md](singapore-scholarship-export-matures.md) | 才能は、奨学金で輸出する | UTR海外奨学金は28名に達し、女子代表への還流が先に見え、指導者の海外派遣が両輪で回る（英語資料、7巡目深掘り） |
+| [thailand-pitchside-classroom.md](thailand-pitchside-classroom.md) | ピッチサイドは、教室である | 登録した学校・アカデミーへ代表戦の無料招待を繰り返し、憧れの供給が登録制度への誘因になる（タイ語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
