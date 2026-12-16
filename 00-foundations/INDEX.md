@@ -440,6 +440,11 @@
 | [senegal-two-locomotives-industry.md](senegal-two-locomotives-industry.md) | 二つの機関車と、並行産業（西アフリカ仏語圏4巡目深掘り） | 1 |
 | [dr-congo-katumbi-barefoot-patron.md](dr-congo-katumbi-barefoot-patron.md) | 裸足の技術テストと、一人の後援者（コンゴ民主共和国4巡目深掘り） | 1 |
 | [angola-afa-school-fee-wall.md](angola-afa-school-fee-wall.md) | 大統領の学校と、月謝の壁（アンゴラ・モザンビーク4巡目深掘り） | 1 |
+| [uefa-coaching-convention.md](uefa-coaching-convention.md) | UEFAコーチング・コンベンション。ライセンスのはしご（C〜Proと専門資格）と相互承認の枠組み（UEFA公式） | 1 |
+| [uefa-online-grassroots-learning.md](uefa-online-grassroots-learning.md) | 無料オンライン学習（UEFA）。iCoachKidsとFundamentals of Grassroots Coachingによる子ども中心の前段教育 | 1 |
+| [uefa-playmakers-storytelling.md](uefa-playmakers-storytelling.md) | 物語で入る入門設計（UEFA Playmakers）。5〜8歳少女向け、遊びと物語による導入 | 1 |
+| [uefa-grassroots-framework.md](uefa-grassroots-framework.md) | グラスルーツ開発の枠組み（UEFA）。Charter 2023の定義と4つの柱、Football in Schools | 1 |
+| [uefa-technician-specialist-coach.md](uefa-technician-specialist-coach.md) | スペシャリストコーチの台頭（The Technician No.66）。局面ごとの専門分業と束ね役 | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
