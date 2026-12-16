@@ -613,6 +613,9 @@
 | [azerbaijan-paper-programme-pitch-reality.md](azerbaijan-paper-programme-pitch-reality.md) | 紙の上のプログラムと、ピッチの現実 | 5つ星モデルは100超の指標で実践を測り、移行は書面の基準へ、給与の地域格差が土台に残る（アゼルバイジャン語資料、6巡目深掘り） |
 | [korea-great-coaches-from-youth-coaching.md](korea-great-coaches-from-youth-coaching.md) | 名将は、ユース指導から生まれる | 上位資格の審査にユース指導の経歴を、輸入は複写でなく適合、ゴールデンエイジは一つの方向と遅れて伸びる選手の隊列（韓国語資料、6巡目深掘り） |
 | [china-from-franchise-to-direct.md](china-from-franchise-to-direct.md) | 加盟店から、直営店へ | 五級の育成中心は役割を分け、大区は統一基準の直営に、指導者は考培分離で入口を広げる（中国語資料、6巡目深掘り） |
+| [hong-kong-reform-on-a-funding-leash.md](hong-kong-reform-on-a-funding-leash.md) | 改革は、時限の補助金で買う | 鳳凰計劃は政府の時限補助と指標の監視で駆動され、施設の乏しい都市ではフットサルが入口になる（中国語資料、6巡目深掘り） |
+| [indonesia-talent-outside-the-clubs.md](indonesia-talent-outside-the-clubs.md) | 代表の半分は、クラブの外から来た | U-17代表23人中13人は非クラブ機関の出身で、同定の網はALL-SCOUTが周縁まで届ける（インドネシア語資料、6巡目深掘り） |
+| [malaysia-not-instant-noodles.md](malaysia-not-instant-noodles.md) | 即席麺ではない | NFDP再編は技術を協会が担い、最大の網と試験への配慮と段階的配置で長期の生態系を作る（マレー語資料、6巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
