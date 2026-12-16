@@ -347,6 +347,9 @@
 | [zimbabwe-aces-education-condition.md](zimbabwe-aces-education-condition.md) | 教育は条件である（ジンバブエ3巡目深掘り） | 1 |
 | [madagascar-antsika-closure-bilan.md](madagascar-antsika-closure-bilan.md) | 閉校の収支（マダガスカル3巡目深掘り） | 1 |
 | [mexico-atlas-academia-captains.md](mexico-atlas-academia-captains.md) | アカデミーはキャプテンを作る（メキシコ3巡目深掘り） | 1 |
+| [panama-tauro-cantera-cartera.md](panama-tauro-cantera-cartera.md) | カンテラか財布か（パナマ3巡目深掘り） | 1 |
+| [cuba-eide-continuous-selection.md](cuba-eide-continuous-selection.md) | 選抜は継続である（キューバ3巡目深掘り） | 1 |
+| [colombia-envigado-radical-trust.md](colombia-envigado-radical-trust.md) | 10代への徹底的な信頼（コロンビア3巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
