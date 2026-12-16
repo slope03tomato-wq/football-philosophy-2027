@@ -577,6 +577,9 @@
 | [switzerland-incentive-gamed.md](switzerland-incentive-gamed.md) | 誘因はすり抜けられる（スイス仏語圏6巡目） | 出場報奨の設計、U19大量投入、360分の上限 |
 | [switzerland-ticino-leadership-moves.md](switzerland-ticino-leadership-moves.md) | パートナーシップの主導権は移る（スイス伊語圏6巡目） | ルガーノへの主導移転、ベッリンツォーナの沈黙、最小の予算 |
 | [japan-two-pyramids.md](japan-two-pyramids.md) | 二つのピラミッド（日本6巡目） | アマとプロの分岐、裾野と頂点の相関、四位一体 |
+| [usa-federation-absorbs-usys.md](usa-federation-absorbs-usys.md) | 連盟が最大の傘下団体を吸収する（アメリカ6巡目） | USYS統合の可決、パスウェイ戦略、中段の欠落 |
+| [canada-standards-become-mandatory.md](canada-standards-become-mandatory.md) | 基準を任意から義務へ（カナダ英語圏6巡目） | グラスルーツ基準の義務化、免除の手続き、大会ライセンス構想 |
+| [canada-fr-movement-rules.md](canada-fr-movement-rules.md) | 選手の移動を規則で囲う（カナダ仏語圏6巡目） | 移動の新規則、所属の契約、アカデミーへの警告 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
