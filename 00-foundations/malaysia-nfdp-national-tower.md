@@ -25,6 +25,15 @@ status: active
 - AMDの卒業生はスーパーリーグのクラブへ進み、A代表デビューを果たす者が出始めている。年代別代表（ハリマウ・ムダ系の流れ）は地域大会への供給源として機能する
 - AMDの選手がJリーグのクラブのトライアルに招かれるなど、塔の頂点から国外への接続も生まれている
 
+## マレー語資料による補完（母国語補完）
+
+英語資料で作った本ノートに、マレー語の原資料から塔の設計の意図と、現在の分業と数字を足す。
+
+- 塔は「2010年の8歳を2019年のU17 W杯へ」という逆算で設計された: 起源は2009年の東南アジア競技大会の金メダルで、内閣は2010年1月に行動計画と基金を承認した。AMDのモデルはエヴァートンのフィンチ・ファームで、第1期は公式発足（2014年）の2年前の2012年に完成していた。2014〜2020年の強化には5つの柱があり、選手プールを2020年までに50,000名へ広げることと、指導者の量と質の向上が含まれた。州のユース指導者の給与は国家スポーツ評議会（MSN）が担った。
+- 技術の輸入は人の交代の歴史でもある: リム・テオン・キムの後は、元PSGアカデミーのサード・イチャラレン（2019〜2022年、ベッキングが補佐）、2年の空席、オスカル・ゴンザレス（2024年、大きな痕跡なし）と続き、協会の技術主導への移行では、AMDの年代別チームを地元の元代表選手たちが担う形になった。指導者教育と才能発掘の長も置かれた。
+- 現在の分業と規模は数字で公表される: 2026年の政府配分は約1,800万リンギットで、目標は訓練生16,221名と指導者792名。分業は明確で、協会（FAM）が技術・指導・パフォーマンスを、MSNが運営・財務・教育・福祉・施設・寮・維持を担う。網はトゥナス79か所、PLD63か所、州スポーツスクール14校、ゾーンアカデミー1か所、AMDで構成される。
+- 新しい技術責任者の言葉は「即席麺ではない」である: 2026年1月、AMDでは13〜17歳の198名が新セッションを始めた。責任者は、選手は「訓練生だけではいけない」とし、年代別リーグの強化と、実力に基づく十分な出場時間の付与を掲げる。経路は学校→アカデミー→州→プロクラブと語られ、指導者教育への継続投資と、ベトナムやタイ、欧州のモデルの参照が表明された。
+
 ## 競合する見解
 
 - 巨額の公的投資への見返りとして、ワールドカップ出場という最終目標には未だ届いておらず、投資対効果への問いは続いている。一本の塔への集中は、国の育成の多様性（クラブや州の自律的な育成）を痩せさせるという批判と表裏である
@@ -43,4 +52,7 @@ status: active
 - Mokhtar Dahari Academy（AMDの設立、運営、対象年齢）: https://en.wikipedia.org/wiki/Mokhtar_Dahari_Academy
 - FAM unveils new-look NFDP in bid to rebuild Malaysian football（協会への技術面の移管と再編）: https://www.nst.com.my/amp/sports/football/2026/01/1354780/fam-unveils-new-look-nfdp-bid-rebuild-malaysian-football
 - What is the National Football Development Programme of Malaysia?（投資額と経緯）: https://goalfootballnews.com/2020/05/02/what-is-the-national-football-development-programme-of-malaysia/
+- マレーシア／マレー語。Stadium Astro「Meledak: Menyingkap semangat di sebalik penubuhan NFDP」（設立の経緯、フィンチ・ファームのモデル、指導者の系譜）: https://stadiumastro.com/sukan/meledak-menyingkap-semangat-di-sebalik-penubuhan-nfdp 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
+- マレーシア／マレー語。RTM「NFDP 2026 sasar 16,221 pelatih dan 792 jurulatih」（2026年の配分、分業、網の構成）: https://berita.rtm.gov.my/arena/senarai-berita-arena/senarai-artikel/nfdp-2026-sasar-16221-pelatih-dan-792-jurulatih/ 、取得日 2026-12-16。出典の別: 公式資料（母国語補完）
+- マレーシア／マレー語。Utusan Malaysia「NFDP bukan projek 'mi segera'」（技術責任者への取材。出場時間とリーグ、経路の言葉）: https://www.utusan.com.my/premium/2026/01/nfdp-bukan-projek-mi-segera/ 、取得日 2026-12-16。出典の別: 実践解説（母国語補完）
 - ローテーション台帳 059 マレーシア（4巡目深掘り）
