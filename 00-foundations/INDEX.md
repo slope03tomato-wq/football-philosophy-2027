@@ -820,6 +820,7 @@
 | [philippines-build-pitches-first.md](philippines-build-pitches-first.md) | まず、ピッチを建てる | 草の根の最大の課題はインフラという診断の下、単価を公表した全国ピッチ建設と、記録の習慣を作る初の全国ユースリーグを進める（英語資料、8巡目深掘り） |
 | [india-thirty-five-million-denominator.md](india-thirty-five-million-denominator.md) | 3,500万人という分母 | 草の根の関与目標3,500万人と発掘の評価実数12,000人の落差を漏斗として読み、民間財団の公式育成パートナー参入を記録する（英語資料、8巡目深掘り） |
 | [india-bengal-no-recommendations.md](india-bengal-no-recommendations.md) | 推薦は、禁止である | 私人発意の寄宿制アカデミーが縁故と推薦の禁止を設立原則に置き、州の周縁から60人を元代表のスカウト網で掘る（ベンガル語資料、8巡目深掘り） |
+| [bangladesh-bring-the-festival-home.md](bangladesh-bring-the-festival-home.md) | 祭典を、持ち帰る | FIFA U-15フェスティバルの形式を国内大会と分けて移植し、日程の遅延解消と年齢確認の厳格化、祭典世代の追跡を約束する（ベンガル語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
