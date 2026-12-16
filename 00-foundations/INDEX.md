@@ -855,6 +855,7 @@
 | [greenland-youth-teach-youth.md](greenland-youth-teach-youth.md) | 若者が、若者を教える | 連盟が10代の離脱と担い手不足を診断する国で、若者を毎週の練習を率いる指導者に養成するピア型がトレイン・ザ・トレーナーの順序で回る（デンマーク語資料、8巡目深掘り） |
 | [spain-eighty-percent-hit-rate.md](spain-eighty-percent-hit-rate.md) | 80%を、当てる | 発掘の成否をコホートの残存率（U-14の70〜80%が上がり続けること）で測り、7人の専任スカウトと地域連盟の接続、全ポジションのプロファイル、カテゴリーをまたぐ監督配置で接触時間の不足を補う（スペイン語資料、9巡目深掘り） |
 | [france-detect-orient-accompany.md](france-detect-orient-accompany.md) | 発見し、導き、伴走する | 連邦パフォーマンス計画の経路を層と定員で示す（学校セクション約1,000、男子ポール16か所450人、女子ポール8か所177人、認可センター15〜19歳）: 男女の年齢と規模の非対称も事実として置く（フランス語資料、9巡目深掘り） |
+| [france-labels-for-amateur-clubs.md](france-labels-for-amateur-clubs.md) | 966クラブの、品質の物差し | アマチュアクラブを結果でなく4つの柱のプロジェクトで格付けするラベル制度（966クラブ、3段階、地区の伴走と自己診断から始まる）を置く（フランス語資料、9巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
