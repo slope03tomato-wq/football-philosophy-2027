@@ -422,6 +422,9 @@
 | [india-late-start-few-survive.md](india-late-start-few-survive.md) | 始めるのが遅く、続ける者が少ない（インド英語4巡目深掘り） | 1 |
 | [india-regional-cultures-continuity.md](india-regional-cultures-continuity.md) | 文化のある場所にだけ、続きがある（インド地方言語4巡目深掘り） | 1 |
 | [bangladesh-academies-grow-leagues-lag.md](bangladesh-academies-grow-leagues-lag.md) | アカデミーは増え、リーグが追いつかない（バングラデシュ4巡目深掘り） | 1 |
+| [iran-gol-koochak-street-and-system.md](iran-gol-koochak-street-and-system.md) | 路上の小さなゴールと、国の制度（イラン4巡目深掘り） | 1 |
+| [gulf-aspire-global-funnel.md](gulf-aspire-global-funnel.md) | 世界中から集める漏斗（湾岸諸国4巡目深掘り） | 1 |
+| [levant-talent-without-system.md](levant-talent-without-system.md) | 才能は豊かで、制度が続かない（レバント・イラク4巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
