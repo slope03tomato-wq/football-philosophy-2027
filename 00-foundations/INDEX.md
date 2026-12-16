@@ -733,6 +733,7 @@
 | [uzbekistan-academy-as-asset-economy.md](uzbekistan-academy-as-asset-economy.md) | 選手は、資産として育つ | 連帯金と売却益シェアと電子プラットフォームで、アカデミーの経済がビジネス誌の言語で語られる（ウズベク語資料、7巡目深掘り） |
 | [kazakhstan-qj-league-digital-footprint.md](kazakhstan-qj-league-digital-footprint.md) | 見えることが、移籍を生む | QJリーグのデジタル基盤（Wyscout/Hudl/統一DB）がサトパエフのチェルシー移籍を支えた可視性を供給する（ロシア語・英語資料、7巡目深掘り） |
 | [central-asia-scaffolding-circuit.md](central-asia-scaffolding-circuit.md) | 足場同士が、試合を始めた | 中央アジア4か国のFIFAタレントアカデミーがタレンツ・カップで接続し、タジクのアカデミー生が15歳でW杯代表に入る（タジク語・英語資料、7巡目深掘り） |
+| [mongolia-thirty-two-from-twenty-one.md](mongolia-thirty-two-from-twenty-one.md) | 32人は、21県から来た | 国家アカデミーが全21県からU-16の32名を集め、子どものサッカーの討論会とバルサ・アカデミーの到来が重なる（モンゴル語資料、7巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
