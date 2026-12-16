@@ -763,6 +763,7 @@
 | [germany-association-keeps-structure.md](germany-association-keeps-structure.md) | 協会は、構造を変えないと言った | BFVが16の協会センターの継続を宣言し、二度目の入口と二層の州選抜、審判NLZまで同じ機械で回す（ドイツ語資料、8巡目深掘り） |
 | [portugal-coaches-climb-with-generation.md](portugal-coaches-climb-with-generation.md) | 監督は、世代と一緒に上がる | FPFの下部代表監督人事は、成果での昇格・世代への伴走・プールへの残留・機能する部分の続投で読める（ポルトガル語資料、8巡目深掘り） |
 | [brazil-gift-becomes-licence.md](brazil-gift-becomes-licence.md) | 天賦の才は、資格になった | 指導者の正統性をめぐる100年の争いが、CBFの4段階資格と大会規程の資格要件として制度化されつつある（ポルトガル語資料、8巡目深掘り） |
+| [argentina-general-table-honour.md](argentina-general-table-honour.md) | 総合優勝は、育成の勲章である | 6部門の勝点を合算する総合順位が「最も育てたクラブ」を名指しし、入口のトライアルと消えゆくポトレーロが土台にある（スペイン語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
