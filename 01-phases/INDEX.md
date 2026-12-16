@@ -15,4 +15,7 @@
 | [transition-defence.md](transition-defence.md) | 守備への切り替わり。レストディフェンスとカウンタープレス | 1 |
 | [priority-principles-france.md](priority-principles-france.md) | 局面の優先原則（フランス育成）。U11〜U14の優先順位の付け方（FFF方法論ガイド） | 1 |
 | [build-up-zone-belgium.md](build-up-zone-belgium.md) | リローンチ・ゾーン。育成年代で組み立てを仕込む（ACFF） | 1 |
+| [playing-over-the-press-uefa.md](playing-over-the-press-uefa.md) | プレスの上を越える。ゴールキックの距離の使い分けとセカンドボールの配置（UEFA EURO 2024テクニカルレポート） | 1 |
+| [width-and-cutbacks-uefa.md](width-and-cutbacks-uefa.md) | 本物の幅とカットバック。ウイングの幅が得点経路の首位を作る（UEFA EURO 2024／UCLテクニカルレポート） | 1 |
+| [box-midfield-uefa.md](box-midfield-uefa.md) | ボックス・ミッドフィールド。中央の箱で高い位置の受け手を増やす（UEFA EURO 2024テクニカルレポート） | 1 |
 | set-pieces.md（予定） | セットプレー。攻撃・守備の原則（移行元の資料にまとまった記述が無かったため未着手） | 1 |
