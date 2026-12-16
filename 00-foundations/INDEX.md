@@ -846,6 +846,7 @@
 | [mexico-eighteen-doors.md](mexico-eighteen-doors.md) | 入口は、18しかなかった | 連盟が「国内のフットボールの大部分は構造の外」「プロへの入口は18」と診断し、学校大会113万人・常設の発掘網（観察11,000人超）・年齢別の形式・アカデミー認定で入口を広げる（スペイン語資料、8巡目深掘り） |
 | [el-salvador-route-published-first.md](el-salvador-route-published-first.md) | 旅程表が、先に発表される | 年代別代表の国際旅程をU-15からの路線図として先に発表し、育成はクラブ・条件は連盟と分担を定義し、在外選手122人を登録して追跡する（スペイン語資料、8巡目深掘り） |
 | [dominican-republic-entry-licence-by-zone.md](dominican-republic-entry-licence-by-zone.md) | 入口の資格は、地方から | 指導者ライセンスの入口（導入証書D）をゾーンごとに地方の大学を会場とするハイブリッド形式で開き、C級・B級へ接続する梯子を作り、全国子ども大会は44クラブの記録を更新する（スペイン語資料、8巡目深掘り） |
+| [ecuador-half-the-national-team.md](ecuador-half-the-national-team.md) | 代表の半分は、一つのクラブから | 2026年W杯代表26人中13人を一クラブの育成が供給した帰結と、監督の交代を超えて基準を保つ継続の作法、売却と後継育成と外部補強の循環を置く（スペイン語資料、8巡目深掘り） |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
