@@ -281,6 +281,9 @@
 | [usa-philadelphia-union-school.md](usa-philadelphia-union-school.md) | フィラデルフィア・ユニオン（アメリカ3巡目深掘り） | 1 |
 | [canada-whitecaps-network.md](canada-whitecaps-network.md) | ホワイトキャップスの全国網（カナダEN 3巡目深掘り） | 1 |
 | [canada-montreal-academy.md](canada-montreal-academy.md) | モントリオールのアカデミー（カナダFR 3巡目深掘り） | 1 |
+| [australia-ais-centre-of-excellence.md](australia-ais-centre-of-excellence.md) | AISの36年（オーストラリア3巡目深掘り） | 1 |
+| [scotland-largs-mafia.md](scotland-largs-mafia.md) | ラーグスのマフィア（スコットランド3巡目深掘り） | 1 |
+| [wales-swansea-way.md](wales-swansea-way.md) | スウォンジー・ウェイ（ウェールズ3巡目深掘り） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について
