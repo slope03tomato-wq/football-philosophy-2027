@@ -930,6 +930,10 @@
 | [tanzania-after-the-final.md](tanzania-after-the-final.md) | 決勝の後で、4つの宿題 | U-17初の決勝（セネガルにPK戦で敗北）を受けた国内紙の自己診断（基盤・国際提携・ユースリーグ・指導者教育）と、「部品はある、欠けているのは1つの仕組みへの接続」という統合の提案、外国人を道具にする3条件を置く（スワヒリ語資料、9巡目深掘り） |
 | [nigeria-no-more-thousand-boy-camps.md](nigeria-no-more-thousand-boy-camps.md) | 1000人のキャンプを、やめる | 連盟会長が公開キャンプ型の選別を名指しで否定し、U-15のゾーン選抜と14歳からの継続監視・年齢確認の厳格化へ転換する自己診断と、経路は1本の梯子ではないという明記を置く（英語資料、9巡目深掘り） |
 | [ghana-academy-inside-the-school.md](ghana-academy-inside-the-school.md) | アカデミーは、学校の中にある | エリートアカデミーを新設せず名門高校3校（北・中・南のゾーン）の中に置き、通常の時間割を先に訓練を周りに組む日常と、教育行政と協力する選抜・配置、年間約140万セディの支出の公表を置く（英語資料、9巡目深掘り） |
+| [ghana-free-entry-heavy-top.md](ghana-free-entry-heavy-top.md) | 入口は無料で広げ、上は実習で重くする | 無料ライセンスDの3年連続の無料化（1期40人・10日・地域巡回）とCAF条約2.0の実習増量（C=3モジュール+30日実習×3、B=5、A=7、ライセンス有効3年+15時間リフレッシャー）を置く（英語資料、10巡目深掘り） |
+| [cameroon-draft-as-exit.md](cameroon-draft-as-exit.md) | 出口は、ドラフトで開く | 国立アカデミーANAFOOTの検出の漏斗（登録約4,500人→実受験4,132人→地域ポール300人→センター50人、評価は技術・運動能力・戦術・心理）と、クラブが選ぶ側に回るドラフトという出口（2024年は研修生107人に関心、35人が12クラブへ）を置く（フランス語・英語資料、10巡目深掘り） |
+| [senegal-womens-plan-in-numbers.md](senegal-womens-plan-in-numbers.md) | 女子の計画は、数で書く | FSF女子戦略2026-2029の数値目標（少女15,000人導入、指導者300人・審判200人、検出ツアー14地域で1,500人→140チーム、U15/U17選手権は5地域から段階展開、2029年に評価）と、総額の数字が報道で食い違う点の併記を置く（フランス語資料、10巡目深掘り） |
+| [rdc-dtn-travels-to-provinces.md](rdc-dtn-travels-to-provinces.md) | 技術局が、州へ出ていく | FECOFA技術局の州への巡回課程（エクアトゥールで地元指導者45人へ連邦C・D、ルブンバシでCAF B第1モジュール25人+20時間実習）と月次養成カレンダー、国立アカデミー不在の公表と民間の大規模アカデミーが空白を埋める形を置く（フランス語資料、10巡目深掘り） |
 | [angola-scouts-need-degrees.md](angola-scouts-need-degrees.md) | スカウトに、学位が要る | スカウト調整役の公募に学位・CAFライセンス・5年の経験を求める専門職化と、それが州の指導者を排除するという公の反発、会長自身の「ルアンダ集中」診断と州技術局の手段不足を併記する（ポルトガル語資料、9巡目深掘り） |
 | [south-africa-champions-open-a-school.md](south-africa-champions-open-a-school.md) | 王者が、スクールを開く | 国内最強クラブが4〜15歳の開かれたスクールの層を2026年に新設し、買えない選抜制アカデミーと二層で持つ設計（スクールは観察の網、提携先は基礎段階の指導を担う）を置く（英語資料、9巡目深掘り） |
 | [south-africa-state-three-pillars.md](south-africa-state-three-pillars.md) | 国家は、3つの柱で支える | スポーツ省が議会答弁で示す国のパイプライン（学校スポーツ＝大衆参加の土台、州アカデミー＝約4,000人の支援、地域クラブ1,608の持続の層）と、農村への焦点、連盟の層との重なりを置く（アフリカーンス語検索・英語資料、9巡目深掘り） |
@@ -1036,3 +1040,12 @@
 ## 技術マップの置き場について
 
 技術マップ（ノード形式・大分類10件の map.json）は、以前の土台では独立した `techniques/` フォルダにありました。今回の構造では独立カテゴリを置かないため、資産を捨てず、基礎の一部としてこのカテゴリの `technique-map/` に統合しています。ノードの形式と増やし方は `technique-map/NODE_FORMAT.md` が正です。
+| [angola-regional-selections-widen-the-base.md](angola-regional-selections-widen-the-base.md) | 発掘の母数を首都の外へ広げる | FAFが発掘のルアンダ集中を認め州選抜で母数を広げ、登録基盤FAF Conecteで育成権を守る設計を置く（ポルトガル語資料、10巡目深掘り） |
+| [mozambique-women-coaches-first-rung.md](mozambique-women-coaches-first-rung.md) | 女性指導者は入口の段から作る | FMFの女性35人のCAF D課程（20日間）と、B2人・C約15人という現状からの継続育成を置く（ポルトガル語資料、10巡目深掘り） |
+| [south-africa-academy-licensing-pathway.md](south-africa-academy-licensing-pathway.md) | アカデミーに国の物差しを通す | SAFAの全国アカデミー・ライセンスと才能の経路事業（2026年10月、FIFA TDS支援、認定の物差しと学校から代表までの接続）を置く（英語資料、10巡目深掘り） |
+| [south-africa-school-football-missing-link.md](south-africa-school-football-missing-link.md) | 学校サッカーは入口だったのか、舞台だったのか | 学校大会の崩壊（公立学校の組織的プログラムは1割未満）という診断と、直すべき担い手は学校か地域クラブかで割れる競合見解を併記する（英語資料中心・現地言語の一次資料は不足を明記、10巡目深掘り） |
+| [zambia-ladder-rebuilt-from-both-ends.md](zambia-ladder-rebuilt-from-both-ends.md) | 途切れた梯子は両端から直す | FAZが入口のE課程を教師の集団研修で量産し、上位は国外派遣でつないで2027年の国内CAF A開催を到達点とする設計を置く（英語資料、10巡目深掘り） |
+| [malawi-own-manual-caf-a-returns.md](malawi-own-manual-caf-a-returns.md) | 途切れた梯子を自国マニュアルから作り直す | FAMが自国製マニュアルのCAF承認からCAF Aを10年ぶりに再開し、修了を待ってから最低要件化を検討する順序を置く（英語資料、10巡目深掘り） |
+| [madagascar-coach-education-stopped-since-2015.md](madagascar-coach-education-stopped-since-2015.md) | 指導者教育は2015年から止まっている | 発掘と施設が先行する一方で課程が止まりCAF指導者条約にも未参加という診断と、既存保持者の再教育から再起動する順序を置く（フランス語資料、10巡目深掘り） |
+| [mexico-practice-hours-and-team-in-hand.md](mexico-practice-hours-and-team-in-hand.md) | 理論を減らし、チームを持つことを要件にする | FMFの新教育モデル（実習249→400時間、理論471→340時間、最初のライセンスからチームを持つことが必須、3年更新、Concacaf条約参加）を置く（スペイン語資料、10巡目深掘り） |
+| [costa-rica-resident-coach-spiral-curriculum.md](costa-rica-resident-coach-spiral-curriculum.md) | 外部の指導者は住み込んで、地元の指導者と一緒に作る | FIFAタレントコーチの2年常駐とスパイラル型カリキュラム、半径50km圏の発掘から始める順序を置く（スペイン語資料、10巡目深掘り） |
