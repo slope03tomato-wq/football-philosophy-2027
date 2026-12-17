@@ -9,6 +9,7 @@
 | [source-map.md](source-map.md) | 情報源マップ。国内情報源・海外情報源とカテゴリ（00〜05）の対応、言語圏で探す入口の型 |
 | [uefa-resources.md](uefa-resources.md) | UEFA公開リソース一覧（2026-12-16調査、全34件）。指導者教育・テクニカルレポート・グラスルーツ資料の洗い出しと、移行可否の判定・移行先ノートの対応 |
 | [youtube-soccer-kaibouzu.md](youtube-soccer-kaibouzu.md) | YouTube「サッカー解剖図」（@soccer-kaibouzu）全51動画のストック台帳（2026-12-16開始）。動画ごとの処理状態とストック先ノートの対応 |
+| [paid-services.md](paid-services.md) | 有料サービスの記録台帳（2026-12-18新設）。収集の途中で有料の壁に当たったサイトと、加入したら得られる情報の要約（紹介ページの記載に基づく）。加入はしない |
 
 ## 現在の対象
 
