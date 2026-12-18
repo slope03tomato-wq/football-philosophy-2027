@@ -2556,3 +2556,5 @@
 | 2026-12-19 | 084 アンゴラ／モザンビーク（12巡目） | 00-foundations/mozambique-mandate-with-cost-sharing.md | ポルトガル語資料: 義務化と費用分担の抱き合わせ |
 
 | 2026-12-19 | 085 南アフリカ（12巡目） | 00-foundations/south-africa-two-streams-broadcast-product.md | 英語資料: リーグ形式の再設計と放送商品化 |
+
+| 2026-12-19 | 086 南アフリカ現地言語（12巡目） | 00-foundations/south-africa-playoffs-share-finale-week.md | ズールー語で検索したが一次資料は薄く、主に連盟公式の英語資料により作成。現地言語資料は次巡で補う |
