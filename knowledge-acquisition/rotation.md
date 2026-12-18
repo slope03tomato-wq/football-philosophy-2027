@@ -2494,3 +2494,5 @@
 | 2026-12-19 | 053 アゼルバイジャン（12巡目） | 00-foundations/azerbaijan-split-league-format.md | アゼルバイジャン語資料（専門メディア・AFFA公式）: リーグの分割方式による質の調整 |
 
 | 2026-12-19 | 054 韓国（12巡目） | 00-foundations/korea-w-project-phased-obligation.md | 韓国語資料（専門メディア）: 義務化の段階設計と地域リーグ |
+
+| 2026-12-19 | 055 中国（12巡目） | 00-foundations/china-staggered-cohorts-rolling-pool.md | 中国語資料（新華社報道）: 年代代表のずらし接続と転がす人材プール |
