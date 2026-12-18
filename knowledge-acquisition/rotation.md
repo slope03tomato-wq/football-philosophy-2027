@@ -2568,3 +2568,5 @@
 | 2026-12-19 | 090 中央アメリカ（12巡目） | 00-foundations/costarica-chosen-as-pilot.md | スペイン語資料: パイロット選定と地方センター展開 |
 
 | 2026-12-19 | 091 カリブ（スペイン語）（12巡目） | 00-foundations/dominican-hosting-becomes-entry.md | スペイン語資料: 開催遺産の常設化と学校入口 |
+
+| 2026-12-19 | 092 アンデス北部（12巡目） | 00-foundations/andes-mandate-created-academies.md | スペイン語資料: 義務化とカンテラの成長 |
