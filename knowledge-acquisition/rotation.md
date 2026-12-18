@@ -2764,3 +2764,5 @@
 | 2026-12-19 | 090 中央アメリカ（13巡目） | 00-foundations/costa-rica-chosen-for-the-pilot.md | スペイン語資料: 7か国のパイロット |
 
 | 2026-12-19 | 091 カリブ・スペイン語圏（13巡目） | 00-foundations/dominican-tryouts-go-to-atlanta.md | スペイン語資料: 街へ行くトライアウト |
+
+| 2026-12-19 | 092 アンデス北部（13巡目） | 00-foundations/colombia-ten-carry-fifteen-new.md | スペイン語資料: 持ち越しと新規の混合 |
