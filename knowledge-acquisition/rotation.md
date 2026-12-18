@@ -2542,3 +2542,5 @@
 | 2026-12-19 | 077 エチオピア（12巡目） | 00-foundations/ethiopia-f4s-balls-and-educators.md | 英語資料（FIFA公式）: 学校網を使った普及の規模設計 |
 
 | 2026-12-19 | 078 東アフリカ（12巡目） | 00-foundations/kenya-bridge-the-school-gap.md | 英語資料: 移行の落差への橋と戦略の実装設計 |
+
+| 2026-12-19 | 079 ナイジェリア（12巡目） | 00-foundations/nigeria-pyramid-six-times-wider.md | 英語資料: ピラミッドの大規模化と二重トラック |
