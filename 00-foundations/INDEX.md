@@ -1096,6 +1096,7 @@
 | [montenegro-one-season-work-licence.md](montenegro-one-season-work-licence.md) | 労働ライセンスは、1シーズンだけの身分証 | FSCGはディプロマと労働許可を分け、許可は1シーズン有効のCOMETデータ入りIDカード、二重登録禁止、Pro入学はA試験8以上等の追加基準で落とす形を置く（モンテネグロ語資料、11巡目深掘り） |
 | [north-macedonia-forum-split-by-licence-online-double.md](north-macedonia-forum-split-by-licence-online-double.md) | 更新フォーラムは、ライセンス別に日を分ける | FFMの継続教育フォーラムは段別に日を分け外国人講師を置き、国内者は対面義務・国外者は同時刻Zoom義務でオンライン参加費は対面より高い（Proは2倍）形を置く（マケドニア語資料、11巡目深掘り） |
 | [bulgaria-licence-is-a-scope-table.md](bulgaria-licence-is-a-scope-table.md) | 資格は「就けるポストの表」でできている | BFS規程2025は段ごとに指導可能範囲を条文で切り（Bはエリートユース育成を除外、Aは2部監督まで）、国内BFS CとUEFA Cが併存し、プロは三者ライセンス契約（ブルガリア語資料、11巡目深掘り） |
+| [ukraine-diploma-is-not-licence.md](ukraine-diploma-is-not-licence.md) | ディプロマとライセンスは別物 | 条約2025ウクライナ語訳は修了証（能力）と期限付き就業許可を定義から分け、UPL規程2026/27は監督にPro（または受講開始）、空席30日はA代行可とする（ウクライナ語資料、11巡目深掘り） |
 | [romania-a-course-needs-a-live-contract.md](romania-a-course-needs-a-live-contract.md) | A課程の門は「契約が続いていること」 | FRFのUEFA Aは課程全期間の有効な契約が条件（メンタリングのため）、入学は筆記試験（最低6点）と定員25人、Cは60時間を理論30・実技20・職務経験10に分割（ルーマニア語資料、11巡目深掘り） |
 | [albania-renewal-windows-by-level.md](albania-renewal-windows-by-level.md) | 更新はレベル別の暦で回す | FSHFの更新はレベル別に12月の窓を分け（C・B 2日／A 3日／Pro 3日）、A課程は7セッション半年制で門はBの使用実績1年、Cは地域開催（アルバニア語資料、11巡目深掘り） |
 | [slovenia-sixty-points-licence-plus-improvement.md](slovenia-sixty-points-licence-plus-improvement.md) | ライセンスは、60点で買う | ZNTSの通常ライセンスは60点（ライセンス・セミナー50点＋向上セミナー最低10点）で、向上点だけ2年以内の持ち越し可、昇格時は1段下で最低6か月の猶予がある形を置く（スロベニア語資料、11巡目深掘り） |
