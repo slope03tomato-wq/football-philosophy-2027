@@ -1308,3 +1308,5 @@
 | [training-whole-part-whole-fifa.md](training-whole-part-whole-fifa.md) | Whole-Part-Wholeのセッション構成 | ゲームで課題を体験→部分を磨く→ゲームへ戻す。前へのパスは心構えと位置取りの問題として扱う（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-intuitive-competence-dfb.md](training-intuitive-competence-dfb.md) | 直感的なゲーム能力 | 練習の70%を状況が変わり続けるゲーム形式に置き、コーチ主導でなく選手主導の練習で最高段階の能力を育てる（DFBアカデミー・Hannes Wolf、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-gk-programmes-rasch-vimeo.md](training-gk-programmes-rasch-vimeo.md) | GK練習のプログラム配信 | 5ドリルで完成した1セッションとして束ね、GKのチーム練習への統合を独立のテーマにする（Vimeo・Rasch、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-ball-manipulation-fifa.md](training-ball-manipulation-fifa.md) | ボールマスタリーの段階化 | 近いコントロールと顔を上げたままの操作を両立させ、方向転換をフェイントとして意味づけて対抗形式へ接続する（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-set-piece-20min-block.md](training-set-piece-20min-block.md) | セットプレーの20分ブロック | 型は3つに絞り、攻撃側に5つの仕事を持たせる。評価はゴールでなく配給→コンタクト→シュート→カウンター防止の連鎖で行う（Soccer Science、2026-12-18動画サイト調査・第2ラウンド） | 1 |
