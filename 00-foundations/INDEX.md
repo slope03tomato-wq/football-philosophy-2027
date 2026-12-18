@@ -1249,3 +1249,5 @@
 | [training-world-cup-wembley-hobbit.md](training-world-cup-wembley-hobbit.md) | ワールドカップ（ウェンブリー） | 全ペア対全ペアの脱落戦。脱落ペアは隣でプレート戦を続け、全員がプレーし続ける（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-banquitas-hobbit.md](training-banquitas-hobbit.md) | バンキータス | 幅1mのゴールは強さでなく隙間を報いる。固定GKなしで守るか攻めるかを常に決める（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-shooting-week-easy2coach.md](training-shooting-week-easy2coach.md) | シュート週の設計 | 打つ直前にゴールとGKを見直し、打った後はこぼれ球を狙い続ける。距離のシュートは正確さ優先（Vimeo・easy2coach週プラン、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-striker-week-easy2coach.md](training-striker-week-easy2coach.md) | ポジション別週・FWの日 | ボックス内の直接フィニッシュとCBを背負った判断表。ポジションごとに2日ずつ割り当てる2週間（Vimeo・easy2coach週プラン、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-driblinho-hobbit.md](training-driblinho-hobbit.md) | ドリブリーニョ | 1対2でボールを守り、失えば即プレスへ回るブラジルの路上ゲーム。守る・逃げる・仕掛けるの選択が続く（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
