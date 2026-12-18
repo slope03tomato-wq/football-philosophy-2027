@@ -2660,3 +2660,5 @@
 | 2026-12-19 | 038 北マケドニア（13巡目） | 00-foundations/north-macedonia-player-coach-transmission.md | マケドニア語資料: 伝達を人の形にする |
 
 | 2026-12-19 | 039 スロベニア（13巡目） | 00-foundations/slovenia-money-follows-criteria.md | スロベニア語資料: 基準連動の補助金 |
+
+| 2026-12-19 | 040 アルバニア／コソボ（13巡目） | 00-foundations/albania-targets-in-numbers.md | アルバニア語資料: 数値目標とディアスポラ |
