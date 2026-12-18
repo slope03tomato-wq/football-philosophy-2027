@@ -2696,3 +2696,5 @@
 | 2026-12-19 | 056 台湾／香港（13巡目） | 00-foundations/taiwan-write-the-weakness-down.md | 中国語・繁体字資料: 弱みの明記と小さい分母 |
 
 | 2026-12-19 | 057 インドネシア（13巡目） | 00-foundations/indonesia-from-detection-to-system.md | インドネシア語資料: 点から仕組みへの転換 |
+
+| 2026-12-19 | 058 マレーシア（13巡目） | 00-foundations/malaysia-schools-as-the-gateway.md | マレー語資料: 学校を入口にする全国展開 |
