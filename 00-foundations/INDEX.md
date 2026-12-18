@@ -1127,3 +1127,4 @@
 | [jordan-from-student-to-issuer.md](jordan-from-student-to-issuer.md) | 受ける側から、出す側へ | AFCからA課程の開催・最終評価・証明書発行のライセンスを受け、講師陣は未取得国で教える大陸認定を取得。登録は電子プラットフォームへ寄せ、2026年12月には講師2人がFIFA Coach Educator Diplomaを取得（アラビア語資料、11巡目深掘り） |
 | [egypt-course-map-one-year.md](egypt-course-map-one-year.md) | 1年の課程地図 | 実績はC14課程（県へ分散）・B5課程（地方都市）・A4課程（代表センターへ集中）・初のPRO26人（約1年）、Aは6か月280時間・各25人、就業要件は部とポスト別、費用と供給計画値も公表される漏斗形（アラビア語資料、11巡目深掘り） |
 | [maghreb-coach-educators-exported.md](maghreb-coach-educators-exported.md) | 教える側を、国外へ出す | FRMFとFIFAがCAF指導者教育者の最終評価をモロッコで開き18人（自国15＋チュニジア1・リビア2）、合格者はCAF C／Bの教育者としてフランス語圏協会でも働ける。下の層は地域リーグが門を握りB／Cとも下位取得2年＋実務証明＋50歳以下、料金は受理後払い（B15,000／C10,000ディルハム）（アラビア語・フランス語資料、11巡目深掘り） |
+| [israel-cpd-hours-approved-not-assumed.md](israel-cpd-hours-approved-not-assumed.md) | 研修の時間は、認められて初めて数える | IFAの承認手続き（2021年、条約第31条）は更新に数える研修を連盟主催／組合の事前承認済み／UEFA・条約署名協会の3経路に限り、国外は開催国協会の承認証明を含む3点提出、国内外部は事前申請＋事後報告書が条件で却下は最終・不服申立て不可。GK A課程は合格線70／66点・欠席10%超は不可・6年期限（ヘブライ語資料、11巡目深掘り） |
