@@ -1152,6 +1152,7 @@
 | [faroe-b-in-four-modules-a-at-home.md](faroe-b-in-four-modules-a-at-home.md) | Bは4つのモジュール、Aは自国で取る | FSFはデンマーク制度から独立してB（2002年）とA（2007年）のUEFA承認を取り、BはB1〜B4に分割してB1はクラブへ出前・B4は60時間＋メンター訪問、Aは自国開催で直近は14人修了（フェロー語資料、11巡目深掘り） |
 | [faroe-legacy-individual-plans.md](faroe-legacy-individual-plans.md) | 大会の遺産は、全員分の個人発展計画 | FSFは女子U-17欧州選手権の遺産として経路136人全員の個人発展計画を3年で作り、保護者と雇用主への働きかけまで入れる形を置く（デンマーク語資料、12巡目） |
 | [georgia-d-graduates-public-registry.md](georgia-d-graduates-public-registry.md) | 修了者は、公の登録簿に載る | ジョージアのD修了者は大学の資格者登録簿に個人プロフィール（職歴・資格・ライセンス状態）が公開され、課程はトビリシとクタイシの2都市で継続受付、授与は連盟幹部が並ぶ式典（ジョージア語資料、11巡目深掘り） |
+| [georgia-league-before-strategy.md](georgia-league-before-strategy.md) | ゼロから始める順序は、まず定期リーグ | GFFは国内リーグ不在・選手120人の状態から定期選手権を先に作って1,600人超へ増やし、その土台にUEFA専門家の参加で戦略を置く順序を置く（ジョージア語資料、12巡目） |
 | [romania-a-course-needs-a-live-contract.md](romania-a-course-needs-a-live-contract.md) | A課程の門は「契約が続いていること」 | FRFのUEFA Aは課程全期間の有効な契約が条件（メンタリングのため）、入学は筆記試験（最低6点）と定員25人、Cは60時間を理論30・実技20・職務経験10に分割（ルーマニア語資料、11巡目深掘り） |
 | [romania-prize-fund-rewards-development.md](romania-prize-fund-rewards-development.md) | 賞金は、結果だけでなく育成にも配る | FRFの女子スーパーリーグ賞金基金30万ユーロは成績・観客・技術・アカデミーへ配分基準を分け、賞金をクラブへの指示書として設計する形を置く（ルーマニア語資料、12巡目） |
 | [albania-renewal-windows-by-level.md](albania-renewal-windows-by-level.md) | 更新はレベル別の暦で回す | FSHFの更新はレベル別に12月の窓を分け（C・B 2日／A 3日／Pro 3日）、A課程は7セッション半年制で門はBの使用実績1年、Cは地域開催（アルバニア語資料、11巡目深掘り） |

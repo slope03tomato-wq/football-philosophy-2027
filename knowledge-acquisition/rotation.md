@@ -2486,3 +2486,5 @@
 | 2026-12-19 | 049 アイスランド（12巡目） | 00-foundations/iceland-equality-as-standard.md | アイスランド語資料（報道・UEFA公式）: 平等の運用標準と戦略の現状報告 |
 
 | 2026-12-19 | 050 フェロー諸島（12巡目） | 00-foundations/faroe-legacy-individual-plans.md | デンマーク語資料（UEFA公式）: 大会遺産の個人発展計画への変換 |
+
+| 2026-12-19 | 051 ジョージア（12巡目） | 00-foundations/georgia-league-before-strategy.md | ジョージア語資料（GFF公式戦略）: 競う場を先に作る順序 |
