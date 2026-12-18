@@ -1176,3 +1176,4 @@
 | [training-session-90min-template.md](training-session-90min-template.md) | 90分セッションの雛形 | W-up10分→SAQ5分→進行ドリル→ロンド→試合→クールダウン5分の固定ブロックと給水の組み込み（Facebook・Coaching.worldの投稿要約、2026-12-18動画サイト調査・二巡目） | 1 |
 | [defending-back-to-goal-easy2coach.md](defending-back-to-goal-easy2coach.md) | 背を向けた相手への1対1 | 腕一本分の距離を保ち、フェイントに釣られず、相手の反転の瞬間に奪う（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査・二巡目） | 1 |
 | [training-passing-in-fours-easy2coach.md](training-passing-in-fours-easy2coach.md) | 4人組パッシングの5課題 | 型固定で制約を1つずつ追加（方向変化→隔回ワンタッチ→動き出し条件→合図で5〜15秒最大速度）（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査・二巡目） | 1 |
+| [training-preparation-activity-cfa.md](training-preparation-activity-cfa.md) | 準備活動の設計 | 身体・内臓・心理を同期させる準備の手順（チェック→静的→動的→3〜4秒の活性化→テーマ接続）と7原則。試合前の静的ストレッチ是非は競合見解として併記（Bilibili・中国協会D級講習ノート、2026-12-18動画サイト調査・二巡目） | 1 |
