@@ -2664,3 +2664,5 @@
 | 2026-12-19 | 040 アルバニア／コソボ（13巡目） | 00-foundations/albania-targets-in-numbers.md | アルバニア語資料: 数値目標とディアスポラ |
 
 | 2026-12-19 | 041 ルーマニア／モルドバ（13巡目） | 00-foundations/romania-prize-fund-for-development.md | ルーマニア語資料: 賞金の配分で発展を買う |
+
+| 2026-12-19 | 042 ブルガリア（13巡目） | 00-foundations/bulgaria-measure-the-ecosystem-first.md | ブルガリア語資料: 測定が先、格付けは周期で |

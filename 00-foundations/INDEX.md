@@ -1119,6 +1119,7 @@
 | [slovenia-money-follows-criteria.md](slovenia-money-follows-criteria.md) | 補助金は、基準を満たしたクラブへ | NZSの共同出資は基準連動。育成3選抜を持つクラブへ責任者の雇用費7,200ユーロ、他クラブへ選抜ごと1,000ユーロ。代表は主と補助の二つのポジション制（スロベニア語資料、13巡目） |
 | [albania-targets-in-numbers.md](albania-targets-in-numbers.md) | 目標は、全部数字で書く | FSHFの戦略Rising Starsは登録倍増・全10エリートクラブへの女子3層設置・学校100チームを数値目標化。在外同胞のセレクションで15〜20人を継続観察（アルバニア語資料、13巡目） |
 | [romania-prize-fund-for-development.md](romania-prize-fund-for-development.md) | 賞金は、育成にも配る | FRFの賞金基金30万ユーロは成績だけでなく観客・技術・アカデミーへ配分。村カップ女子の新設、女性指導者46人から460人へ受講料90%負担（ルーマニア語資料、13巡目） |
+| [bulgaria-measure-the-ecosystem-first.md](bulgaria-measure-the-ecosystem-first.md) | まず生態系を測ってから、格付けする | BFSとDouble Passの生態系分析は在籍22%対出場時間12%の詰まりを発見。18クラブを5柱・約500基準で監査し、評価→教育→伴走→再評価の周期で回す（ブルガリア語資料、13巡目） |
 | [canada-fr-sport-etudes-thirty-places.md](canada-fr-sport-etudes-thirty-places.md) | 午前は学校、午後は訓練 | ケベックのPEFは最大30人のスポーツ・エチュード（午前学校・午後週5訓練、専門職つき）。2023年にCFモントリオールが技術運営を引き継ぎリーグとカップの2冠（フランス語資料、13巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
 | [denmark-good-environment-six-advice.md](denmark-good-environment-six-advice.md) | 良い環境は、日常の配分で作る | DBUの4クラブ調査に基づく6つの助言は、心理的安全性を目標化し、練習時間・指導者・施設の配分で女子の優先を見える形にし、選手に実際の影響力を持たせることを環境の質の単位とする（デンマーク語資料、12巡目） |
