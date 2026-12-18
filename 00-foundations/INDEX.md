@@ -1184,3 +1184,5 @@
 | [training-1v1-session-design-middleton.md](training-1v1-session-design-middleton.md) | 1対1セッションの3つの作り方 | カルーセル／打ってから守る／試合らしく、の3方式と5原則（攻撃・守備・判断・試合らしさ・身体と心理）（X・Kevin Middletonのスレッド、Thread Reader経由、2026-12-18動画サイト調査・二巡目） | 1 |
 | [training-finishing-time-crisis.md](training-finishing-time-crisis.md) | フィニッシュは時間の危機と最大2タッチで | ゴール分析から練習設計へ: フィニッシュ作業はエリア内を主戦場に、時間圧と最大2タッチの義務で設計する（Dailymotion・FIFA360のW杯ゴール分析動画への仏語解説、2026-12-18動画サイト調査・二巡目） | 1 |
 | [training-video-to-plan-talenttech.md](training-video-to-plan-talenttech.md) | 試合映像から練習計画へ | 1つの問い→タグ付け→クリップ選択→練習化→フィードバック→次戦準備の循環（Vimeo・TalentTECHの実演動画、2026-12-18動画サイト調査・二巡目） | 1 |
+| [training-switch-of-play-shot-easy2coach.md](training-switch-of-play-shot-easy2coach.md) | サイドチェンジ＋シュートの細部 | 走りのフェイントで離れる／相手から遠い足で落とす／走り出しは速度変化から／クロスは全速力、の4細部（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-technique-plus-fitness-easy2coach.md](training-technique-plus-fitness-easy2coach.md) | 技術＋フィットネス | マス目間を移動し続ける流れに15mの浮き球と落としを組み込み、移動負荷と技術を同時に課す（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査・三巡目） | 1 |
