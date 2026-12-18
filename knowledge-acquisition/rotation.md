@@ -2414,3 +2414,5 @@
 | 2026-12-18 | 013 デンマーク（12巡目） | 00-foundations/denmark-good-environment-six-advice.md | デンマーク語資料（DBU公式報告）: 環境の質を日常の配分と選手の影響力で測る6つの助言 |
 
 | 2026-12-18 | 014 ノルウェー（12巡目） | 00-foundations/norway-bespoke-girls-model-quotas.md | ノルウェー語資料（NFF公式）: 女子専用モデルの新設と、役職供給を数値目標で作る採用モデルの設計 |
+
+| 2026-12-18 | 015 スウェーデン（12巡目） | 00-foundations/sweden-omtag-shared-video-evidence.md | スウェーデン語資料（SvFF公式）: 作り直しの出発点を共通の映像証拠に置き、課題を位置と振る舞いの粒度で名指しする進め方 |
