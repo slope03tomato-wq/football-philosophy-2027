@@ -2752,3 +2752,5 @@
 | 2026-12-19 | 084 アンゴラ／モザンビーク（13巡目） | 00-foundations/mozambique-girls-go-first.md | ポルトガル語資料: 女子から始めるアカデミー |
 
 | 2026-12-19 | 085 南アフリカ（13巡目） | 00-foundations/south-africa-tournament-as-the-scout.md | 英語資料: 大会がスカウトになる |
+
+| 2026-12-19 | 086 南アフリカ現地言語（13巡目） | 00-foundations/south-africa-two-doors-from-seven.md | ズールー語検索経由の英語資料: 全国プレーオフの関門 |
