@@ -1054,3 +1054,6 @@
 | [peru-youth-needs-a-second-licence.md](peru-youth-needs-a-second-licence.md) | ユースを教えるには、ライセンスにもう1枚要る | U-15・U-17の指導条件に育成方法論の専門課程を上乗せする二層設計と、ライセンスのデジタル発行のみへの移行を置く（スペイン語資料、10巡目深掘り） |
 | [uruguay-childrens-football-lives-outside-the-federation.md](uruguay-childrens-football-lives-outside-the-federation.md) | 子どものサッカーは、連盟の外で治められる | 0〜13歳の統括を法律でONFI（スポーツ庁傘下）に置く形と、既存指導者の過去課程をCライセンスへ正規化する接続、自治体の無料・多職種課程を置く（スペイン語資料、10巡目深掘り） |
 | [paraguay-licence-renews-at-a-festival.md](paraguay-licence-renews-at-a-festival.md) | ライセンスは、年に一度の大きな研修日で更新される | シーズン単位のライセンス有効化を年1回の大規模研修日（対面1,500人超＋オンライン）への参加で果たす形と、育成施設CARDIFが研修668回超を担う形を置く（スペイン語資料、10巡目深掘り） |
+| [jamaica-licence-becomes-mandatory.md](jamaica-licence-becomes-mandatory.md) | 資格は、大会に出るための条件になる | Concacaf指導者条約Cレベル承認と2025-2028戦略計画、2026年8月23日からのライセンス義務化（公認大会の参加条件、安全保護・警察記録を含む検証）、D級500人を公費で作る底上げと3年・CPD15時間の更新を置く（英語資料、10巡目深掘り） |
+| [haiti-c-licence-gate-and-federal-diploma.md](haiti-c-licence-gate-and-federal-diploma.md) | 最初の資格が、トップリーグの門になる | Concacaf C級課程の国内初開講とD1・D2指導ポストへの義務化を同時宣言する形、選抜つき準備段階、ユース向け連盟ディプロマ（2027年1月開始）をC級の必須前提にする階段を置く（フランス語資料、10巡目深掘り） |
+| [greenland-learning-arrives-by-partnership.md](greenland-learning-arrives-by-partnership.md) | 資格の梯子が無い場所では、学びは提携とプロジェクトで届く | 大陸連盟に未加盟でライセンス梯子が無い中、国内最高資格者のフットサル指導者教育の開発、FCコペンハーゲンとの提携教育（オンライン＋訪問）、GIFとUNICEFの子ども観に基づくボランティア指導者研修で学びを供給する形を置く（デンマーク語資料、10巡目深掘り） |
