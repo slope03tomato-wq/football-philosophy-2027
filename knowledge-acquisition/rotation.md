@@ -2442,3 +2442,5 @@
 | 2026-12-18 | 027 アイルランド（12巡目） | 00-foundations/ireland-woman-on-every-committee.md | 英語資料（報道・リーグ公式）: 経路の目標を意思決定の構成にまで置く設計 |
 
 | 2026-12-18 | 028 北アイルランド（12巡目） | 00-foundations/northern-ireland-academy-stay-with-club.md | 英語資料（Irish FA公式ほか）: 選抜層の二重所属で地域クラブを空洞化させない設計（キューQ-461の表記は北欧／デンマーク語だったが、ローテーション正本の028=北アイルランド／英語で実施） |
+
+| 2026-12-18 | 029 ポーランド（12巡目） | 00-foundations/poland-time-for-us-first-strategy.md | ポーランド語資料（PZPN公式）: 女子専用戦略を調査から作り、地図と助成で実施する設計 |
