@@ -1149,6 +1149,7 @@
 | [czechia-recruitment-months.md](czechia-recruitment-months.md) | 募集は、年に2か月へ集中させる | FAČRの「募集の月」は5月と9月に支援を集中させ主役をクラブに置き、初回は7クラブ中2クラブが女子チームを新設した形を置く（チェコ語資料、12巡目） |
 | [slovakia-delay-costs-five-hours.md](slovakia-delay-costs-five-hours.md) | 遅れた更新は、3年ごとに5時間ずつ高くなる | SFZの更新は本人がISSFから申請し、未更新の3年周期ごとに必要活動+5時間、子どもの保護課程はPRO除く全ライセンス必須で継続教育に算入、TRÉNER DETÍの算入はA5時間／B10時間／C15時間で1回限り、専門は基礎の更新後の形を置く（スロバキア語資料、11巡目深掘り） |
 | [slovakia-start-from-the-top.md](slovakia-start-from-the-top.md) | 女子サッカーの改革は、委員会の刷新から始める | SFZは女子サッカー委員会の全面刷新と元代表のコーディネーター任命を施策に先行させ、2部を地域の小規模チームへ開いた形を置く（スロバキア語資料、12巡目） |
+| [hungary-obligation-and-school-legacy.md](hungary-obligation-and-school-legacy.md) | 義務と、学校に残る資格 | 男子上位2部クラブへU-16・U-19女子チームを義務化。学校プログラムの成果は「1校に有資格教師2人」を残すこと。ピッチは10km以内に（ハンガリー語・英語資料、13巡目） |
 | [hungary-credits-without-exam.md](hungary-credits-without-exam.md) | 点数は残し、試験は捨てる | MLSZは更新のeラーニング試験を廃止しクレジットだけを門に残し（A／B 35点・PRO／Elite Youth A 45点）、クレジット制で増えた負担に配慮してカード料金を引き下げた形を置く。数値は理事会決定のクラブ転載に基づき現行規則は未確認と明記（ハンガリー語資料、11巡目深掘り） |
 | [hungary-obliged-junior-womens-teams.md](hungary-obliged-junior-womens-teams.md) | 女子チームは、男子クラブへの義務で作る | MLSZは男子1・2部クラブにU-16／U-19女子チームを義務づけ、学校プログラムでは各学校に有資格教師2人を残す形を置く（ハンガリー語資料、12巡目） |
 | [greece-renewal-schools-online-15-hours.md](greece-renewal-schools-online-15-hours.md) | 更新は、15時間のオンライン学校で回す | EPOの更新は活動の積み上げでなく連盟が開く15時間のオンライン更新学校の修了が単位で、登録は本人が連盟へ直接、新身分証は地域協会へ配送、対象は失効者とProから段階分けする形を置く（ギリシャ語資料、11巡目深掘り） |

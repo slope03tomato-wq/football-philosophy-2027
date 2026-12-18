@@ -2644,3 +2644,5 @@
 | 2026-12-19 | 030 チェコ（13巡目） | 00-foundations/czechia-recruitment-in-two-months.md | 英語資料: 募集の集中期間とユース大会招致 |
 
 | 2026-12-19 | 031 スロバキア（13巡目） | 00-foundations/slovakia-start-from-the-top.md へ追記統合 | スロバキア語資料: 既出テーマのため追記統合（ユースライセンス3層と書面プログラム要件、登録女子13%増、小国の見逃し防止） |
+
+| 2026-12-19 | 032 ハンガリー（13巡目） | 00-foundations/hungary-obligation-and-school-legacy.md | ハンガリー語資料: 義務化と学校への遺産 |
