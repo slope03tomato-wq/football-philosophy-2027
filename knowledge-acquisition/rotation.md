@@ -2562,3 +2562,5 @@
 | 2026-12-19 | 087 南部アフリカ英語圏（12巡目） | 00-foundations/zimbabwe-strategy-from-national-dialogue.md | 英語資料: 全国対話による戦略策定と起点の公表 |
 
 | 2026-12-19 | 088 マダガスカル（12巡目） | 00-foundations/madagascar-selection-by-merit.md | フランス語資料: 選抜基準の公言と落選者の記録 |
+
+| 2026-12-19 | 089 メキシコ（12巡目） | 00-foundations/mexico-pathway-announced-at-mananera.md | スペイン語資料: 一本道の経路と学校カップの規模 |
