@@ -2798,3 +2798,5 @@
 | 2026-12-19 | 009 アルゼンチン（14巡目） | 00-foundations/argentina-the-next-age-never-stops.md | スペイン語資料: 世代の継続 |
 
 | 2026-12-19 | 010 ベルギー（14巡目） | 00-foundations/belgium-invitation-by-post.md | オランダ語検索経由のフランス語公式資料（ACFF）: 全員への招待 |
+
+| 2026-12-19 | 011 ベルギー（仏語圏）（14巡目） | 00-foundations/belgium-talented-girls-stay-with-boys.md | フランス語資料: 二層の設計 |
