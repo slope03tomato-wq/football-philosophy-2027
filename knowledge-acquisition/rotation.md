@@ -2806,3 +2806,5 @@
 | 2026-12-19 | 013 デンマーク（14巡目） | （既存ノートへ統合） 00-foundations/denmark-not-a-national-team.md | デンマーク語資料: 代表ではない制度と観察の窓は9巡目深掘りノートに既出のため重複を作らず統合処理 |
 
 | 2026-12-19 | 014 ノルウェー（14巡目） | 00-foundations/norway-ownership-of-own-development.md | ノルウェー語資料: 持ち主意識と補完 |
+
+| 2026-12-19 | 015 スウェーデン（14巡目） | 00-foundations/sweden-second-door-excludes-the-first.md | スウェーデン語資料: 除外規定の設計 |
