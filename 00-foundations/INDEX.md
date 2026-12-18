@@ -1230,3 +1230,6 @@
 | [training-win-it-break-out-hobbit.md](training-win-it-break-out-hobbit.md) | 奪って出る | 2人のプレスの判断（誰が行くか・いつ行くか）と奪った直後の反転を、3ゾーンのゲームでつなぐ（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-counterpressing-pizarra.md](training-counterpressing-pizarra.md) | 喪失直後のプレスの教え方 | 個人の反応からチームのプレスへ進む8課題のはしごと6秒ルール。シリーズ間は完全休息（TikTok・Pizarra y Gol無料ガイド第3号、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-provocation-rules-hobbit.md](training-provocation-rules-hobbit.md) | 挑発ルールと時間配分 | 叫ぶ代わりに環境を操作して行動を引き出す。配分は活性化15％／条件つき50％／自由35％、最小年代は自由70％（YouTube・Hobbit Weeklyの方法論記事、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-possession-buildup-pizarra.md](training-possession-buildup-pizarra.md) | 保持とGKからの出口 | 8課題から週の目標で3〜4を選ぶ。75分モデルは終わりの2質問までが型（TikTok・Pizarra y Gol無料ガイド第1号、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-wide-attack-pizarra.md](training-wide-attack-pizarra.md) | サイド攻撃の8課題 | 対抗なしの壁パス＋クロスから、優位を経てレーンつき試合へ。クロス役は毎シリーズ交代で両足（TikTok・Pizarra y Gol無料ガイド第4号、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-competition-mechanisms-hobbit.md](training-competition-mechanisms-hobbit.md) | 競争の仕掛け | ピッチと人数を変えず競争の形を変えて判断を変える。得点の価値＝連続パス数、ぴったり10点、記録更新でゾーン縮小など（YouTube・Hobbit Footballのルール集、2026-12-18動画サイト調査・三巡目） | 1 |
