@@ -2458,3 +2458,5 @@
 | 2026-12-18 | 035 セルビア（12巡目） | 00-foundations/serbia-development-on-and-off-pitch.md | セルビア語圏資料（FSS公式ほか）: ピッチ外の教育を含む育成と、環境の最低条件を定める戦略 |
 
 | 2026-12-18 | 036 ボスニア・ヘルツェゴビナ（12巡目） | 00-foundations/bosnia-u11-league-legacy.md | ボスニア語圏資料（UEFA公式ほか）: 大会遺産を最下層のリーグ創設と登録奨励に置く設計 |
+
+| 2026-12-18 | 037 モンテネグロ（12巡目） | 00-foundations/montenegro-development-league-rules.md | モンテネグロ語資料（FSCG公式規則ほか）: 発達の目的に合わせて競技規則を書き換える設計 |
