@@ -55,3 +55,12 @@ status: active
 - 通年化の手段は、自治体と協力したエアドームの整備と施設改善であることが再確認できた
 
 - 参照（追記分）: KAK公式「Strategi for 2026-2029: ARSAQATIGIITTA」（デンマーク語版）、https://kak.gl/wp-content/uploads/Strategi_DK.pdf 、2026-12-19取得
+
+## 追記（13巡目、2026-12-19）
+
+13巡目では、加盟申請の帰結を確認した。新規ノートは作らず、本ノートへの追記統合とする。
+
+- 2024年5月に提出されたCONCACAFへの加盟申請は、2025年6月の第28回臨時総会で、全会一致で却下されたことが発表された。加盟の道は、UEFA（非独立地域の加盟を認めない規約）に続き、CONCACAFでも当面閉ざされた形である
+- 戦略2026-2029の骨格（共同体を目的に置く、代表4カテゴリーの整備、エアドームとパートナーシップ）は12巡目の追記のとおりで、本巡目での変更はない
+
+- 参照（追記分）: Wikipedia「Football Association of Greenland」、https://en.wikipedia.org/wiki/Football_Association_of_Greenland 、2026-12-19取得（デンマーク語検索経由の英語資料）
