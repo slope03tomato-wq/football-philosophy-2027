@@ -1279,3 +1279,5 @@
 | [training-find-the-free-player-hobbit.md](training-find-the-free-player-hobbit.md) | フリーな選手を探せ | ボールを持たない外側の選手へ出せたときだけ得点。正解がパスごとに替わるため来る前に見る（YouTube・Hobbit Footballのドリル／FAセッション、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-six-v-four-hobbit.md](training-six-v-four-hobbit.md) | 6対4 | ブロックごとに1人を貸して不均衡を作る試合形式。多い側は前へ、少ない側は自分で運ぶ（YouTube・Hobbit Footballのドリル／FAセッション、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-wall-pass-rescue-hobbit.md](training-wall-pass-rescue-hobbit.md) | 壁パスの救出 | 壁パスで抜かれた守備者は端のゾーンへ。復帰は仲間とのコンビネーション成立が条件（YouTube・Hobbit Footballのドリル／FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-set-piece-session-easy2coach.md](training-set-piece-session-easy2coach.md) | セットプレー専用セッションの設計 | 交互実行と「整列が遅ければ即蹴ってよい」で待ち時間を消し、締めのゲームでは全てのアウトをセットプレーに変える90分（Vimeo・easy2coachのドリル解説、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-defending-set-pieces-mooc.md](training-defending-set-pieces-mooc.md) | セットプレーを一緒に守る | 守り方はマンマーク／ゾーン／混合の比較から選び、実行前の4つの問いで担当を固定、実行中は決め言葉だけ（YouTube・MOOCコースのテキスト、2026-12-18動画サイト調査・第2ラウンド） | 1 |
