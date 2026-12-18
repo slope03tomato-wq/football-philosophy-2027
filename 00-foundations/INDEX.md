@@ -1118,3 +1118,4 @@
 | [singapore-fas-diploma-sgcoach-full-integration.md](singapore-fas-diploma-sgcoach-full-integration.md) | 連盟の階段は、国の登録と噛み合う | FASのC／BディプロマはSG-Coachレベル1／2と完全統合、進級の門は対象年代での文書化された指導時間（Bは2年×60時間・Aは1年×80時間）、Aは6パート制、維持はNROCの3年CCE（実践＋教育、レベル別）が担う（英語資料、11巡目深掘り） |
 | [thailand-licence-maps-to-league-tier.md](thailand-licence-maps-to-league-tier.md) | 段は、リーグの階層に結ばれる | ライセンスごとに就任可能ポストがリーグ階層で切られ（CはT3・T4監督、BはT1アシスタント／T2監督、AはT1監督）、各進級に取得後の最低2年の経験が要りプロまで最短8年、課程は2期間分割で費用公表（タイ語資料、11巡目深掘り） |
 | [vietnam-requirement-rises-before-supply.md](vietnam-requirement-rises-before-supply.md) | 要件は、供給より先に上がる | 2025/26からVリーグ監督はAFCプロ必須（保持者22人ほど、14クラブ中4クラブが未達で現任者を課程へ送る形）、証明書は全段3年有効で更新には追加学習・セミナー・実践が必要、VFFはAFC規約のプロ級会員として全段階を自前開催（ベトナム語資料、11巡目深掘り） |
+| [philippines-many-doors-one-recommendation.md](philippines-many-doors-one-recommendation.md) | 入口は複数で、推薦が門になる | PFFのC課程はPYCC保持・元代表・主要リーグの選手歴・指導経験2年のどれかで入れて加盟協会の推薦が前提、進級は下位保持2年、時数は60／120／180時間、AFC規約A級会員としてPFF名義で同等発行（英語資料、11巡目深掘り） |
