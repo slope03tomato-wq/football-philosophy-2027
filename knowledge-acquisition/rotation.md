@@ -2554,3 +2554,5 @@
 | 2026-12-19 | 083 コンゴ民主共和国（12巡目） | 00-foundations/congo-no-sponsor-no-excuse.md | フランス語資料: 自己資金による再開宣言と未定の明記 |
 
 | 2026-12-19 | 084 アンゴラ／モザンビーク（12巡目） | 00-foundations/mozambique-mandate-with-cost-sharing.md | ポルトガル語資料: 義務化と費用分担の抱き合わせ |
+
+| 2026-12-19 | 085 南アフリカ（12巡目） | 00-foundations/south-africa-two-streams-broadcast-product.md | 英語資料: リーグ形式の再設計と放送商品化 |
