@@ -2794,3 +2794,5 @@
 | 2026-12-19 | 008 ブラジル（14巡目） | 00-foundations/brazil-federation-funds-the-states.md | ポルトガル語資料: 州大会への資金提供 |
 
 | 2026-12-19 | 007 ポルトガル（14巡目） | 00-foundations/portugal-observation-against-younger-boys.md | ポルトガル語資料: 観察合宿の物差し |
+
+| 2026-12-19 | 009 アルゼンチン（14巡目） | 00-foundations/argentina-the-next-age-never-stops.md | スペイン語資料: 世代の継続 |
