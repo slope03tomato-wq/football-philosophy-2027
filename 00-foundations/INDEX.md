@@ -1146,3 +1146,4 @@
 | [malawi-a-returns-after-ten-years.md](malawi-a-returns-after-ten-years.md) | A課程が、10年ぶりに戻る | マラウイはCAF A課程が2016年以来10年ぶりに再開（25人・女性4人、マニュアルは国内開発でFIFA認定）。課程が無い間は最低資格をBに据え置き、2027年6月の修了を待ってトップリーグの最低資格をAへ引き上げる順序（英語資料、11巡目深掘り） |
 | [madagascar-only-approved-courses-count.md](madagascar-only-approved-courses-count.md) | 承認されていない課程は、数えない | FMFは連盟ライセンスをうたう未承認研修へ公式に注意喚起し、研修と発行にはFMF・FIFA・CAFの事前承認が必須と明示。正規のC課程は地域リーグへ出張して継続開催（アツィナナナ回32人）（フランス語資料、11巡目深掘り） |
 | [mexico-common-trunk-and-field-practice.md](mexico-common-trunk-and-field-practice.md) | 共通の幹と、段ごとの現場実習 | メキシコFMFの新教育モデル2025: 入口は無料オンライン5時間で年齢・学歴要件を撤廃、DとCは監督・フィジカル・GK共通の幹、段ごとに対応カテゴリーでの現場実習が必須化（実習294→400時間）、全ライセンスに有効期間、PROまで約5年（スペイン語資料・FMF公式、11巡目深掘り） |
+| [costa-rica-renewal-hours-online.md](costa-rica-renewal-hours-online.md) | 更新は、時間で買う | コスタリカFCRFはConcacaf条約の更新要件を段ごとの時間（C24時間・B26時間・A/PRO40時間・専門20時間、160〜200米ドル）で定義し、Coaches' Voice提携のオンライン基盤で3か月以内に消化、継続教育の無制限アクセスを束ねる。階段はC16週〜PRO50週を価格つきで公表（スペイン語資料、11巡目深掘り） |
