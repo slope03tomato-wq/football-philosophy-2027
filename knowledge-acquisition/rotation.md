@@ -2698,3 +2698,5 @@
 | 2026-12-19 | 057 インドネシア（13巡目） | 00-foundations/indonesia-from-detection-to-system.md | インドネシア語資料: 点から仕組みへの転換 |
 
 | 2026-12-19 | 058 マレーシア（13巡目） | 00-foundations/malaysia-schools-as-the-gateway.md | マレー語資料: 学校を入口にする全国展開 |
+
+| 2026-12-19 | 059 シンガポール（13巡目） | 00-foundations/singapore-role-models-in-every-layer.md | 英語資料: 手本を全層で女性に |
