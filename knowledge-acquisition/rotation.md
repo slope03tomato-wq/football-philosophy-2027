@@ -2700,3 +2700,5 @@
 | 2026-12-19 | 058 マレーシア（13巡目） | 00-foundations/malaysia-schools-as-the-gateway.md | マレー語資料: 学校を入口にする全国展開 |
 
 | 2026-12-19 | 059 シンガポール（13巡目） | 00-foundations/singapore-role-models-in-every-layer.md | 英語資料: 手本を全層で女性に |
+
+| 2026-12-19 | 060 タイ（13巡目） | 00-foundations/thailand-scouts-tour-the-country.md | タイ語資料: 巡回スカウトとデータベース |
