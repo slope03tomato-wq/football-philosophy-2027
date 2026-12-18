@@ -2474,3 +2474,5 @@
 | 2026-12-19 | 043 ウクライナ（12巡目） | 00-foundations/ukraine-one-vertical-youth-teams.md | ウクライナ語資料（UAF公式ほか）: 年代別代表の垂直統合と移行の設計 |
 
 | 2026-12-19 | 044 ロシア（12巡目） | 00-foundations/russia-federal-girls-u16-league.md | ロシア語資料（RFS公式規程ほか）: 全国リーグという段の新設 |
+
+| 2026-12-19 | 045 リトアニア（12巡目） | 00-foundations/lithuania-grants-follow-certification.md | リトアニア語資料: 補助金と認証の連動、登録料による誘因設計 |

@@ -1140,6 +1140,7 @@
 | [russia-b-uefa-portfolio-nine-cities.md](russia-b-uefa-portfolio-nine-cities.md) | Bはポートフォリオで仕上げる | RFSアカデミーB-UEFAは160時間（戦術66／身体心理60／試合33）、モジュール70点超・最終75点超＋ポートフォリオ防御、2027年募集は9都市同一日程・98,500ルーブル（ロシア語資料、11巡目深掘り） |
 | [russia-federal-girls-u16-league.md](russia-federal-girls-u16-league.md) | 少女だけの全国リーグを、新しい段として作る | RFSは少女U-16の連邦ユースリーグを複数年規程つきで新設し、全国レベルの競争の段を経路に加える形を置く（ロシア語資料、12巡目） |
 | [lithuania-c-in-three-cities-and-abroad.md](lithuania-c-in-three-cities-and-abroad.md) | Cは3都市と国外向けに開く | LFFはC入口にDと子どもの保護を置き選考基準でC100時間・Pro440時間と複数入口経路を定め、実施は3都市3か月7モジュール＋国外向けオンライン＋4日集中（リトアニア語基準＋実施案内、11巡目深掘り） |
+| [lithuania-grants-follow-certification.md](lithuania-grants-follow-certification.md) | 補助金は認証の段に、外国人登録料は育成の誘因に | LFF戦略2030はアカデミー補助金を認証の段（年3,000〜80,000ユーロ）に連動させ、若手の義務時間を1,400分へ上げ、外国人登録料を引き上げる資金設計を置く（リトアニア語資料、12巡目） |
 | [latvia-state-certification-before-federation.md](latvia-state-certification-before-federation.md) | 資格の前に国の認定がある | 課程修了（C証明・5か月）だけでは独立就業できず、公認連盟の意見＋スポーツ連盟評議会の対面コンピュータ試験を通る国の認定が門になる（ラトビア語資料、11巡目深掘り） |
 | [estonia-pro-course-half-foreign.md](estonia-pro-course-half-foreign.md) | Pro課程の半分は外国人 | EJLのUEFA Proは国際課程で受講者18人中9人が国外、4日ブロック5回＋視察2回＋メンタリングで2027年12月修了（エストニア語資料、11巡目深掘り） |
 | [finland-age-phase-before-uefa-c.md](finland-age-phase-before-uefa-c.md) | UEFA Cの前に年代フェーズがある | Palloliittoは入口とCの間に年代フェーズ教育を置き、養成をライセンス教育と継続学習の2本立てとし、玄関はカタログとe-Akatemiaへ一本化、Cは最大600ユーロ・クラブ主催は通常無料（フィンランド語資料、11巡目深掘り） |
