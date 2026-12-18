@@ -1102,6 +1102,9 @@
 | [latvia-state-certification-before-federation.md](latvia-state-certification-before-federation.md) | 資格の前に国の認定がある | 課程修了（C証明・5か月）だけでは独立就業できず、公認連盟の意見＋スポーツ連盟評議会の対面コンピュータ試験を通る国の認定が門になる（ラトビア語資料、11巡目深掘り） |
 | [estonia-pro-course-half-foreign.md](estonia-pro-course-half-foreign.md) | Pro課程の半分は外国人 | EJLのUEFA Proは国際課程で受講者18人中9人が国外、4日ブロック5回＋視察2回＋メンタリングで2027年12月修了（エストニア語資料、11巡目深掘り） |
 | [finland-age-phase-before-uefa-c.md](finland-age-phase-before-uefa-c.md) | UEFA Cの前に年代フェーズがある | Palloliittoは入口とCの間に年代フェーズ教育を置き、養成をライセンス教育と継続学習の2本立てとし、玄関はカタログとe-Akatemiaへ一本化、Cは最大600ユーロ・クラブ主催は通常無料（フィンランド語資料、11巡目深掘り） |
+| [iceland-c-in-two-weekends-flipped.md](iceland-c-in-two-weekends-flipped.md) | Cは2つの週末で取る | KSÍ C（UEFA C）はC1とC2の2週末に分割しC1は誰でも参加可、講義は1週間前に配信して対面は議論と実技に使い100%出席が必須、英語実施回も定期的に置く（アイスランド語資料、11巡目深掘り） |
+| [faroe-b-in-four-modules-a-at-home.md](faroe-b-in-four-modules-a-at-home.md) | Bは4つのモジュール、Aは自国で取る | FSFはデンマーク制度から独立してB（2002年）とA（2007年）のUEFA承認を取り、BはB1〜B4に分割してB1はクラブへ出前・B4は60時間＋メンター訪問、Aは自国開催で直近は14人修了（フェロー語資料、11巡目深掘り） |
+| [georgia-d-graduates-public-registry.md](georgia-d-graduates-public-registry.md) | 修了者は、公の登録簿に載る | ジョージアのD修了者は大学の資格者登録簿に個人プロフィール（職歴・資格・ライセンス状態）が公開され、課程はトビリシとクタイシの2都市で継続受付、授与は連盟幹部が並ぶ式典（ジョージア語資料、11巡目深掘り） |
 | [romania-a-course-needs-a-live-contract.md](romania-a-course-needs-a-live-contract.md) | A課程の門は「契約が続いていること」 | FRFのUEFA Aは課程全期間の有効な契約が条件（メンタリングのため）、入学は筆記試験（最低6点）と定員25人、Cは60時間を理論30・実技20・職務経験10に分割（ルーマニア語資料、11巡目深掘り） |
 | [albania-renewal-windows-by-level.md](albania-renewal-windows-by-level.md) | 更新はレベル別の暦で回す | FSHFの更新はレベル別に12月の窓を分け（C・B 2日／A 3日／Pro 3日）、A課程は7セッション半年制で門はBの使用実績1年、Cは地域開催（アルバニア語資料、11巡目深掘り） |
 | [slovenia-sixty-points-licence-plus-improvement.md](slovenia-sixty-points-licence-plus-improvement.md) | ライセンスは、60点で買う | ZNTSの通常ライセンスは60点（ライセンス・セミナー50点＋向上セミナー最低10点）で、向上点だけ2年以内の持ち越し可、昇格時は1段下で最低6か月の猶予がある形を置く（スロベニア語資料、11巡目深掘り） |
