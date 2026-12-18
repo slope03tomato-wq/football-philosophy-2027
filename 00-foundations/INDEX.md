@@ -1069,3 +1069,4 @@
 | [belgium-initiator-uefa-c-at-clubs.md](belgium-initiator-uefa-c-at-clubs.md) | 最初の資格は、クラブのグラウンドで取る | Initiator/UEFA C（全60.5時間・13回夜間・4モジュール）は連盟施設でなく地元クラブを会場に開かれ、実習10時間は自分の選んだクラブでポートフォリオ評価とする形を置く（オランダ語資料、11巡目深掘り） |
 | [belgium-francophone-poles-perfectionnement.md](belgium-francophone-poles-perfectionnement.md) | 連盟は、クラブの外にもう一つの練習場を持つ | FFAのPôles PerfectionnementはU10・U11の700人超へ6県分散の追加練習層を連盟直営で置き、GK専用プログラムとフェーズ制登録を併設する形を置く（フランス語資料、11巡目深掘り） |
 | [croatia-dinamo-capellas-system-2030.md](croatia-dinamo-capellas-system-2030.md) | 誰もシステムの上に立たない | ディナモ・ザグレブの2030年計画はU7〜トップを1方法論でつなぎ、自前50%目標・年代別の課題配分・喪失後5秒・ポジション別プロフィールを置く（クロアチア語資料、11巡目深掘り） |
+| [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
