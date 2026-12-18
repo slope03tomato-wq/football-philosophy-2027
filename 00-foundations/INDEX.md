@@ -1088,6 +1088,7 @@
 | [sweden-uefa-c-homework-microgroups.md](sweden-uefa-c-homework-microgroups.md) | 試験はない。自分のチームの宿題と相互訪問で通す | SvFFのUEFA Cは課程日と自チームでの宿題の往復＋ミクログループ相互訪問で構成し終了試験はなく、SUPは推奨資格を試合形式に対応付ける形を置く（スウェーデン語資料、11巡目深掘り） |
 | [sweden-omtag-shared-video-evidence.md](sweden-omtag-shared-video-evidence.md) | 強豪国は、映像の共通証拠から作り直す | SvFFのomtagはパイロット4クラブの全試合撮影と連盟アナリストの集約で共通の証拠を作り、中央MFの前方性という位置別の課題を名指ししてから関係者の議論を始める（スウェーデン語資料、12巡目） |
 | [austria-uefa-c-practice-documentation.md](austria-uefa-c-practice-documentation.md) | 資格は、半年間の現場と記録で仕上げる | ÖFBのUEFA C（第2段階）は課程2部の後にU13〜U19か成人7部以下で6か月実務を行い、練習15回分（書面10回＋映像1回）の記録を18か月以内に提出し理論・実技試験で仕上げ、15単位の研修で36か月更新する形を置く（ドイツ語資料、11巡目深掘り） |
+| [austria-national-centre-fifty.md](austria-national-centre-fifty.md) | 小さい国は、最高の50人を1か所に集める | ÖFBの国立女子センター（ザンクト・ペルテン）は14〜19歳の最良50人を寄宿制で集め学校教育を同格に組み込み、卒業生の行き先で成果を測る集中モデルを置く（ドイツ語資料、12巡目） |
 | [switzerland-dual-track-js-bridges.md](switzerland-dual-track-js-bridges.md) | 梯子は連盟と国のスポーツ制度の二重で回り、橋で横へ渡れる | SFVとJ+Sの二重運営で入口は4時間・理論のみの入門課程を全員必須とし、5〜10歳のDと10〜20歳のC-Basicへ年齢で分け、両間は2日間の橋渡しで渡れる形を置く（ドイツ語資料、11巡目深掘り） |
 | [switzerland-diploma-suspended-not-revoked.md](switzerland-diploma-suspended-not-revoked.md) | 資格は取り消されず、止まるだけである | ASFではディプロマの有効性が本人の継続学習（主要資格は2年ごと）に連動し、未履行では失効状態に止まるが研修1回で回復し、各資格に指導できるリーグ範囲が対応する形を置く（フランス語資料、11巡目深掘り） |
 | [switzerland-2027-reform-merges-groups.md](switzerland-2027-reform-merges-groups.md) | 2027年改革は、子どもとユースを1つの群に束ね直す | ASFの2027年改革はG+Sの2群（5〜10歳／10〜20歳）を1群へ統合し、導入課程を廃して基礎課程へ直接入学、旧DをC Basic Kidsへ改称し、C Kids 6日間・B Kids 13日間をモジュール制で新設、更新はG+S認定とASFディプロマで分離する形を置く（イタリア語資料、11巡目深掘り） |

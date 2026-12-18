@@ -2416,3 +2416,5 @@
 | 2026-12-18 | 014 ノルウェー（12巡目） | 00-foundations/norway-bespoke-girls-model-quotas.md | ノルウェー語資料（NFF公式）: 女子専用モデルの新設と、役職供給を数値目標で作る採用モデルの設計 |
 
 | 2026-12-18 | 015 スウェーデン（12巡目） | 00-foundations/sweden-omtag-shared-video-evidence.md | スウェーデン語資料（SvFF公式）: 作り直しの出発点を共通の映像証拠に置き、課題を位置と振る舞いの粒度で名指しする進め方 |
+
+| 2026-12-18 | 016 オーストリア（12巡目） | 00-foundations/austria-national-centre-fifty.md | ドイツ語資料（UEFA公式）: 小国の頂点設計として単一国立センターへの集中を選ぶ判断と、階段の接続 |
