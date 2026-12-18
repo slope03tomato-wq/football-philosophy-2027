@@ -1142,6 +1142,7 @@
 | [lithuania-c-in-three-cities-and-abroad.md](lithuania-c-in-three-cities-and-abroad.md) | Cは3都市と国外向けに開く | LFFはC入口にDと子どもの保護を置き選考基準でC100時間・Pro440時間と複数入口経路を定め、実施は3都市3か月7モジュール＋国外向けオンライン＋4日集中（リトアニア語基準＋実施案内、11巡目深掘り） |
 | [lithuania-grants-follow-certification.md](lithuania-grants-follow-certification.md) | 補助金は認証の段に、外国人登録料は育成の誘因に | LFF戦略2030はアカデミー補助金を認証の段（年3,000〜80,000ユーロ）に連動させ、若手の義務時間を1,400分へ上げ、外国人登録料を引き上げる資金設計を置く（リトアニア語資料、12巡目） |
 | [latvia-state-certification-before-federation.md](latvia-state-certification-before-federation.md) | 資格の前に国の認定がある | 課程修了（C証明・5か月）だけでは独立就業できず、公認連盟の意見＋スポーツ連盟評議会の対面コンピュータ試験を通る国の認定が門になる（ラトビア語資料、11巡目深掘り） |
+| [latvia-overtake-basketball.md](latvia-overtake-basketball.md) | 目標は「女子参加スポーツの1位を奪うこと」と名指しする | LFFはバスケットボールを抜く目標を掲げ、資金をトップリーグ強化・移行支援・担い手育成の段階別に配る形を置く（ラトビア語資料、12巡目） |
 | [estonia-pro-course-half-foreign.md](estonia-pro-course-half-foreign.md) | Pro課程の半分は外国人 | EJLのUEFA Proは国際課程で受講者18人中9人が国外、4日ブロック5回＋視察2回＋メンタリングで2027年12月修了（エストニア語資料、11巡目深掘り） |
 | [finland-age-phase-before-uefa-c.md](finland-age-phase-before-uefa-c.md) | UEFA Cの前に年代フェーズがある | Palloliittoは入口とCの間に年代フェーズ教育を置き、養成をライセンス教育と継続学習の2本立てとし、玄関はカタログとe-Akatemiaへ一本化、Cは最大600ユーロ・クラブ主催は通常無料（フィンランド語資料、11巡目深掘り） |
 | [iceland-c-in-two-weekends-flipped.md](iceland-c-in-two-weekends-flipped.md) | Cは2つの週末で取る | KSÍ C（UEFA C）はC1とC2の2週末に分割しC1は誰でも参加可、講義は1週間前に配信して対面は議論と実技に使い100%出席が必須、英語実施回も定期的に置く（アイスランド語資料、11巡目深掘り） |

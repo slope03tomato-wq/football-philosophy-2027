@@ -2476,3 +2476,5 @@
 | 2026-12-19 | 044 ロシア（12巡目） | 00-foundations/russia-federal-girls-u16-league.md | ロシア語資料（RFS公式規程ほか）: 全国リーグという段の新設 |
 
 | 2026-12-19 | 045 リトアニア（12巡目） | 00-foundations/lithuania-grants-follow-certification.md | リトアニア語資料: 補助金と認証の連動、登録料による誘因設計 |
+
+| 2026-12-19 | 046 ラトビア（12巡目） | 00-foundations/latvia-overtake-basketball.md | ラトビア語資料（FIFA公式）: 競合を名指しする普及目標と段階別の資金配分 |
