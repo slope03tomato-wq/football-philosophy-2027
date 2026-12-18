@@ -1174,6 +1174,7 @@
 | [haiti-the-academy-that-closed.md](haiti-the-academy-that-closed.md) | 寮制アカデミーは黄金世代を作り、そして閉じた | Camp Nousの集中モデルはW杯世代を生んだが2021年に閉鎖。安全の失敗と、検出選手権からの再建（フランス語・スペイン語資料、13巡目） |
 | [spain-watched-from-twelve.md](spain-watched-from-twelve.md) | 選抜はU-15から、観察はU-12から | RFEFの特定は自治州選手権と地域スカウトの目で回り、競争前の2年で選手を直接知る。監督が替わっても水準は落ちない（スペイン語資料、14巡目） |
 | [portugal-observation-as-a-public-act.md](portugal-observation-as-a-public-act.md) | 観察練習という公の儀式 | リスボンの地区選抜は招集をクラブ別に公表し、怪我人も医療部門の観察のために出席する。FIFAとFPFの視察も受ける（ポルトガル語資料、14巡目） |
+| [portugal-observation-against-younger-boys.md](portugal-observation-against-younger-boys.md) | 観察合宿の相手は、1つ下の男子 | FPFのU-15観察合宿は24人を国の施設に集め、男子U-14との練習試合で適応を見る。招集は小さな町のクラブまで届く（ポルトガル語資料、14巡目） |
 | [italy-selections-named-for-the-land.md](italy-selections-named-for-the-land.md) | 地域選抜には、その土地の歴史の名をつける | FIGCのCalcio+は18の地域選抜を土地の物語で編み、U-17招集の97%が経路を通過。代表外の選手への網もある（イタリア語資料、14巡目） |
 | [france-poles-move-down-an-age.md](france-poles-move-down-an-age.md) | 女子の拠点は、高校から中学へ下りる | FFFの8つの女子ポール・エスポワールは16〜18歳から13〜15歳へ移行し男子と同じ階段に。週末は家族へ帰る三重のプロジェクト（フランス語資料、14巡目） |
 | [brazil-federation-funds-the-states.md](brazil-federation-funds-the-states.md) | 連盟が、27州すべての州大会にお金を出す | CBFは2024年から全27州の女子ユース州大会に資金を出し、州王者を全国大会へつなぐ。カレンダーは代表と噛み合う（ポルトガル語資料、14巡目） |

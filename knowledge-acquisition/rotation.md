@@ -2792,3 +2792,5 @@
 | 2026-12-19 | 006 フランス（14巡目） | 00-foundations/france-poles-move-down-an-age.md | フランス語資料: 年齢の作り替え |
 
 | 2026-12-19 | 008 ブラジル（14巡目） | 00-foundations/brazil-federation-funds-the-states.md | ポルトガル語資料: 州大会への資金提供 |
+
+| 2026-12-19 | 007 ポルトガル（14巡目） | 00-foundations/portugal-observation-against-younger-boys.md | ポルトガル語資料: 観察合宿の物差し |
