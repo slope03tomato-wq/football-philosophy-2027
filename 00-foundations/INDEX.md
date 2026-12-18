@@ -1236,3 +1236,4 @@
 | [training-rondo-basic-4v1-hobbit.md](training-rondo-basic-4v1-hobbit.md) | ロンドの基本形 4対1 | 10本で1点、失った選手が中へ。判断は「守備者が届かない味方」を来る前に見ること（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-age-methodology-hobbit.md](training-age-methodology-hobbit.md) | 年代別の方法論と90分構成 | 開始期は1対1を乱用し固定位置に閉じ込めない。90分は4対2ロンド→6対6+3→7対7修正試合（YouTube・Hobbit Weeklyの方法論記事、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-active-defending-osku.md](training-active-defending-osku.md) | アクティブ・ディフェンディング | 全員が失った瞬間に反応する。6秒以内の回復回数をチームKPIとして数える（X・Coach Oskuのスレッド、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-principles-first-osku.md](training-principles-first-osku.md) | 原則が先、システムは後 | 有名監督の形を持ち込む前に、スキャンやトリガー認識などの原則を確認する。設計対象はパターンでなく判断（X・Coach Oskuのスレッド、2026-12-18動画サイト調査・三巡目） | 1 |
