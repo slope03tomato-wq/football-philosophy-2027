@@ -2732,3 +2732,5 @@
 | 2026-12-19 | 074 キルギス／タジキスタン（13巡目） | 00-foundations/kyrgyzstan-girls-enter-combined.md | ロシア語検索経由の英語資料: 混合年代での参入 |
 
 | 2026-12-19 | 075 モンゴル（13巡目） | 00-foundations/mongolia-the-season-decides.md | モンゴル語検索経由の英語資料: 季節が決める暦 |
+
+| 2026-12-19 | 076 ニュージーランド（13巡目） | 00-foundations/new-zealand-count-the-touches.md | 英語資料: 証拠で決める形式 |
