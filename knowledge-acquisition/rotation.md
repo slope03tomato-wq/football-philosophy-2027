@@ -2546,3 +2546,5 @@
 | 2026-12-19 | 079 ナイジェリア（12巡目） | 00-foundations/nigeria-pyramid-six-times-wider.md | 英語資料: ピラミッドの大規模化と二重トラック |
 
 | 2026-12-19 | 080 ガーナ（12巡目） | 00-foundations/ghana-strategy-reviewed-before-it-ends.md | 英語資料: 戦略の周期運用とパイロット経由の拡大 |
+
+| 2026-12-19 | 081 カメルーン（12巡目） | 00-foundations/cameroon-bonus-paid-directly.md | フランス語資料: 直接払いのボーナスと国内リーグの供給率 |
