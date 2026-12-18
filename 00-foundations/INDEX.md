@@ -1196,3 +1196,5 @@
 | [training-rondo-three-criteria-mori.md](training-rondo-three-criteria-mori.md) | 3対1ロンドの3つの判断基準 | 両側へ出せる場所に置く／守備者が近ければ運ぶ／運ばずに出せるなら1タッチ。目標パス回数は12→15→18（YouTube・森一哉のセッション解説、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-decide-before-ball-arrives-sakamoto.md](training-decide-before-ball-arrives-sakamoto.md) | ボールが来る前に決める | ファーストタッチは強さと角度。戻ってくる前に側を決め、強いタッチで門を抜ける（YouTube・坂本貴浩のセッション解説、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-six-tasks-ordering-coaching-futbol.md](training-six-tasks-ordering-coaching-futbol.md) | 6課題のセットと週への並べ方 | ロンドとパスの輪の6課題を、保持の日／出口とフィニッシュの日に並べ替えて使う（YouTube・Coaching Fútbolの動画解説、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-mini-goals-competition-easy2coach.md](training-mini-goals-competition-easy2coach.md) | ミニゴールの競争課題 | ラダー→ステップオーバー→側で決まる足のパス→インサイドでフィニッシュの連結。両足とボール無しの質が要点（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-individual-foundation-ozeki.md](training-individual-foundation-ozeki.md) | 個人スキルの土台 | 神経系コーディネーション（逆回転の腕×ドリブル）と、当たりに先に攻めるコンタクト。ボールは体の幅の外（YouTube・大関正貴のセッション解説、2026-12-18動画サイト調査・三巡目） | 1 |
