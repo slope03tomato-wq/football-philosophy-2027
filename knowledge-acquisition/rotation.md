@@ -2484,3 +2484,5 @@
 | 2026-12-19 | 048 フィンランド（12巡目） | 00-foundations/finland-supersankaripolku-starting-phase.md | フィンランド語資料（リーグ・連盟公式）: 開始段階の設計と継続率 |
 
 | 2026-12-19 | 049 アイスランド（12巡目） | 00-foundations/iceland-equality-as-standard.md | アイスランド語資料（報道・UEFA公式）: 平等の運用標準と戦略の現状報告 |
+
+| 2026-12-19 | 050 フェロー諸島（12巡目） | 00-foundations/faroe-legacy-individual-plans.md | デンマーク語資料（UEFA公式）: 大会遺産の個人発展計画への変換 |
