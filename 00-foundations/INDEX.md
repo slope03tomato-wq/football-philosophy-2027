@@ -1334,3 +1334,4 @@
 | [training-matchday-plus3-fifa.md](training-matchday-plus3-fifa.md) | Matchday +3の橋渡し設計 | 試合間隔が空いて生まれた追加日を前後のサイクルの橋とし、傷害予防サーキットから実戦形式まで、量と強度を感情・身体・戦術の3次元で振る（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-overloads-badela-fifa.md](training-overloads-badela-fifa.md) | オーバーロードを作って使う | 2対1を早く作ることを原則に、弧を描くオーバーラップとレイオフの型を身体に入れ、ミニゴール3つ対通常ゴールの非対称8対8で優位の使用を強制する（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-counter-prep-urias-fifa.md](training-counter-prep-urias-fifa.md) | カウンターの認知的準備と押し上げの得点設計 | 練習前に選手同士の議論で原則と合言葉を作り、得点時に自陣サードへ残っていないカウンターを3点とする得点設計で全員の押し上げを誘導する（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
+| [training-pressing-structure-fifa.md](training-pressing-structure-fifa.md) | プレスの構造と心構え | 最初のプレスは失った本人が行い奪回は5〜7秒以内、得点資格を「全員が中央ゾーンを越えてから」とすることで押し上げた構造をルールで保証する（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
