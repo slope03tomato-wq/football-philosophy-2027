@@ -2436,3 +2436,5 @@
 | 2026-12-18 | 024 オーストラリア（12巡目） | 00-foundations/australia-future-matildas-fill-the-void.md | 英語資料（Football Australia公式）: 経路の継ぎ目の空白を環境の提供で埋める設計 |
 
 | 2026-12-18 | 025 スコットランド（12巡目） | 00-foundations/scotland-nextgen-environment-by-audit.md | 英語資料（Scottish FA公式）: 環境の定義と監査を連盟が持つ分担の設計 |
+
+| 2026-12-18 | 026 ウェールズ（12巡目） | 00-foundations/wales-her-game-halve-the-dropout.md | 英語資料（FAW公式）: 離脱削減を戦略の主目標に置く設計 |
