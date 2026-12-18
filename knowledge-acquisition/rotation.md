@@ -2402,3 +2402,5 @@
 | 2026-12-18 | 007 ポルトガル（12巡目） | 00-foundations/portugal-certification-alternative-thresholds.md | ポルトガル語資料（AF Porto通達・FPF認定規則）: 認定の最低要件に代替条件（チーム数／選手数）を置き、到達経路の違いを制度が吸収する設計 |
 
 | 2026-12-18 | 008 ブラジル（12巡目） | 00-foundations/brazil-licensing-rises-gradually.md | ポルトガル語資料（FPF執行ディレクター発言の報道）: ライセンシングを年々上がる規則の冊子として運用し、水準と参加数のトレードオフを隠さず支援継続とセットにする |
+
+| 2026-12-18 | 009 アルゼンチン（12巡目） | 00-foundations/argentina-inverted-pyramid-staggered.md | スペイン語資料（FIFA公式＋現地報道）: 土台の不在を出発点に、上から段階的に義務を降ろす逆ピラミッドと、最年少大会への出場保証の埋め込み |

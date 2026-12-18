@@ -1074,6 +1074,7 @@
 | [brazil-cbf-licence-ladder-scope.md](brazil-cbf-licence-ladder-scope.md) | ライセンスは、指導できる舞台の範囲で階段を切る | CBFアカデミーの4段（C210時間＝U-11まで／B260時間＝U-12〜U-17／A330時間＝U-20と州・セリエC/D、A/Bではアシスタント／PRO450時間）は指導可能範囲と結びつき、全段が半対面＋修了課題で構成される形を置く（ポルトガル語資料、11巡目深掘り） |
 | [brazil-licensing-rises-gradually.md](brazil-licensing-rises-gradually.md) | ライセンスは、毎年少しずつ上がる規則の冊子である | パウリスタ女子のライセンシングは推奨→要求の格上げを年度ごとに進め、専門職配置や全試合VARを階段の上に置き、参加数を絞っても外れたクラブへの支援は続けると明言する（ポルトガル語資料、12巡目） |
 | [argentina-atfa-three-year-career.md](argentina-atfa-three-year-career.md) | ライセンスは、3年間の学位課程の中に段ごとに埋め込む | ATFAの監督課程は3年間の中にC（120時間）／B（180時間）／A（240時間）／PRO（300時間）を段ごとに埋め込み、各段が中間修了証として独立し指導可能範囲が広がる形を置く（スペイン語資料、11巡目深掘り） |
+| [argentina-inverted-pyramid-staggered.md](argentina-inverted-pyramid-staggered.md) | 土台がない国は、上から段階的に作る | AFAはプロ化から始め、年代別チーム設置とプロ契約数の義務を年次とディビジョンの時間差つきで降ろす「逆ピラミッド」を採り、最下層のU-12大会には全員の出場時間保証を埋め込む（スペイン語資料、12巡目） |
 | [belgium-initiator-uefa-c-at-clubs.md](belgium-initiator-uefa-c-at-clubs.md) | 最初の資格は、クラブのグラウンドで取る | Initiator/UEFA C（全60.5時間・13回夜間・4モジュール）は連盟施設でなく地元クラブを会場に開かれ、実習10時間は自分の選んだクラブでポートフォリオ評価とする形を置く（オランダ語資料、11巡目深掘り） |
 | [belgium-francophone-poles-perfectionnement.md](belgium-francophone-poles-perfectionnement.md) | 連盟は、クラブの外にもう一つの練習場を持つ | FFAのPôles PerfectionnementはU10・U11の700人超へ6県分散の追加練習層を連盟直営で置き、GK専用プログラムとフェーズ制登録を併設する形を置く（フランス語資料、11巡目深掘り） |
 | [croatia-dinamo-capellas-system-2030.md](croatia-dinamo-capellas-system-2030.md) | 誰もシステムの上に立たない | ディナモ・ザグレブの2030年計画はU7〜トップを1方法論でつなぎ、自前50%目標・年代別の課題配分・喪失後5秒・ポジション別プロフィールを置く（クロアチア語資料、11巡目深掘り） |
