@@ -2766,3 +2766,5 @@
 | 2026-12-19 | 091 カリブ・スペイン語圏（13巡目） | 00-foundations/dominican-tryouts-go-to-atlanta.md | スペイン語資料: 街へ行くトライアウト |
 
 | 2026-12-19 | 092 アンデス北部（13巡目） | 00-foundations/colombia-ten-carry-fifteen-new.md | スペイン語資料: 持ち越しと新規の混合 |
+
+| 2026-12-19 | 093 ペルー／ボリビア（13巡目） | 00-foundations/peru-minutes-are-mandated.md | スペイン語資料: 出場分の義務化 |
