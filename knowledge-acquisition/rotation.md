@@ -2478,3 +2478,5 @@
 | 2026-12-19 | 045 リトアニア（12巡目） | 00-foundations/lithuania-grants-follow-certification.md | リトアニア語資料: 補助金と認証の連動、登録料による誘因設計 |
 
 | 2026-12-19 | 046 ラトビア（12巡目） | 00-foundations/latvia-overtake-basketball.md | ラトビア語資料（FIFA公式）: 競合を名指しする普及目標と段階別の資金配分 |
+
+| 2026-12-19 | 047 エストニア（12巡目） | 00-foundations/estonia-imports-norway-course.md | エストニア語資料（EEA Grants公式ほか）: 検証済み課程の輸入と二国間協力 |
