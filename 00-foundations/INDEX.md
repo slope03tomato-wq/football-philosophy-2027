@@ -1209,3 +1209,5 @@
 | [training-u19-framework-guingamp.md](training-u19-framework-guingamp.md) | 育成年代のセッション枠組み | 共通ウォームアップはテーマ向き、3グループで保持と攻撃専門を並行、終わりに選手が言語化（Dailymotion・ギャンガンU19の映像の仏語解説、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-gk-prematch-warmup-lille.md](training-gk-prematch-warmup-lille.md) | GKの試合前ウォームアップ | 7ステップ約30分。分析的に始め爆発的に終える漸進性が一般原則（YouTube・リールOSCの動画の仏語解説、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-finishing-zone-coordination-barca.md](training-finishing-zone-coordination-barca.md) | フィニッシュゾーンでの移動の連携 | 決められたコースでなく味方の動きを見て動く。GKなし＋マネキンから始め、基準ができたらGKを足す（YouTube・バルセロナの動画の仏語解説、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-season-testing-battery.md](training-season-testing-battery.md) | シーズンを通じたテストバッテリー | 医療IDと等速性測定、速度・持久テストを準備期開始→終了→中盤→終了と繰り返して個別化する（Dailymotion・仏3クラブの映像の仏語解説、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-coerver-session-lamasia.md](training-coerver-session-lamasia.md) | クーバー式セッションの構成要素 | 1人1球の個人技術→フィニッシュとスピード→テニスボール→5対5+5保持の積み上げ（YouTube・ラ・マシアの動画の仏語解説、2026-12-18動画サイト調査・三巡目） | 1 |
