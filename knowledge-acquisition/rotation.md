@@ -2566,3 +2566,5 @@
 | 2026-12-19 | 089 メキシコ（12巡目） | 00-foundations/mexico-pathway-announced-at-mananera.md | スペイン語資料: 一本道の経路と学校カップの規模 |
 
 | 2026-12-19 | 090 中央アメリカ（12巡目） | 00-foundations/costarica-chosen-as-pilot.md | スペイン語資料: パイロット選定と地方センター展開 |
+
+| 2026-12-19 | 091 カリブ（スペイン語）（12巡目） | 00-foundations/dominican-hosting-becomes-entry.md | スペイン語資料: 開催遺産の常設化と学校入口 |
