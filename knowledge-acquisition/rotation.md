@@ -2788,3 +2788,5 @@
 | 2026-12-19 | 004 イングランド（14巡目） | 00-foundations/england-etc-alongside-club-free.md（追記統合） | 英語資料: 紹介制度の窓と検討期限を追記 |
 
 | 2026-12-19 | 005 イタリア（14巡目） | 00-foundations/italy-selections-named-for-the-land.md | イタリア語資料: 土地の名の選抜 |
+
+| 2026-12-19 | 006 フランス（14巡目） | 00-foundations/france-poles-move-down-an-age.md | フランス語資料: 年齢の作り替え |
