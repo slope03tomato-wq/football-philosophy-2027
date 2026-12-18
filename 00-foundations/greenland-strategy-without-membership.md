@@ -43,3 +43,15 @@ status: active
 - Kuwait Times「Football is still king in Greenland」: https://kuwaittimes.com/article/19623/sports/football-is-still-king-in-greenland/
 - Icelandair「Goals and glaciers: an insight into Greenland's footballing future」: https://www.icelandair.com/blog/greenlands-footballing-future
 - ローテーション台帳: 5巡目深掘り 098 グリーンランド
+
+## 追記（12巡目、2026-12-19）
+
+12巡目ではデンマーク語の戦略本文（Strategi_DK）を直接読み直し、既存ノートの骨格に次の具体を確認・補強した。新規ノートは作らず、本ノートへの追記統合とする。
+
+- 戦略本文は課題を率直に明記する: 少女の選手は少年よりはるかに少なく、10代で会員を失っており、活動会員数は伸びていない。対策は「一連の全国的な取り組み」とされる
+- 若者への働きかけの目的に、グリーンランドにおける安全と心身の健康の改善が明示されている。競技の成果と並ぶ目的として健康が置かれている
+- 代表の整備目標は、少女と少年のユース代表、女子と男子のA代表の4つを揃えることと明記されている
+- 才能開発プログラムは「最良のパートナーシップを引きつける」ことで可能にするとされ、実施の担い手として自治体、議会・政府、デンマーク連盟、グリーンランドスポーツ連盟、エリートスポーツ機関が名指しされている
+- 通年化の手段は、自治体と協力したエアドームの整備と施設改善であることが再確認できた
+
+- 参照（追記分）: KAK公式「Strategi for 2026-2029: ARSAQATIGIITTA」（デンマーク語版）、https://kak.gl/wp-content/uploads/Strategi_DK.pdf 、2026-12-19取得
