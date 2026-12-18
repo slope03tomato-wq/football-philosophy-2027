@@ -2808,3 +2808,5 @@
 | 2026-12-19 | 014 ノルウェー（14巡目） | 00-foundations/norway-ownership-of-own-development.md | ノルウェー語資料: 持ち主意識と補完 |
 
 | 2026-12-19 | 015 スウェーデン（14巡目） | 00-foundations/sweden-second-door-excludes-the-first.md | スウェーデン語資料: 除外規定の設計 |
+
+| 2026-12-19 | 016 オーストリア（14巡目） | 00-foundations/austria-fifty-in-one-place.md | ドイツ語資料: 集中の設計 |
