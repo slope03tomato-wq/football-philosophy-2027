@@ -1181,3 +1181,4 @@
 | [training-wall-pass-or-third-man-dfi.md](training-wall-pass-or-third-man-dfi.md) | ワンツーと第3の男の使い分け | 直接レーンが塞がれたら3人目経由の間接路。3人組で土台→半能動の守備→圧を段階化（YouTube・DFI動画のMOOC教材化テキスト、2026-12-18動画サイト調査・二巡目） | 1 |
 | [training-rondo-eight-steps-pizarra.md](training-rondo-eight-steps-pizarra.md) | ロンド8段階の進行表 | 4対1→方向転換つき7対3の階段、較正は空間で調整、ロンドは強度運動として2〜3分系列で（TikTok・Pizarra y Gol無料ガイド第2弾、2026-12-18動画サイト調査・二巡目） | 1 |
 | [training-week-three-session-types-pizarra.md](training-week-three-session-types-pizarra.md) | 週は1目標、セッションは3型 | A学ぶ／B負荷／C試合準備の3型で週を回し、月は4週の弧にする。キーメッセージは1日3つ（TikTok・Pizarra y Gol月間計画サンプル、2026-12-18動画サイト調査・二巡目） | 1 |
+| [training-1v1-session-design-middleton.md](training-1v1-session-design-middleton.md) | 1対1セッションの3つの作り方 | カルーセル／打ってから守る／試合らしく、の3方式と5原則（攻撃・守備・判断・試合らしさ・身体と心理）（X・Kevin Middletonのスレッド、Thread Reader経由、2026-12-18動画サイト調査・二巡目） | 1 |
