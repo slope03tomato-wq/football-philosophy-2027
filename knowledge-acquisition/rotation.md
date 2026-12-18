@@ -2684,3 +2684,5 @@
 | 2026-12-19 | 050 フェロー諸島（13巡目） | 00-foundations/faroe-employers-as-allies.md | フェロー語資料: 生活の現実への対処 |
 
 | 2026-12-19 | 051 ジョージア（13巡目） | 00-foundations/georgia-starting-from-no-league.md | ジョージア語資料: 無からの出発点の記録 |
+
+| 2026-12-19 | 052 アルメニア（13巡目） | 00-foundations/armenia-acceptance-as-the-goal.md | アルメニア語資料: 受け入れを目標にする段階 |
