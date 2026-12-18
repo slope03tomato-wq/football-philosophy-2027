@@ -1171,6 +1171,7 @@
 | [uruguay-childrens-football-by-law.md](uruguay-childrens-football-by-law.md) | 子どものサッカーは、法律で別の組織が治める | ウルグアイは法律で0〜13歳をONFIの専管とし連盟の登録は13歳から。女子は同じ大会で3倍増（スペイン語資料、13巡目） |
 | [paraguay-everyone-on-the-sheet-plays.md](paraguay-everyone-on-the-sheet-plays.md) | 名簿の全員が、必ず出る | APFの育成カップは9対9・30分ハーフで名簿全員の参加を形式に書き込み、優勝チームは国際大会へ（スペイン語資料、13巡目） |
 | [jamaica-the-missing-u20-layer.md](jamaica-the-missing-u20-layer.md) | U-20の層がないと、代表は細る | 女子フル代表監督がU-20プログラムの不在を名指しし、ウィンドウ外の大会とプールの厚さで語った（英語資料、13巡目） |
+| [haiti-the-academy-that-closed.md](haiti-the-academy-that-closed.md) | 寮制アカデミーは黄金世代を作り、そして閉じた | Camp Nousの集中モデルはW杯世代を生んだが2021年に閉鎖。安全の失敗と、検出選手権からの再建（フランス語・スペイン語資料、13巡目） |
 | [finland-design-the-starting-phase.md](finland-design-the-starting-phase.md) | 始める段階を、特別な設計にする | SPLのスーパーヒーローの道は少女の開始段階専用の設計。並ばせない練習と成功体験、女性指導者の増加を試行の参加条件に。リーグ名は性別を特定しない全国リーグへ（フィンランド語資料、13巡目） |
 | [canada-fr-sport-etudes-thirty-places.md](canada-fr-sport-etudes-thirty-places.md) | 午前は学校、午後は訓練 | ケベックのPEFは最大30人のスポーツ・エチュード（午前学校・午後週5訓練、専門職つき）。2023年にCFモントリオールが技術運営を引き継ぎリーグとカップの2冠（フランス語資料、13巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |

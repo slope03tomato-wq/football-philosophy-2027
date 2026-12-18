@@ -2774,3 +2774,5 @@
 | 2026-12-19 | 095 パラグアイ（13巡目） | 00-foundations/paraguay-everyone-on-the-sheet-plays.md | スペイン語資料: 全員出場の形式 |
 
 | 2026-12-19 | 096 ジャマイカ／カリブ海英語圏（13巡目） | 00-foundations/jamaica-the-missing-u20-layer.md | 英語資料: 欠けた年代の名指し |
+
+| 2026-12-19 | 097 ハイチ（13巡目） | 00-foundations/haiti-the-academy-that-closed.md | フランス語・スペイン語資料: 集中の成果と脆弱性 |
