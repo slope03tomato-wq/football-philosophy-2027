@@ -2702,3 +2702,5 @@
 | 2026-12-19 | 059 シンガポール（13巡目） | 00-foundations/singapore-role-models-in-every-layer.md | 英語資料: 手本を全層で女性に |
 
 | 2026-12-19 | 060 タイ（13巡目） | 00-foundations/thailand-scouts-tour-the-country.md | タイ語資料: 巡回スカウトとデータベース |
+
+| 2026-12-19 | 061 ベトナム（13巡目） | 00-foundations/vietnam-targets-in-numbers.md | ベトナム語資料: 数字で書く目標 |
