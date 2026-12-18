@@ -1260,3 +1260,5 @@
 | [training-control-conditions-cfa.md](training-control-conditions-cfa.md) | 訓練の制御条件 | 场地・人数・時間・得点規則・水袋で難易度を調整する。30×30mの4対4はほぼ全場面を含む（Bilibili・CFA D級ノート、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-youth-visual-cues-zidane.md](training-youth-visual-cues-zidane.md) | 低年代の教え方（視覚の印） | 止まる線をコーンで見せ、リズムに入る2〜3分を渡す。指導者自身の実演が先（Instagram・ZIDANE FIVE CLUBの投稿要約、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-combination-play-fff.md](training-combination-play-fff.md) | コンビネーションプレーのセッション | 高いサポートとのワンツーは2点。得点規則が狙う関係を運ぶ（Facebook・FFFフランスU17の動画要約、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-four-station-shooting-easy2coach.md](training-four-station-shooting-easy2coach.md) | 4ステーション同時シュート | 合図で4人が同時に動き、打った2人が走路を交差してクロスを受ける。オフサイド指導は最終ラインの高さに立つ（Vimeo・easy2coach週プラン、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-nine-principles-osku.md](training-nine-principles-osku.md) | 選手を形作る9つの原則 | 前方への心構えから勝ちたい欲求まで。ドリル100個でなく明確な土台が要る（X・Coach Oskuのスレッド、2026-12-18動画サイト調査・三巡目） | 1 |
