@@ -2606,3 +2606,5 @@
 | 2026-12-19 | 011 ベルギー（フランス語）（13巡目） | 00-foundations/belgium-fr-invitation-by-post.md | フランス語資料: 全員招待の発掘と州センター |
 
 | 2026-12-19 | 012 クロアチア（13巡目） | 00-foundations/croatia-national-leagues-copied-from-boys.md | クロアチア語資料: 全国リーグを男子から女子へ移植 |
+
+| 2026-12-19 | 013 デンマーク（13巡目） | 00-foundations/denmark-girls-start-a-year-later.md | デンマーク語資料: 開始年齢の男女差とライセンスの人員増 |
