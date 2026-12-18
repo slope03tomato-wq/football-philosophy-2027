@@ -2602,3 +2602,5 @@
 | 2026-12-19 | 009 アルゼンチン（13巡目） | 00-foundations/argentina-u12-on-weekdays.md | スペイン語資料: U-12公式化と平日開催の設計 |
 
 | 2026-12-19 | 010 ベルギー（オランダ語）（13巡目） | 00-foundations/belgium-ambassadors-ask-why-they-quit.md | オランダ語資料: 大使制度と離脱調査 |
+
+| 2026-12-19 | 011 ベルギー（フランス語）（13巡目） | 00-foundations/belgium-fr-invitation-by-post.md | フランス語資料: 全員招待の発掘と州センター |
