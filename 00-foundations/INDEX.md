@@ -1096,6 +1096,7 @@
 | [denmark-girls-start-a-year-later.md](denmark-girls-start-a-year-later.md) | 女子は1年遅れて始める | DBUの女子タレントはU14開始（男子より1年遅く、前年はスカウティング）。3地域→2センター、ライセンス制度で常勤換算は約3→26人へ（デンマーク語資料、13巡目） |
 | [norway-kampplan-built-by-consensus.md](norway-kampplan-built-by-consensus.md) | 計画は、家族全員の合意で作る | NFFの女子新計画2026-2030は全国調査と聴取と代表ワークショップで策定。中心課題は10代の保持、アカデミー分類は2028年開始で男女両提供クラブへ誘因（ノルウェー語資料、13巡目） |
 | [sweden-benchmark-found-the-midfield-gap.md](sweden-benchmark-found-the-midfield-gap.md) | 自分のリーグを、欧州の頂点と測る | SvFFは4試行クラブのF17全試合を撮影し自国代表→欧州トップと3段で比較。中央MFが前方でプレーしない差を特定し育成の見直しへ（スウェーデン語資料、13巡目） |
+| [austria-concept-from-evaluation.md](austria-concept-from-evaluation.md) | 評価から、10〜14歳の設計図を作り直す | ÖFBは育成の現状評価から10〜14歳の新コンセプトを策定。理想像は「ダイナミックで、勇気ある選手」の一文、策定は科学部門・代表監督・地域センターの横断作業グループ（ドイツ語資料、13巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
 | [denmark-good-environment-six-advice.md](denmark-good-environment-six-advice.md) | 良い環境は、日常の配分で作る | DBUの4クラブ調査に基づく6つの助言は、心理的安全性を目標化し、練習時間・指導者・施設の配分で女子の優先を見える形にし、選手に実際の影響力を持たせることを環境の質の単位とする（デンマーク語資料、12巡目） |
 | [norway-grasrottreneren-four-age-parts.md](norway-grasrottreneren-four-age-parts.md) | 最初の資格は、担当する年代ごとに4つに割る | Grasrottrenerenは年代別4部分課程（15時間＋各20時間）に割り、単独では無期限・更新不要、4部完了でUEFA C（3年・更新16時間）、実技12時間は自チームで受講者3人以上と認定指導員と行う形を置く（ノルウェー語資料、11巡目深掘り） |
