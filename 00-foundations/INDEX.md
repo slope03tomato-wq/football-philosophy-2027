@@ -1295,3 +1295,6 @@
 | [training-session-architecture-coerver.md](training-session-architecture-coerver.md) | Coerverの90分セッション設計 | 時間を％で配分し（技術15・速度10・1対1 15・グループ25・ゲーム30・まとめ5）、全ドリルに難化の選択肢と宿題を用意する（Coerver公式プラン、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-gk-speed-fifa.md](training-gk-speed-fifa.md) | GKのスピード訓練 | 前足から踏み手を腰の高さに置く型を固定し、捕球・スローと一体化する。各ドリルに試合状況を対応させる（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-speed-order-instagram.md](training-speed-order-instagram.md) | 速度は疲れていないときに鍛える | 速度系は活性化の直後・新鮮なうちに置き、筋力と代謝系は後ろへ回す。有用スプリントは10〜30m、減速は3歩で踏む（Instagram・MVP Training、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-pressing-cover-mooc.md](training-pressing-cover-mooc.md) | プレスを背後の守備と一緒に設計する | 圧力・カバー・深さの3つの仕事を同時に成立させるチームの決定としてプレスを設計する（YouTube教材MOOC、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-transitions-small-games-mooc.md](training-transitions-small-games-mooc.md) | トランジションを小さなゲームで設計する | 判断モデル（気づく→知覚→確保→選ぶ→確認）で捉え、レバーは大きさ・ゴール配置・中立選手の3つ、1回に1つだけ変える（YouTube教材MOOC、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-guingamp-u19-dailymotion.md](training-guingamp-u19-dailymotion.md) | ギャンガンU19のセッション運営 | 3グループに分け保持と相手なしの攻撃型反復を並行させ、最後に選手が感想を言語化する（Dailymotion・EAG TV、2026-12-18動画サイト調査・第2ラウンド） | 1 |
