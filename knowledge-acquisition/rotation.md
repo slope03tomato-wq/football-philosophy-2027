@@ -2430,3 +2430,5 @@
 | 2026-12-18 | 021 アメリカ合衆国（12巡目） | 00-foundations/usa-u14-tid-female-lens.md | 英語資料（U.S. Soccer公式）: 発掘の母数を広く取り、見る側の人材も育てる設計 |
 
 | 2026-12-18 | 022 カナダ／英語（12巡目） | 00-foundations/canada-ndc-handover-to-pro-clubs.md | 英語資料（連盟・クラブ公式ほか）: 連盟直営の育成拠点をプロクラブへ引き継ぐ孵化の設計 |
+
+| 2026-12-18 | 023 カナダ／フランス語（12巡目） | 00-foundations/canada-fr-montreal-takes-over-pef.md | フランス語資料（クラブ・スポンサー公式発表ほか）: 州拠点の技術移管と可視化を柱に含める設計 |
