@@ -2424,3 +2424,5 @@
 | 2026-12-18 | 018 スイス／フランス語（12巡目） | 00-foundations/switzerland-fr-honeyball-three-phases.md | フランス語資料（Foot Romand）: レガシーの地域実施を3段階で運ぶ設計と先行者への還元 |
 
 | 2026-12-18 | 019 スイス／イタリア語（12巡目） | 00-foundations/switzerland-it-lugano-lighthouse-club.md | イタリア語資料（Ticinonlineほか）: 小さな言語圏のエリート出口を灯台クラブへ集約する設計 |
+
+| 2026-12-18 | 020 日本（12巡目） | 00-foundations/japan-her-team-create-the-team.md | 日本語資料（JFA・アディダス公式発表）: 漏出の原因を受け皿の不在と診断しチーム創設を支援する設計 |
