@@ -2796,3 +2796,5 @@
 | 2026-12-19 | 007 ポルトガル（14巡目） | 00-foundations/portugal-observation-against-younger-boys.md | ポルトガル語資料: 観察合宿の物差し |
 
 | 2026-12-19 | 009 アルゼンチン（14巡目） | 00-foundations/argentina-the-next-age-never-stops.md | スペイン語資料: 世代の継続 |
+
+| 2026-12-19 | 010 ベルギー（14巡目） | 00-foundations/belgium-invitation-by-post.md | オランダ語検索経由のフランス語公式資料（ACFF）: 全員への招待 |
