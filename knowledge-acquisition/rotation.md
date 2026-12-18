@@ -2472,3 +2472,5 @@
 | 2026-12-18 | 042 ブルガリア（12巡目） | 00-foundations/bulgaria-licensing-embeds-development.md | ブルガリア語資料（BFU規則・UEFA公式）: ライセンス基準へ育成を埋め込む設計 |
 
 | 2026-12-19 | 043 ウクライナ（12巡目） | 00-foundations/ukraine-one-vertical-youth-teams.md | ウクライナ語資料（UAF公式ほか）: 年代別代表の垂直統合と移行の設計 |
+
+| 2026-12-19 | 044 ロシア（12巡目） | 00-foundations/russia-federal-girls-u16-league.md | ロシア語資料（RFS公式規程ほか）: 全国リーグという段の新設 |
