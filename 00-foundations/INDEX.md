@@ -1163,3 +1163,6 @@
 | [training-rondo-5v2-finishing-belletti.md](training-rondo-5v2-finishing-belletti.md) | ロンド5対2＋フィニッシュ | 5本のパスでシュート権が開き、奪われたら失った2人が守備へ入る交代規則で責任を曖昧にしない（Instagram・Bellettiのリール要約、2026-12-18動画サイト調査） | 1 |
 | [training-dynamic-rondo-pedro.md](training-dynamic-rondo-pedro.md) | 止まらない外側 | 外側の選手も動き続ける動的ロンド（5対3・約10m）と、フィジカル負荷を技術練習の強度として内蔵する考え方（Instagram・Pedro Treinadorのリール要約、2026-12-18動画サイト調査） | 1 |
 | [training-coach-demonstrates-mokwena.md](training-coach-demonstrates-mokwena.md) | 指導者が自ら見せる | 要求する技術水準を監督自身の実演で提示する指導法。言葉を増やす前に「見せる」（X投稿動画を出典とする報道経由、2026-12-18動画サイト調査） | 1 |
+| [training-transition-rondo-thiago.md](training-transition-rondo-thiago.md) | トランジション・ロンド | 2面4対2+4で、失った側が数的不利の反対面へ即プレスに行く切り替え設計。10秒区切り（Facebook・Thiago Constanciaの投稿要約、2026-12-18動画サイト調査） | 1 |
+| [training-four-phase-activation.md](training-four-phase-activation.md) | 4フェーズ・テクニカルアクティベーション | 導入部を1つの型の4段階（ドリブル→スキル追加→エンドラインのワンツー→影の圧）で締めていく階段式（Facebook・Keepitonthedeckの投稿要約、2026-12-18動画サイト調査） | 1 |
+| [training-scanning-six-rondo.md](training-scanning-six-rondo.md) | スキャニング6ロンド | 隣接2面をピボットが兼ねる7対2。4本連続パス=1点、守備者の奪取後の持ち出しにも+1点（Facebook・Coaching the 4-3-3の投稿要約、2026-12-18動画サイト調査） | 1 |
