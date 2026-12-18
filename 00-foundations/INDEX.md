@@ -1272,3 +1272,5 @@
 | [training-2v2-recovery-hobbit.md](training-2v2-recovery-hobbit.md) | 巻き返し付き2対2 | 守備者がコーンを回る間は2対0/2対1。戻った守備者は最初はゴール、2人目はカバーの後（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-fifa-tc-rondos.md](training-fifa-tc-rondos.md) | FIFA TCのロンド2形式 | 4分割グリッド（8本連続=1点、奪って決めれば守備者5点）と2ゾーン切替の4対2（Instagram・FIFA Training Centreの投稿要約、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-rondos-academy-drills.md](training-rondos-academy-drills.md) | Rondos Academyの2形式 | 守備者の位置で決める2対2と、守備者の圧力を3段階で上げるドリル（Facebook・Rondos Academyの動画要約、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-controle-hobbit.md](training-controle-hobbit.md) | コントローレ | 空中でつないで1タッチのボレーで決める。ミスは自分をGKへ近づける（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-rondo-receiving-movement-de.md](training-rondo-receiving-movement-de.md) | ロンドの改善点（ドイツ） | 開いて遠い足で受けること、パスした後に再び提供して三角形を作ること。立ち止まりがパスロスの誤り（Instagram・ドイツの指導者2人の投稿要約、2026-12-18動画サイト調査・三巡目） | 1 |
