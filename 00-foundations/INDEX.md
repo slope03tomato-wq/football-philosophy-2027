@@ -1116,6 +1116,7 @@
 | [bosnia-strategy-written-with-uefa.md](bosnia-strategy-written-with-uefa.md) | 戦略は、外部の専門家と一緒に書く | NSBiH初の専用戦略はUEFA専門家が全段階に伴走。地域選抜は4地域で定期追跡、U-11登録91人を200人へ増やす目標とクラブへの用具バウチャー（ボスニア語資料、13巡目） |
 | [montenegro-rulebook-as-curriculum.md](montenegro-rulebook-as-curriculum.md) | ルールブック自体が教材 | FSCG育成リーグ規程はGKのパント禁止・罰しない再開・生物学的成熟の例外を明文化。登録540人中18歳未満383人（モンテネグロ語資料、13巡目） |
 | [north-macedonia-player-coach-transmission.md](north-macedonia-player-coach-transmission.md) | 現役代表が、U-17の監督を兼ねる | 2021年の発展プログラムは伝達を人の配置で作る。A代表DFがU-17監督を兼任しFIFAメンター制度で学び、年代別はリーグAへ昇格（マケドニア語資料、13巡目） |
+| [slovenia-money-follows-criteria.md](slovenia-money-follows-criteria.md) | 補助金は、基準を満たしたクラブへ | NZSの共同出資は基準連動。育成3選抜を持つクラブへ責任者の雇用費7,200ユーロ、他クラブへ選抜ごと1,000ユーロ。代表は主と補助の二つのポジション制（スロベニア語資料、13巡目） |
 | [canada-fr-sport-etudes-thirty-places.md](canada-fr-sport-etudes-thirty-places.md) | 午前は学校、午後は訓練 | ケベックのPEFは最大30人のスポーツ・エチュード（午前学校・午後週5訓練、専門職つき）。2023年にCFモントリオールが技術運営を引き継ぎリーグとカップの2冠（フランス語資料、13巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
 | [denmark-good-environment-six-advice.md](denmark-good-environment-six-advice.md) | 良い環境は、日常の配分で作る | DBUの4クラブ調査に基づく6つの助言は、心理的安全性を目標化し、練習時間・指導者・施設の配分で女子の優先を見える形にし、選手に実際の影響力を持たせることを環境の質の単位とする（デンマーク語資料、12巡目） |
