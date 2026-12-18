@@ -2652,3 +2652,5 @@
 | 2026-12-19 | 034 トルコ（13巡目） | 00-foundations/turkey-board-seat-and-school-lesson.md | トルコ語資料: 理事会の担当席と学校事業 |
 
 | 2026-12-19 | 035 セルビア（13巡目） | 00-foundations/serbia-we-cant-be-benched.md | セルビア語資料: 主張を名前にする戦略 |
+
+| 2026-12-19 | 036 ボスニア・ヘルツェゴビナ（13巡目） | 00-foundations/bosnia-strategy-written-with-uefa.md | ボスニア語資料: 外部の伴走で書く戦略 |
