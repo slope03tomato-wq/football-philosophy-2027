@@ -2672,3 +2672,5 @@
 | 2026-12-19 | 044 ロシア／ベラルーシ（13巡目） | 00-foundations/belarus-league-for-the-missing-rung.md | ロシア語資料: 欠けた段への新リーグ |
 
 | 2026-12-19 | 045 リトアニア（13巡目） | 00-foundations/lithuania-open-training-equal-footing.md | リトアニア語資料: 開いた練習と平等の実装 |
+
+| 2026-12-19 | 046 ラトビア（13巡目） | 00-foundations/latvia-overtake-basketball.md | ラトビア語資料: 既存ノートと同一テーマ（バスケットボールを抜く目標とFIFAプログラムの使い分け）のため新規ノートは作らず既存ノートへ統合（重複回避） |
