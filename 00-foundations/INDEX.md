@@ -1245,3 +1245,7 @@
 | [training-um-toque-hobbit.md](training-um-toque-hobbit.md) | ウン・トッキ（1タッチ） | コントロールなしの1タッチだけでは、各タッチがパスでありシュートの判断。GKの動きを読む（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-captain-ball-hobbit.md](training-captain-ball-hobbit.md) | キャプテンボール | 誰も入れないゾーンのキャプテンへ通せば1点。唯一の目標へのパスの瞬間を見る目を鍛える（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-honda-4v4-hobbit.md](training-honda-4v4-hobbit.md) | 本田の4対4 | 保持20秒の時計、攻撃に加われるGK、ベンチに指導者なし。判断はすべて子どもたちのもの（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-pairs-to-keeper-hobbit.md](training-pairs-to-keeper-hobbit.md) | ペアでGKへ | 他ペアの間を通し、1タッチでGKへ。ボールが来る前に空いたGKを知っていることが条件（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-world-cup-wembley-hobbit.md](training-world-cup-wembley-hobbit.md) | ワールドカップ（ウェンブリー） | 全ペア対全ペアの脱落戦。脱落ペアは隣でプレート戦を続け、全員がプレーし続ける（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-banquitas-hobbit.md](training-banquitas-hobbit.md) | バンキータス | 幅1mのゴールは強さでなく隙間を報いる。固定GKなしで守るか攻めるかを常に決める（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-shooting-week-easy2coach.md](training-shooting-week-easy2coach.md) | シュート週の設計 | 打つ直前にゴールとGKを見直し、打った後はこぼれ球を狙い続ける。距離のシュートは正確さ優先（Vimeo・easy2coach週プラン、2026-12-18動画サイト調査・三巡目） | 1 |
