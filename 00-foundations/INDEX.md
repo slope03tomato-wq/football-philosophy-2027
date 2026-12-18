@@ -1227,3 +1227,4 @@
 | [training-attacking-1v1-session-easy2coach.md](training-attacking-1v1-session-easy2coach.md) | 攻めの1対1セッションの組み立て | フェイント＋パス→保持→対決→1対1から4対4。要点は爆発的テンポ変化／重心移動／走路を横切る（Vimeo・easy2coachの週間計画、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-frontal-1v1-followup-easy2coach.md](training-frontal-1v1-followup-easy2coach.md) | 正面1対1（中央）と接続動作 | パス交換（最大10本）から対決へ。抜くことと直後の接続動作をセットで扱う（Vimeo・easy2coachの週間計画、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-duel-forms-easy2coach.md](training-duel-forms-easy2coach.md) | 背負い1対1とサイドの1対1 | 号令と寄る動きに守備者の追随を連動させる背負い形式と、強いパスを出して自ら守る側形式（Vimeo・easy2coachの対決トレーニング、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-win-it-break-out-hobbit.md](training-win-it-break-out-hobbit.md) | 奪って出る | 2人のプレスの判断（誰が行くか・いつ行くか）と奪った直後の反転を、3ゾーンのゲームでつなぐ（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
