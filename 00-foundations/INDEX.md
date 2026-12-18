@@ -1251,3 +1251,6 @@
 | [training-shooting-week-easy2coach.md](training-shooting-week-easy2coach.md) | シュート週の設計 | 打つ直前にゴールとGKを見直し、打った後はこぼれ球を狙い続ける。距離のシュートは正確さ優先（Vimeo・easy2coach週プラン、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-striker-week-easy2coach.md](training-striker-week-easy2coach.md) | ポジション別週・FWの日 | ボックス内の直接フィニッシュとCBを背負った判断表。ポジションごとに2日ずつ割り当てる2週間（Vimeo・easy2coach週プラン、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-driblinho-hobbit.md](training-driblinho-hobbit.md) | ドリブリーニョ | 1対2でボールを守り、失えば即プレスへ回るブラジルの路上ゲーム。守る・逃げる・仕掛けるの選択が続く（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-gk-reaction-game-segador.md](training-gk-reaction-game-segador.md) | GKの反応ゲーム | 向かい合う2人のGKが合図でボールを取り合う。低年代セッションの締めに置く反応の遊び（Instagram・Christian Segadorの投稿要約、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-1v1-offensive-moocit.md](training-1v1-offensive-moocit.md) | 攻めの1対1の解き方 | 知覚する→誘う→外すの3段階と、相手の姿勢を読む判断表。無理なドリブルより良いパスもある（YouTube・MOOCitコース、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-small-goals-choices-moocwiki.md](training-small-goals-choices-moocwiki.md) | 小さなゴールと創造的なフィニッシュ | ゴールが2つあると判断が見える化する。選んだ目標が認識できる場合のみ得点（YouTube・MOOCwikiコース、2026-12-18動画サイト調査・三巡目） | 1 |
