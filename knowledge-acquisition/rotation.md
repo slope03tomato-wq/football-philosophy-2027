@@ -2812,3 +2812,5 @@
 | 2026-12-19 | 016 オーストリア（14巡目） | 00-foundations/austria-fifty-in-one-place.md | ドイツ語資料: 集中の設計 |
 
 | 2026-12-19 | 017 スイス（独語圏）（14巡目） | 00-foundations/switzerland-weekdays-at-the-academy.md | ドイツ語資料: 平日と週末の分離 |
+
+| 2026-12-19 | 018 スイス（仏語圏）（14巡目） | 00-foundations/switzerland-regional-selections-below.md | フランス語資料: 地域選抜の土台 |
