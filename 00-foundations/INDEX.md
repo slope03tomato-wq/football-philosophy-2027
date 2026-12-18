@@ -1254,3 +1254,5 @@
 | [training-gk-reaction-game-segador.md](training-gk-reaction-game-segador.md) | GKの反応ゲーム | 向かい合う2人のGKが合図でボールを取り合う。低年代セッションの締めに置く反応の遊び（Instagram・Christian Segadorの投稿要約、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-1v1-offensive-moocit.md](training-1v1-offensive-moocit.md) | 攻めの1対1の解き方 | 知覚する→誘う→外すの3段階と、相手の姿勢を読む判断表。無理なドリブルより良いパスもある（YouTube・MOOCitコース、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-small-goals-choices-moocwiki.md](training-small-goals-choices-moocwiki.md) | 小さなゴールと創造的なフィニッシュ | ゴールが2つあると判断が見える化する。選んだ目標が認識できる場合のみ得点（YouTube・MOOCwikiコース、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-frontal-1v1-week25-easy2coach.md](training-frontal-1v1-week25-easy2coach.md) | 正面1対1の週（低年代） | パス交換の流れから合図なしに対決へ入り、1対1から4対4まで人数を増やす（Vimeo・easy2coach週プラン、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-gk-reaction-drill-estratega.md](training-gk-reaction-drill-estratega.md) | GKの反応ドリル | 高さと速さを変えた供給に、跳ぶ・横へ飛ぶ・走る・低く止めるで応える（Facebook・Estratega De La Canchaの動画要約、2026-12-18動画サイト調査・三巡目） | 1 |
