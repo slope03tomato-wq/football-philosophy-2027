@@ -2604,3 +2604,5 @@
 | 2026-12-19 | 010 ベルギー（オランダ語）（13巡目） | 00-foundations/belgium-ambassadors-ask-why-they-quit.md | オランダ語資料: 大使制度と離脱調査 |
 
 | 2026-12-19 | 011 ベルギー（フランス語）（13巡目） | 00-foundations/belgium-fr-invitation-by-post.md | フランス語資料: 全員招待の発掘と州センター |
+
+| 2026-12-19 | 012 クロアチア（13巡目） | 00-foundations/croatia-national-leagues-copied-from-boys.md | クロアチア語資料: 全国リーグを男子から女子へ移植 |
