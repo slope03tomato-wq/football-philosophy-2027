@@ -2526,3 +2526,5 @@
 | 2026-12-19 | 069 ナイル圏（12巡目） | 00-foundations/egypt-tds-camp-parallel-coaches.md | アラビア語資料: 発掘と指導者育成の並行トラック |
 
 | 2026-12-19 | 070 マグリブ（12巡目） | 00-foundations/morocco-objectives-contract.md | アラビア語資料: 目標契約と条件つき助成、移行期の設計 |
+
+| 2026-12-19 | 071 イスラエル（12巡目） | 00-foundations/israel-academy-team-plays-in-league.md | ヘブライ語資料: アカデミーチームのリーグ参入と出場時間ルール |
