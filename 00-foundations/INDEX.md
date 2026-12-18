@@ -1119,3 +1119,4 @@
 | [thailand-licence-maps-to-league-tier.md](thailand-licence-maps-to-league-tier.md) | 段は、リーグの階層に結ばれる | ライセンスごとに就任可能ポストがリーグ階層で切られ（CはT3・T4監督、BはT1アシスタント／T2監督、AはT1監督）、各進級に取得後の最低2年の経験が要りプロまで最短8年、課程は2期間分割で費用公表（タイ語資料、11巡目深掘り） |
 | [vietnam-requirement-rises-before-supply.md](vietnam-requirement-rises-before-supply.md) | 要件は、供給より先に上がる | 2025/26からVリーグ監督はAFCプロ必須（保持者22人ほど、14クラブ中4クラブが未達で現任者を課程へ送る形）、証明書は全段3年有効で更新には追加学習・セミナー・実践が必要、VFFはAFC規約のプロ級会員として全段階を自前開催（ベトナム語資料、11巡目深掘り） |
 | [philippines-many-doors-one-recommendation.md](philippines-many-doors-one-recommendation.md) | 入口は複数で、推薦が門になる | PFFのC課程はPYCC保持・元代表・主要リーグの選手歴・指導経験2年のどれかで入れて加盟協会の推薦が前提、進級は下位保持2年、時数は60／120／180時間、AFC規約A級会員としてPFF名義で同等発行（英語資料、11巡目深掘り） |
+| [india-modules-two-month-gaps-cpd-points.md](india-modules-two-month-gaps-cpd-points.md) | 課程は、2か月の間隔で切られる | AIFFは連続日程をモジュール制へ組み替え（C 7+5日、B 7+7+5日、A 9+9+6日、間に約2か月と現場課題、プロは5モジュールで国外視察と評価専用を含む）、階段には待ち時間（E→D 3か月、C→B 現場2年等）、ライセンスは3年有効でCPD 21点（年4〜7点）を積まなければ取消（英語資料、11巡目深掘り） |
