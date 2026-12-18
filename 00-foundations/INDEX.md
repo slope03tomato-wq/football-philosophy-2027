@@ -1160,3 +1160,5 @@
 | [training-rondo-with-finishing.md](training-rondo-with-finishing.md) | ロンド＋フィニッシュ | 8本のパス完了でシュート権が開く2面競争形式。守備者のプレス範囲をロンド内に限定し、保持に「決めるための準備」という目的を持たせる（YouTube・Once Sport Analyser動画の概要欄、2026-12-18動画サイト調査） | 1 |
 | [training-week-split-by-theme.md](training-week-split-by-theme.md) | 練習は「決断」を目的に選ぶ | メニューは「選手に何を選ばせたいか」で選び、保持系6課題を保持の日／出口と仕上げの日に分けて週へ配置する（YouTube・Coaching Fútbol動画の解説経由、2026-12-18動画サイト調査） | 1 |
 | [training-rondo-direction-pizarra.md](training-rondo-direction-pizarra.md) | ロンドの指揮 | 難易度が合わないときは選手の態度でなく空間を変える。ルールはタッチ・得点・交代の3種まで、シリーズは2〜3分＋短休憩（TikTok発信者Pizarra y Golの公式ガイドを代替入口に使用、2026-12-18動画サイト調査） | 1 |
+| [training-rondo-5v2-finishing-belletti.md](training-rondo-5v2-finishing-belletti.md) | ロンド5対2＋フィニッシュ | 5本のパスでシュート権が開き、奪われたら失った2人が守備へ入る交代規則で責任を曖昧にしない（Instagram・Bellettiのリール要約、2026-12-18動画サイト調査） | 1 |
+| [training-dynamic-rondo-pedro.md](training-dynamic-rondo-pedro.md) | 止まらない外側 | 外側の選手も動き続ける動的ロンド（5対3・約10m）と、フィジカル負荷を技術練習の強度として内蔵する考え方（Instagram・Pedro Treinadorのリール要約、2026-12-18動画サイト調査） | 1 |
