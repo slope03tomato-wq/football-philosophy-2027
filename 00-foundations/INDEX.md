@@ -1351,3 +1351,4 @@
 | [training-final-third-solutions-nielsen-fifa.md](training-final-third-solutions-nielsen-fifa.md) | ファイナルサードの解決策は連携で作る | 数的優位を守備者のピン留めに使い、デコイランで味方のスペースを開ける。開始の型を固定して連携を反復し、守備の人数を増やして同じ課題を試す（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-creating-finishing-chances-fifa.md](training-creating-finishing-chances-fifa.md) | 決め方の条件をチームごとに変える | エリア外ゴール3点・アシスト追加点の得点設計と、クロス限定／エリア外・ファーストタイム限定という非対称のフィニッシュ条件で、両チームに異なる解決策を探させる（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-finishing-waves-fifa.md](training-finishing-waves-fifa.md) | 3対3フィニッシングウェーブ | シーケンスを始めた選手のゴールを2点として「出した後も入る」動きを買い、オフサイド適用でランのタイミングを強制する。前線3人の役割分担をドリル配置に写す（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
+| [training-buildup-thirds-skinner-fifa.md](training-buildup-thirds-skinner-fifa.md) | サードを抜けるビルドアップ | 3分割をDF・MF・FWラインの写しとして扱い、中央の選手は降りる誘惑に抵抗して守備者を引き伸ばす。ピッチを段階的に広げてSBの役割を前面に出す（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
