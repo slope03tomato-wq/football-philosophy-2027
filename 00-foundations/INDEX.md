@@ -1314,3 +1314,5 @@
 | [training-rondo-breakout-tiktok.md](training-rondo-breakout-tiktok.md) | ロンドから実戦へつなぐ抜け出し | 6対2ロンドで8本のパスを回すとファイナルサードの6対4が発動し、守備側は奪えばミニゴールへ決める（TikTok・Touchtight Coaching、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-three-square-rondo-fifa-instagram.md](training-three-square-rondo-fifa-instagram.md) | 3スクエア・ロンド | 3ゾーンで6対3の保持を行い5本のパスでゾーンを切り替える。失ったチームが即座に守備者になる（Instagram・FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-play-practice-play-ussoccer.md](training-play-practice-play-ussoccer.md) | Play-Practice-Play | セッションは小さなゲームで始め、狙いのある活動を挟み、試合で終わる。到着した選手から即プレーさせる（U.S. Soccer、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-gk-video-feedback-rfef.md](training-gk-video-feedback-rfef.md) | GK練習の映像フィードバック | 全ドリルを録画し本人と見返すことで、技術の修正と進歩の可視化を日々の習慣にする（YouTube・RFEF、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-attacking-corners-fifa-tsg.md](training-attacking-corners-fifa-tsg.md) | 攻撃コーナーの設計原則 | 相手がゾーンか人対人かで型を変え、守備者の最も少ないゾーンを過負荷にする。フリックはゴール前を横切らせる（FIFA TSG分析、2026-12-18動画サイト調査・第2ラウンド） | 1 |
