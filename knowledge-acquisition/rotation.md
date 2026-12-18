@@ -2510,3 +2510,5 @@
 | 2026-12-19 | 061 ベトナム（12巡目） | 00-foundations/vietnam-strategy-counts-officials.md | ベトナム語資料: 戦略目標の役割別数値化 |
 
 | 2026-12-19 | 062 フィリピン（12巡目） | 00-foundations/philippines-strategy-built-in-workshops.md | 英語資料（PFF公式）: 戦略策定の過程設計と全国棚卸し |
+
+| 2026-12-19 | 063 インド（12巡目） | 00-foundations/india-mandatory-pro-contracts.md | 英語資料（AIFF公式）: プロ契約の義務化とリーグの層構造 |
