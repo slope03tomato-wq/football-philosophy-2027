@@ -1120,6 +1120,7 @@
 | [slovakia-delay-costs-five-hours.md](slovakia-delay-costs-five-hours.md) | 遅れた更新は、3年ごとに5時間ずつ高くなる | SFZの更新は本人がISSFから申請し、未更新の3年周期ごとに必要活動+5時間、子どもの保護課程はPRO除く全ライセンス必須で継続教育に算入、TRÉNER DETÍの算入はA5時間／B10時間／C15時間で1回限り、専門は基礎の更新後の形を置く（スロバキア語資料、11巡目深掘り） |
 | [slovakia-start-from-the-top.md](slovakia-start-from-the-top.md) | 女子サッカーの改革は、委員会の刷新から始める | SFZは女子サッカー委員会の全面刷新と元代表のコーディネーター任命を施策に先行させ、2部を地域の小規模チームへ開いた形を置く（スロバキア語資料、12巡目） |
 | [hungary-credits-without-exam.md](hungary-credits-without-exam.md) | 点数は残し、試験は捨てる | MLSZは更新のeラーニング試験を廃止しクレジットだけを門に残し（A／B 35点・PRO／Elite Youth A 45点）、クレジット制で増えた負担に配慮してカード料金を引き下げた形を置く。数値は理事会決定のクラブ転載に基づき現行規則は未確認と明記（ハンガリー語資料、11巡目深掘り） |
+| [hungary-obliged-junior-womens-teams.md](hungary-obliged-junior-womens-teams.md) | 女子チームは、男子クラブへの義務で作る | MLSZは男子1・2部クラブにU-16／U-19女子チームを義務づけ、学校プログラムでは各学校に有資格教師2人を残す形を置く（ハンガリー語資料、12巡目） |
 | [greece-renewal-schools-online-15-hours.md](greece-renewal-schools-online-15-hours.md) | 更新は、15時間のオンライン学校で回す | EPOの更新は活動の積み上げでなく連盟が開く15時間のオンライン更新学校の修了が単位で、登録は本人が連盟へ直接、新身分証は地域協会へ配送、対象は失効者とProから段階分けする形を置く（ギリシャ語資料、11巡目深掘り） |
 | [turkey-reality-based-candidate-centred.md](turkey-reality-based-candidate-centred.md) | 現実基盤・流れるゲーム・候補者中心 | TFFの2020年刷新が全プログラムの原則を現実基盤・流れるゲーム・候補者中心の3語に置き、評価を過程評価へ移し、UEFA課程の段階間に最低1か月のクラブ実習を全員に義務化した形を置く（トルコ語資料、11巡目深掘り） |
 | [serbia-renewal-seminar-or-no-permit.md](serbia-renewal-seminar-or-no-permit.md) | 更新セミナーに出なければ、来季の労働許可は出ない | FSSの更新は地域センターの2日間セミナーへの出席が条件で、未更新では翌シーズンの労働許可が出ず、費用は段別（A30,000／B15,000／C10,000ディナール）、アマチュア水準は地域センターへ委譲する形を置く（セルビア語資料、11巡目深掘り） |

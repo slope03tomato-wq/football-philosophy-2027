@@ -2448,3 +2448,5 @@
 | 2026-12-18 | 030 チェコ（12巡目） | 00-foundations/czechia-recruitment-months.md | チェコ語資料（FIFA公式インタビューほか）: 募集を期間集中させ、実施の主役をクラブに置く設計 |
 
 | 2026-12-18 | 031 スロバキア（12巡目） | 00-foundations/slovakia-start-from-the-top.md | スロバキア語圏資料（UEFA開発レビューほか）: 改革の順序を司令塔から始める設計 |
+
+| 2026-12-18 | 032 ハンガリー（12巡目） | 00-foundations/hungary-obliged-junior-womens-teams.md | ハンガリー語圏資料（UEFA公式）: 受け皿を義務化で作る設計と学校への人の残し方 |
