@@ -1122,6 +1122,7 @@
 | [bulgaria-measure-the-ecosystem-first.md](bulgaria-measure-the-ecosystem-first.md) | まず生態系を測ってから、格付けする | BFSとDouble Passの生態系分析は在籍22%対出場時間12%の詰まりを発見。18クラブを5柱・約500基準で監査し、評価→教育→伴走→再評価の周期で回す（ブルガリア語資料、13巡目） |
 | [ukraine-fewer-teams-stronger-league.md](ukraine-fewer-teams-stronger-league.md) | リーグは、チーム数を減らして強くする | UAFはPrime Leagueへ再始動し全クラブへ中継を保証、競争のため9チームへ削減。WU-15〜19の指導者を縦に統合し、無所属選手のキャンプと権利救済も（ウクライナ語資料、13巡目） |
 | [belarus-league-for-the-missing-rung.md](belarus-league-for-the-missing-rung.md) | 欠けた段に、リーグを新設する | ABFFのU-13リーグはWU-16との空白を埋める設計。初年度60チーム・1,200人・418試合で若年層30%増、指導者60人も同時育成（ロシア語資料、13巡目） |
+| [lithuania-open-training-equal-footing.md](lithuania-open-training-equal-footing.md) | 門戸は、開いた練習で開く | LFFはベルギー人責任者の下でオープン・トレーニングを全国展開し男女を同じ場で扱う。公式代表の外にも選抜を編成して一人も失わない設計（リトアニア語資料、13巡目） |
 | [canada-fr-sport-etudes-thirty-places.md](canada-fr-sport-etudes-thirty-places.md) | 午前は学校、午後は訓練 | ケベックのPEFは最大30人のスポーツ・エチュード（午前学校・午後週5訓練、専門職つき）。2023年にCFモントリオールが技術運営を引き継ぎリーグとカップの2冠（フランス語資料、13巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
 | [denmark-good-environment-six-advice.md](denmark-good-environment-six-advice.md) | 良い環境は、日常の配分で作る | DBUの4クラブ調査に基づく6つの助言は、心理的安全性を目標化し、練習時間・指導者・施設の配分で女子の優先を見える形にし、選手に実際の影響力を持たせることを環境の質の単位とする（デンマーク語資料、12巡目） |

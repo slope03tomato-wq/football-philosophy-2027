@@ -2670,3 +2670,5 @@
 | 2026-12-19 | 043 ウクライナ（13巡目） | 00-foundations/ukraine-fewer-teams-stronger-league.md | ウクライナ語資料: 密度で作るリーグと縦の統合 |
 
 | 2026-12-19 | 044 ロシア／ベラルーシ（13巡目） | 00-foundations/belarus-league-for-the-missing-rung.md | ロシア語資料: 欠けた段への新リーグ |
+
+| 2026-12-19 | 045 リトアニア（13巡目） | 00-foundations/lithuania-open-training-equal-footing.md | リトアニア語資料: 開いた練習と平等の実装 |
