@@ -1192,3 +1192,5 @@
 | [training-transition-rondo-spain.md](training-transition-rondo-spain.md) | スペイン代表のトランジション・ロンド | 保持とカウンタープレスを1課題で往復。保持側／プレス側それぞれのコーチングポイントと3バリアント（YouTube・スペイン代表分析動画の概要欄、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-crossing-finishing-touchtight.md](training-crossing-finishing-touchtight.md) | クロス＆フィニッシュの3点 | ウインガーの前へ1タッチで／スルーパスの重さ／頭を上げて走り込みを見る（Facebook・Touchtightの投稿要約、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-gk-youth-session-brest.md](training-gk-youth-session-brest.md) | 育成年代GKセッションの4要素 | U9〜U13のGKは準備・ボールの扱い・ダイビング・移動の4要素を1本に収める（Dailymotion・ASブレストの動画説明、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-rondo-details-middleton.md](training-rondo-details-middleton.md) | ロンドの細部（タッチの経済／パスの重さと受け足） | 1タッチは時間がないとき、2タッチは引きつけと角度調整のため。奥の足への正確な重さが受け手の次を決める（X・Kevin Middletonのスレッド、確認できた2項目のみ、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-rondo-three-criteria-mori.md](training-rondo-three-criteria-mori.md) | 3対1ロンドの3つの判断基準 | 両側へ出せる場所に置く／守備者が近ければ運ぶ／運ばずに出せるなら1タッチ。目標パス回数は12→15→18（YouTube・森一哉のセッション解説、2026-12-18動画サイト調査・三巡目） | 1 |
