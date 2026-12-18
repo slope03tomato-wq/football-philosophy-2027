@@ -2446,3 +2446,5 @@
 | 2026-12-18 | 029 ポーランド（12巡目） | 00-foundations/poland-time-for-us-first-strategy.md | ポーランド語資料（PZPN公式）: 女子専用戦略を調査から作り、地図と助成で実施する設計 |
 
 | 2026-12-18 | 030 チェコ（12巡目） | 00-foundations/czechia-recruitment-months.md | チェコ語資料（FIFA公式インタビューほか）: 募集を期間集中させ、実施の主役をクラブに置く設計 |
+
+| 2026-12-18 | 031 スロバキア（12巡目） | 00-foundations/slovakia-start-from-the-top.md | スロバキア語圏資料（UEFA開発レビューほか）: 改革の順序を司令塔から始める設計 |
