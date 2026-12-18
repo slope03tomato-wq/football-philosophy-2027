@@ -1200,3 +1200,5 @@
 | [training-individual-foundation-ozeki.md](training-individual-foundation-ozeki.md) | 個人スキルの土台 | 神経系コーディネーション（逆回転の腕×ドリブル）と、当たりに先に攻めるコンタクト。ボールは体の幅の外（YouTube・大関正貴のセッション解説、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-passing-circuit-mabrouk.md](training-passing-circuit-mabrouk.md) | ロンドの前のパス回路 | 身体の向き／先読みスキャン／タッチの方向／パスの重さとタイミング／リリース後の加速、の5柱をロンドの前に植える（Facebook・Coach Mabroukの投稿要約、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-video-learning-two-steps-c2.md](training-video-learning-two-steps-c2.md) | 映像学習を実践に変える2ステップ | 見るだけで終わらせず、1分のイメージと「試すことは1つだけ決める」を挟む（Instagram・C2 METHODの投稿要約、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-youth-session-hobbit-academy.md](training-youth-session-hobbit-academy.md) | 低年代セッションの型 | U5〜U10は60分・4フェーズ・行列なし・1人あたり数百タッチが設計の物差し（YouTube・Hobbit Academyのセッション解説、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-gk-defence-communication-dfb.md](training-gk-defence-communication-dfb.md) | GKと守備陣のコミュニケーション | 声かけは短く・明確に・早く・敬意を持って。知覚→決定→伝達→フィードバックの4要素で教える（YouTube・DFB動画の教材化テキスト、2026-12-18動画サイト調査・三巡目） | 1 |
