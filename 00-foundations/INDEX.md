@@ -1162,3 +1162,4 @@
 | [training-rondo-direction-pizarra.md](training-rondo-direction-pizarra.md) | ロンドの指揮 | 難易度が合わないときは選手の態度でなく空間を変える。ルールはタッチ・得点・交代の3種まで、シリーズは2〜3分＋短休憩（TikTok発信者Pizarra y Golの公式ガイドを代替入口に使用、2026-12-18動画サイト調査） | 1 |
 | [training-rondo-5v2-finishing-belletti.md](training-rondo-5v2-finishing-belletti.md) | ロンド5対2＋フィニッシュ | 5本のパスでシュート権が開き、奪われたら失った2人が守備へ入る交代規則で責任を曖昧にしない（Instagram・Bellettiのリール要約、2026-12-18動画サイト調査） | 1 |
 | [training-dynamic-rondo-pedro.md](training-dynamic-rondo-pedro.md) | 止まらない外側 | 外側の選手も動き続ける動的ロンド（5対3・約10m）と、フィジカル負荷を技術練習の強度として内蔵する考え方（Instagram・Pedro Treinadorのリール要約、2026-12-18動画サイト調査） | 1 |
+| [training-coach-demonstrates-mokwena.md](training-coach-demonstrates-mokwena.md) | 指導者が自ら見せる | 要求する技術水準を監督自身の実演で提示する指導法。言葉を増やす前に「見せる」（X投稿動画を出典とする報道経由、2026-12-18動画サイト調査） | 1 |
