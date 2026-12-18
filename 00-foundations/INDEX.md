@@ -1063,3 +1063,4 @@
 | [england-uefa-c-spaced-learning.md](england-uefa-c-spaced-learning.md) | 資格は、間隔をあけて現場で試す時間まで含めて設計する | UEFA C Diplomaは対面6日（3モジュール×2日）を16〜20週へ分散し、分散学習として自分のチームで試す時間を制度に含める形、受講前提は実際の指導現場の実在、定価650ポンドへの3種の助成を置く（英語資料、11巡目深掘り） |
 | [italy-free-propedeutico-open-pathway.md](italy-free-propedeutico-open-pathway.md) | 入口は無料で全員に開き、選抜はテストで後から行う | FIGCの新経路は無料・オンライン38時間の準備課程（12モジュール）を全員に開き、適性テスト（60問・4ブロック各9問以上）合格で24か月以内のUEFA C（110時間）受講権を与え、居住地制限を撤廃する形を置く（イタリア語資料、11巡目深掘り） |
 | [france-diplomes-federaux-volunteer-pathway.md](france-diplomes-federaux-volunteer-pathway.md) | ボランティアの道を、役割ごとの連盟ディプロマで組み直す | FFFは2023/24からボランティア経路をAF／CFI／DFの3層へ再設計し、DF（UEFA C対応）を役割別3種（REF161.5時間／CJ・CS各116時間）に分け、理論＋遠隔＋クラブ実地の混合とFAFA最大75%助成を置く（フランス語資料、11巡目深掘り） |
+| [portugal-uefa-c-raizes-three-phases.md](portugal-uefa-c-raizes-three-phases.md) | 最初の資格は、一般・専門・実習の3つの独立した部品で作る | UEFA C「Raízes」（Grau I）は一般7時間・専門100時間・実習最低6か月の3部品で構成し、平日夜と土曜の労働後時間割、部品ごとの費用と出席管理、実施は地区協会が担う形を置く（ポルトガル語資料、11巡目深掘り） |
