@@ -1207,3 +1207,5 @@
 | [training-session-plan-andrade.md](training-session-plan-andrade.md) | 手書きセッションプランの型 | 活性化＋2対1から、2対2+2／5対5+GK（相手ゾーン得点2倍）／11対11局面ゲームへ広げる（Instagram・Pilar Andradeの手書き計画、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-pair-circuit-marseille.md](training-pair-circuit-marseille.md) | ペアで行う補強サーキット | 8アトリエ×30秒／30秒、2〜4ブロック。ブロックはセッション内へ分散もできる（Dailymotion・マルセイユの映像の仏語解説、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-u19-framework-guingamp.md](training-u19-framework-guingamp.md) | 育成年代のセッション枠組み | 共通ウォームアップはテーマ向き、3グループで保持と攻撃専門を並行、終わりに選手が言語化（Dailymotion・ギャンガンU19の映像の仏語解説、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-gk-prematch-warmup-lille.md](training-gk-prematch-warmup-lille.md) | GKの試合前ウォームアップ | 7ステップ約30分。分析的に始め爆発的に終える漸進性が一般原則（YouTube・リールOSCの動画の仏語解説、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-finishing-zone-coordination-barca.md](training-finishing-zone-coordination-barca.md) | フィニッシュゾーンでの移動の連携 | 決められたコースでなく味方の動きを見て動く。GKなし＋マネキンから始め、基準ができたらGKを足す（YouTube・バルセロナの動画の仏語解説、2026-12-18動画サイト調査・三巡目） | 1 |
