@@ -2770,3 +2770,5 @@
 | 2026-12-19 | 093 ペルー／ボリビア（13巡目） | 00-foundations/peru-minutes-are-mandated.md | スペイン語資料: 出場分の義務化 |
 
 | 2026-12-19 | 094 チリ／ウルグアイ（13巡目） | 00-foundations/uruguay-childrens-football-by-law.md | スペイン語資料: 法律で分ける統治 |
+
+| 2026-12-19 | 095 パラグアイ（13巡目） | 00-foundations/paraguay-everyone-on-the-sheet-plays.md | スペイン語資料: 全員出場の形式 |
