@@ -1338,3 +1338,4 @@
 | [training-free-player-twente-fifa.md](training-free-player-twente-fifa.md) | 相手対応を局面で区切る | MD-2の試合準備で相手固有にするのは第1局面だけに限定し、残りの局面は自軍の原則を適用する。非対称ピッチと侵入条件でフリーな選手の発生場所を操作する（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-bypass-first-line-twente-fifa.md](training-bypass-first-line-twente-fifa.md) | 第1ラインの裏はプレスが作る | 2人プレスの副産物として背後に生まれるスペースへ、第3の選手のレイオフ経由で縦に抜け、抜けた先の攻撃局面までを同じセッションでつなげる（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-net-playing-time-fifa.md](training-net-playing-time-fifa.md) | 正味プレー時間の最大化 | 休憩90秒以内・次のボール5秒以内の運営規律で反復回数を確保し、週の計画は週初に、最後の10%は当日の人数で決める。負荷は補完練習で全員に均す（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
+| [training-jokers-free-players-france-fifa.md](training-jokers-free-players-france-fifa.md) | ジョーカーに試合のフリーな選手の役を持たせる | 練習のジョーカー2人に次の試合でフリーになると見込む両SBの役割を割り当て、小集団の保持ゲームの中に試合の構造を先取りする（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
