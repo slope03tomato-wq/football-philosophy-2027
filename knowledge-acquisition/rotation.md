@@ -2650,3 +2650,5 @@
 | 2026-12-19 | 033 ギリシャ（13巡目） | 00-foundations/greece-strategy-starts-with-u15-championship.md | ギリシャ語資料: 初の戦略とU-15選手権の創設 |
 
 | 2026-12-19 | 034 トルコ（13巡目） | 00-foundations/turkey-board-seat-and-school-lesson.md | トルコ語資料: 理事会の担当席と学校事業 |
+
+| 2026-12-19 | 035 セルビア（13巡目） | 00-foundations/serbia-we-cant-be-benched.md | セルビア語資料: 主張を名前にする戦略 |
