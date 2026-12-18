@@ -1187,6 +1187,7 @@
 | [austria-fifty-in-one-place.md](austria-fifty-in-one-place.md) | 50人を1か所に集める | ÖFBはザンクト・ペルテンに寄宿制の国のアカデミーを置き、14〜19歳の最良の50人が学校と両立して育つ。卒業生80人超がトップへ進んだ（ドイツ語資料、14巡目） |
 | [switzerland-weekdays-at-the-academy.md](switzerland-weekdays-at-the-academy.md) | 平日はアカデミー、週末はクラブ | SFVは女子育成をビールのアカデミーに集中させ、平日は代表監督の指導、週末はクラブで試合。男子は分散を選んだ非対称の設計（ドイツ語資料、14巡目） |
 | [switzerland-regional-selections-below.md](switzerland-regional-selections-below.md) | アカデミーの下には、地域の選抜がある | ビールのセンターへの予備選抜は地域選抜RA-13が土台で、約110人のプールから2チームを編み年4回の大会で測る（フランス語資料、14巡目） |
+| [switzerland-built-to-grow-label.md](switzerland-built-to-grow-label.md) | 育成の質は、育てた選手のデータで測る | ASFの新ラベルBuilt to Growは育成資金をトップのライセンスから分け、クラブの自律性と引き換えに選手データで質を評価する（イタリア語資料、14巡目） |
 | [finland-design-the-starting-phase.md](finland-design-the-starting-phase.md) | 始める段階を、特別な設計にする | SPLのスーパーヒーローの道は少女の開始段階専用の設計。並ばせない練習と成功体験、女性指導者の増加を試行の参加条件に。リーグ名は性別を特定しない全国リーグへ（フィンランド語資料、13巡目） |
 | [canada-fr-sport-etudes-thirty-places.md](canada-fr-sport-etudes-thirty-places.md) | 午前は学校、午後は訓練 | ケベックのPEFは最大30人のスポーツ・エチュード（午前学校・午後週5訓練、専門職つき）。2023年にCFモントリオールが技術運営を引き継ぎリーグとカップの2冠（フランス語資料、13巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
