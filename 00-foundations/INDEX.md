@@ -1142,3 +1142,4 @@
 | [dr-congo-monthly-calendar-under-rebuilding.md](dr-congo-monthly-calendar-under-rebuilding.md) | 再建の途中で、月次カレンダーを回す | FECOFAのDTNは再建計画FECOFA 2030の下で月次研修カレンダーを設計。CAF BはモジュールごとのCAF認可で開催（ルブンバシ25人、後に20時間実習）、連盟C・Dは地方へ出張（エクアトゥール45人）、女子Dは農村で30人（フランス語資料・FECOFA公式、11巡目深掘り） |
 | [mozambique-a-course-three-countries.md](mozambique-a-course-three-countries.md) | A課程に、3か国が集まる | モザンビークのCAF Aは約6か月・6モジュール＋実習で、受講者はモザンビーク・アンゴラ・カーボベルデの3か国25人。修了者は州初のA保持者となりFIFA教育者認定（国内5人）へ接続し、地方へ波及する（ポルトガル語資料、11巡目深掘り） |
 | [south-africa-mandate-after-return.md](south-africa-mandate-after-return.md) | 条約へ戻ってから、義務化する | 南アフリカは2015〜2024年にCAF条約の外でA・B課程を開けず、2024年の復帰と課程再開（課程数+40〜45%、教育者105人の棚卸し）を経て2024/25から全ディビジョンへベンチ基準を実装（プロはA／B、下位はC）。Proは2027年の自国開催を準備中（英語資料、11巡目深掘り） |
+| [south-africa-ladder-days-and-waits.md](south-africa-ladder-days-and-waits.md) | 階段は、日数と待ち時間でできている | 南アフリカの階段はD5日・C10日・B20日・A30日・Pro70日、CはD取得後8か月の保持と活動報告書が条件、D／Cは若年層向けでB以降は19歳以上、最高リーグ5年以上の元プロは入門免除。現地言語の一次資料は本巡未達で英語資料により作成（11巡目深掘り） |
