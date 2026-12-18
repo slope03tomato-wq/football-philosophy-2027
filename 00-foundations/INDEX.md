@@ -1283,3 +1283,5 @@
 | [training-defending-set-pieces-mooc.md](training-defending-set-pieces-mooc.md) | セットプレーを一緒に守る | 守り方はマンマーク／ゾーン／混合の比較から選び、実行前の4つの問いで担当を固定、実行中は決め言葉だけ（YouTube・MOOCコースのテキスト、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-youth-microcycle-fsi.md](training-youth-microcycle-fsi.md) | 育成年代のマイクロサイクル | 回復48〜72時間を前提に回復／負荷／調整の3ブロック。負荷は試合比％の尺度で数え、セッションの種類は1人あたりの広さで切り替える（FSI／Olivaresの講義記事、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-week-planning-mooc.md](training-week-planning-mooc.md) | 現実的な練習週の計画 | 制約を動かせない／調整できる／捨てられるの3層に先に分け、週目標は観察された問題1つから観察可能な文で書く（YouTube・MOOCコースのテキスト、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-gk-basics-levels-dfb.md](training-gk-basics-levels-dfb.md) | GK基本技術の段階設計 | 難易度は時間圧と複雑さで上げ、静止球→静止球への移動→転がる球への移動の3段階で進める。捕球の手の三角形、バスケット、掘削機のイメージの受け（DFBアカデミー教材、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-gk-positioning-torwartde.md](training-gk-positioning-torwartde.md) | GKのポジショニング | シュートはGKが止まって構えたときにだけ打たせる。クロスステップで最高点捕球、1対1は決断したら迷わない（YouTube動画ドリル集torwart.de、2026-12-18動画サイト調査・第2ラウンド） | 1 |
