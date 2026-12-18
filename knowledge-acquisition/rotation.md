@@ -2438,3 +2438,5 @@
 | 2026-12-18 | 025 スコットランド（12巡目） | 00-foundations/scotland-nextgen-environment-by-audit.md | 英語資料（Scottish FA公式）: 環境の定義と監査を連盟が持つ分担の設計 |
 
 | 2026-12-18 | 026 ウェールズ（12巡目） | 00-foundations/wales-her-game-halve-the-dropout.md | 英語資料（FAW公式）: 離脱削減を戦略の主目標に置く設計 |
+
+| 2026-12-18 | 027 アイルランド（12巡目） | 00-foundations/ireland-woman-on-every-committee.md | 英語資料（報道・リーグ公式）: 経路の目標を意思決定の構成にまで置く設計 |
