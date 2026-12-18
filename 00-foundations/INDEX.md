@@ -1233,3 +1233,5 @@
 | [training-possession-buildup-pizarra.md](training-possession-buildup-pizarra.md) | 保持とGKからの出口 | 8課題から週の目標で3〜4を選ぶ。75分モデルは終わりの2質問までが型（TikTok・Pizarra y Gol無料ガイド第1号、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-wide-attack-pizarra.md](training-wide-attack-pizarra.md) | サイド攻撃の8課題 | 対抗なしの壁パス＋クロスから、優位を経てレーンつき試合へ。クロス役は毎シリーズ交代で両足（TikTok・Pizarra y Gol無料ガイド第4号、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-competition-mechanisms-hobbit.md](training-competition-mechanisms-hobbit.md) | 競争の仕掛け | ピッチと人数を変えず競争の形を変えて判断を変える。得点の価値＝連続パス数、ぴったり10点、記録更新でゾーン縮小など（YouTube・Hobbit Footballのルール集、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-rondo-basic-4v1-hobbit.md](training-rondo-basic-4v1-hobbit.md) | ロンドの基本形 4対1 | 10本で1点、失った選手が中へ。判断は「守備者が届かない味方」を来る前に見ること（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-age-methodology-hobbit.md](training-age-methodology-hobbit.md) | 年代別の方法論と90分構成 | 開始期は1対1を乱用し固定位置に閉じ込めない。90分は4対2ロンド→6対6+3→7対7修正試合（YouTube・Hobbit Weeklyの方法論記事、2026-12-18動画サイト調査・三巡目） | 1 |
