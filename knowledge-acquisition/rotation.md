@@ -2496,3 +2496,5 @@
 | 2026-12-19 | 054 韓国（12巡目） | 00-foundations/korea-w-project-phased-obligation.md | 韓国語資料（専門メディア）: 義務化の段階設計と地域リーグ |
 
 | 2026-12-19 | 055 中国（12巡目） | 00-foundations/china-staggered-cohorts-rolling-pool.md | 中国語資料（新華社報道）: 年代代表のずらし接続と転がす人材プール |
+
+| 2026-12-19 | 056 台湾・香港（12巡目） | 00-foundations/hongkong-first-girls-fifa-academy.md | 中国語資料（HKFA公式年次報告ほか）: 世界初の女子専用FIFAアカデミーと二段階選抜 |
