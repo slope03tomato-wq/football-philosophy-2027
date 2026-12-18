@@ -1095,3 +1095,4 @@
 | [bosnia-two-windows-full-attendance.md](bosnia-two-windows-full-attendance.md) | 更新の窓は、年4回から2回へ絞る | NS/FS BiHの更新は15時間・2日間セミナーへの100%出席が条件で、応答が薄い時期を切って年2回へ集約し事前申込不要・当日受付とし、国内C→UEFA C適応では最低6か月の実務を条件にする形を置く（ボスニア語資料、11巡目深掘り） |
 | [montenegro-one-season-work-licence.md](montenegro-one-season-work-licence.md) | 労働ライセンスは、1シーズンだけの身分証 | FSCGはディプロマと労働許可を分け、許可は1シーズン有効のCOMETデータ入りIDカード、二重登録禁止、Pro入学はA試験8以上等の追加基準で落とす形を置く（モンテネグロ語資料、11巡目深掘り） |
 | [north-macedonia-forum-split-by-licence-online-double.md](north-macedonia-forum-split-by-licence-online-double.md) | 更新フォーラムは、ライセンス別に日を分ける | FFMの継続教育フォーラムは段別に日を分け外国人講師を置き、国内者は対面義務・国外者は同時刻Zoom義務でオンライン参加費は対面より高い（Proは2倍）形を置く（マケドニア語資料、11巡目深掘り） |
+| [slovenia-sixty-points-licence-plus-improvement.md](slovenia-sixty-points-licence-plus-improvement.md) | ライセンスは、60点で買う | ZNTSの通常ライセンスは60点（ライセンス・セミナー50点＋向上セミナー最低10点）で、向上点だけ2年以内の持ち越し可、昇格時は1段下で最低6か月の猶予がある形を置く（スロベニア語資料、11巡目深掘り） |

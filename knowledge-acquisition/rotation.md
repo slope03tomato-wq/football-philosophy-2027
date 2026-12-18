@@ -1189,6 +1189,7 @@
 | 2026-12-16 | 037 モンテネグロ／モンテネグロ語（型①公式資料） | Vijesti（フットボールスクールのインタビュー）（モンテネグロ／モンテネグロ語） | [00-foundations/montenegro-football-school.md](../00-foundations/montenegro-football-school.md) | なし |
 | 2026-12-16 | 037 モンテネグロ／モンテネグロ語（型①・追加） | FSCG／UEFA（健全な関係プロジェクト）（モンテネグロ／モンテネグロ語・英語） | [00-foundations/montenegro-healthy-relationships.md](../00-foundations/montenegro-healthy-relationships.md) | なし |
 | 2026-12-16 | 038 北マケドニア／マケドニア語（型①公式資料） | FFM（アカデミーの設計）（北マケドニア／マケドニア語） | [00-foundations/north-macedonia-ffm-academy.md](../00-foundations/north-macedonia-ffm-academy.md) | なし |
+| 2026-12-18 | 039 スロベニア（11巡目深掘り） | 00-foundations/slovenia-sixty-points-licence-plus-improvement.md | スロベニア語資料（ZNTS公式規程2023）: 通常ライセンスは60点（基幹50＋向上10）で内訳固定、向上点は2年以内のみ持ち越し可・基幹点は不可、昇格時は1段下ライセンスで最低6か月の猶予 |
 | 2026-12-16 | 039 スロベニア／スロベニア語（型②指導者教育） | NZS「UEFAユースB募集要項」（スロベニア／スロベニア語） | [00-foundations/slovenia-uefa-youth-b.md](../00-foundations/slovenia-uefa-youth-b.md) | なし |
 | 2026-12-16 | 040 アルバニア／アルバニア語（型①公式資料） | FSHF／UEFA（アクセス戦略）（アルバニア／英語・アルバニア語） | [00-foundations/albania-access-design.md](../00-foundations/albania-access-design.md) | なし |
 | 2026-12-16 | 041 ルーマニア／ルーマニア語（型①公式資料） | FRF（育成ビジョンの解説）（ルーマニア／ルーマニア語） | [00-foundations/romania-development-vision.md](../00-foundations/romania-development-vision.md) | なし |
