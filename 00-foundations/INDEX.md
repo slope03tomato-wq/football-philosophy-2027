@@ -1166,3 +1166,5 @@
 | [training-transition-rondo-thiago.md](training-transition-rondo-thiago.md) | トランジション・ロンド | 2面4対2+4で、失った側が数的不利の反対面へ即プレスに行く切り替え設計。10秒区切り（Facebook・Thiago Constanciaの投稿要約、2026-12-18動画サイト調査） | 1 |
 | [training-four-phase-activation.md](training-four-phase-activation.md) | 4フェーズ・テクニカルアクティベーション | 導入部を1つの型の4段階（ドリブル→スキル追加→エンドラインのワンツー→影の圧）で締めていく階段式（Facebook・Keepitonthedeckの投稿要約、2026-12-18動画サイト調査） | 1 |
 | [training-scanning-six-rondo.md](training-scanning-six-rondo.md) | スキャニング6ロンド | 隣接2面をピボットが兼ねる7対2。4本連続パス=1点、守備者の奪取後の持ち出しにも+1点（Facebook・Coaching the 4-3-3の投稿要約、2026-12-18動画サイト調査） | 1 |
+| [training-pattern-play-choice-easy2coach.md](training-pattern-play-choice-easy2coach.md) | パターンに毎回違う選択肢を強制 | 攻撃パターンの3バリエーションを選手の自己選択で回し、前回と同案を禁止して判断を埋め込む（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査） | 1 |
+| [training-overload-support-exit-easy2coach.md](training-overload-support-exit-easy2coach.md) | 最も遠いサポートは後ろの出口 | 数的優位ゲームでボールから最も遠いサポート選手を常時バックパスの受け皿に固定し、前進と保険を分担（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査） | 1 |
