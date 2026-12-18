@@ -1173,3 +1173,4 @@
 | [defending-1v1-principles-zhao.md](defending-1v1-principles-zhao.md) | 1対1守備の原則（背後確認） | 寄せる前に背後のカバー人数を確認し、カバー有=快速接近／無=遅延。ボールを見てフェイントに釣られず、突破時は体の向きを相手に揃える（Bilibili・赵教练の教学動画、2026-12-18動画サイト調査） | 1 |
 | [training-menu-last-players-first.md](training-menu-last-players-first.md) | 練習メニューは最後に作る | 当日メニューは哲学→年間→月間→週間→キーファクターの順に設計を下ろした末端で作る6ステップ（Instagram・PLAYERS FIRSTの投稿要約、2026-12-18動画サイト調査・二巡目） | 1 |
 | [coaching-cues-iordanescu.md](coaching-cues-iordanescu.md) | 声かけの設計図 | 認知の言葉／再始動の言葉／プレスの引き金（ボールが戻された瞬間・全員で一斉に）／賞賛の密度／強度と配分の対、を使い分ける（Instagram・ワトフォード公式の初練習動画要約、2026-12-18動画サイト調査・二巡目） | 1 |
+| [training-session-90min-template.md](training-session-90min-template.md) | 90分セッションの雛形 | W-up10分→SAQ5分→進行ドリル→ロンド→試合→クールダウン5分の固定ブロックと給水の組み込み（Facebook・Coaching.worldの投稿要約、2026-12-18動画サイト調査・二巡目） | 1 |
