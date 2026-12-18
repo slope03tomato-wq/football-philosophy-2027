@@ -756,6 +756,7 @@
 | [haiti-sixteen-goals-became-blueprint.md](haiti-sixteen-goals-became-blueprint.md) | 16失点が、設計図になった | ハイチU-17が前年の惨敗を守備再建の設計図に変え、ブラジル合宿と完勝の予選で再挑戦する（フランス語資料、7巡目深掘り） |
 | [greenland-dream-dead-end-development-continues.md](greenland-dream-dead-end-development-continues.md) | 夢の行き止まりで、育成は続く | CONCACAF加盟が満場一致で却下されても、人口の1割が選手登録しフットサルとホールで日常が厚くなる（英語資料、7巡目深掘り） |
 | [spain-earlier-detection-u14-circle.md](spain-earlier-detection-u14-circle.md) | 弱点は、下のカテゴリーにあった | RFEFがU-17の準備不足を診断し、U-14で50人の圏と下部カテゴリーの量増で直す（スペイン語資料、8巡目深掘り） |
+| [spain-eleva-five-pillars-indicators.md](spain-eleva-five-pillars-indicators.md) | 女子サッカーの発展は、5つの柱と300超の指標で測る計画にする | RFEFの行動計画ELEVAは5つの柱（卓越・リーダーシップ・専門化・可視性・行動）に70超の目標と300超の指標をぶら下げ、選手以外の役職への進出も計画の内側に置く（スペイン語資料、12巡目） |
 | [france-stars-for-schooling.md](france-stars-for-schooling.md) | 星は、学業にもつく | 大臣認可とDTNの5基準格付け（学業を含む）、憲章による契約とCAP、子どもの移動制限が制度の骨格になる（フランス語資料、8巡目深掘り） |
 | [france-volunteer-licence-economy.md](france-volunteer-licence-economy.md) | ボランティアには、ライセンスがある | 手伝う人のための安いライセンスと取得競争、連盟→地区→クラブの連帯金、地区負担の初回資格が草の根を制度化する（フランス語資料、8巡目深掘り） |
 | [italy-world-champions-no-seats.md](italy-world-champions-no-seats.md) | 17歳で世界一、20歳で居場所なし | U-17W杯優勝とセリエAでの席のなさの同居は、生産でなく変換（契約・会計・大会の入口）の失敗である（イタリア語資料、8巡目深掘り） |
