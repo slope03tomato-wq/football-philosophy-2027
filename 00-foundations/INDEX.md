@@ -1274,3 +1274,8 @@
 | [training-rondos-academy-drills.md](training-rondos-academy-drills.md) | Rondos Academyの2形式 | 守備者の位置で決める2対2と、守備者の圧力を3段階で上げるドリル（Facebook・Rondos Academyの動画要約、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-controle-hobbit.md](training-controle-hobbit.md) | コントローレ | 空中でつないで1タッチのボレーで決める。ミスは自分をGKへ近づける（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-rondo-receiving-movement-de.md](training-rondo-receiving-movement-de.md) | ロンドの改善点（ドイツ） | 開いて遠い足で受けること、パスした後に再び提供して三角形を作ること。立ち止まりがパスロスの誤り（Instagram・ドイツの指導者2人の投稿要約、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-positional-game-4v4plus3-hobbit.md](training-positional-game-4v4plus3-hobbit.md) | ポジションゲーム4対4+3 | フリーマン3人で7対4を作り、エンドライン間を運ぶ。「誰がフリーか」を探し続ける認知の訓練（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-attack-waves-hobbit.md](training-attack-waves-hobbit.md) | 攻撃の波 | 1分間で攻撃を終えるたびに逆側を攻め直す往復形式。速いシュートは時間を買い、余分なパスは秒を払う（YouTube・Hobbit Footballのドリル／FAセッション、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-find-the-free-player-hobbit.md](training-find-the-free-player-hobbit.md) | フリーな選手を探せ | ボールを持たない外側の選手へ出せたときだけ得点。正解がパスごとに替わるため来る前に見る（YouTube・Hobbit Footballのドリル／FAセッション、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-six-v-four-hobbit.md](training-six-v-four-hobbit.md) | 6対4 | ブロックごとに1人を貸して不均衡を作る試合形式。多い側は前へ、少ない側は自分で運ぶ（YouTube・Hobbit Footballのドリル／FAセッション、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-wall-pass-rescue-hobbit.md](training-wall-pass-rescue-hobbit.md) | 壁パスの救出 | 壁パスで抜かれた守備者は端のゾーンへ。復帰は仲間とのコンビネーション成立が条件（YouTube・Hobbit Footballのドリル／FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
