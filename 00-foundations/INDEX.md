@@ -1355,3 +1355,4 @@
 | [training-possession-switch-fifa.md](training-possession-switch-fifa.md) | ダイヤモンドと三角形でレーンを開ける | 中央を常に誰かが占めて三角形を作り、端から端への前進を3点、全ゾーン経由の得点を5点として保持の目的を前進に定義し直す（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-progressing-thirds-ssg-fifa.md](training-progressing-thirds-ssg-fifa.md) | サード前進のスモールゲーム | 4対4＋1でライン間の受け方を扱い、幅を3m狭める／オフサイド線を引くバリエーションで焦点を切り替える。コーチは進行役と支援役に分担する（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-compactness-nec-u15-fifa.md](training-compactness-nec-u15-fifa.md) | コンパクトな形を攻撃の武器に変える | 中央を守り相手を後退させ、危険なエリアで奪ってカウンターへつなげる形を3-1→8対8→11対11で積み、最後にコーチ自身の振り返りを置く（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
+| [training-defensive-transitions-abdallah-fifa.md](training-defensive-transitions-abdallah-fifa.md) | 失った直後に形を取り戻す | 最も近い選手の即時のプレスで前進を止めて形を取り戻す時間を買い、5対3が5対7へ転じる保持ゲームで優位と劣位の転換を経験させる（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
