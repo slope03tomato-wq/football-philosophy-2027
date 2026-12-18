@@ -1335,3 +1335,4 @@
 | [training-overloads-badela-fifa.md](training-overloads-badela-fifa.md) | オーバーロードを作って使う | 2対1を早く作ることを原則に、弧を描くオーバーラップとレイオフの型を身体に入れ、ミニゴール3つ対通常ゴールの非対称8対8で優位の使用を強制する（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-counter-prep-urias-fifa.md](training-counter-prep-urias-fifa.md) | カウンターの認知的準備と押し上げの得点設計 | 練習前に選手同士の議論で原則と合言葉を作り、得点時に自陣サードへ残っていないカウンターを3点とする得点設計で全員の押し上げを誘導する（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-pressing-structure-fifa.md](training-pressing-structure-fifa.md) | プレスの構造と心構え | 最初のプレスは失った本人が行い奪回は5〜7秒以内、得点資格を「全員が中央ゾーンを越えてから」とすることで押し上げた構造をルールで保証する（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
+| [training-free-player-twente-fifa.md](training-free-player-twente-fifa.md) | 相手対応を局面で区切る | MD-2の試合準備で相手固有にするのは第1局面だけに限定し、残りの局面は自軍の原則を適用する。非対称ピッチと侵入条件でフリーな選手の発生場所を操作する（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
