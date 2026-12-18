@@ -2694,3 +2694,5 @@
 | 2026-12-19 | 055 中国（13巡目） | 00-foundations/china-rolling-talent-pool.md | 中国語資料: 重ねてつなぐ梯隊 |
 
 | 2026-12-19 | 056 台湾／香港（13巡目） | 00-foundations/taiwan-write-the-weakness-down.md | 中国語・繁体字資料: 弱みの明記と小さい分母 |
+
+| 2026-12-19 | 057 インドネシア（13巡目） | 00-foundations/indonesia-from-detection-to-system.md | インドネシア語資料: 点から仕組みへの転換 |

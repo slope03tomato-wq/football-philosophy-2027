@@ -1131,6 +1131,7 @@
 | [korea-staged-youth-obligations.md](korea-staged-youth-obligations.md) | 育成チームの義務は、年代をずらして課す | KWFFのWプロジェクトはWKリーグクラブへU-12（2027）→U-15（2030）→U-18（2033）の段階義務と連盟の支援を対にし、少女クラブの地域リーグ6つを新設（韓国語資料、13巡目） |
 | [china-rolling-talent-pool.md](china-rolling-talent-pool.md) | 梯隊は、重ねてつなぐ | CFAは大会ごとの編成・解散をやめ、経験者を残して年下を連れる滚动式の人材プールを採用。30の青訓センターの多層網と、学習能力まで見る総合評価（中国語資料、13巡目） |
 | [taiwan-write-the-weakness-down.md](taiwan-write-the-weakness-down.md) | 弱みは、計画書に自分で書く | CTFAの育成計画はSWOTで選手数減少と中学年代5チーム約100人という分母を明記。日本との交流を制度化し、WU-17とWU-20を一貫理念で育成（中国語・繁体字資料、13巡目） |
+| [indonesia-from-detection-to-system.md](indonesia-from-detection-to-system.md) | 協力は、才能探しから仕組みづくりへ | PSSIとFFFのNext Goalは選手400人・指導者60人・運営25人の3層能力構築へ拡張。Dライセンス奨学金はC進級まで監視（インドネシア語資料、13巡目） |
 | [finland-design-the-starting-phase.md](finland-design-the-starting-phase.md) | 始める段階を、特別な設計にする | SPLのスーパーヒーローの道は少女の開始段階専用の設計。並ばせない練習と成功体験、女性指導者の増加を試行の参加条件に。リーグ名は性別を特定しない全国リーグへ（フィンランド語資料、13巡目） |
 | [canada-fr-sport-etudes-thirty-places.md](canada-fr-sport-etudes-thirty-places.md) | 午前は学校、午後は訓練 | ケベックのPEFは最大30人のスポーツ・エチュード（午前学校・午後週5訓練、専門職つき）。2023年にCFモントリオールが技術運営を引き継ぎリーグとカップの2冠（フランス語資料、13巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
