@@ -1348,3 +1348,4 @@
 | [training-mid-block-instincts-fifa.md](training-mid-block-instincts-fifa.md) | ミッドブロックの本能を小ユニットで仕込む | 中央の3×3mゾーンを守る4対4で「1人がプレスし3人がカバー」「最後の一歩で減速」を仕込み、4対4＋1の人数不利で検証する（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-defending-principles-johnson-fifa.md](training-defending-principles-johnson-fifa.md) | 守備原則はユニットごとに積む | FW・MFの局面→CBのペア→SB→11対11の順で焦点ユニットを絞って積み、ミッドブロックはボールがSBへ渡った瞬間に近いMFがプレス・遠いMFが絞る形へ組み替える（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-mid-block-distances-fifa.md](training-mid-block-distances-fifa.md) | ミッドブロックの間合い | 味方との距離約3mで中央チャンネルを最優先に守り、開始ゾーンでは我慢しライン間は前向きに守る。構造の責任はCBや守備的MFの戦術リーダーが持つ（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
+| [training-final-third-solutions-nielsen-fifa.md](training-final-third-solutions-nielsen-fifa.md) | ファイナルサードの解決策は連携で作る | 数的優位を守備者のピン留めに使い、デコイランで味方のスペースを開ける。開始の型を固定して連携を反復し、守備の人数を増やして同じ課題を試す（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
