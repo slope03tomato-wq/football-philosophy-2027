@@ -1071,3 +1071,4 @@
 | [croatia-dinamo-capellas-system-2030.md](croatia-dinamo-capellas-system-2030.md) | 誰もシステムの上に立たない | ディナモ・ザグレブの2030年計画はU7〜トップを1方法論でつなぎ、自前50%目標・年代別の課題配分・喪失後5秒・ポジション別プロフィールを置く（クロアチア語資料、11巡目深掘り） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
 | [norway-grasrottreneren-four-age-parts.md](norway-grasrottreneren-four-age-parts.md) | 最初の資格は、担当する年代ごとに4つに割る | Grasrottrenerenは年代別4部分課程（15時間＋各20時間）に割り、単独では無期限・更新不要、4部完了でUEFA C（3年・更新16時間）、実技12時間は自チームで受講者3人以上と認定指導員と行う形を置く（ノルウェー語資料、11巡目深掘り） |
+| [sweden-uefa-c-homework-microgroups.md](sweden-uefa-c-homework-microgroups.md) | 試験はない。自分のチームの宿題と相互訪問で通す | SvFFのUEFA Cは課程日と自チームでの宿題の往復＋ミクログループ相互訪問で構成し終了試験はなく、SUPは推奨資格を試合形式に対応付ける形を置く（スウェーデン語資料、11巡目深掘り） |
