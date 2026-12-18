@@ -46,3 +46,13 @@ status: active
 - 経路改革の規模: 才能プログラムに関わる若年選手は1,722人から4,200人超へ倍増する見通しが改革時に示され、テクニカルスタッフも約350人から約560人へ増員された
 
 - 参照（追記分）: England Football公式「'We want every young girl to have the opportunity to fulfil their dream'」、https://www.englandfootball.com/articles/2023/feb/09/kay-cossington-womens-girls-player-pathway-20230209 、2026-12-19取得／FindMeFootball「Girls' football talent pathway in England: ETCs and academies」、https://findmefootball.com/guides/girls-football-talent-pathway 、2026-12-19取得
+
+## 追記（14巡目、2026-12-19）
+
+14巡目では、紹介制度「Discover My Talent」の運用の細部を確認し、新規ノートは作らず本ノートへ追記統合する。
+
+- 紹介できるのは、選手のサッカーに関わる者（指導者、教師、審判、ボランティア、試合役員）に限られ、家族と友人は紹介できない。身近な応援と、評価の入口は意図的に分けられている
+- 紹介は代表選抜ではないことが明示される。連盟は、紹介された選手を才能特定や確認の行事、あるいは地域トップタレント・プログラムへ招くことがあり、すべての紹介を12か月以内に検討することを目指す
+- 紹介の窓は期間限定で開く。2026/27の対象は2011〜2013年生まれで、次の窓は2027年1月4日〜24日（2012・2013年生まれ）と予告されている。「いつでも、どこからでも」という理念と、処理の現実を両立させるために、窓の開閉で流量を調整する形である
+
+- 参照（追記分）: FindMeFootball「Girls' football talent pathway in England: ETCs and academies」、https://findmefootball.com/guides/girls-football-talent-pathway 、2026-12-19取得

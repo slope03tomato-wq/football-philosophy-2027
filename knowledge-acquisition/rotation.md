@@ -2784,3 +2784,5 @@
 | 2026-12-19 | 002 ポルトガル（14巡目） | 00-foundations/portugal-observation-as-a-public-act.md | ポルトガル語資料: 公の観察練習 |
 
 | 2026-12-19 | 003 オランダ（14巡目） | 00-foundations/netherlands-otm-regional-route-potential.md（追記統合） | オランダ語資料: 選抜しないO11事業を追記 |
+
+| 2026-12-19 | 004 イングランド（14巡目） | 00-foundations/england-etc-alongside-club-free.md（追記統合） | 英語資料: 紹介制度の窓と検討期限を追記 |
