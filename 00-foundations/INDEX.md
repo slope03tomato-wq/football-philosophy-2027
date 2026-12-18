@@ -1127,6 +1127,7 @@
 | [faroe-employers-as-allies.md](faroe-employers-as-allies.md) | 雇い主まで、味方にする | FSFのU-17欧州選手権遺産計画は経路136人全員へ個人計画を作り、保護者と雇い主を関与させ、練習中止の日を教育に変える（フェロー語資料、13巡目） |
 | [georgia-starting-from-no-league.md](georgia-starting-from-no-league.md) | リーグが無い国から始める | GFFは全国リーグ不在・登録120人の出発点を戦略に明記。2016年から定期の選手権と全国事業で1,600人超へ。UEFA専門家と策定（ジョージア語資料、13巡目） |
 | [armenia-acceptance-as-the-goal.md](armenia-acceptance-as-the-goal.md) | 戦略の目標は、社会に受け入れられること | FFAの戦略2026-2030は受け入れを主目標に明記。女子全国リーグの創設自体がまだ目標として残る現在地を公表している（アルメニア語資料、13巡目） |
+| [azerbaijan-split-the-league.md](azerbaijan-split-the-league.md) | リーグは、途中で2つに分ける | AFFAは12チームを途中で上位と下位に分割し勝点をリセットして接戦を作る。男子クラブの参加は義務でなく段階的協力、女性指導者の発展プログラムも開始（アゼルバイジャン語資料、13巡目） |
 | [finland-design-the-starting-phase.md](finland-design-the-starting-phase.md) | 始める段階を、特別な設計にする | SPLのスーパーヒーローの道は少女の開始段階専用の設計。並ばせない練習と成功体験、女性指導者の増加を試行の参加条件に。リーグ名は性別を特定しない全国リーグへ（フィンランド語資料、13巡目） |
 | [canada-fr-sport-etudes-thirty-places.md](canada-fr-sport-etudes-thirty-places.md) | 午前は学校、午後は訓練 | ケベックのPEFは最大30人のスポーツ・エチュード（午前学校・午後週5訓練、専門職つき）。2023年にCFモントリオールが技術運営を引き継ぎリーグとカップの2冠（フランス語資料、13巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
