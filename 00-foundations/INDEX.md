@@ -1332,3 +1332,4 @@
 | [training-forward-defending-fifa.md](training-forward-defending-fifa.md) | 前方守備の段階化 | スプリント準備を土台に、踏み出す者とカバー（中央は三角形・サイドは弧）を分けて教え、投入人数が少ないうちの奪取ほど高得点にして早さを報いる（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-overload-contrast-gilberto-fifa.md](training-overload-contrast-gilberto-fifa.md) | 人数の対照で能力を分ける | 同じ保持でも4対4＋2の優位形は位置取りとスキャンを、同数の5対5は圧力下のコントロールと粘りを育てる。対照を1セッションに置く（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-matchday-plus3-fifa.md](training-matchday-plus3-fifa.md) | Matchday +3の橋渡し設計 | 試合間隔が空いて生まれた追加日を前後のサイクルの橋とし、傷害予防サーキットから実戦形式まで、量と強度を感情・身体・戦術の3次元で振る（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
+| [training-overloads-badela-fifa.md](training-overloads-badela-fifa.md) | オーバーロードを作って使う | 2対1を早く作ることを原則に、弧を描くオーバーラップとレイオフの型を身体に入れ、ミニゴール3つ対通常ゴールの非対称8対8で優位の使用を強制する（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
