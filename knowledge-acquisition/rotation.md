@@ -2678,3 +2678,5 @@
 | 2026-12-19 | 047 エストニア（13巡目） | 00-foundations/estonia-import-the-coaching-course.md | エストニア語資料: 隣国からのコース輸入 |
 
 | 2026-12-19 | 048 フィンランド（13巡目） | 00-foundations/finland-design-the-starting-phase.md | フィンランド語資料: 開始段階の専用設計 |
+
+| 2026-12-19 | 049 アイスランド（13巡目） | 00-foundations/iceland-parents-dont-coach.md | アイスランド語資料: 既存ノート（10巡目深掘り）と同一テーマ（全指導者が有給のプロ・親は指導しない）のため新規ノートは作らず既存ノートへ統合（重複回避）。今巡では年代別方針文書（専門化は13歳から）も確認 |
