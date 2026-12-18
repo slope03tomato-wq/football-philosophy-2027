@@ -1159,6 +1159,7 @@
 | [senegal-roadmap-with-a-budget.md](senegal-roadmap-with-a-budget.md) | 計画は、金額と検出人数で示す | FSFの2026-2029ロードマップは予算枠8億8500万FCFA、415人の女性育成、14地域で1,500人の検出と140チームの受け皿を明記（フランス語資料、13巡目） |
 | [congo-talent-without-structure.md](congo-talent-without-structure.md) | 才能の宝庫に、構造がない | FECOFAの技術計画は診断から始め、U-13〜U-17の実験室CNEFと学校選手権Elikiaを置く。女子選手権の遅れは口実にしないと会長（フランス語資料、13巡目） |
 | [mozambique-girls-go-first.md](mozambique-girls-go-first.md) | 最初の一期は、女子から始める | FMFのアカデミーは512床の寄宿舎を持つ学校の中に置かれ、第1フェーズは13〜15歳の女子に充てられる（ポルトガル語資料、13巡目） |
+| [south-africa-tournament-as-the-scout.md](south-africa-tournament-as-the-scout.md) | 州対抗大会が、全国の目になる | SAFA/FIFA TDSではU-15女子州対抗大会（全9州）が全国スカウティングの舞台となり、選抜は確定でなく代表プールへの位置づけ（英語資料、13巡目） |
 | [finland-design-the-starting-phase.md](finland-design-the-starting-phase.md) | 始める段階を、特別な設計にする | SPLのスーパーヒーローの道は少女の開始段階専用の設計。並ばせない練習と成功体験、女性指導者の増加を試行の参加条件に。リーグ名は性別を特定しない全国リーグへ（フィンランド語資料、13巡目） |
 | [canada-fr-sport-etudes-thirty-places.md](canada-fr-sport-etudes-thirty-places.md) | 午前は学校、午後は訓練 | ケベックのPEFは最大30人のスポーツ・エチュード（午前学校・午後週5訓練、専門職つき）。2023年にCFモントリオールが技術運営を引き継ぎリーグとカップの2冠（フランス語資料、13巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |

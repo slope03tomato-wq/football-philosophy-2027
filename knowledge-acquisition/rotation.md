@@ -2750,3 +2750,5 @@
 | 2026-12-19 | 083 コンゴ民主共和国（13巡目） | 00-foundations/congo-talent-without-structure.md | フランス語資料: 宝庫と構造の診断 |
 
 | 2026-12-19 | 084 アンゴラ／モザンビーク（13巡目） | 00-foundations/mozambique-girls-go-first.md | ポルトガル語資料: 女子から始めるアカデミー |
+
+| 2026-12-19 | 085 南アフリカ（13巡目） | 00-foundations/south-africa-tournament-as-the-scout.md | 英語資料: 大会がスカウトになる |
