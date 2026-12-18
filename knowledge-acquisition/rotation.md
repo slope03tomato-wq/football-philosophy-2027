@@ -2534,3 +2534,5 @@
 | 2026-12-19 | 073 カザフスタン（12巡目） | 00-foundations/kazakhstan-qj-league-environment.md | ロシア語資料: 若年リーグの段階的拡張と環境設計 |
 
 | 2026-12-19 | 074 キルギス／タジキスタン（12巡目） | 00-foundations/kyrgyzstan-academies-play-across-borders.md | 英語資料（FIFA公式）: アカデミー間の国際大会と機会の平等 |
+
+| 2026-12-19 | 075 モンゴル（12巡目） | 00-foundations/mongolia-air-dome-year-round.md | 英語資料（FIFA公式）: 気候への施設での回答と通年化 |
