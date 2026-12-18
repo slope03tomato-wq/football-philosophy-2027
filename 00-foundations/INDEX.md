@@ -1285,3 +1285,6 @@
 | [training-week-planning-mooc.md](training-week-planning-mooc.md) | 現実的な練習週の計画 | 制約を動かせない／調整できる／捨てられるの3層に先に分け、週目標は観察された問題1つから観察可能な文で書く（YouTube・MOOCコースのテキスト、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-gk-basics-levels-dfb.md](training-gk-basics-levels-dfb.md) | GK基本技術の段階設計 | 難易度は時間圧と複雑さで上げ、静止球→静止球への移動→転がる球への移動の3段階で進める。捕球の手の三角形、バスケット、掘削機のイメージの受け（DFBアカデミー教材、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-gk-positioning-torwartde.md](training-gk-positioning-torwartde.md) | GKのポジショニング | シュートはGKが止まって構えたときにだけ打たせる。クロスステップで最高点捕球、1対1は決断したら迷わない（YouTube動画ドリル集torwart.de、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-gk-goal-or-space-fifa.md](training-gk-goal-or-space-fifa.md) | GKはゴールとスペースのどちらを守るか | 位置→判断→動作の連鎖を、守る広さを変えて訓練する。合図はパスが出る瞬間・抜け出す動き・パスの種類（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-gk-buildup-fifa.md](training-gk-buildup-fifa.md) | GKのビルドアップ参加 | 受ける前にスキャンし、相手から距離を取り安全な角度を開く。喪失時の守備位置への復帰までが参加の範囲（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-gk-1v1-game-fifa-instagram.md](training-gk-1v1-game-fifa-instagram.md) | GKの1対1スモールゲーム | 非保持者は手でだけ奪い返せる非対称ルールと10秒制限で、包み込みと低く広いブロック姿勢を引き出す（Instagram・FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
