@@ -1242,3 +1242,6 @@
 | [training-why-rondo-finaifutbol.md](training-why-rondo-finaifutbol.md) | なぜロンドをするのか | 鍛える判断の列挙と、ゴールも攻撃方向もないという限界。ポジションゲームとの併用が推奨（Facebook・Finaifutbolの投稿要約、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-1v1-in-traffic-hobbit.md](training-1v1-in-traffic-hobbit.md) | 交通の中の1対1 | 全ペア同時の1対1で、他の試合を壁やスクリーンに使う。顔を上げた運びが課題の構造になる（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-1v1-to-a-line-hobbit.md](training-1v1-to-a-line-hobbit.md) | ラインへの1対1 | 問いは「いつ始めるか、どちらの側か」。勝者は左・敗者は右へ移る梯子で対戦の質が自己調整される（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-um-toque-hobbit.md](training-um-toque-hobbit.md) | ウン・トッキ（1タッチ） | コントロールなしの1タッチだけでは、各タッチがパスでありシュートの判断。GKの動きを読む（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-captain-ball-hobbit.md](training-captain-ball-hobbit.md) | キャプテンボール | 誰も入れないゾーンのキャプテンへ通せば1点。唯一の目標へのパスの瞬間を見る目を鍛える（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-honda-4v4-hobbit.md](training-honda-4v4-hobbit.md) | 本田の4対4 | 保持20秒の時計、攻撃に加われるGK、ベンチに指導者なし。判断はすべて子どもたちのもの（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
