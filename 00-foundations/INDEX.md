@@ -1321,3 +1321,7 @@
 | [training-coaching-cycle-jfa.md](training-coaching-cycle-jfa.md) | JFA指導者養成のコーチングサイクル | 分析→計画→指導（動画提出）→振り返りを1周とし、C級では指導実践22時間が講義・実技を上回る（JFA、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-defending-as-unit-fifa.md](training-defending-as-unit-fifa.md) | ユニットで守る | 前進パスを防ぐプレスと第2・第3プレスの役割交代を、コーチングなしの8対8で自律運用まで確かめる（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-regaining-high-fifa.md](training-regaining-high-fifa.md) | 高い位置で奪い返す | ロスト直後のカウンタープレスを90秒×5ブロックと6秒奪回2ゴールの得点設計で習慣化する（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-playing-out-gabriele-fifa.md](training-playing-out-gabriele-fifa.md) | 後方からのビルドアップ（Gabriele） | プレス下では必ずフリーな選手がいる前提で、GKと3人目の連動で届け、受けたら加速する。教室→4対4→9対9→大ゲームの段階化（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
+| [training-first-touch-direction-fifa.md](training-first-touch-direction-fifa.md) | ファーストタッチで方向を付ける | 身体の向きが出し手への合図になり、タッチは次のプレーの方向付け。パス後の横ステップで出口を作る（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
+| [training-conditions-gilberto-fifa.md](training-conditions-gilberto-fifa.md) | 条件で教える | 同じ目的に縦長6対6と凝縮11対11を当て、オフサイドと3タッチ制限で行動を作り、介入を絞って経験に解かせる（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
+| [training-unit-session-plans-scottishfa.md](training-unit-session-plans-scottishfa.md) | ユニット別のセッションプラン集 | 11対11シナリオから逆算し、ゲーム関連プラクティスをアタッカー／MF／DFのユニットごとに束ね、対応動画リンクを添える（Scottish FA、2026-12-18動画サイト調査・第3ラウンド） | 1 |
