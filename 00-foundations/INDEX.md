@@ -1190,3 +1190,5 @@
 | [training-improvised-tr-fukuta.md](training-improvised-tr-fukuta.md) | 即興型の技術レビュー | 固定メニューを持たず当日のミス抽出→弱点露出→ドリル順の組み替えで組み立てる。固定型との競合見解つき（Instagram・福田航希の投稿要約、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-gk-half-goal-kenta.md](training-gk-half-goal-kenta.md) | ゴールを半分にするGK練習 | 正規ゴールを半分に区切り、必要な踏み込みを身体で学び、正規に戻ったときの自信を作る（Instagram・ケンタGKコーチの投稿要約、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-transition-rondo-spain.md](training-transition-rondo-spain.md) | スペイン代表のトランジション・ロンド | 保持とカウンタープレスを1課題で往復。保持側／プレス側それぞれのコーチングポイントと3バリアント（YouTube・スペイン代表分析動画の概要欄、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-crossing-finishing-touchtight.md](training-crossing-finishing-touchtight.md) | クロス＆フィニッシュの3点 | ウインガーの前へ1タッチで／スルーパスの重さ／頭を上げて走り込みを見る（Facebook・Touchtightの投稿要約、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-gk-youth-session-brest.md](training-gk-youth-session-brest.md) | 育成年代GKセッションの4要素 | U9〜U13のGKは準備・ボールの扱い・ダイビング・移動の4要素を1本に収める（Dailymotion・ASブレストの動画説明、2026-12-18動画サイト調査・三巡目） | 1 |
