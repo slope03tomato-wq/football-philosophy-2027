@@ -1291,3 +1291,5 @@
 | [training-game-forms-fff.md](training-game-forms-fff.md) | FFFの4つのゲーム形式 | ゲームの意味の有無と目的の共有・分岐でF1〜F4に分け、1セッション1テーマ・制約は1回に1つだけ足す（Facebook・DTN枠組みの図解、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-session-fff-u17-combined-play.md](training-session-fff-u17-combined-play.md) | FFF U17代表セッション | 高い選手とのワンツーを2点に値付けし、得点規則で学ばせたい関係を直接作る（Facebook・FFFtv、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-annual-plan-easy2coach.md](training-annual-plan-easy2coach.md) | easy2coachの年間プラン構造 | 52週×週3セッション×4ドリルの格子に週テーマを1つ割り当て、各ドリルに時間・人数・指導点を必須化する（Vimeo連動easy2coach、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-design-cfa-d-license-bilibili.md](training-design-cfa-d-license-bilibili.md) | 2人のコンビネーション6型とターン7種 | ニ過一を6型、方向転換を7種に分類して指導言語を統一する。データ比較は同一相手に対してのみ（Bilibili・CFA D級講習ノート、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-session-architecture-coerver.md](training-session-architecture-coerver.md) | Coerverの90分セッション設計 | 時間を％で配分し（技術15・速度10・1対1 15・グループ25・ゲーム30・まとめ5）、全ドリルに難化の選択肢と宿題を用意する（Coerver公式プラン、2026-12-18動画サイト調査・第2ラウンド） | 1 |
