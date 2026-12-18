@@ -1194,3 +1194,5 @@
 | [training-gk-youth-session-brest.md](training-gk-youth-session-brest.md) | 育成年代GKセッションの4要素 | U9〜U13のGKは準備・ボールの扱い・ダイビング・移動の4要素を1本に収める（Dailymotion・ASブレストの動画説明、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-rondo-details-middleton.md](training-rondo-details-middleton.md) | ロンドの細部（タッチの経済／パスの重さと受け足） | 1タッチは時間がないとき、2タッチは引きつけと角度調整のため。奥の足への正確な重さが受け手の次を決める（X・Kevin Middletonのスレッド、確認できた2項目のみ、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-rondo-three-criteria-mori.md](training-rondo-three-criteria-mori.md) | 3対1ロンドの3つの判断基準 | 両側へ出せる場所に置く／守備者が近ければ運ぶ／運ばずに出せるなら1タッチ。目標パス回数は12→15→18（YouTube・森一哉のセッション解説、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-decide-before-ball-arrives-sakamoto.md](training-decide-before-ball-arrives-sakamoto.md) | ボールが来る前に決める | ファーストタッチは強さと角度。戻ってくる前に側を決め、強いタッチで門を抜ける（YouTube・坂本貴浩のセッション解説、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-six-tasks-ordering-coaching-futbol.md](training-six-tasks-ordering-coaching-futbol.md) | 6課題のセットと週への並べ方 | ロンドとパスの輪の6課題を、保持の日／出口とフィニッシュの日に並べ替えて使う（YouTube・Coaching Fútbolの動画解説、2026-12-18動画サイト調査・三巡目） | 1 |
