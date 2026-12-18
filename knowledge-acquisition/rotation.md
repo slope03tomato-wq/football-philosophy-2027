@@ -2512,3 +2512,5 @@
 | 2026-12-19 | 062 フィリピン（12巡目） | 00-foundations/philippines-strategy-built-in-workshops.md | 英語資料（PFF公式）: 戦略策定の過程設計と全国棚卸し |
 
 | 2026-12-19 | 063 インド（12巡目） | 00-foundations/india-mandatory-pro-contracts.md | 英語資料（AIFF公式）: プロ契約の義務化とリーグの層構造 |
+
+| 2026-12-19 | 064 インド（地域言語）（12巡目） | 00-foundations/india-bengal-village-academies.md | ベンガル語圏資料（報道）: 村の草の根アカデミーと試合数への接続 |
