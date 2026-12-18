@@ -1174,3 +1174,5 @@
 | [training-menu-last-players-first.md](training-menu-last-players-first.md) | 練習メニューは最後に作る | 当日メニューは哲学→年間→月間→週間→キーファクターの順に設計を下ろした末端で作る6ステップ（Instagram・PLAYERS FIRSTの投稿要約、2026-12-18動画サイト調査・二巡目） | 1 |
 | [coaching-cues-iordanescu.md](coaching-cues-iordanescu.md) | 声かけの設計図 | 認知の言葉／再始動の言葉／プレスの引き金（ボールが戻された瞬間・全員で一斉に）／賞賛の密度／強度と配分の対、を使い分ける（Instagram・ワトフォード公式の初練習動画要約、2026-12-18動画サイト調査・二巡目） | 1 |
 | [training-session-90min-template.md](training-session-90min-template.md) | 90分セッションの雛形 | W-up10分→SAQ5分→進行ドリル→ロンド→試合→クールダウン5分の固定ブロックと給水の組み込み（Facebook・Coaching.worldの投稿要約、2026-12-18動画サイト調査・二巡目） | 1 |
+| [defending-back-to-goal-easy2coach.md](defending-back-to-goal-easy2coach.md) | 背を向けた相手への1対1 | 腕一本分の距離を保ち、フェイントに釣られず、相手の反転の瞬間に奪う（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査・二巡目） | 1 |
+| [training-passing-in-fours-easy2coach.md](training-passing-in-fours-easy2coach.md) | 4人組パッシングの5課題 | 型固定で制約を1つずつ追加（方向変化→隔回ワンタッチ→動き出し条件→合図で5〜15秒最大速度）（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査・二巡目） | 1 |
