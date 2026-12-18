@@ -1072,3 +1072,4 @@
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
 | [norway-grasrottreneren-four-age-parts.md](norway-grasrottreneren-four-age-parts.md) | 最初の資格は、担当する年代ごとに4つに割る | Grasrottrenerenは年代別4部分課程（15時間＋各20時間）に割り、単独では無期限・更新不要、4部完了でUEFA C（3年・更新16時間）、実技12時間は自チームで受講者3人以上と認定指導員と行う形を置く（ノルウェー語資料、11巡目深掘り） |
 | [sweden-uefa-c-homework-microgroups.md](sweden-uefa-c-homework-microgroups.md) | 試験はない。自分のチームの宿題と相互訪問で通す | SvFFのUEFA Cは課程日と自チームでの宿題の往復＋ミクログループ相互訪問で構成し終了試験はなく、SUPは推奨資格を試合形式に対応付ける形を置く（スウェーデン語資料、11巡目深掘り） |
+| [austria-uefa-c-practice-documentation.md](austria-uefa-c-practice-documentation.md) | 資格は、半年間の現場と記録で仕上げる | ÖFBのUEFA C（第2段階）は課程2部の後にU13〜U19か成人7部以下で6か月実務を行い、練習15回分（書面10回＋映像1回）の記録を18か月以内に提出し理論・実技試験で仕上げ、15単位の研修で36か月更新する形を置く（ドイツ語資料、11巡目深掘り） |
