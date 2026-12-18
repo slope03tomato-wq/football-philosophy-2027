@@ -2456,3 +2456,5 @@
 | 2026-12-18 | 034 トルコ（12巡目） | 00-foundations/turkey-committee-before-strategy.md | トルコ語資料（報道）: 戦略に先行する組織の前提工事と省庁協定の入口 |
 
 | 2026-12-18 | 035 セルビア（12巡目） | 00-foundations/serbia-development-on-and-off-pitch.md | セルビア語圏資料（FSS公式ほか）: ピッチ外の教育を含む育成と、環境の最低条件を定める戦略 |
+
+| 2026-12-18 | 036 ボスニア・ヘルツェゴビナ（12巡目） | 00-foundations/bosnia-u11-league-legacy.md | ボスニア語圏資料（UEFA公式ほか）: 大会遺産を最下層のリーグ創設と登録奨励に置く設計 |
