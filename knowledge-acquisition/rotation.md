@@ -2400,3 +2400,5 @@
 | 2026-12-18 | 006 フランス（12巡目） | 00-foundations/france-toutes-en-jeu-funding-share.md | フランス語資料（FFF傘下公式）: 女子計画は目標と資金配分率（FAFA25%）をセットで公表し、入口の無料体験と役職への進出を資金の形で促す |
 
 | 2026-12-18 | 007 ポルトガル（12巡目） | 00-foundations/portugal-certification-alternative-thresholds.md | ポルトガル語資料（AF Porto通達・FPF認定規則）: 認定の最低要件に代替条件（チーム数／選手数）を置き、到達経路の違いを制度が吸収する設計 |
+
+| 2026-12-18 | 008 ブラジル（12巡目） | 00-foundations/brazil-licensing-rises-gradually.md | ポルトガル語資料（FPF執行ディレクター発言の報道）: ライセンシングを年々上がる規則の冊子として運用し、水準と参加数のトレードオフを隠さず支援継続とセットにする |
