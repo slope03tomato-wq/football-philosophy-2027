@@ -2434,3 +2434,5 @@
 | 2026-12-18 | 023 カナダ／フランス語（12巡目） | 00-foundations/canada-fr-montreal-takes-over-pef.md | フランス語資料（クラブ・スポンサー公式発表ほか）: 州拠点の技術移管と可視化を柱に含める設計 |
 
 | 2026-12-18 | 024 オーストラリア（12巡目） | 00-foundations/australia-future-matildas-fill-the-void.md | 英語資料（Football Australia公式）: 経路の継ぎ目の空白を環境の提供で埋める設計 |
+
+| 2026-12-18 | 025 スコットランド（12巡目） | 00-foundations/scotland-nextgen-environment-by-audit.md | 英語資料（Scottish FA公式）: 環境の定義と監査を連盟が持つ分担の設計 |
