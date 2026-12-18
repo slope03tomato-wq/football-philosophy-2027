@@ -2720,3 +2720,5 @@
 | 2026-12-19 | 068 レバント・イラク（13巡目） | 00-foundations/jordan-relaunch-the-centres-wider.md | アラビア語資料: センター網の再始動 |
 
 | 2026-12-19 | 069 ナイル圏（13巡目） | 00-foundations/egypt-one-cohort-one-team.md | アラビア語資料: 単一学年の選抜 |
+
+| 2026-12-19 | 070 マグリブ（13巡目） | 00-foundations/morocco-professional-by-contract.md | アラビア語資料: 目標契約のプロ化 |
