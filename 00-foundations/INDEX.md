@@ -1186,3 +1186,6 @@
 | [training-video-to-plan-talenttech.md](training-video-to-plan-talenttech.md) | 試合映像から練習計画へ | 1つの問い→タグ付け→クリップ選択→練習化→フィードバック→次戦準備の循環（Vimeo・TalentTECHの実演動画、2026-12-18動画サイト調査・二巡目） | 1 |
 | [training-switch-of-play-shot-easy2coach.md](training-switch-of-play-shot-easy2coach.md) | サイドチェンジ＋シュートの細部 | 走りのフェイントで離れる／相手から遠い足で落とす／走り出しは速度変化から／クロスは全速力、の4細部（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-technique-plus-fitness-easy2coach.md](training-technique-plus-fitness-easy2coach.md) | 技術＋フィットネス | マス目間を移動し続ける流れに15mの浮き球と落としを組み込み、移動負荷と技術を同時に課す（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-fundamentals-group-class-wang.md](training-fundamentals-group-class-wang.md) | 基礎の団体授業の流れ | プロ標準の準備→伝停の分解→細部の糾正→小場の実戦、の4部で基礎の欠けを矯正する（Bilibili・王嘉豪の授業動画の概要、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-improvised-tr-fukuta.md](training-improvised-tr-fukuta.md) | 即興型の技術レビュー | 固定メニューを持たず当日のミス抽出→弱点露出→ドリル順の組み替えで組み立てる。固定型との競合見解つき（Instagram・福田航希の投稿要約、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-gk-half-goal-kenta.md](training-gk-half-goal-kenta.md) | ゴールを半分にするGK練習 | 正規ゴールを半分に区切り、必要な踏み込みを身体で学び、正規に戻ったときの自信を作る（Instagram・ケンタGKコーチの投稿要約、2026-12-18動画サイト調査・三巡目） | 1 |
