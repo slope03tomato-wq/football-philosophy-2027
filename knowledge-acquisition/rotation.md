@@ -2724,3 +2724,5 @@
 | 2026-12-19 | 070 マグリブ（13巡目） | 00-foundations/morocco-professional-by-contract.md | アラビア語資料: 目標契約のプロ化 |
 
 | 2026-12-19 | 071 イスラエル（13巡目） | 00-foundations/israel-girls-inside-the-boys-centres.md | ヘブライ語資料: 男子センターへの統合 |
+
+| 2026-12-19 | 072 ウズベキスタン（13巡目） | 00-foundations/uzbekistan-plan-before-hosting.md | ウズベク語検索経由の英語資料: 開催前の計画 |
