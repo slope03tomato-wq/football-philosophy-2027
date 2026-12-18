@@ -1256,3 +1256,7 @@
 | [training-small-goals-choices-moocwiki.md](training-small-goals-choices-moocwiki.md) | 小さなゴールと創造的なフィニッシュ | ゴールが2つあると判断が見える化する。選んだ目標が認識できる場合のみ得点（YouTube・MOOCwikiコース、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-frontal-1v1-week25-easy2coach.md](training-frontal-1v1-week25-easy2coach.md) | 正面1対1の週（低年代） | パス交換の流れから合図なしに対決へ入り、1対1から4対4まで人数を増やす（Vimeo・easy2coach週プラン、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-gk-reaction-drill-estratega.md](training-gk-reaction-drill-estratega.md) | GKの反応ドリル | 高さと速さを変えた供給に、跳ぶ・横へ飛ぶ・走る・低く止めるで応える（Facebook・Estratega De La Canchaの動画要約、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-team-tactics-week-easy2coach.md](training-team-tactics-week-easy2coach.md) | チーム戦術の週 | 30秒保持=1点・奪取=1点・奪って決めれば+2点の得点設計と、展開＋シュートの難易度3段階（Vimeo・easy2coach週プラン、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-control-conditions-cfa.md](training-control-conditions-cfa.md) | 訓練の制御条件 | 场地・人数・時間・得点規則・水袋で難易度を調整する。30×30mの4対4はほぼ全場面を含む（Bilibili・CFA D級ノート、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-youth-visual-cues-zidane.md](training-youth-visual-cues-zidane.md) | 低年代の教え方（視覚の印） | 止まる線をコーンで見せ、リズムに入る2〜3分を渡す。指導者自身の実演が先（Instagram・ZIDANE FIVE CLUBの投稿要約、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-combination-play-fff.md](training-combination-play-fff.md) | コンビネーションプレーのセッション | 高いサポートとのワンツーは2点。得点規則が狙う関係を運ぶ（Facebook・FFFフランスU17の動画要約、2026-12-18動画サイト調査・三巡目） | 1 |
