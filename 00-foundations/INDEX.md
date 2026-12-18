@@ -1345,3 +1345,4 @@
 | [training-attacking-the-cross-fifa.md](training-attacking-the-cross-fifa.md) | クロスへの入り方とタイミング | 幅へのパスが出た瞬間にエリアへ走り始める先読みと、早く入りすぎないランの遅らせ方を型にし、ファーストタイムのクロスで最終ラインの背後を使う（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-attacking-technique-fifa.md](training-attacking-technique-fifa.md) | 始動の設計で反応を作る | 合図→連携動作→50-50ボールへのスプリントという始動で、反応・競り合い・切り替えを3対3の内側に埋め込む（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-press-for-success-fa.md](training-press-for-success-fa.md) | 再開の設計でプレスを強制する | スローインとCKを無くし再開をGKに一本化することでビルドアップ対プレスを反復させ、敵陣奪回からの得点を3点として高い奪回を買う（FA Boot Room、2026-12-18動画サイト調査・第3ラウンド） | 1 |
+| [training-mid-block-instincts-fifa.md](training-mid-block-instincts-fifa.md) | ミッドブロックの本能を小ユニットで仕込む | 中央の3×3mゾーンを守る4対4で「1人がプレスし3人がカバー」「最後の一歩で減速」を仕込み、4対4＋1の人数不利で検証する（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
