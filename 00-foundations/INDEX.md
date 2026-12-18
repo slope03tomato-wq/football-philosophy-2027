@@ -1204,3 +1204,4 @@
 | [training-gk-defence-communication-dfb.md](training-gk-defence-communication-dfb.md) | GKと守備陣のコミュニケーション | 声かけは短く・明確に・早く・敬意を持って。知覚→決定→伝達→フィードバックの4要素で教える（YouTube・DFB動画の教材化テキスト、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-gk-safety-organization.md](training-gk-safety-organization.md) | GKトレーニングの安全な組織 | 開始前の点検と安全信号（緑黄赤）、一方通行ルール、ボールの通り道を重ねない配置（YouTube・DFB系教材のテキスト、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-dribbling-two-parts-cfa.md](training-dribbling-two-parts-cfa.md) | ドリブル練習の二部構成 | 技術部は多触球と面の使い分け、技能部は尾つかみゲームで観察を常態化。ターンは7種の型（Bilibili・中国足協D級ノート本文、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-session-plan-andrade.md](training-session-plan-andrade.md) | 手書きセッションプランの型 | 活性化＋2対1から、2対2+2／5対5+GK（相手ゾーン得点2倍）／11対11局面ゲームへ広げる（Instagram・Pilar Andradeの手書き計画、2026-12-18動画サイト調査・三巡目） | 1 |
