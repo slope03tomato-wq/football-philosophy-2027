@@ -36,3 +36,13 @@ KNVBは女子の育成路を「Ontwikkeltraject Meiden（OTM）」として組�
 
 - オランダ／オランダ語、KNVB公式「KNVB introduceert Ontwikkeltraject Meiden als nieuwe stap in spelersontwikkeling」、https://www.knvb.nl/nieuws/assist-trainers/assist-trainers/71971/knvb-introduceert-ontwikkeltraject-meiden-als-nieuwe 、2026-12-18取得（公式資料。OTMの位置づけ、地域編成、U11〜U14の段階設計、クラブ・プロ・代表の結節点としての設計）
 - オランダ／オランダ語、KNVB「Ontwikkeltraject Meiden」プログラム文書、https://www.knvb.nl/downloads/sites/bestand/knvb/30106/ontwikkeltraject-meiden 、2026-12-18取得（公式資料。潜在能力による選抜、非線形の発達、機会の公平、全国O16への準備という目標の明示）
+
+## 追記（13巡目、2026-12-19）
+
+13巡目ではKNVB公式の旧JPN解説とOTM発表を再読し、新規ノートは作らず本ノートへ追記統合する。新たに確認した具体は次のとおり。
+
+- OTMの前身JPNは、国を3つの育成地域（北・東／西／南）に分け、各地域に専任のタレント・パフォーマンス・コーチを置き、スカウティングと才能認識・開発と、地域の最良の選手が全国グループへ進むことへの責任を持たせていた
+- 作り替えの直接のきっかけは内部の議論で、「才能ある少女は連盟活動だけでなく所属クラブでも最適な提供を受けるべきで、構造的な発展はクラブで起きる」という問題意識だった。連盟は、少女サッカーに注力するクラブを支援して「強いクラブ」を作ることを目標に掲げていた
+- OTM文書は選抜の考え方を「広く可能性で選ぶ。才能は非線形に発達する」と明記し、選手を複数の発達段階にわたって長く追うことで代表選抜を慎重に行う、としている
+
+- 参照（追記分）: KNVB公式「Jeugdplan Nederland Meiden voorportaal nationale selecties」、https://www.knvb.nl/node/48232 、2026-12-19取得

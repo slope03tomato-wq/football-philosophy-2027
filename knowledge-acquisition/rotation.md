@@ -2586,3 +2586,5 @@
 | 2026-12-19 | 001 スペイン（13巡目） | 00-foundations/spain-capture-starts-with-regions.md | スペイン語資料: 早期捕捉と段階構造 |
 
 | 2026-12-19 | 002 ドイツ（13巡目） | 00-foundations/germany-bases-and-one-tournament.md | ドイツ語資料: 拠点網と選抜大会の漏斗 |
+
+| 2026-12-19 | 003 オランダ（13巡目） | 00-foundations/netherlands-otm-regional-route-potential.md（追記統合） | オランダ語資料: OTMは12巡目で既出のため新規ノートを作らず、JPN時代の3地域専任体制と作り替えの内部議論を追記 |
