@@ -2596,3 +2596,5 @@
 | 2026-12-19 | 006 フランス（13巡目） | 00-foundations/france-age-band-moves-down.md | フランス語資料: 年齢帯の再配置と選抜の漏斗 |
 
 | 2026-12-19 | 007 ポルトガル（13巡目） | 00-foundations/portugal-centres-report-monthly.md | ポルトガル語資料: 地域センターと月次報告 |
+
+| 2026-12-19 | 008 ブラジル（13巡目） | 00-foundations/brazil-federation-funds-state-tournaments.md | ポルトガル語資料: 州大会への資金と混合の規則化 |

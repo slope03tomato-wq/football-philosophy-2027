@@ -1080,6 +1080,7 @@
 | [portugal-centres-report-monthly.md](portugal-centres-report-monthly.md) | 地域センターは、月次報告で学ぶ | 12〜17歳の地域センター20か所はクラブ訓練への週1回追加型で、各センターの月次技術報告が学びを持ち越す。競争の無い地域にはU-15選手権を新設（ポルトガル語資料、13巡目） |
 | [brazil-cbf-licence-ladder-scope.md](brazil-cbf-licence-ladder-scope.md) | ライセンスは、指導できる舞台の範囲で階段を切る | CBFアカデミーの4段（C210時間＝U-11まで／B260時間＝U-12〜U-17／A330時間＝U-20と州・セリエC/D、A/Bではアシスタント／PRO450時間）は指導可能範囲と結びつき、全段が半対面＋修了課題で構成される形を置く（ポルトガル語資料、11巡目深掘り） |
 | [brazil-licensing-rises-gradually.md](brazil-licensing-rises-gradually.md) | ライセンスは、毎年少しずつ上がる規則の冊子である | パウリスタ女子のライセンシングは推奨→要求の格上げを年度ごとに進め、専門職配置や全試合VARを階段の上に置き、参加数を絞っても外れたクラブへの支援は続けると明言する（ポルトガル語資料、12巡目） |
+| [brazil-federation-funds-state-tournaments.md](brazil-federation-funds-state-tournaments.md) | 連盟が買うのは、州大会である | CBFは27州連盟の女子育成大会（U-15・U-17、U-20追加）に資金を出し優勝に全国枠を結びつけ、混合サッカーと年齢特例を規則化。試合数は5年で398→712（ポルトガル語資料、13巡目） |
 | [argentina-atfa-three-year-career.md](argentina-atfa-three-year-career.md) | ライセンスは、3年間の学位課程の中に段ごとに埋め込む | ATFAの監督課程は3年間の中にC（120時間）／B（180時間）／A（240時間）／PRO（300時間）を段ごとに埋め込み、各段が中間修了証として独立し指導可能範囲が広がる形を置く（スペイン語資料、11巡目深掘り） |
 | [argentina-inverted-pyramid-staggered.md](argentina-inverted-pyramid-staggered.md) | 土台がない国は、上から段階的に作る | AFAはプロ化から始め、年代別チーム設置とプロ契約数の義務を年次とディビジョンの時間差つきで降ろす「逆ピラミッド」を採り、最下層のU-12大会には全員の出場時間保証を埋め込む（スペイン語資料、12巡目） |
 | [belgium-initiator-uefa-c-at-clubs.md](belgium-initiator-uefa-c-at-clubs.md) | 最初の資格は、クラブのグラウンドで取る | Initiator/UEFA C（全60.5時間・13回夜間・4モジュール）は連盟施設でなく地元クラブを会場に開かれ、実習10時間は自分の選んだクラブでポートフォリオ評価とする形を置く（オランダ語資料、11巡目深掘り） |
