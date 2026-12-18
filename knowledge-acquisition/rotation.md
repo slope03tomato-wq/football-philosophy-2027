@@ -2744,3 +2744,5 @@
 | 2026-12-19 | 080 ガーナ（13巡目） | 00-foundations/ghana-developmental-national-teams.md | 英語資料: 育成の代表という層 |
 
 | 2026-12-19 | 081 カメルーン（13巡目） | 00-foundations/cameroon-full-boarding-selection.md | フランス語資料: 全寮制の引き受け |
+
+| 2026-12-19 | 082 西アフリカ仏語圏（13巡目） | 00-foundations/senegal-roadmap-with-a-budget.md | フランス語資料: 金額つきロードマップ |
