@@ -1281,3 +1281,5 @@
 | [training-wall-pass-rescue-hobbit.md](training-wall-pass-rescue-hobbit.md) | 壁パスの救出 | 壁パスで抜かれた守備者は端のゾーンへ。復帰は仲間とのコンビネーション成立が条件（YouTube・Hobbit Footballのドリル／FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-set-piece-session-easy2coach.md](training-set-piece-session-easy2coach.md) | セットプレー専用セッションの設計 | 交互実行と「整列が遅ければ即蹴ってよい」で待ち時間を消し、締めのゲームでは全てのアウトをセットプレーに変える90分（Vimeo・easy2coachのドリル解説、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-defending-set-pieces-mooc.md](training-defending-set-pieces-mooc.md) | セットプレーを一緒に守る | 守り方はマンマーク／ゾーン／混合の比較から選び、実行前の4つの問いで担当を固定、実行中は決め言葉だけ（YouTube・MOOCコースのテキスト、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-youth-microcycle-fsi.md](training-youth-microcycle-fsi.md) | 育成年代のマイクロサイクル | 回復48〜72時間を前提に回復／負荷／調整の3ブロック。負荷は試合比％の尺度で数え、セッションの種類は1人あたりの広さで切り替える（FSI／Olivaresの講義記事、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-week-planning-mooc.md](training-week-planning-mooc.md) | 現実的な練習週の計画 | 制約を動かせない／調整できる／捨てられるの3層に先に分け、週目標は観察された問題1つから観察可能な文で書く（YouTube・MOOCコースのテキスト、2026-12-18動画サイト調査・第2ラウンド） | 1 |
