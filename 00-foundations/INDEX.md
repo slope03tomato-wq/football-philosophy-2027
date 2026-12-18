@@ -1211,3 +1211,5 @@
 | [training-finishing-zone-coordination-barca.md](training-finishing-zone-coordination-barca.md) | フィニッシュゾーンでの移動の連携 | 決められたコースでなく味方の動きを見て動く。GKなし＋マネキンから始め、基準ができたらGKを足す（YouTube・バルセロナの動画の仏語解説、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-season-testing-battery.md](training-season-testing-battery.md) | シーズンを通じたテストバッテリー | 医療IDと等速性測定、速度・持久テストを準備期開始→終了→中盤→終了と繰り返して個別化する（Dailymotion・仏3クラブの映像の仏語解説、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-coerver-session-lamasia.md](training-coerver-session-lamasia.md) | クーバー式セッションの構成要素 | 1人1球の個人技術→フィニッシュとスピード→テニスボール→5対5+5保持の積み上げ（YouTube・ラ・マシアの動画の仏語解説、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-circuit-with-ball-fcv.md](training-circuit-with-ball-fcv.md) | ボールつきサーキットトレーニング | 足さばき＋落とし20秒／20秒×6、ラダー＋落としは変数設計が本体。クッション使用への批判も併記（YouTube・仏語解説、2026-12-18動画サイト調査・三巡目） | 1 |
+| [principles-collective-intelligence-sacchi-gourcuff.md](principles-collective-intelligence-sacchi-gourcuff.md) | 集団の知性 | 全体は個人の総和を超える。ゾーン守備は頭脳を使う守備で、コーチはオーケストラの指揮者（Dailymotion・ドキュメンタリーの仏語解説、2026-12-18動画サイト調査・三巡目） | 1 |
