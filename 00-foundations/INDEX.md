@@ -1176,6 +1176,7 @@
 | [portugal-observation-as-a-public-act.md](portugal-observation-as-a-public-act.md) | 観察練習という公の儀式 | リスボンの地区選抜は招集をクラブ別に公表し、怪我人も医療部門の観察のために出席する。FIFAとFPFの視察も受ける（ポルトガル語資料、14巡目） |
 | [italy-selections-named-for-the-land.md](italy-selections-named-for-the-land.md) | 地域選抜には、その土地の歴史の名をつける | FIGCのCalcio+は18の地域選抜を土地の物語で編み、U-17招集の97%が経路を通過。代表外の選手への網もある（イタリア語資料、14巡目） |
 | [france-poles-move-down-an-age.md](france-poles-move-down-an-age.md) | 女子の拠点は、高校から中学へ下りる | FFFの8つの女子ポール・エスポワールは16〜18歳から13〜15歳へ移行し男子と同じ階段に。週末は家族へ帰る三重のプロジェクト（フランス語資料、14巡目） |
+| [brazil-federation-funds-the-states.md](brazil-federation-funds-the-states.md) | 連盟が、27州すべての州大会にお金を出す | CBFは2024年から全27州の女子ユース州大会に資金を出し、州王者を全国大会へつなぐ。カレンダーは代表と噛み合う（ポルトガル語資料、14巡目） |
 | [finland-design-the-starting-phase.md](finland-design-the-starting-phase.md) | 始める段階を、特別な設計にする | SPLのスーパーヒーローの道は少女の開始段階専用の設計。並ばせない練習と成功体験、女性指導者の増加を試行の参加条件に。リーグ名は性別を特定しない全国リーグへ（フィンランド語資料、13巡目） |
 | [canada-fr-sport-etudes-thirty-places.md](canada-fr-sport-etudes-thirty-places.md) | 午前は学校、午後は訓練 | ケベックのPEFは最大30人のスポーツ・エチュード（午前学校・午後週5訓練、専門職つき）。2023年にCFモントリオールが技術運営を引き継ぎリーグとカップの2冠（フランス語資料、13巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |

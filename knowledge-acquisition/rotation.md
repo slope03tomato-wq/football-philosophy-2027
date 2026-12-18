@@ -2790,3 +2790,5 @@
 | 2026-12-19 | 005 イタリア（14巡目） | 00-foundations/italy-selections-named-for-the-land.md | イタリア語資料: 土地の名の選抜 |
 
 | 2026-12-19 | 006 フランス（14巡目） | 00-foundations/france-poles-move-down-an-age.md | フランス語資料: 年齢の作り替え |
+
+| 2026-12-19 | 008 ブラジル（14巡目） | 00-foundations/brazil-federation-funds-the-states.md | ポルトガル語資料: 州大会への資金提供 |
