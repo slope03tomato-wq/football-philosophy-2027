@@ -1159,3 +1159,4 @@
 | [training-nonstop-diamond-rondo.md](training-nonstop-diamond-rondo.md) | ノンストップ・ダイヤモンドロンド | 全員がパスに追随して回転し続けるウォームアップで10分100タッチ超と「受ける前に2回見る」を両立。タッチ制限はゾーン別に5段階で上げる（YouTube・Soccer Exercises動画の概要欄、2026-12-18動画サイト調査） | 1 |
 | [training-rondo-with-finishing.md](training-rondo-with-finishing.md) | ロンド＋フィニッシュ | 8本のパス完了でシュート権が開く2面競争形式。守備者のプレス範囲をロンド内に限定し、保持に「決めるための準備」という目的を持たせる（YouTube・Once Sport Analyser動画の概要欄、2026-12-18動画サイト調査） | 1 |
 | [training-week-split-by-theme.md](training-week-split-by-theme.md) | 練習は「決断」を目的に選ぶ | メニューは「選手に何を選ばせたいか」で選び、保持系6課題を保持の日／出口と仕上げの日に分けて週へ配置する（YouTube・Coaching Fútbol動画の解説経由、2026-12-18動画サイト調査） | 1 |
+| [training-rondo-direction-pizarra.md](training-rondo-direction-pizarra.md) | ロンドの指揮 | 難易度が合わないときは選手の態度でなく空間を変える。ルールはタッチ・得点・交代の3種まで、シリーズは2〜3分＋短休憩（TikTok発信者Pizarra y Golの公式ガイドを代替入口に使用、2026-12-18動画サイト調査） | 1 |
