@@ -1094,3 +1094,4 @@
 | [serbia-renewal-seminar-or-no-permit.md](serbia-renewal-seminar-or-no-permit.md) | 更新セミナーに出なければ、来季の労働許可は出ない | FSSの更新は地域センターの2日間セミナーへの出席が条件で、未更新では翌シーズンの労働許可が出ず、費用は段別（A30,000／B15,000／C10,000ディナール）、アマチュア水準は地域センターへ委譲する形を置く（セルビア語資料、11巡目深掘り） |
 | [bosnia-two-windows-full-attendance.md](bosnia-two-windows-full-attendance.md) | 更新の窓は、年4回から2回へ絞る | NS/FS BiHの更新は15時間・2日間セミナーへの100%出席が条件で、応答が薄い時期を切って年2回へ集約し事前申込不要・当日受付とし、国内C→UEFA C適応では最低6か月の実務を条件にする形を置く（ボスニア語資料、11巡目深掘り） |
 | [montenegro-one-season-work-licence.md](montenegro-one-season-work-licence.md) | 労働ライセンスは、1シーズンだけの身分証 | FSCGはディプロマと労働許可を分け、許可は1シーズン有効のCOMETデータ入りIDカード、二重登録禁止、Pro入学はA試験8以上等の追加基準で落とす形を置く（モンテネグロ語資料、11巡目深掘り） |
+| [north-macedonia-forum-split-by-licence-online-double.md](north-macedonia-forum-split-by-licence-online-double.md) | 更新フォーラムは、ライセンス別に日を分ける | FFMの継続教育フォーラムは段別に日を分け外国人講師を置き、国内者は対面義務・国外者は同時刻Zoom義務でオンライン参加費は対面より高い（Proは2倍）形を置く（マケドニア語資料、11巡目深掘り） |
