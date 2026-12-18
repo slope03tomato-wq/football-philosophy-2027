@@ -2518,3 +2518,5 @@
 | 2026-12-19 | 065 バングラデシュ（12巡目） | 00-foundations/bangladesh-pool-system-security-deposit.md | ベンガル語資料: 選手配分の設計と保証金による選手保護 |
 
 | 2026-12-19 | 066 イラン（12巡目） | 00-foundations/iran-big-clubs-womens-derby.md | ペルシア語資料: 大クラブの義務化と可視性の接続 |
+
+| 2026-12-19 | 067 湾岸アラブ（12巡目） | 00-foundations/saudi-club-support-like-licensing.md | 英語資料（AFC公式・報道）: 条件つきクラブ支援と地域センター。アラビア語の一次資料は次巡で補う |
