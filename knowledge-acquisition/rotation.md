@@ -2420,3 +2420,5 @@
 | 2026-12-18 | 016 オーストリア（12巡目） | 00-foundations/austria-national-centre-fifty.md | ドイツ語資料（UEFA公式）: 小国の頂点設計として単一国立センターへの集中を選ぶ判断と、階段の接続 |
 
 | 2026-12-18 | 017 スイス／ドイツ語（12巡目） | 00-foundations/switzerland-legacy-double-every-role.md | ドイツ語資料（UEFA公式ほか）: 大会レガシーを層別の倍増目標と道具で実施計画化する設計 |
+
+| 2026-12-18 | 018 スイス／フランス語（12巡目） | 00-foundations/switzerland-fr-honeyball-three-phases.md | フランス語資料（Foot Romand）: レガシーの地域実施を3段階で運ぶ設計と先行者への還元 |
