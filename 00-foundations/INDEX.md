@@ -1144,3 +1144,4 @@
 | [south-africa-mandate-after-return.md](south-africa-mandate-after-return.md) | 条約へ戻ってから、義務化する | 南アフリカは2015〜2024年にCAF条約の外でA・B課程を開けず、2024年の復帰と課程再開（課程数+40〜45%、教育者105人の棚卸し）を経て2024/25から全ディビジョンへベンチ基準を実装（プロはA／B、下位はC）。Proは2027年の自国開催を準備中（英語資料、11巡目深掘り） |
 | [south-africa-ladder-days-and-waits.md](south-africa-ladder-days-and-waits.md) | 階段は、日数と待ち時間でできている | 南アフリカの階段はD5日・C10日・B20日・A30日・Pro70日、CはD取得後8か月の保持と活動報告書が条件、D／Cは若年層向けでB以降は19歳以上、最高リーグ5年以上の元プロは入門免除。現地言語の一次資料は本巡未達で英語資料により作成（11巡目深掘り） |
 | [malawi-a-returns-after-ten-years.md](malawi-a-returns-after-ten-years.md) | A課程が、10年ぶりに戻る | マラウイはCAF A課程が2016年以来10年ぶりに再開（25人・女性4人、マニュアルは国内開発でFIFA認定）。課程が無い間は最低資格をBに据え置き、2027年6月の修了を待ってトップリーグの最低資格をAへ引き上げる順序（英語資料、11巡目深掘り） |
+| [madagascar-only-approved-courses-count.md](madagascar-only-approved-courses-count.md) | 承認されていない課程は、数えない | FMFは連盟ライセンスをうたう未承認研修へ公式に注意喚起し、研修と発行にはFMF・FIFA・CAFの事前承認が必須と明示。正規のC課程は地域リーグへ出張して継続開催（アツィナナナ回32人）（フランス語資料、11巡目深掘り） |
