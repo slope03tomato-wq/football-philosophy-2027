@@ -1293,3 +1293,5 @@
 | [training-annual-plan-easy2coach.md](training-annual-plan-easy2coach.md) | easy2coachの年間プラン構造 | 52週×週3セッション×4ドリルの格子に週テーマを1つ割り当て、各ドリルに時間・人数・指導点を必須化する（Vimeo連動easy2coach、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-design-cfa-d-license-bilibili.md](training-design-cfa-d-license-bilibili.md) | 2人のコンビネーション6型とターン7種 | ニ過一を6型、方向転換を7種に分類して指導言語を統一する。データ比較は同一相手に対してのみ（Bilibili・CFA D級講習ノート、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-session-architecture-coerver.md](training-session-architecture-coerver.md) | Coerverの90分セッション設計 | 時間を％で配分し（技術15・速度10・1対1 15・グループ25・ゲーム30・まとめ5）、全ドリルに難化の選択肢と宿題を用意する（Coerver公式プラン、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-gk-speed-fifa.md](training-gk-speed-fifa.md) | GKのスピード訓練 | 前足から踏み手を腰の高さに置く型を固定し、捕球・スローと一体化する。各ドリルに試合状況を対応させる（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-speed-order-instagram.md](training-speed-order-instagram.md) | 速度は疲れていないときに鍛える | 速度系は活性化の直後・新鮮なうちに置き、筋力と代謝系は後ろへ回す。有用スプリントは10〜30m、減速は3歩で踏む（Instagram・MVP Training、2026-12-18動画サイト調査・第2ラウンド） | 1 |
