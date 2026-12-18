@@ -2412,3 +2412,5 @@
 | 2026-12-18 | 012 クロアチア（12巡目） | 00-foundations/croatia-u13-pilot-competition.md | クロアチア資料（HNS公式の英語版）: 全国構造が無い年代にパイロット大会を置き、地域格差を可視化しながら接続を検証する進め方 |
 
 | 2026-12-18 | 013 デンマーク（12巡目） | 00-foundations/denmark-good-environment-six-advice.md | デンマーク語資料（DBU公式報告）: 環境の質を日常の配分と選手の影響力で測る6つの助言 |
+
+| 2026-12-18 | 014 ノルウェー（12巡目） | 00-foundations/norway-bespoke-girls-model-quotas.md | ノルウェー語資料（NFF公式）: 女子専用モデルの新設と、役職供給を数値目標で作る採用モデルの設計 |
