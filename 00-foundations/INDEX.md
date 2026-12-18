@@ -1124,3 +1124,4 @@
 | [bangladesh-refresher-revalidation-half-day.md](bangladesh-refresher-revalidation-half-day.md) | 維持は、半日の再検証で回る | BFFのリフレッシャーはレベル別に1日4時間で再認定・再登録・再検証を兼ね参加者の選定は連盟が単独で行う、Bは2部制（約5か月間隔）で費用も分割払い、進級には有効なライセンスが条件、BFFはAFC規約の最上位級会員（英語・ベンガル語資料、11巡目深掘り） |
 | [iran-dual-ladder-points-gate.md](iran-dual-ladder-points-gate.md) | 階段は二重で、門は点数表 | 国内学位（D・国内C 85時間・国内B）とアジア学位（B 21日・A 28日・プロ段階制）が並走し、実施は州協会、選別は州教育委員会のポイント評価、AFC Aの門には英語必須と連盟のポイント評価、推薦状は待ち年数を2年→1年へ縮める（ペルシア語資料、11巡目深掘り） |
 | [gulf-saudi-staff-licence-one-season.md](gulf-saudi-staff-licence-one-season.md) | ライセンスは1シーズンの就業許可 | 2026-27からの新枠組みはポスト別最低資格（ヘッドPro／アシスタントA／GK B／アナリスト専門資格）、有効期間1シーズン、MySAFF認定、サウジ人アシスタント必須と下位リーグの自国ヘッド義務でスタッフ編成を規程にし、供給はC課程12都市316人とPro課程24人の実地・課題制で回す（アラビア語資料、11巡目深掘り） |
+| [jordan-from-student-to-issuer.md](jordan-from-student-to-issuer.md) | 受ける側から、出す側へ | AFCからA課程の開催・最終評価・証明書発行のライセンスを受け、講師陣は未取得国で教える大陸認定を取得。登録は電子プラットフォームへ寄せ、2026年12月には講師2人がFIFA Coach Educator Diplomaを取得（アラビア語資料、11巡目深掘り） |
