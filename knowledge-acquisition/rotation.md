@@ -2780,3 +2780,5 @@
 | 2026-12-19 | 098 グリーンランド（13巡目） | 00-foundations/greenland-strategy-without-membership.md（追記統合） | デンマーク語検索経由の英語資料: CONCACAF申請の却下を確認 |
 
 | 2026-12-19 | 001 スペイン（14巡目） | 00-foundations/spain-watched-from-twelve.md | スペイン語資料: 競争前の2年 |
+
+| 2026-12-19 | 002 ポルトガル（14巡目） | 00-foundations/portugal-observation-as-a-public-act.md | ポルトガル語資料: 公の観察練習 |

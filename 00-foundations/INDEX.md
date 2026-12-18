@@ -1173,6 +1173,7 @@
 | [jamaica-the-missing-u20-layer.md](jamaica-the-missing-u20-layer.md) | U-20の層がないと、代表は細る | 女子フル代表監督がU-20プログラムの不在を名指しし、ウィンドウ外の大会とプールの厚さで語った（英語資料、13巡目） |
 | [haiti-the-academy-that-closed.md](haiti-the-academy-that-closed.md) | 寮制アカデミーは黄金世代を作り、そして閉じた | Camp Nousの集中モデルはW杯世代を生んだが2021年に閉鎖。安全の失敗と、検出選手権からの再建（フランス語・スペイン語資料、13巡目） |
 | [spain-watched-from-twelve.md](spain-watched-from-twelve.md) | 選抜はU-15から、観察はU-12から | RFEFの特定は自治州選手権と地域スカウトの目で回り、競争前の2年で選手を直接知る。監督が替わっても水準は落ちない（スペイン語資料、14巡目） |
+| [portugal-observation-as-a-public-act.md](portugal-observation-as-a-public-act.md) | 観察練習という公の儀式 | リスボンの地区選抜は招集をクラブ別に公表し、怪我人も医療部門の観察のために出席する。FIFAとFPFの視察も受ける（ポルトガル語資料、14巡目） |
 | [finland-design-the-starting-phase.md](finland-design-the-starting-phase.md) | 始める段階を、特別な設計にする | SPLのスーパーヒーローの道は少女の開始段階専用の設計。並ばせない練習と成功体験、女性指導者の増加を試行の参加条件に。リーグ名は性別を特定しない全国リーグへ（フィンランド語資料、13巡目） |
 | [canada-fr-sport-etudes-thirty-places.md](canada-fr-sport-etudes-thirty-places.md) | 午前は学校、午後は訓練 | ケベックのPEFは最大30人のスポーツ・エチュード（午前学校・午後週5訓練、専門職つき）。2023年にCFモントリオールが技術運営を引き継ぎリーグとカップの2冠（フランス語資料、13巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
