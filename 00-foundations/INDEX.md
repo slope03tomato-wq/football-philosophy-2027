@@ -1298,3 +1298,4 @@
 | [training-pressing-cover-mooc.md](training-pressing-cover-mooc.md) | プレスを背後の守備と一緒に設計する | 圧力・カバー・深さの3つの仕事を同時に成立させるチームの決定としてプレスを設計する（YouTube教材MOOC、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-transitions-small-games-mooc.md](training-transitions-small-games-mooc.md) | トランジションを小さなゲームで設計する | 判断モデル（気づく→知覚→確保→選ぶ→確認）で捉え、レバーは大きさ・ゴール配置・中立選手の3つ、1回に1つだけ変える（YouTube教材MOOC、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-guingamp-u19-dailymotion.md](training-guingamp-u19-dailymotion.md) | ギャンガンU19のセッション運営 | 3グループに分け保持と相手なしの攻撃型反復を並行させ、最後に選手が感想を言語化する（Dailymotion・EAG TV、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-youth-series-knvb-rinus.md](training-youth-series-knvb-rinus.md) | KNVB Rinusの年代別シリーズ | 年代ごとに学ぶ段階を1文で固定し、8週を攻撃・守備・トランジションのテーマで回す。セッションは遊びの導入から7対7で締める（KNVB Rinus、2026-12-18動画サイト調査・第2ラウンド） | 1 |
