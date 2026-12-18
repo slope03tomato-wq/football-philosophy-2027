@@ -1122,6 +1122,7 @@
 | [hungary-credits-without-exam.md](hungary-credits-without-exam.md) | 点数は残し、試験は捨てる | MLSZは更新のeラーニング試験を廃止しクレジットだけを門に残し（A／B 35点・PRO／Elite Youth A 45点）、クレジット制で増えた負担に配慮してカード料金を引き下げた形を置く。数値は理事会決定のクラブ転載に基づき現行規則は未確認と明記（ハンガリー語資料、11巡目深掘り） |
 | [hungary-obliged-junior-womens-teams.md](hungary-obliged-junior-womens-teams.md) | 女子チームは、男子クラブへの義務で作る | MLSZは男子1・2部クラブにU-16／U-19女子チームを義務づけ、学校プログラムでは各学校に有資格教師2人を残す形を置く（ハンガリー語資料、12巡目） |
 | [greece-renewal-schools-online-15-hours.md](greece-renewal-schools-online-15-hours.md) | 更新は、15時間のオンライン学校で回す | EPOの更新は活動の積み上げでなく連盟が開く15時間のオンライン更新学校の修了が単位で、登録は本人が連盟へ直接、新身分証は地域協会へ配送、対象は失効者とProから段階分けする形を置く（ギリシャ語資料、11巡目深掘り） |
+| [greece-first-u15-championship.md](greece-first-u15-championship.md) | 戦略の要石は、初のU-15全国選手権 | EPOはFIFAの支援で女子戦略を立ち上げ、要石として史上初のU-15女子全国選手権（FIFA Forward資金）を創設した形を置く（ギリシャ語資料、12巡目） |
 | [turkey-reality-based-candidate-centred.md](turkey-reality-based-candidate-centred.md) | 現実基盤・流れるゲーム・候補者中心 | TFFの2020年刷新が全プログラムの原則を現実基盤・流れるゲーム・候補者中心の3語に置き、評価を過程評価へ移し、UEFA課程の段階間に最低1か月のクラブ実習を全員に義務化した形を置く（トルコ語資料、11巡目深掘り） |
 | [serbia-renewal-seminar-or-no-permit.md](serbia-renewal-seminar-or-no-permit.md) | 更新セミナーに出なければ、来季の労働許可は出ない | FSSの更新は地域センターの2日間セミナーへの出席が条件で、未更新では翌シーズンの労働許可が出ず、費用は段別（A30,000／B15,000／C10,000ディナール）、アマチュア水準は地域センターへ委譲する形を置く（セルビア語資料、11巡目深掘り） |
 | [bosnia-two-windows-full-attendance.md](bosnia-two-windows-full-attendance.md) | 更新の窓は、年4回から2回へ絞る | NS/FS BiHの更新は15時間・2日間セミナーへの100%出席が条件で、応答が薄い時期を切って年2回へ集約し事前申込不要・当日受付とし、国内C→UEFA C適応では最低6か月の実務を条件にする形を置く（ボスニア語資料、11巡目深掘り） |
