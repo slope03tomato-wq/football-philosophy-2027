@@ -2656,3 +2656,5 @@
 | 2026-12-19 | 036 ボスニア・ヘルツェゴビナ（13巡目） | 00-foundations/bosnia-strategy-written-with-uefa.md | ボスニア語資料: 外部の伴走で書く戦略 |
 
 | 2026-12-19 | 037 モンテネグロ（13巡目） | 00-foundations/montenegro-rulebook-as-curriculum.md | モンテネグロ語資料: 規則が教材になる育成リーグ |
+
+| 2026-12-19 | 038 北マケドニア（13巡目） | 00-foundations/north-macedonia-player-coach-transmission.md | マケドニア語資料: 伝達を人の形にする |
