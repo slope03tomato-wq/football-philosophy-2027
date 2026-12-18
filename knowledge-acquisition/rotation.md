@@ -2516,3 +2516,5 @@
 | 2026-12-19 | 064 インド（地域言語）（12巡目） | 00-foundations/india-bengal-village-academies.md | ベンガル語圏資料（報道）: 村の草の根アカデミーと試合数への接続 |
 
 | 2026-12-19 | 065 バングラデシュ（12巡目） | 00-foundations/bangladesh-pool-system-security-deposit.md | ベンガル語資料: 選手配分の設計と保証金による選手保護 |
+
+| 2026-12-19 | 066 イラン（12巡目） | 00-foundations/iran-big-clubs-womens-derby.md | ペルシア語資料: 大クラブの義務化と可視性の接続 |

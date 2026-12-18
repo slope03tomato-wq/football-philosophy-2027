@@ -1188,6 +1188,7 @@
 | [bangladesh-refresher-revalidation-half-day.md](bangladesh-refresher-revalidation-half-day.md) | 維持は、半日の再検証で回る | BFFのリフレッシャーはレベル別に1日4時間で再認定・再登録・再検証を兼ね参加者の選定は連盟が単独で行う、Bは2部制（約5か月間隔）で費用も分割払い、進級には有効なライセンスが条件、BFFはAFC規約の最上位級会員（英語・ベンガル語資料、11巡目深掘り） |
 | [bangladesh-pool-system-security-deposit.md](bangladesh-pool-system-security-deposit.md) | 競争を保つために、選手を分けて配る | BFF女子リーグは選手をA・B・Cの3区分で分散させるプール方式と、新規クラブの200万タカ保証金（未払い時の立て替え原資）を置き、委員長は方式への留保を公言する形を置く（ベンガル語資料、12巡目） |
 | [iran-dual-ladder-points-gate.md](iran-dual-ladder-points-gate.md) | 階段は二重で、門は点数表 | 国内学位（D・国内C 85時間・国内B）とアジア学位（B 21日・A 28日・プロ段階制）が並走し、実施は州協会、選別は州教育委員会のポイント評価、AFC Aの門には英語必須と連盟のポイント評価、推薦状は待ち年数を2年→1年へ縮める（ペルシア語資料、11巡目深掘り） |
+| [iran-big-clubs-womens-derby.md](iran-big-clubs-womens-derby.md) | 大きなクラブを女子リーグへ連れてくる | FFIRI理事会がプレミアリーグクラブの女子・ユース保有を決議し、エステグラルとペルセポリスを女子リーグへ入れて女子ダービーを狙う形、女子担当副会長の4年戦略を置く（ペルシア語資料、12巡目） |
 | [gulf-saudi-staff-licence-one-season.md](gulf-saudi-staff-licence-one-season.md) | ライセンスは1シーズンの就業許可 | 2026-27からの新枠組みはポスト別最低資格（ヘッドPro／アシスタントA／GK B／アナリスト専門資格）、有効期間1シーズン、MySAFF認定、サウジ人アシスタント必須と下位リーグの自国ヘッド義務でスタッフ編成を規程にし、供給はC課程12都市316人とPro課程24人の実地・課題制で回す（アラビア語資料、11巡目深掘り） |
 | [jordan-from-student-to-issuer.md](jordan-from-student-to-issuer.md) | 受ける側から、出す側へ | AFCからA課程の開催・最終評価・証明書発行のライセンスを受け、講師陣は未取得国で教える大陸認定を取得。登録は電子プラットフォームへ寄せ、2026年12月には講師2人がFIFA Coach Educator Diplomaを取得（アラビア語資料、11巡目深掘り） |
 | [egypt-course-map-one-year.md](egypt-course-map-one-year.md) | 1年の課程地図 | 実績はC14課程（県へ分散）・B5課程（地方都市）・A4課程（代表センターへ集中）・初のPRO26人（約1年）、Aは6か月280時間・各25人、就業要件は部とポスト別、費用と供給計画値も公表される漏斗形（アラビア語資料、11巡目深掘り） |
