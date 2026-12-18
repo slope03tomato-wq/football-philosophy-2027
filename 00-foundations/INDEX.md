@@ -1301,3 +1301,6 @@
 | [training-youth-series-knvb-rinus.md](training-youth-series-knvb-rinus.md) | KNVB Rinusの年代別シリーズ | 年代ごとに学ぶ段階を1文で固定し、8週を攻撃・守備・トランジションのテーマで回す。セッションは遊びの導入から7対7で締める（KNVB Rinus、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-six-week-programme-fa.md](training-six-week-programme-fa.md) | FAの6週間セッションプログラム | 1テーマを6週で段階化（読み取り→デュエル→少人数→ゲーム週）し、難易度はSTEPで調整する（YouTube・England Football Learning、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-session-delivery-temisan-x.md](training-session-delivery-temisan-x.md) | セッション運営の13の要点 | 説明は30〜45秒、止めすぎず観察を先に置き、ボール時間70%を守る（Xスレッド・元PLアカデミーコーチ、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-nec-442-central-fifa.md](training-nec-442-central-fifa.md) | 中央を守る4-4-2の段階的構築 | 2-2-2から11対11へ段階化し、前線2人は寄せと中央遮蔽を交代する。寄せは曲線で外へ追い出す（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-counter-pressing-fifa.md](training-counter-pressing-fifa.md) | カウンタープレスのセッション | ロスト直後の第一優先は中央を守ること。最も近い選手が即プレスし、奪い返しは5秒を目安にエリアへ集まる（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-finishing-confidence-fifa.md](training-finishing-confidence-fifa.md) | フィニッシュのセッション設計 | 認知の準備（自分の最高のゴールを語る）から始め、得点の種類への点差で多様な決め方と作る側の判断を奨励する（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
