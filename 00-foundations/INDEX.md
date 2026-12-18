@@ -1087,6 +1087,7 @@
 | [belgium-initiator-uefa-c-at-clubs.md](belgium-initiator-uefa-c-at-clubs.md) | 最初の資格は、クラブのグラウンドで取る | Initiator/UEFA C（全60.5時間・13回夜間・4モジュール）は連盟施設でなく地元クラブを会場に開かれ、実習10時間は自分の選んだクラブでポートフォリオ評価とする形を置く（オランダ語資料、11巡目深掘り） |
 | [belgium-francophone-poles-perfectionnement.md](belgium-francophone-poles-perfectionnement.md) | 連盟は、クラブの外にもう一つの練習場を持つ | FFAのPôles PerfectionnementはU10・U11の700人超へ6県分散の追加練習層を連盟直営で置き、GK専用プログラムとフェーズ制登録を併設する形を置く（フランス語資料、11巡目深掘り） |
 | [belgium-believe-achieve-joint-strategy.md](belgium-believe-achieve-joint-strategy.md) | 女子戦略は、言語圏の連盟が連名で持つ | RBFA・Pro League・両言語圏連盟の4者が連名で持つ「Believe and Achieve」は年10%増の階段と順位目標を数値で置き、クラブ伴走者・アンバサダーとhigh potentialの個別追跡を備える（英語・フランス語資料、12巡目） |
+| [belgium-ambassadors-ask-why-they-quit.md](belgium-ambassadors-ask-why-they-quit.md) | 大使は、辞める理由を聞きに行く | フランデレンのフットバリスタ大使（30〜40人）は少女の歩みに伴走し、離脱の理由を調査して仕組みの修正に使う。入口は学校の物語仕立ての入門、対象は選手・指導者・審判の3役（オランダ語資料、13巡目） |
 | [belgium-fr-fpj-invitation-for-all.md](belgium-fr-fpj-invitation-for-all.md) | 発掘の入口は、全員への招待状である | ACFFのFPJは対象学年の全選手へ郵便で招待を送り、州→州間→全国検出の階段をクラブ所属のまま上がる補完的育成として設計する（フランス語資料、12巡目） |
 | [croatia-dinamo-capellas-system-2030.md](croatia-dinamo-capellas-system-2030.md) | 誰もシステムの上に立たない | ディナモ・ザグレブの2030年計画はU7〜トップを1方法論でつなぎ、自前50%目標・年代別の課題配分・喪失後5秒・ポジション別プロフィールを置く（クロアチア語資料、11巡目深掘り） |
 | [croatia-u13-pilot-competition.md](croatia-u13-pilot-competition.md) | 全国大会は、まず試行として作る | HNSは女子U-13の全国大会をパイロットとして設計し、地域予選→全国決勝でクラブ・地域センター・国の発掘を接続し、形式は発達優先（試合数・環境・継続）に置く（英語資料＝連盟公式の英語版、12巡目） |

@@ -2600,3 +2600,5 @@
 | 2026-12-19 | 008 ブラジル（13巡目） | 00-foundations/brazil-federation-funds-state-tournaments.md | ポルトガル語資料: 州大会への資金と混合の規則化 |
 
 | 2026-12-19 | 009 アルゼンチン（13巡目） | 00-foundations/argentina-u12-on-weekdays.md | スペイン語資料: U-12公式化と平日開催の設計 |
+
+| 2026-12-19 | 010 ベルギー（オランダ語）（13巡目） | 00-foundations/belgium-ambassadors-ask-why-they-quit.md | オランダ語資料: 大使制度と離脱調査 |
