@@ -1262,3 +1262,7 @@
 | [training-combination-play-fff.md](training-combination-play-fff.md) | コンビネーションプレーのセッション | 高いサポートとのワンツーは2点。得点規則が狙う関係を運ぶ（Facebook・FFFフランスU17の動画要約、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-four-station-shooting-easy2coach.md](training-four-station-shooting-easy2coach.md) | 4ステーション同時シュート | 合図で4人が同時に動き、打った2人が走路を交差してクロスを受ける。オフサイド指導は最終ラインの高さに立つ（Vimeo・easy2coach週プラン、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-nine-principles-osku.md](training-nine-principles-osku.md) | 選手を形作る9つの原則 | 前方への心構えから勝ちたい欲求まで。ドリル100個でなく明確な土台が要る（X・Coach Oskuのスレッド、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-press-and-cover-hobbit.md](training-press-and-cover-hobbit.md) | 1人がプレスし、1人がカバーする | カバーラインの規則が2対2を中央の2対1に変える。プレス役はカバーの側へ誘導して入る（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-one-goal-clear-out-hobbit.md](training-one-goal-clear-out-hobbit.md) | ゴールは1つだけ | 両チームが同じゴールを攻め、奪ったらまずラインの外へ出す。ファウルは自己申告（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-recovery-race-hobbit.md](training-recovery-race-hobbit.md) | リカバリー競争 | 守備者が自分のハンデ（後方1・3・5m）を自分で選び、得点は距離で変わる。行く先へ走り、数歩手前で減速する（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-passing-foundations-week-easy2coach.md](training-passing-foundations-week-easy2coach.md) | パスの基礎の週 | 遠い足=背後に相手、前足=空間あり。どの足へ出すかが情報を伝え、「回れ／落とせ」の声が裏付ける（Vimeo・easy2coach週プラン、2026-12-18動画サイト調査・三巡目） | 1 |
