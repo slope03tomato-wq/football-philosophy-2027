@@ -1102,6 +1102,7 @@
 | [switzerland-it-footeco-coeducation.md](switzerland-it-footeco-coeducation.md) | できる限り長く、男子と一緒に育てる | FooTeCo（U-12〜U-14）は才能ある少女を男子と共学で育て、身体で付いていけなくなれば1つ下の年代でもう1年続けられる。ビールの中心は連邦スポーツ局の医療支援を受ける（13巡目） |
 | [japan-cliff-at-junior-high.md](japan-cliff-at-junior-high.md) | 崖は、中学生年代にある | JFAはU-15の登録減少を受け皿の問題として扱い、全県コーディネーター、HER TEAM、つぼみプロジェクト（2年間の運営支援）でチーム創設を支援。国体部門と選手権代表制も崖対策（日本語資料、13巡目） |
 | [usa-every-talent-gets-scouted.md](usa-every-talent-gets-scouted.md) | すべての才能に、見られる機会を | 米国のタレントIDは目標を「すべての才能にスカウトされる機会」と置き、無料・1日・招待制のIDセンターを全国約320か所へ拡大。発達の非線形を哲学に明記（英語資料、13巡目） |
+| [canada-excel-more-sinclairs-by-design.md](canada-excel-more-sinclairs-by-design.md) | シンクレアを、設計で、もっと多く | 女子EXCELは4つの角と国際基準（コンピテンシー＋測定）で育成を標準化。地域センター→NDCがLeague1へ参戦し、核は新プロクラブへ移管（英語資料、13巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
 | [denmark-good-environment-six-advice.md](denmark-good-environment-six-advice.md) | 良い環境は、日常の配分で作る | DBUの4クラブ調査に基づく6つの助言は、心理的安全性を目標化し、練習時間・指導者・施設の配分で女子の優先を見える形にし、選手に実際の影響力を持たせることを環境の質の単位とする（デンマーク語資料、12巡目） |
 | [norway-grasrottreneren-four-age-parts.md](norway-grasrottreneren-four-age-parts.md) | 最初の資格は、担当する年代ごとに4つに割る | Grasrottrenerenは年代別4部分課程（15時間＋各20時間）に割り、単独では無期限・更新不要、4部完了でUEFA C（3年・更新16時間）、実技12時間は自チームで受講者3人以上と認定指導員と行う形を置く（ノルウェー語資料、11巡目深掘り） |
