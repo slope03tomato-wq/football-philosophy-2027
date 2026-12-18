@@ -1216,3 +1216,5 @@
 | [training-gk-flat-balls-dfb.md](training-gk-flat-balls-dfb.md) | GKの平らなボールの安全な受け方 | スクープ動作4局面（向く→下げる→手を出す→収める）と「1シリーズにフィードバックは1つ」（YouTube・DFBアカデミー教材のテキスト、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-6plus1-vs-3-easy2coach.md](training-6plus1-vs-3-easy2coach.md) | 6+1対3 | 保持側は中央へ通す回数を競い、守備側3人はカバーシャドウ／誘導／閉鎖の役割分担で挑む（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-possession-transfer-finalthird.md](training-possession-transfer-finalthird.md) | 5対5+5 ポゼッション・トランスファーゲーム | 5本つないだら反対側の組へ移して前進を模す。奪われたら即カウンタープレス（Facebook・Finalthirdの投稿要約、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-passing-warmup-rotation-easy2coach.md](training-passing-warmup-rotation-easy2coach.md) | ウォームアップとしてのパス回し | 7ステーション巡回に落としと走路への配球を埋め込み、遅く2タッチからワンタッチ＋速度へ（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-passing-in-threes-easy2coach.md](training-passing-in-threes-easy2coach.md) | 3人組パッシング | 中央の落としは斜めの角度・外側の足・一拍置いて追う。第3の男の最小形（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査・三巡目） | 1 |
