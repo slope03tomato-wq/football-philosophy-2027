@@ -2710,3 +2710,5 @@
 | 2026-12-19 | 063 インド（13巡目） | 00-foundations/india-academy-by-three-signatures.md | 英語資料（ヒンディー語検索経由）: 三者の契約のアカデミー |
 
 | 2026-12-19 | 064 インド（地域言語）（13巡目） | 00-foundations/kerala-run-it-through-the-clubs.md | マラヤーラム語検索経由の英語資料: 州の委託アカデミーと無料の教室 |
+
+| 2026-12-19 | 065 バングラデシュ（13巡目） | 00-foundations/bangladesh-the-camp-is-not-sustainable.md | ベンガル語資料: 合宿の限界を会長が公言 |

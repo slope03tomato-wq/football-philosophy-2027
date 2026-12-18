@@ -1139,6 +1139,7 @@
 | [philippines-one-pathway-for-the-diaspora.md](philippines-one-pathway-for-the-diaspora.md) | 在外の才能を、一つの経路へ | U-17を通年週5日に常設化し、国内と米国の二国でトライアウト。在外選手を一つの仕組み・一つの経路へ集める設計（英語資料、13巡目） |
 | [india-academy-by-three-signatures.md](india-academy-by-three-signatures.md) | アカデミーは、三者の契約で作る | 初のFIFA女子タレントアカデミーはFIFA・連盟・州政府の覚書で役割を分け、60人を男女同数・地元枠付きで寄宿育成。企業の寄宿制も並走（英語資料、13巡目） |
 | [kerala-run-it-through-the-clubs.md](kerala-run-it-through-the-clubs.md) | 運営は、クラブへ委託する | ケララ州は寄宿制3校のうち2校を女子用とし運営をプロクラブへ5年委託（到達点連動）。同じ州に2013年からの無料の教室も持続（英語資料・マラヤーラム語検索経由、13巡目） |
+| [bangladesh-the-camp-is-not-sustainable.md](bangladesh-the-camp-is-not-sustainable.md) | 合宿は、持続可能でない | アジア杯初出場の直後に会長が合宿制の限界と女子リーグ軽視の自認を公言。保護者の同意を制度化した寄宿の内側も記録（ベンガル語資料、13巡目） |
 | [finland-design-the-starting-phase.md](finland-design-the-starting-phase.md) | 始める段階を、特別な設計にする | SPLのスーパーヒーローの道は少女の開始段階専用の設計。並ばせない練習と成功体験、女性指導者の増加を試行の参加条件に。リーグ名は性別を特定しない全国リーグへ（フィンランド語資料、13巡目） |
 | [canada-fr-sport-etudes-thirty-places.md](canada-fr-sport-etudes-thirty-places.md) | 午前は学校、午後は訓練 | ケベックのPEFは最大30人のスポーツ・エチュード（午前学校・午後週5訓練、専門職つき）。2023年にCFモントリオールが技術運営を引き継ぎリーグとカップの2冠（フランス語資料、13巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
