@@ -2630,3 +2630,5 @@
 | 2026-12-19 | 023 カナダ（フランス語）（13巡目） | 00-foundations/canada-fr-sport-etudes-thirty-places.md | フランス語資料: スポーツ・エチュードと30人の枠 |
 
 | 2026-12-19 | 024 オーストラリア（13巡目） | 00-foundations/australia-id-beyond-the-cities.md | 英語資料: 発掘の地理的な偏りの解消 |
+
+| 2026-12-19 | 025 スコットランド（13巡目） | 00-foundations/scotland-centres-where-no-pathway.md | 英語資料: 経路の空白へ置くセンター |
