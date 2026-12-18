@@ -2470,3 +2470,5 @@
 | 2026-12-18 | 041 ルーマニア（12巡目） | 00-foundations/romania-prize-fund-rewards-development.md | ルーマニア語資料（報道・FRF公式）: 賞金の配分基準で育成を促す設計 |
 
 | 2026-12-18 | 042 ブルガリア（12巡目） | 00-foundations/bulgaria-licensing-embeds-development.md | ブルガリア語資料（BFU規則・UEFA公式）: ライセンス基準へ育成を埋め込む設計 |
+
+| 2026-12-19 | 043 ウクライナ（12巡目） | 00-foundations/ukraine-one-vertical-youth-teams.md | ウクライナ語資料（UAF公式ほか）: 年代別代表の垂直統合と移行の設計 |
