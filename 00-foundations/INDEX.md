@@ -1134,6 +1134,7 @@
 | [north-macedonia-forum-split-by-licence-online-double.md](north-macedonia-forum-split-by-licence-online-double.md) | 更新フォーラムは、ライセンス別に日を分ける | FFMの継続教育フォーラムは段別に日を分け外国人講師を置き、国内者は対面義務・国外者は同時刻Zoom義務でオンライン参加費は対面より高い（Proは2倍）形を置く（マケドニア語資料、11巡目深掘り） |
 | [north-macedonia-ten-festivals.md](north-macedonia-ten-festivals.md) | 入口は、全国を回る10回のフェスティバル | FFMはFIFA支援で8〜12歳の少女フェスティバルを2年で全国10回巡回させ、地元クラブを同席させ、23クラブ全てへ用具を寄付する形を置く（マケドニア語資料、12巡目） |
 | [bulgaria-licence-is-a-scope-table.md](bulgaria-licence-is-a-scope-table.md) | 資格は「就けるポストの表」でできている | BFS規程2025は段ごとに指導可能範囲を条文で切り（Bはエリートユース育成を除外、Aは2部監督まで）、国内BFS CとUEFA Cが併存し、プロは三者ライセンス契約（ブルガリア語資料、11巡目深掘り） |
+| [bulgaria-licensing-embeds-development.md](bulgaria-licensing-embeds-development.md) | 参加の条件に、育成を埋め込む | BFU女子ライセンス規則は少女チーム・発展プログラム・少女チーム指導者・子どもの保護を参加条件に埋め込み、連盟は約30人の指導者で年齢別の少女チームを支える形を置く（ブルガリア語資料、12巡目） |
 | [ukraine-diploma-is-not-licence.md](ukraine-diploma-is-not-licence.md) | ディプロマとライセンスは別物 | 条約2025ウクライナ語訳は修了証（能力）と期限付き就業許可を定義から分け、UPL規程2026/27は監督にPro（または受講開始）、空席30日はA代行可とする（ウクライナ語資料、11巡目深掘り） |
 | [russia-b-uefa-portfolio-nine-cities.md](russia-b-uefa-portfolio-nine-cities.md) | Bはポートフォリオで仕上げる | RFSアカデミーB-UEFAは160時間（戦術66／身体心理60／試合33）、モジュール70点超・最終75点超＋ポートフォリオ防御、2027年募集は9都市同一日程・98,500ルーブル（ロシア語資料、11巡目深掘り） |
 | [lithuania-c-in-three-cities-and-abroad.md](lithuania-c-in-three-cities-and-abroad.md) | Cは3都市と国外向けに開く | LFFはC入口にDと子どもの保護を置き選考基準でC100時間・Pro440時間と複数入口経路を定め、実施は3都市3か月7モジュール＋国外向けオンライン＋4日集中（リトアニア語基準＋実施案内、11巡目深掘り） |

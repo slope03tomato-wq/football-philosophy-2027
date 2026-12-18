@@ -2468,3 +2468,5 @@
 | 2026-12-18 | 040 アルバニア（12巡目） | 00-foundations/albania-rising-stars-honest-fifty.md | アルバニア語圏資料（FSHF公式ほか）: 未達を公表して次の配分に変える検証の設計 |
 
 | 2026-12-18 | 041 ルーマニア（12巡目） | 00-foundations/romania-prize-fund-rewards-development.md | ルーマニア語資料（報道・FRF公式）: 賞金の配分基準で育成を促す設計 |
+
+| 2026-12-18 | 042 ブルガリア（12巡目） | 00-foundations/bulgaria-licensing-embeds-development.md | ブルガリア語資料（BFU規則・UEFA公式）: ライセンス基準へ育成を埋め込む設計 |
