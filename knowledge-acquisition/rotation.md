@@ -2616,3 +2616,5 @@
 | 2026-12-19 | 016 オーストリア（13巡目） | 00-foundations/austria-concept-from-evaluation.md | ドイツ語資料: 評価から作り直す年代別コンセプト |
 
 | 2026-12-19 | 017 スイス（ドイツ語）（13巡目） | 00-foundations/switzerland-align-girls-structure-with-boys.md | ドイツ語資料: 構造の同等化を掲げる新戦略 |
+
+| 2026-12-19 | 018 スイス（フランス語）（13巡目） | 00-foundations/switzerland-fr-regional-layer-before-centre.md | フランス語資料: 地域選抜の層と国の中心の接続 |
