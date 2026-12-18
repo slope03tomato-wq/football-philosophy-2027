@@ -2576,3 +2576,5 @@
 | 2026-12-19 | 094 チリ／ウルグアイ（12巡目） | 00-foundations/chile-strategy-after-the-law.md | スペイン語資料: 法律の後の戦略と執行監査 |
 
 | 2026-12-19 | 095 パラグアイ（12巡目） | 00-foundations/paraguay-development-written-into-rules.md | スペイン語資料: 全員出場ルールとセンター自前大会 |
+
+| 2026-12-19 | 096 カリブ英語圏（12巡目） | 00-foundations/jamaica-strategy-numbers-unlock-funding.md | 英語資料: 数値目標と資金の接続 |
