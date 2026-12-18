@@ -2560,3 +2560,5 @@
 | 2026-12-19 | 086 南アフリカ現地言語（12巡目） | 00-foundations/south-africa-playoffs-share-finale-week.md | ズールー語で検索したが一次資料は薄く、主に連盟公式の英語資料により作成。現地言語資料は次巡で補う |
 
 | 2026-12-19 | 087 南部アフリカ英語圏（12巡目） | 00-foundations/zimbabwe-strategy-from-national-dialogue.md | 英語資料: 全国対話による戦略策定と起点の公表 |
+
+| 2026-12-19 | 088 マダガスカル（12巡目） | 00-foundations/madagascar-selection-by-merit.md | フランス語資料: 選抜基準の公言と落選者の記録 |
