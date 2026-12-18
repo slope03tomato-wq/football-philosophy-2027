@@ -2520,3 +2520,5 @@
 | 2026-12-19 | 066 イラン（12巡目） | 00-foundations/iran-big-clubs-womens-derby.md | ペルシア語資料: 大クラブの義務化と可視性の接続 |
 
 | 2026-12-19 | 067 湾岸アラブ（12巡目） | 00-foundations/saudi-club-support-like-licensing.md | 英語資料（AFC公式・報道）: 条件つきクラブ支援と地域センター。アラビア語の一次資料は次巡で補う |
+
+| 2026-12-19 | 068 レバント・イラク（12巡目） | 00-foundations/jordan-three-star-centre-network.md | アラビア語資料: 外部認定とセンター網、女子専用センターの増設 |
