@@ -2426,3 +2426,5 @@
 | 2026-12-18 | 019 スイス／イタリア語（12巡目） | 00-foundations/switzerland-it-lugano-lighthouse-club.md | イタリア語資料（Ticinonlineほか）: 小さな言語圏のエリート出口を灯台クラブへ集約する設計 |
 
 | 2026-12-18 | 020 日本（12巡目） | 00-foundations/japan-her-team-create-the-team.md | 日本語資料（JFA・アディダス公式発表）: 漏出の原因を受け皿の不在と診断しチーム創設を支援する設計 |
+
+| 2026-12-18 | 021 アメリカ合衆国（12巡目） | 00-foundations/usa-u14-tid-female-lens.md | 英語資料（U.S. Soccer公式）: 発掘の母数を広く取り、見る側の人材も育てる設計 |
