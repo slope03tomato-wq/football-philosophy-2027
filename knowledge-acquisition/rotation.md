@@ -2532,3 +2532,5 @@
 | 2026-12-19 | 072 ウズベキスタン（12巡目） | 00-foundations/uzbekistan-player-founded-academy.md | ウズベク語資料（大統領令）＋英語資料（FIFPRO）: 選手主導のアカデミー設立 |
 
 | 2026-12-19 | 073 カザフスタン（12巡目） | 00-foundations/kazakhstan-qj-league-environment.md | ロシア語資料: 若年リーグの段階的拡張と環境設計 |
+
+| 2026-12-19 | 074 キルギス／タジキスタン（12巡目） | 00-foundations/kyrgyzstan-academies-play-across-borders.md | 英語資料（FIFA公式）: アカデミー間の国際大会と機会の平等 |
