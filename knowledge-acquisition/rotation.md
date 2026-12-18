@@ -2628,3 +2628,5 @@
 | 2026-12-19 | 022 カナダ（英語）（13巡目） | 00-foundations/canada-excel-more-sinclairs-by-design.md | 英語資料: EXCELの標準化とセンターのリーグ参戦 |
 
 | 2026-12-19 | 023 カナダ（フランス語）（13巡目） | 00-foundations/canada-fr-sport-etudes-thirty-places.md | フランス語資料: スポーツ・エチュードと30人の枠 |
+
+| 2026-12-19 | 024 オーストラリア（13巡目） | 00-foundations/australia-id-beyond-the-cities.md | 英語資料: 発掘の地理的な偏りの解消 |
