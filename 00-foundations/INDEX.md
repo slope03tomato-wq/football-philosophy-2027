@@ -1343,3 +1343,4 @@
 | [training-low-block-breakdown-fifa.md](training-low-block-breakdown-fifa.md) | ローブロック攻略の段階化 | 1対3の個人→3対2の連携→クロスの質→11対11の4層で積み、クロスは守備が整う時間のない場所（背後・ハーフスペース）から上げる（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-pace-overloads-costarica-fifa.md](training-pace-overloads-costarica-fifa.md) | オーバーロードの形で行動を変える | 8対6では幅を使い4対3では狭く保って入れ替わる等、人数差の形ごとに正しい行動を切り替え、狙うスペースはパスを出す前に特定する（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-attacking-the-cross-fifa.md](training-attacking-the-cross-fifa.md) | クロスへの入り方とタイミング | 幅へのパスが出た瞬間にエリアへ走り始める先読みと、早く入りすぎないランの遅らせ方を型にし、ファーストタイムのクロスで最終ラインの背後を使う（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
+| [training-attacking-technique-fifa.md](training-attacking-technique-fifa.md) | 始動の設計で反応を作る | 合図→連携動作→50-50ボールへのスプリントという始動で、反応・競り合い・切り替えを3対3の内側に埋め込む（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
