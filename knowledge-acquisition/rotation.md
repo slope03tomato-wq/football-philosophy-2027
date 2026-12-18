@@ -2540,3 +2540,5 @@
 | 2026-12-19 | 076 ニュージーランド（12巡目） | 00-foundations/newzealand-legacy-starts-now.md | 英語資料: 大会前から始める遺産計画と先住民の原則 |
 
 | 2026-12-19 | 077 エチオピア（12巡目） | 00-foundations/ethiopia-f4s-balls-and-educators.md | 英語資料（FIFA公式）: 学校網を使った普及の規模設計 |
+
+| 2026-12-19 | 078 東アフリカ（12巡目） | 00-foundations/kenya-bridge-the-school-gap.md | 英語資料: 移行の落差への橋と戦略の実装設計 |
