@@ -1084,3 +1084,4 @@
 | [scotland-two-gears-ccd-cpd.md](scotland-two-gears-ccd-cpd.md) | 有効性は2つの歯車で回る | スコットランドFAは資格の有効性を層で分けて管理し、レベル1層はCCD（3年ごとに認定イベント1回か進級）、ライセンス層はCPD（3年ごとに15時間・繰り越し不可・外部は1件最大5時間）、全資格は修了から3暦年で12月31日まで有効とする形を置く（英語資料、11巡目深掘り） |
 | [wales-credits-and-mandatory-conference.md](wales-credits-and-mandatory-conference.md) | クレジットに重みがあり、会議への出席が必須になる | FAWの再検証は重み付きクレジット制（eラーニング1／クリニック1／全国会議6）で、資格ごとに6／12／15クレジット、レベル2は全国会議への3シーズン中1回の参加が別途必須、失効は不活性化で積み上げれば復帰する形を置く（英語資料、11巡目深掘り） |
 | [ireland-research-first-women-only-courses.md](ireland-research-first-women-only-courses.md) | まず障壁を調べ、女性だけの課程を作る | FAI（アイルランド共和国）は2016年の障壁調査（アクセス・費用・場所・時間帯・機会・ロールモデル不在）から出発し、各層に女性だけの課程を置いてUEFAライセンス女性を10人から330人へ増やした設計と、上位ポスト接続は未完という批判を併記する形を置く（英語資料、11巡目深掘り） |
+| [northern-ireland-ten-plus-five-and-no-expiry-level1.md](northern-ireland-ten-plus-five-and-no-expiry-level1.md) | 15時間のうち10時間は自協会で | IFA（北アイルランド）は再検証CPD15時間の内訳を指定し（自協会最低10時間・外部最大5時間で審査制）、入口のレベル1は有効期限を廃止する一方で進級の窓を6年とする形を置く（英語資料、11巡目深掘り） |
