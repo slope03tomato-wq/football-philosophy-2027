@@ -2564,3 +2564,5 @@
 | 2026-12-19 | 088 マダガスカル（12巡目） | 00-foundations/madagascar-selection-by-merit.md | フランス語資料: 選抜基準の公言と落選者の記録 |
 
 | 2026-12-19 | 089 メキシコ（12巡目） | 00-foundations/mexico-pathway-announced-at-mananera.md | スペイン語資料: 一本道の経路と学校カップの規模 |
+
+| 2026-12-19 | 090 中央アメリカ（12巡目） | 00-foundations/costarica-chosen-as-pilot.md | スペイン語資料: パイロット選定と地方センター展開 |
