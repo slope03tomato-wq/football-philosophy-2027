@@ -2662,3 +2662,5 @@
 | 2026-12-19 | 039 スロベニア（13巡目） | 00-foundations/slovenia-money-follows-criteria.md | スロベニア語資料: 基準連動の補助金 |
 
 | 2026-12-19 | 040 アルバニア／コソボ（13巡目） | 00-foundations/albania-targets-in-numbers.md | アルバニア語資料: 数値目標とディアスポラ |
+
+| 2026-12-19 | 041 ルーマニア／モルドバ（13巡目） | 00-foundations/romania-prize-fund-for-development.md | ルーマニア語資料: 賞金の配分で発展を買う |
