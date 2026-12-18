@@ -1228,3 +1228,5 @@
 | [training-frontal-1v1-followup-easy2coach.md](training-frontal-1v1-followup-easy2coach.md) | 正面1対1（中央）と接続動作 | パス交換（最大10本）から対決へ。抜くことと直後の接続動作をセットで扱う（Vimeo・easy2coachの週間計画、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-duel-forms-easy2coach.md](training-duel-forms-easy2coach.md) | 背負い1対1とサイドの1対1 | 号令と寄る動きに守備者の追随を連動させる背負い形式と、強いパスを出して自ら守る側形式（Vimeo・easy2coachの対決トレーニング、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-win-it-break-out-hobbit.md](training-win-it-break-out-hobbit.md) | 奪って出る | 2人のプレスの判断（誰が行くか・いつ行くか）と奪った直後の反転を、3ゾーンのゲームでつなぐ（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-counterpressing-pizarra.md](training-counterpressing-pizarra.md) | 喪失直後のプレスの教え方 | 個人の反応からチームのプレスへ進む8課題のはしごと6秒ルール。シリーズ間は完全休息（TikTok・Pizarra y Gol無料ガイド第3号、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-provocation-rules-hobbit.md](training-provocation-rules-hobbit.md) | 挑発ルールと時間配分 | 叫ぶ代わりに環境を操作して行動を引き出す。配分は活性化15％／条件つき50％／自由35％、最小年代は自由70％（YouTube・Hobbit Weeklyの方法論記事、2026-12-18動画サイト調査・三巡目） | 1 |
