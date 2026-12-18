@@ -2620,3 +2620,5 @@
 | 2026-12-19 | 018 スイス（フランス語）（13巡目） | 00-foundations/switzerland-fr-regional-layer-before-centre.md | フランス語資料: 地域選抜の層と国の中心の接続 |
 
 | 2026-12-19 | 019 スイス（イタリア語）（13巡目） | 00-foundations/switzerland-it-footeco-coeducation.md | イタリア語資料: 年次報告イタリア語版を併用（イタリア語の一次資料は薄く、FooTeCoの共学規則はUEFA公式の記述で補った） |
+
+| 2026-12-19 | 020 日本（13巡目） | 00-foundations/japan-cliff-at-junior-high.md | 日本語資料: 中学生年代の受け皿創設支援 |

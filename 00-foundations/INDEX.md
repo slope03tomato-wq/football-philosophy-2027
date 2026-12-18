@@ -1100,6 +1100,7 @@
 | [switzerland-align-girls-structure-with-boys.md](switzerland-align-girls-structure-with-boys.md) | 女子の育成を、男子の構造に揃える | SFVの2026-2030戦略は7分野に測れる目標（登録425,000人・両代表の準決勝）。女子育成は構造的に男子へ揃え、自国EUROの遺産計画と登録倍増目標で受ける（ドイツ語資料、13巡目） |
 | [switzerland-fr-regional-layer-before-centre.md](switzerland-fr-regional-layer-before-centre.md) | 国の中心の手前に、地域の選抜を置く | ベルン／ジュラでは5地域センター→地域選抜RA-13（約110人から2チーム）がビールの国立センターへの事前選抜の土台。年4回の地域対抗大会で接続（フランス語資料、13巡目） |
 | [switzerland-it-footeco-coeducation.md](switzerland-it-footeco-coeducation.md) | できる限り長く、男子と一緒に育てる | FooTeCo（U-12〜U-14）は才能ある少女を男子と共学で育て、身体で付いていけなくなれば1つ下の年代でもう1年続けられる。ビールの中心は連邦スポーツ局の医療支援を受ける（13巡目） |
+| [japan-cliff-at-junior-high.md](japan-cliff-at-junior-high.md) | 崖は、中学生年代にある | JFAはU-15の登録減少を受け皿の問題として扱い、全県コーディネーター、HER TEAM、つぼみプロジェクト（2年間の運営支援）でチーム創設を支援。国体部門と選手権代表制も崖対策（日本語資料、13巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
 | [denmark-good-environment-six-advice.md](denmark-good-environment-six-advice.md) | 良い環境は、日常の配分で作る | DBUの4クラブ調査に基づく6つの助言は、心理的安全性を目標化し、練習時間・指導者・施設の配分で女子の優先を見える形にし、選手に実際の影響力を持たせることを環境の質の単位とする（デンマーク語資料、12巡目） |
 | [norway-grasrottreneren-four-age-parts.md](norway-grasrottreneren-four-age-parts.md) | 最初の資格は、担当する年代ごとに4つに割る | Grasrottrenerenは年代別4部分課程（15時間＋各20時間）に割り、単独では無期限・更新不要、4部完了でUEFA C（3年・更新16時間）、実技12時間は自チームで受講者3人以上と認定指導員と行う形を置く（ノルウェー語資料、11巡目深掘り） |
