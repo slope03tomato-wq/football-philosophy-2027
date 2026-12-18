@@ -2626,3 +2626,5 @@
 | 2026-12-19 | 021 アメリカ合衆国（13巡目） | 00-foundations/usa-every-talent-gets-scouted.md | 英語資料: 無料のIDセンターと機会の保証 |
 
 | 2026-12-19 | 022 カナダ（英語）（13巡目） | 00-foundations/canada-excel-more-sinclairs-by-design.md | 英語資料: EXCELの標準化とセンターのリーグ参戦 |
+
+| 2026-12-19 | 023 カナダ（フランス語）（13巡目） | 00-foundations/canada-fr-sport-etudes-thirty-places.md | フランス語資料: スポーツ・エチュードと30人の枠 |
