@@ -2536,3 +2536,5 @@
 | 2026-12-19 | 074 キルギス／タジキスタン（12巡目） | 00-foundations/kyrgyzstan-academies-play-across-borders.md | 英語資料（FIFA公式）: アカデミー間の国際大会と機会の平等 |
 
 | 2026-12-19 | 075 モンゴル（12巡目） | 00-foundations/mongolia-air-dome-year-round.md | 英語資料（FIFA公式）: 気候への施設での回答と通年化 |
+
+| 2026-12-19 | 076 ニュージーランド（12巡目） | 00-foundations/newzealand-legacy-starts-now.md | 英語資料: 大会前から始める遺産計画と先住民の原則 |
