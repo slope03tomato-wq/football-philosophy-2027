@@ -2590,3 +2590,5 @@
 | 2026-12-19 | 003 オランダ（13巡目） | 00-foundations/netherlands-otm-regional-route-potential.md（追記統合） | オランダ語資料: OTMは12巡目で既出のため新規ノートを作らず、JPN時代の3地域専任体制と作り替えの内部議論を追記 |
 
 | 2026-12-19 | 004 イングランド（13巡目） | 00-foundations/england-etc-alongside-club-free.md（追記統合） | 英語資料: ETCは12巡目で既出のため新規ノートを作らず、紹介制度の実績数とETC監査基準を追記 |
+
+| 2026-12-19 | 005 イタリア（13巡目） | 00-foundations/italy-calcio-plus-three-in-four.md | イタリア語資料: 課程の供給率と漏斗 |

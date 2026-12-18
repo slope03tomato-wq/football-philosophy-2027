@@ -1071,6 +1071,7 @@
 | [england-etc-alongside-club-free.md](england-etc-alongside-club-free.md) | 才能センターは、クラブを置き換えず、横に置く | ETCは所属クラブと並行する週1回の追加機会として設計され、参加無料（リーグ投資）・全国70か所・95%が1時間以内を目標に、発見の入口を紹介制度含め複数に開く（英語資料、12巡目） |
 | [italy-free-propedeutico-open-pathway.md](italy-free-propedeutico-open-pathway.md) | 入口は無料で全員に開き、選抜はテストで後から行う | FIGCの新経路は無料・オンライン38時間の準備課程（12モジュール）を全員に開き、適性テスト（60問・4ブロック各9問以上）合格で24か月以内のUEFA C（110時間）受講権を与え、居住地制限を撤廃する形を置く（イタリア語資料、11巡目深掘り） |
 | [italy-u17-three-entry-routes.md](italy-u17-three-entry-routes.md) | 女子U-17全国選手権は、入口を3つに分ける | プロ直行・男子リーグ経由・地域からの合流という複線の入口と地域間フェーズでの合流、思春期の継続を急所と名指しする計画の置き方を記録する（イタリア語資料、12巡目） |
+| [italy-calcio-plus-three-in-four.md](italy-calcio-plus-three-in-four.md) | 代表の4人に3人は、連盟の育成課程から | FIGCの育成課程カルチョ・ピウは代表招集126人中93人の供給元で、漏斗は観察1,200人超→地域課程約600人→大会約400人。地域センターは12〜14歳・週1回の追加の場（イタリア語資料、13巡目） |
 | [france-diplomes-federaux-volunteer-pathway.md](france-diplomes-federaux-volunteer-pathway.md) | ボランティアの道を、役割ごとの連盟ディプロマで組み直す | FFFは2023/24からボランティア経路をAF／CFI／DFの3層へ再設計し、DF（UEFA C対応）を役割別3種（REF161.5時間／CJ・CS各116時間）に分け、理論＋遠隔＋クラブ実地の混合とFAFA最大75%助成を置く（フランス語資料、11巡目深掘り） |
 | [france-toutes-en-jeu-funding-share.md](france-toutes-en-jeu-funding-share.md) | 女子の計画は、資金の配分率まで先に決める | FFF「Toutes en Jeu」は50万ライセンス等の野心と同時にFAFAの25%（2026-2028年1,680万ユーロ）を女子へ先に配分し、Pass'Footの無料体験と女性が担う場合の雇用ボーナスを置く（フランス語資料、12巡目） |
 | [portugal-uefa-c-raizes-three-phases.md](portugal-uefa-c-raizes-three-phases.md) | 最初の資格は、一般・専門・実習の3つの独立した部品で作る | UEFA C「Raízes」（Grau I）は一般7時間・専門100時間・実習最低6か月の3部品で構成し、平日夜と土曜の労働後時間割、部品ごとの費用と出席管理、実施は地区協会が担う形を置く（ポルトガル語資料、11巡目深掘り） |
