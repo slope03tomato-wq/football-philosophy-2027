@@ -1177,3 +1177,5 @@
 | [defending-back-to-goal-easy2coach.md](defending-back-to-goal-easy2coach.md) | 背を向けた相手への1対1 | 腕一本分の距離を保ち、フェイントに釣られず、相手の反転の瞬間に奪う（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査・二巡目） | 1 |
 | [training-passing-in-fours-easy2coach.md](training-passing-in-fours-easy2coach.md) | 4人組パッシングの5課題 | 型固定で制約を1つずつ追加（方向変化→隔回ワンタッチ→動き出し条件→合図で5〜15秒最大速度）（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査・二巡目） | 1 |
 | [training-preparation-activity-cfa.md](training-preparation-activity-cfa.md) | 準備活動の設計 | 身体・内臓・心理を同期させる準備の手順（チェック→静的→動的→3〜4秒の活性化→テーマ接続）と7原則。試合前の静的ストレッチ是非は競合見解として併記（Bilibili・中国協会D級講習ノート、2026-12-18動画サイト調査・二巡目） | 1 |
+| [training-read-gk-before-finishing-dfi.md](training-read-gk-before-finishing-dfi.md) | フィニッシュ前にGKを読む | 最後のタッチ前にGKの特徴を2つ言語化し、打つ／持ち出す／渡すを選ぶ。決断の評価はゴールの成否と切り離す（YouTube・DFI動画のMOOC教材化テキスト、2026-12-18動画サイト調査・二巡目） | 1 |
+| [training-wall-pass-or-third-man-dfi.md](training-wall-pass-or-third-man-dfi.md) | ワンツーと第3の男の使い分け | 直接レーンが塞がれたら3人目経由の間接路。3人組で土台→半能動の守備→圧を段階化（YouTube・DFI動画のMOOC教材化テキスト、2026-12-18動画サイト調査・二巡目） | 1 |
