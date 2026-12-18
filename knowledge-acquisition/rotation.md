@@ -2768,3 +2768,5 @@
 | 2026-12-19 | 092 アンデス北部（13巡目） | 00-foundations/colombia-ten-carry-fifteen-new.md | スペイン語資料: 持ち越しと新規の混合 |
 
 | 2026-12-19 | 093 ペルー／ボリビア（13巡目） | 00-foundations/peru-minutes-are-mandated.md | スペイン語資料: 出場分の義務化 |
+
+| 2026-12-19 | 094 チリ／ウルグアイ（13巡目） | 00-foundations/uruguay-childrens-football-by-law.md | スペイン語資料: 法律で分ける統治 |

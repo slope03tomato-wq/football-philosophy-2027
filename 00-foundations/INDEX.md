@@ -1168,6 +1168,7 @@
 | [dominican-tryouts-go-to-atlanta.md](dominican-tryouts-go-to-atlanta.md) | トライアウトは、ディアスポラのいる街へ行く | FedofutbolはアトランタでU-17の27人とU-20の18人を観察し、次はスペインへ。国内育成とディアスポラは同じ名簿の両翼（スペイン語資料、13巡目） |
 | [colombia-ten-carry-fifteen-new.md](colombia-ten-carry-fifteen-new.md) | 第2サイクルは、上位10人＋新しい15人 | FCFのU-17女子マイクロサイクルは前回の上位評価10人に新規観察15人を足し、総合観察と個人診断を行う（スペイン語資料、13巡目） |
 | [peru-minutes-are-mandated.md](peru-minutes-are-mandated.md) | 若手の出場は、分で義務化する | FPF計画2027-2030は100分超え2人という診断から、U-20出場2,200分の義務と25県リーグのプロモーターを置く（スペイン語資料、13巡目） |
+| [uruguay-childrens-football-by-law.md](uruguay-childrens-football-by-law.md) | 子どものサッカーは、法律で別の組織が治める | ウルグアイは法律で0〜13歳をONFIの専管とし連盟の登録は13歳から。女子は同じ大会で3倍増（スペイン語資料、13巡目） |
 | [finland-design-the-starting-phase.md](finland-design-the-starting-phase.md) | 始める段階を、特別な設計にする | SPLのスーパーヒーローの道は少女の開始段階専用の設計。並ばせない練習と成功体験、女性指導者の増加を試行の参加条件に。リーグ名は性別を特定しない全国リーグへ（フィンランド語資料、13巡目） |
 | [canada-fr-sport-etudes-thirty-places.md](canada-fr-sport-etudes-thirty-places.md) | 午前は学校、午後は訓練 | ケベックのPEFは最大30人のスポーツ・エチュード（午前学校・午後週5訓練、専門職つき）。2023年にCFモントリオールが技術運営を引き継ぎリーグとカップの2冠（フランス語資料、13巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
