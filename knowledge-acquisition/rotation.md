@@ -2428,3 +2428,5 @@
 | 2026-12-18 | 020 日本（12巡目） | 00-foundations/japan-her-team-create-the-team.md | 日本語資料（JFA・アディダス公式発表）: 漏出の原因を受け皿の不在と診断しチーム創設を支援する設計 |
 
 | 2026-12-18 | 021 アメリカ合衆国（12巡目） | 00-foundations/usa-u14-tid-female-lens.md | 英語資料（U.S. Soccer公式）: 発掘の母数を広く取り、見る側の人材も育てる設計 |
+
+| 2026-12-18 | 022 カナダ／英語（12巡目） | 00-foundations/canada-ndc-handover-to-pro-clubs.md | 英語資料（連盟・クラブ公式ほか）: 連盟直営の育成拠点をプロクラブへ引き継ぐ孵化の設計 |
