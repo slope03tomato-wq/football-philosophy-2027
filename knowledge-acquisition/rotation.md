@@ -2742,3 +2742,5 @@
 | 2026-12-19 | 079 ナイジェリア（13巡目） | 00-foundations/nigeria-keep-the-champions-together.md | 英語資料: 勝った世代の保持 |
 
 | 2026-12-19 | 080 ガーナ（13巡目） | 00-foundations/ghana-developmental-national-teams.md | 英語資料: 育成の代表という層 |
+
+| 2026-12-19 | 081 カメルーン（13巡目） | 00-foundations/cameroon-full-boarding-selection.md | フランス語資料: 全寮制の引き受け |
