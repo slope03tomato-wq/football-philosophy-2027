@@ -2492,3 +2492,5 @@
 | 2026-12-19 | 052 アルメニア（12巡目） | 00-foundations/armenia-strategy-names-acceptance.md | アルメニア語資料: 女子専用戦略の発表と社会的受容の目標化 |
 
 | 2026-12-19 | 053 アゼルバイジャン（12巡目） | 00-foundations/azerbaijan-split-league-format.md | アゼルバイジャン語資料（専門メディア・AFFA公式）: リーグの分割方式による質の調整 |
+
+| 2026-12-19 | 054 韓国（12巡目） | 00-foundations/korea-w-project-phased-obligation.md | 韓国語資料（専門メディア）: 義務化の段階設計と地域リーグ |
