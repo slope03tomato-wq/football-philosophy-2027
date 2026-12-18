@@ -1306,3 +1306,5 @@
 | [training-finishing-confidence-fifa.md](training-finishing-confidence-fifa.md) | フィニッシュのセッション設計 | 認知の準備（自分の最高のゴールを語る）から始め、得点の種類への点差で多様な決め方と作る側の判断を奨励する（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-transition-attack-fifa.md](training-transition-attack-fifa.md) | 攻撃へのトランジション | 前を見て・前へ出し・前へ走り・速く、を合言葉にし、守備側のコンパクトさまで含めて両面から設計する（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-whole-part-whole-fifa.md](training-whole-part-whole-fifa.md) | Whole-Part-Wholeのセッション構成 | ゲームで課題を体験→部分を磨く→ゲームへ戻す。前へのパスは心構えと位置取りの問題として扱う（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-intuitive-competence-dfb.md](training-intuitive-competence-dfb.md) | 直感的なゲーム能力 | 練習の70%を状況が変わり続けるゲーム形式に置き、コーチ主導でなく選手主導の練習で最高段階の能力を育てる（DFBアカデミー・Hannes Wolf、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-gk-programmes-rasch-vimeo.md](training-gk-programmes-rasch-vimeo.md) | GK練習のプログラム配信 | 5ドリルで完成した1セッションとして束ね、GKのチーム練習への統合を独立のテーマにする（Vimeo・Rasch、2026-12-18動画サイト調査・第2ラウンド） | 1 |
