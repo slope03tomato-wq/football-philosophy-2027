@@ -2572,3 +2572,5 @@
 | 2026-12-19 | 092 アンデス北部（12巡目） | 00-foundations/andes-mandate-created-academies.md | スペイン語資料: 義務化とカンテラの成長 |
 
 | 2026-12-19 | 093 ペルー／ボリビア（12巡目） | 00-foundations/peru-first-girls-academy-four-regions.md | スペイン語資料: 4地方センターと大会からの漏斗 |
+
+| 2026-12-19 | 094 チリ／ウルグアイ（12巡目） | 00-foundations/chile-strategy-after-the-law.md | スペイン語資料: 法律の後の戦略と執行監査 |
