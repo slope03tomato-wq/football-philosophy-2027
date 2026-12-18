@@ -1110,3 +1110,4 @@
 | [slovenia-sixty-points-licence-plus-improvement.md](slovenia-sixty-points-licence-plus-improvement.md) | ライセンスは、60点で買う | ZNTSの通常ライセンスは60点（ライセンス・セミナー50点＋向上セミナー最低10点）で、向上点だけ2年以内の持ち越し可、昇格時は1段下で最低6か月の猶予がある形を置く（スロベニア語資料、11巡目深掘り） |
 | [armenia-a-seven-modules-microgroups.md](armenia-a-seven-modules-microgroups.md) | Aは7モジュールとマイクログループで仕上げる | FFAのUEFA Aは7モジュール＋最終試験で、モジュール間に自分のチームでの中間実務をマイクログループで行い継続評価し、入学は有効なB＋B後11対11で最低1年の実務と実務課題を行えるチームの確保、受講料100万ドラム（アルメニア語資料、11巡目深掘り） |
 | [azerbaijan-b-222-hours-sixteen-places.md](azerbaijan-b-222-hours-sixteen-places.md) | Bは222時間で、席は16だけ | AFFAのUEFA Bは4か月222時間（理論34%・実技66%、実技は自環境でも実施）、入学はC＋C後最低1年、選考テスト等の総合評価で上位16人のみ、受講料1,000 AZN（アゼルバイジャン語資料、11巡目深掘り） |
+| [korea-pre-course-gate-and-seventy-points.md](korea-pre-course-gate-and-seventy-points.md) | 現場の前に、まず事前教育 | KFA規程（2026年改正）は全級に申込前の事前教育を義務化し、合格は評価合計70点以上・60点台だけ2年以内の再試験、進級はB→Aで2年・A→Pで36か月＋指導経歴、維持点数はP50／A40／B30／C20／D10（韓国語資料、11巡目深掘り） |
