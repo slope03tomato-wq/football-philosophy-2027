@@ -1066,3 +1066,4 @@
 | [portugal-uefa-c-raizes-three-phases.md](portugal-uefa-c-raizes-three-phases.md) | 最初の資格は、一般・専門・実習の3つの独立した部品で作る | UEFA C「Raízes」（Grau I）は一般7時間・専門100時間・実習最低6か月の3部品で構成し、平日夜と土曜の労働後時間割、部品ごとの費用と出席管理、実施は地区協会が担う形を置く（ポルトガル語資料、11巡目深掘り） |
 | [brazil-cbf-licence-ladder-scope.md](brazil-cbf-licence-ladder-scope.md) | ライセンスは、指導できる舞台の範囲で階段を切る | CBFアカデミーの4段（C210時間＝U-11まで／B260時間＝U-12〜U-17／A330時間＝U-20と州・セリエC/D、A/Bではアシスタント／PRO450時間）は指導可能範囲と結びつき、全段が半対面＋修了課題で構成される形を置く（ポルトガル語資料、11巡目深掘り） |
 | [argentina-atfa-three-year-career.md](argentina-atfa-three-year-career.md) | ライセンスは、3年間の学位課程の中に段ごとに埋め込む | ATFAの監督課程は3年間の中にC（120時間）／B（180時間）／A（240時間）／PRO（300時間）を段ごとに埋め込み、各段が中間修了証として独立し指導可能範囲が広がる形を置く（スペイン語資料、11巡目深掘り） |
+| [belgium-initiator-uefa-c-at-clubs.md](belgium-initiator-uefa-c-at-clubs.md) | 最初の資格は、クラブのグラウンドで取る | Initiator/UEFA C（全60.5時間・13回夜間・4モジュール）は連盟施設でなく地元クラブを会場に開かれ、実習10時間は自分の選んだクラブでポートフォリオ評価とする形を置く（オランダ語資料、11巡目深掘り） |
