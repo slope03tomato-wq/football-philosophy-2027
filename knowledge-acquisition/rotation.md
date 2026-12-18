@@ -2818,3 +2818,5 @@
 | 2026-12-19 | 019 スイス（伊語圏）（14巡目） | 00-foundations/switzerland-built-to-grow-label.md | イタリア語資料: データで測る育成 |
 
 | 2026-12-19 | 020 日本（14巡目） | 00-foundations/japan-bring-it-back-to-your-team.md | 日本語資料: 還元の設計 |
+
+| 2026-12-19 | 021 アメリカ合衆国（14巡目） | 00-foundations/usa-a-funnel-of-five-thousand.md | 英語資料: 漏斗の設計 |
