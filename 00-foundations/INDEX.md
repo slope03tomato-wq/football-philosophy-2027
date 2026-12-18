@@ -1146,6 +1146,7 @@
 | [estonia-pro-course-half-foreign.md](estonia-pro-course-half-foreign.md) | Pro課程の半分は外国人 | EJLのUEFA Proは国際課程で受講者18人中9人が国外、4日ブロック5回＋視察2回＋メンタリングで2027年12月修了（エストニア語資料、11巡目深掘り） |
 | [estonia-imports-norway-course.md](estonia-imports-norway-course.md) | 実績ある課程は、作らずに輸入する | EJLはNFFが20年以上実施してきた女性専用グラスルーツ指導者課程を輸入し、覚書で長期協力の第一歩に位置づける形を置く（エストニア語資料、12巡目） |
 | [finland-age-phase-before-uefa-c.md](finland-age-phase-before-uefa-c.md) | UEFA Cの前に年代フェーズがある | Palloliittoは入口とCの間に年代フェーズ教育を置き、養成をライセンス教育と継続学習の2本立てとし、玄関はカタログとe-Akatemiaへ一本化、Cは最大600ユーロ・クラブ主催は通常無料（フィンランド語資料、11巡目深掘り） |
+| [finland-supersankaripolku-starting-phase.md](finland-supersankaripolku-starting-phase.md) | 始める段階そのものを設計する | PalloliittoのSupersankaripolkuは少女の開始段階を開始の質・継続率・練習モニタリングで設計し、パイロットクラブに女性指導者の増加を約束させる形を置く（フィンランド語資料、12巡目） |
 | [iceland-c-in-two-weekends-flipped.md](iceland-c-in-two-weekends-flipped.md) | Cは2つの週末で取る | KSÍ C（UEFA C）はC1とC2の2週末に分割しC1は誰でも参加可、講義は1週間前に配信して対面は議論と実技に使い100%出席が必須、英語実施回も定期的に置く（アイスランド語資料、11巡目深掘り） |
 | [faroe-b-in-four-modules-a-at-home.md](faroe-b-in-four-modules-a-at-home.md) | Bは4つのモジュール、Aは自国で取る | FSFはデンマーク制度から独立してB（2002年）とA（2007年）のUEFA承認を取り、BはB1〜B4に分割してB1はクラブへ出前・B4は60時間＋メンター訪問、Aは自国開催で直近は14人修了（フェロー語資料、11巡目深掘り） |
 | [georgia-d-graduates-public-registry.md](georgia-d-graduates-public-registry.md) | 修了者は、公の登録簿に載る | ジョージアのD修了者は大学の資格者登録簿に個人プロフィール（職歴・資格・ライセンス状態）が公開され、課程はトビリシとクタイシの2都市で継続受付、授与は連盟幹部が並ぶ式典（ジョージア語資料、11巡目深掘り） |
