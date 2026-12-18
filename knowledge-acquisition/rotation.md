@@ -2610,3 +2610,5 @@
 | 2026-12-19 | 013 デンマーク（13巡目） | 00-foundations/denmark-girls-start-a-year-later.md | デンマーク語資料: 開始年齢の男女差とライセンスの人員増 |
 
 | 2026-12-19 | 014 ノルウェー（13巡目） | 00-foundations/norway-kampplan-built-by-consensus.md | ノルウェー語資料: 合意で作る新計画とアカデミー分類 |
+
+| 2026-12-19 | 015 スウェーデン（13巡目） | 00-foundations/sweden-benchmark-found-the-midfield-gap.md | スウェーデン語資料: 映像ベンチマークで見つけた中央MFの課題 |
