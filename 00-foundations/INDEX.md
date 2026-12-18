@@ -1049,3 +1049,8 @@
 | [madagascar-coach-education-stopped-since-2015.md](madagascar-coach-education-stopped-since-2015.md) | 指導者教育は2015年から止まっている | 発掘と施設が先行する一方で課程が止まりCAF指導者条約にも未参加という診断と、既存保持者の再教育から再起動する順序を置く（フランス語資料、10巡目深掘り） |
 | [mexico-practice-hours-and-team-in-hand.md](mexico-practice-hours-and-team-in-hand.md) | 理論を減らし、チームを持つことを要件にする | FMFの新教育モデル（実習249→400時間、理論471→340時間、最初のライセンスからチームを持つことが必須、3年更新、Concacaf条約参加）を置く（スペイン語資料、10巡目深掘り） |
 | [costa-rica-resident-coach-spiral-curriculum.md](costa-rica-resident-coach-spiral-curriculum.md) | 外部の指導者は住み込んで、地元の指導者と一緒に作る | FIFAタレントコーチの2年常駐とスパイラル型カリキュラム、半径50km圏の発掘から始める順序を置く（スペイン語資料、10巡目深掘り） |
+| [puerto-rico-discount-the-ladder-first-licence.md](puerto-rico-discount-the-ladder-first-licence.md) | 梯子を値引きし、継続学習を無料にする | ライセンス30%値引きと継続教育の無料化、Concacaf指導者条約への参加と最初のCライセンス授与、16〜18歳の選手を指導者にする事業を置く（スペイン語資料、10巡目深掘り） |
+| [venezuela-manual-boxes-and-one-centre.md](venezuela-manual-boxes-and-one-centre.md) | 手引書の箱を国中に配り、資格は一つの中心で回す | Corazón Vinotintoの24州巡回と手引書の箱（1箱2,500本超の練習）、資格運営の一元化（CCD）と3年ごとの再検証を置く（スペイン語資料、10巡目深掘り） |
+| [peru-youth-needs-a-second-licence.md](peru-youth-needs-a-second-licence.md) | ユースを教えるには、ライセンスにもう1枚要る | U-15・U-17の指導条件に育成方法論の専門課程を上乗せする二層設計と、ライセンスのデジタル発行のみへの移行を置く（スペイン語資料、10巡目深掘り） |
+| [uruguay-childrens-football-lives-outside-the-federation.md](uruguay-childrens-football-lives-outside-the-federation.md) | 子どものサッカーは、連盟の外で治められる | 0〜13歳の統括を法律でONFI（スポーツ庁傘下）に置く形と、既存指導者の過去課程をCライセンスへ正規化する接続、自治体の無料・多職種課程を置く（スペイン語資料、10巡目深掘り） |
+| [paraguay-licence-renews-at-a-festival.md](paraguay-licence-renews-at-a-festival.md) | ライセンスは、年に一度の大きな研修日で更新される | シーズン単位のライセンス有効化を年1回の大規模研修日（対面1,500人超＋オンライン）への参加で果たす形と、育成施設CARDIFが研修668回超を担う形を置く（スペイン語資料、10巡目深掘り） |
