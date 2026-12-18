@@ -1122,3 +1122,4 @@
 | [india-modules-two-month-gaps-cpd-points.md](india-modules-two-month-gaps-cpd-points.md) | 課程は、2か月の間隔で切られる | AIFFは連続日程をモジュール制へ組み替え（C 7+5日、B 7+7+5日、A 9+9+6日、間に約2か月と現場課題、プロは5モジュールで国外視察と評価専用を含む）、階段には待ち時間（E→D 3か月、C→B 現場2年等）、ライセンスは3年有効でCPD 21点（年4〜7点）を積まなければ取消（英語資料、11巡目深掘り） |
 | [india-courses-travel-to-regional-towns.md](india-courses-travel-to-regional-towns.md) | 課程は、地方の町へ出ていく | AIFFのD・C課程は州内の小都市（チンスラー、ソナルプル等）と地域の会場で開かれ、女性専用C課程は地域別の加盟協会推薦＋FIFA奨学金全額負担で2期42〜44人を生む計画（英語資料中心・ベンガル語一次資料は乏しい旨を明記、11巡目深掘り） |
 | [bangladesh-refresher-revalidation-half-day.md](bangladesh-refresher-revalidation-half-day.md) | 維持は、半日の再検証で回る | BFFのリフレッシャーはレベル別に1日4時間で再認定・再登録・再検証を兼ね参加者の選定は連盟が単独で行う、Bは2部制（約5か月間隔）で費用も分割払い、進級には有効なライセンスが条件、BFFはAFC規約の最上位級会員（英語・ベンガル語資料、11巡目深掘り） |
+| [iran-dual-ladder-points-gate.md](iran-dual-ladder-points-gate.md) | 階段は二重で、門は点数表 | 国内学位（D・国内C 85時間・国内B）とアジア学位（B 21日・A 28日・プロ段階制）が並走し、実施は州協会、選別は州教育委員会のポイント評価、AFC Aの門には英語必須と連盟のポイント評価、推薦状は待ち年数を2年→1年へ縮める（ペルシア語資料、11巡目深掘り） |
