@@ -1325,3 +1325,5 @@
 | [training-first-touch-direction-fifa.md](training-first-touch-direction-fifa.md) | ファーストタッチで方向を付ける | 身体の向きが出し手への合図になり、タッチは次のプレーの方向付け。パス後の横ステップで出口を作る（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-conditions-gilberto-fifa.md](training-conditions-gilberto-fifa.md) | 条件で教える | 同じ目的に縦長6対6と凝縮11対11を当て、オフサイドと3タッチ制限で行動を作り、介入を絞って経験に解かせる（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-unit-session-plans-scottishfa.md](training-unit-session-plans-scottishfa.md) | ユニット別のセッションプラン集 | 11対11シナリオから逆算し、ゲーム関連プラクティスをアタッカー／MF／DFのユニットごとに束ね、対応動画リンクを添える（Scottish FA、2026-12-18動画サイト調査・第3ラウンド） | 1 |
+| [training-return-from-injury-fifa.md](training-return-from-injury-fifa.md) | 負傷からの復帰プログラム | 機能的コーディネーション→持久力→スピードの3局面・8セッションで、技術と体力を切り離さずボールありで戻す（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
+| [training-counter-attacking-fifa.md](training-counter-attacking-fifa.md) | カウンター攻撃の反復設計 | 奪った場所（中央／サイド）で最初のプレーを変え、奪いやすい配置で反復を稼いでから、5秒制約のゾーン制7対7へ統合する（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
