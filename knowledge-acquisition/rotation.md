@@ -2460,3 +2460,5 @@
 | 2026-12-18 | 036 ボスニア・ヘルツェゴビナ（12巡目） | 00-foundations/bosnia-u11-league-legacy.md | ボスニア語圏資料（UEFA公式ほか）: 大会遺産を最下層のリーグ創設と登録奨励に置く設計 |
 
 | 2026-12-18 | 037 モンテネグロ（12巡目） | 00-foundations/montenegro-development-league-rules.md | モンテネグロ語資料（FSCG公式規則ほか）: 発達の目的に合わせて競技規則を書き換える設計 |
+
+| 2026-12-18 | 038 北マケドニア（12巡目） | 00-foundations/north-macedonia-ten-festivals.md | マケドニア語資料（FFM公式）: 入口の行事を全国巡回させ、地元クラブへ接続する設計 |

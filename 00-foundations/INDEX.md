@@ -1132,6 +1132,7 @@
 | [montenegro-one-season-work-licence.md](montenegro-one-season-work-licence.md) | 労働ライセンスは、1シーズンだけの身分証 | FSCGはディプロマと労働許可を分け、許可は1シーズン有効のCOMETデータ入りIDカード、二重登録禁止、Pro入学はA試験8以上等の追加基準で落とす形を置く（モンテネグロ語資料、11巡目深掘り） |
 | [montenegro-development-league-rules.md](montenegro-development-league-rules.md) | 発達リーグのルールは、教育のために書き換える | FSCG開発リーグはオフサイドなし・GK配球の指定・失敗の再実施と説明・晩熟選手の例外を規則に埋め込み、6〜9歳には女子だけのリーグを置く形を置く（モンテネグロ語資料、12巡目） |
 | [north-macedonia-forum-split-by-licence-online-double.md](north-macedonia-forum-split-by-licence-online-double.md) | 更新フォーラムは、ライセンス別に日を分ける | FFMの継続教育フォーラムは段別に日を分け外国人講師を置き、国内者は対面義務・国外者は同時刻Zoom義務でオンライン参加費は対面より高い（Proは2倍）形を置く（マケドニア語資料、11巡目深掘り） |
+| [north-macedonia-ten-festivals.md](north-macedonia-ten-festivals.md) | 入口は、全国を回る10回のフェスティバル | FFMはFIFA支援で8〜12歳の少女フェスティバルを2年で全国10回巡回させ、地元クラブを同席させ、23クラブ全てへ用具を寄付する形を置く（マケドニア語資料、12巡目） |
 | [bulgaria-licence-is-a-scope-table.md](bulgaria-licence-is-a-scope-table.md) | 資格は「就けるポストの表」でできている | BFS規程2025は段ごとに指導可能範囲を条文で切り（Bはエリートユース育成を除外、Aは2部監督まで）、国内BFS CとUEFA Cが併存し、プロは三者ライセンス契約（ブルガリア語資料、11巡目深掘り） |
 | [ukraine-diploma-is-not-licence.md](ukraine-diploma-is-not-licence.md) | ディプロマとライセンスは別物 | 条約2025ウクライナ語訳は修了証（能力）と期限付き就業許可を定義から分け、UPL規程2026/27は監督にPro（または受講開始）、空席30日はA代行可とする（ウクライナ語資料、11巡目深掘り） |
 | [russia-b-uefa-portfolio-nine-cities.md](russia-b-uefa-portfolio-nine-cities.md) | Bはポートフォリオで仕上げる | RFSアカデミーB-UEFAは160時間（戦術66／身体心理60／試合33）、モジュール70点超・最終75点超＋ポートフォリオ防御、2027年募集は9都市同一日程・98,500ルーブル（ロシア語資料、11巡目深掘り） |
