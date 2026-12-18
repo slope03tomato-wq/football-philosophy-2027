@@ -1310,3 +1310,5 @@
 | [training-gk-programmes-rasch-vimeo.md](training-gk-programmes-rasch-vimeo.md) | GK練習のプログラム配信 | 5ドリルで完成した1セッションとして束ね、GKのチーム練習への統合を独立のテーマにする（Vimeo・Rasch、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-ball-manipulation-fifa.md](training-ball-manipulation-fifa.md) | ボールマスタリーの段階化 | 近いコントロールと顔を上げたままの操作を両立させ、方向転換をフェイントとして意味づけて対抗形式へ接続する（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-set-piece-20min-block.md](training-set-piece-20min-block.md) | セットプレーの20分ブロック | 型は3つに絞り、攻撃側に5つの仕事を持たせる。評価はゴールでなく配給→コンタクト→シュート→カウンター防止の連鎖で行う（Soccer Science、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-drill-library-hobbit.md](training-drill-library-hobbit.md) | ドリルライブラリの設計 | 世界40か国の路上ゲームを、年代・人数と「鍛える判断」の認知タグで索引し、調整と問いと出典を必須欄にする（Hobbit、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-rondo-breakout-tiktok.md](training-rondo-breakout-tiktok.md) | ロンドから実戦へつなぐ抜け出し | 6対2ロンドで8本のパスを回すとファイナルサードの6対4が発動し、守備側は奪えばミニゴールへ決める（TikTok・Touchtight Coaching、2026-12-18動画サイト調査・第2ラウンド） | 1 |
