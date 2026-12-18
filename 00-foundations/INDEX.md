@@ -1155,3 +1155,7 @@
 | [jamaica-deadline-2030-runs-backwards.md](jamaica-deadline-2030-runs-backwards.md) | 2030年の期限から、逆算する | ジャマイカJFFは2025年にConcacaf条約へCレベル加盟（Cは41協会で通用）、ライセンス制度は2026年8月23日開始を宣言。有効3年・更新はCPD15時間、背景には2030年のPro必須化から逆算する約4年の道のり（英語資料、11巡目深掘り） |
 | [haiti-c-becomes-the-gate.md](haiti-c-becomes-the-gate.md) | Cが、門になる | ハイチFHFは正常化委員会の下でConcacaf C課程を2026年12月開始し、第1期後はC合格者だけがD1・D2の指導職に就ける義務化を宣言。選抜は準備段階→評価の2段階で、下にはCの前提となる連盟ディプロマ（若年層向け）を新設（フランス語資料、11巡目深掘り） |
 | [greenland-through-denmarks-ladder.md](greenland-through-denmarks-ladder.md) | 階段は、デンマークにある | グリーンランド自体のライセンス制度の一次資料は本巡で未達のため、実際に使われるデンマークDBUの階段を参照枠として記録: Cは3段（C1 10時間・13歳から）、更新は課程ごとの点数制（専門課程21点等）、英語のC課程も新設（デンマーク語資料・DBU公式、11巡目深掘り） |
+| [training-rondo-to-third-man-pelota.md](training-rondo-to-third-man-pelota.md) | ロンドから第3の男へ | 保持ドリルを「保持→縦パス→第3の男の走り込み→5秒以内のフィニッシュ」へ段階的に進化させるセッション設計。出口は1つずつ足し、スキャンと遠い足での受けを固定する（YouTube・Pelota Academy動画の概要欄、2026-12-18動画サイト調査） | 1 |
+| [training-nonstop-diamond-rondo.md](training-nonstop-diamond-rondo.md) | ノンストップ・ダイヤモンドロンド | 全員がパスに追随して回転し続けるウォームアップで10分100タッチ超と「受ける前に2回見る」を両立。タッチ制限はゾーン別に5段階で上げる（YouTube・Soccer Exercises動画の概要欄、2026-12-18動画サイト調査） | 1 |
+| [training-rondo-with-finishing.md](training-rondo-with-finishing.md) | ロンド＋フィニッシュ | 8本のパス完了でシュート権が開く2面競争形式。守備者のプレス範囲をロンド内に限定し、保持に「決めるための準備」という目的を持たせる（YouTube・Once Sport Analyser動画の概要欄、2026-12-18動画サイト調査） | 1 |
+| [training-week-split-by-theme.md](training-week-split-by-theme.md) | 練習は「決断」を目的に選ぶ | メニューは「選手に何を選ばせたいか」で選び、保持系6課題を保持の日／出口と仕上げの日に分けて週へ配置する（YouTube・Coaching Fútbol動画の解説経由、2026-12-18動画サイト調査） | 1 |
