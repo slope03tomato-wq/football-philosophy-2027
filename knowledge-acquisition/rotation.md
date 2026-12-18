@@ -2738,3 +2738,5 @@
 | 2026-12-19 | 077 エチオピア（13巡目） | 00-foundations/ethiopia-beyond-the-game.md | アムハラ語資料: ピッチの外の指導 |
 
 | 2026-12-19 | 078 東アフリカ（13巡目） | 00-foundations/kenya-bridge-the-drop-off.md | スワヒリ語検索経由の英語資料: 脱落の溝を埋める |
+
+| 2026-12-19 | 079 ナイジェリア（13巡目） | 00-foundations/nigeria-keep-the-champions-together.md | 英語資料: 勝った世代の保持 |
