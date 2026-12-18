@@ -2756,3 +2756,5 @@
 | 2026-12-19 | 086 南アフリカ現地言語（13巡目） | 00-foundations/south-africa-two-doors-from-seven.md | ズールー語検索経由の英語資料: 全国プレーオフの関門 |
 
 | 2026-12-19 | 087 ザンビアほか南部アフリカ（13巡目） | 00-foundations/zambia-talent-hides-in-the-villages.md | 英語資料: 農村への分権化 |
+
+| 2026-12-19 | 088 マダガスカル（13巡目） | 00-foundations/madagascar-not-selected-still-recorded.md | フランス語資料: 落選者も記録に残す |

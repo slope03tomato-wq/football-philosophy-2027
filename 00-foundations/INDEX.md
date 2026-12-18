@@ -1162,6 +1162,7 @@
 | [south-africa-tournament-as-the-scout.md](south-africa-tournament-as-the-scout.md) | 州対抗大会が、全国の目になる | SAFA/FIFA TDSではU-15女子州対抗大会（全9州）が全国スカウティングの舞台となり、選抜は確定でなく代表プールへの位置づけ（英語資料、13巡目） |
 | [south-africa-two-doors-from-seven.md](south-africa-two-doors-from-seven.md) | 昇格は、7つの州王者のうち2つだけ | 州王者は全国プレーオフで2枠を争い、大学とアカデミーも同じ土俵に立つ。降格2枠と対の入れ替え（ズールー語検索経由の英語資料、13巡目） |
 | [zambia-talent-hides-in-the-villages.md](zambia-talent-hides-in-the-villages.md) | 最高の選手は、農村に隠れている | FAZは運営を4州から全10州へ分権化し、村出身の選手が大会MVPに。土台は720チームへの支給（英語資料、13巡目） |
+| [madagascar-not-selected-still-recorded.md](madagascar-not-selected-still-recorded.md) | 選ばれなかった選手も、データベースに残る | FMFは55人の予備選抜から17人を選び、落選者も2027年のU-15に向け連盟DBへ登録。検出は4つの育成センターとリーグ推薦（フランス語資料、13巡目） |
 | [finland-design-the-starting-phase.md](finland-design-the-starting-phase.md) | 始める段階を、特別な設計にする | SPLのスーパーヒーローの道は少女の開始段階専用の設計。並ばせない練習と成功体験、女性指導者の増加を試行の参加条件に。リーグ名は性別を特定しない全国リーグへ（フィンランド語資料、13巡目） |
 | [canada-fr-sport-etudes-thirty-places.md](canada-fr-sport-etudes-thirty-places.md) | 午前は学校、午後は訓練 | ケベックのPEFは最大30人のスポーツ・エチュード（午前学校・午後週5訓練、専門職つき）。2023年にCFモントリオールが技術運営を引き継ぎリーグとカップの2冠（フランス語資料、13巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
