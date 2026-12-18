@@ -2718,3 +2718,5 @@
 | 2026-12-19 | 067 湾岸アラブ（13巡目） | 00-foundations/saudi-centres-in-two-layers.md | アラビア語資料: 2層のセンター構造 |
 
 | 2026-12-19 | 068 レバント・イラク（13巡目） | 00-foundations/jordan-relaunch-the-centres-wider.md | アラビア語資料: センター網の再始動 |
+
+| 2026-12-19 | 069 ナイル圏（13巡目） | 00-foundations/egypt-one-cohort-one-team.md | アラビア語資料: 単一学年の選抜 |
