@@ -2692,3 +2692,5 @@
 | 2026-12-19 | 054 韓国（13巡目） | 00-foundations/korea-staged-youth-obligations.md | 韓国語資料: 年代をずらす義務化 |
 
 | 2026-12-19 | 055 中国（13巡目） | 00-foundations/china-rolling-talent-pool.md | 中国語資料: 重ねてつなぐ梯隊 |
+
+| 2026-12-19 | 056 台湾／香港（13巡目） | 00-foundations/taiwan-write-the-weakness-down.md | 中国語・繁体字資料: 弱みの明記と小さい分母 |
