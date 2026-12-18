@@ -2748,3 +2748,5 @@
 | 2026-12-19 | 082 西アフリカ仏語圏（13巡目） | 00-foundations/senegal-roadmap-with-a-budget.md | フランス語資料: 金額つきロードマップ |
 
 | 2026-12-19 | 083 コンゴ民主共和国（13巡目） | 00-foundations/congo-talent-without-structure.md | フランス語資料: 宝庫と構造の診断 |
+
+| 2026-12-19 | 084 アンゴラ／モザンビーク（13巡目） | 00-foundations/mozambique-girls-go-first.md | ポルトガル語資料: 女子から始めるアカデミー |
