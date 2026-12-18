@@ -939,6 +939,7 @@
 | [south-africa-champions-open-a-school.md](south-africa-champions-open-a-school.md) | 王者が、スクールを開く | 国内最強クラブが4〜15歳の開かれたスクールの層を2026年に新設し、買えない選抜制アカデミーと二層で持つ設計（スクールは観察の網、提携先は基礎段階の指導を担う）を置く（英語資料、9巡目深掘り） |
 | [south-africa-state-three-pillars.md](south-africa-state-three-pillars.md) | 国家は、3つの柱で支える | スポーツ省が議会答弁で示す国のパイプライン（学校スポーツ＝大衆参加の土台、州アカデミー＝約4,000人の支援、地域クラブ1,608の持続の層）と、農村への焦点、連盟の層との重なりを置く（アフリカーンス語検索・英語資料、9巡目深掘り） |
 | [zimbabwe-by-design-not-chance.md](zimbabwe-by-design-not-chance.md) | 偶然でなく、設計で | 銀行の20万ドルで作られた全国標準化ジュニアリーグ（U-14/U-16男女、全州）の設計＝5か月の事前特定、学校を才能の孵化センターとする教育省との覚書、教員へのCAF D課程と審判研修を置く（英語資料、9巡目深掘り） |
+| [zimbabwe-strategy-from-national-dialogue.md](zimbabwe-strategy-from-national-dialogue.md) | 戦略は、全国対話の産物にする | ZIFA女子戦略2025-2028は全国協議フォーラム（学校・クラブ・地域・選手・コミュニティ）で作られ、発足時に登録選手2,000人・女性コーチ13人・コミッショナー10人という起点を公表する（英語資料、12巡目） |
 | [madagascar-school-intelligence-feeds-game.md](madagascar-school-intelligence-feeds-game.md) | 学校の知性が、ゲームの知性を養う | カリオンのTDSにおける教育の doctrine（学業のまじめさが選考基準、退所後の追跡の約束、約200セッション・37試合の量を理解の手段とする考え方）を置く（フランス語資料、9巡目深掘り） |
 | [mexico-legacy-not-in-stadiums.md](mexico-legacy-not-in-stadiums.md) | 遺産は、スタジアムに残らない | W杯2026の遺産を育成の網と定義して大統領の前で正式化した全国計画（1本の育成の道の公表、プロ構造の実数＝290の下部クラブ・育成選手15,900人超・723アカデミー、経済的離脱への奨学金）を置く（スペイン語資料、9巡目深掘り） |
 | [honduras-many-doors-tailored-goals.md](honduras-many-doors-tailored-goals.md) | 入口は、ひとつにしない | ホンジュラスのTDSの設計＝発掘の入口の複数化（発掘会・親善試合への招待・クラブ訪問・テスト招待）、11センターごとのオーダーメイド目標、U-13/U-11への年齢拡大と近隣TDSとの三角大会を置く（スペイン語資料、9巡目深掘り） |
