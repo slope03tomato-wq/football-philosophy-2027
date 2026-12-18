@@ -2690,3 +2690,5 @@
 | 2026-12-19 | 053 アゼルバイジャン（13巡目） | 00-foundations/azerbaijan-split-the-league.md | アゼルバイジャン語資料: 分割で作る接戦 |
 
 | 2026-12-19 | 054 韓国（13巡目） | 00-foundations/korea-staged-youth-obligations.md | 韓国語資料: 年代をずらす義務化 |
+
+| 2026-12-19 | 055 中国（13巡目） | 00-foundations/china-rolling-talent-pool.md | 中国語資料: 重ねてつなぐ梯隊 |
