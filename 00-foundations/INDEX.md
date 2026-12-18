@@ -1141,6 +1141,7 @@
 | [kerala-run-it-through-the-clubs.md](kerala-run-it-through-the-clubs.md) | 運営は、クラブへ委託する | ケララ州は寄宿制3校のうち2校を女子用とし運営をプロクラブへ5年委託（到達点連動）。同じ州に2013年からの無料の教室も持続（英語資料・マラヤーラム語検索経由、13巡目） |
 | [bangladesh-the-camp-is-not-sustainable.md](bangladesh-the-camp-is-not-sustainable.md) | 合宿は、持続可能でない | アジア杯初出場の直後に会長が合宿制の限界と女子リーグ軽視の自認を公言。保護者の同意を制度化した寄宿の内側も記録（ベンガル語資料、13巡目） |
 | [iran-no-rungs-below.md](iran-no-rungs-below.md) | 土台がない、と監督が言う | U-17監督が下の年代と受け皿の不在を公言。連盟は州ごとの発掘拠点と100人のリストで応じ、13人がリーグへ進んだ（ペルシャ語資料、13巡目） |
+| [saudi-centres-in-two-layers.md](saudi-centres-in-two-layers.md) | 地域センターの上に、エリートセンターを重ねる | SAFFの地域センターは5季目で400人超を受け入れ年代別リーグを始動、その上に3都市のエリートセンターを重ねる2層構造（アラビア語資料、13巡目） |
 | [finland-design-the-starting-phase.md](finland-design-the-starting-phase.md) | 始める段階を、特別な設計にする | SPLのスーパーヒーローの道は少女の開始段階専用の設計。並ばせない練習と成功体験、女性指導者の増加を試行の参加条件に。リーグ名は性別を特定しない全国リーグへ（フィンランド語資料、13巡目） |
 | [canada-fr-sport-etudes-thirty-places.md](canada-fr-sport-etudes-thirty-places.md) | 午前は学校、午後は訓練 | ケベックのPEFは最大30人のスポーツ・エチュード（午前学校・午後週5訓練、専門職つき）。2023年にCFモントリオールが技術運営を引き継ぎリーグとカップの2冠（フランス語資料、13巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |

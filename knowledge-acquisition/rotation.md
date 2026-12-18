@@ -2714,3 +2714,5 @@
 | 2026-12-19 | 065 バングラデシュ（13巡目） | 00-foundations/bangladesh-the-camp-is-not-sustainable.md | ベンガル語資料: 合宿の限界を会長が公言 |
 
 | 2026-12-19 | 066 イラン（13巡目） | 00-foundations/iran-no-rungs-below.md | ペルシャ語資料: 土台の不在と州の発掘網 |
+
+| 2026-12-19 | 067 湾岸アラブ（13巡目） | 00-foundations/saudi-centres-in-two-layers.md | アラビア語資料: 2層のセンター構造 |
