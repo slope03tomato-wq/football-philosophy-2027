@@ -1108,3 +1108,4 @@
 | [romania-a-course-needs-a-live-contract.md](romania-a-course-needs-a-live-contract.md) | A課程の門は「契約が続いていること」 | FRFのUEFA Aは課程全期間の有効な契約が条件（メンタリングのため）、入学は筆記試験（最低6点）と定員25人、Cは60時間を理論30・実技20・職務経験10に分割（ルーマニア語資料、11巡目深掘り） |
 | [albania-renewal-windows-by-level.md](albania-renewal-windows-by-level.md) | 更新はレベル別の暦で回す | FSHFの更新はレベル別に12月の窓を分け（C・B 2日／A 3日／Pro 3日）、A課程は7セッション半年制で門はBの使用実績1年、Cは地域開催（アルバニア語資料、11巡目深掘り） |
 | [slovenia-sixty-points-licence-plus-improvement.md](slovenia-sixty-points-licence-plus-improvement.md) | ライセンスは、60点で買う | ZNTSの通常ライセンスは60点（ライセンス・セミナー50点＋向上セミナー最低10点）で、向上点だけ2年以内の持ち越し可、昇格時は1段下で最低6か月の猶予がある形を置く（スロベニア語資料、11巡目深掘り） |
+| [armenia-a-seven-modules-microgroups.md](armenia-a-seven-modules-microgroups.md) | Aは7モジュールとマイクログループで仕上げる | FFAのUEFA Aは7モジュール＋最終試験で、モジュール間に自分のチームでの中間実務をマイクログループで行い継続評価し、入学は有効なB＋B後11対11で最低1年の実務と実務課題を行えるチームの確保、受講料100万ドラム（アルメニア語資料、11巡目深掘り） |
