@@ -2422,3 +2422,5 @@
 | 2026-12-18 | 017 スイス／ドイツ語（12巡目） | 00-foundations/switzerland-legacy-double-every-role.md | ドイツ語資料（UEFA公式ほか）: 大会レガシーを層別の倍増目標と道具で実施計画化する設計 |
 
 | 2026-12-18 | 018 スイス／フランス語（12巡目） | 00-foundations/switzerland-fr-honeyball-three-phases.md | フランス語資料（Foot Romand）: レガシーの地域実施を3段階で運ぶ設計と先行者への還元 |
+
+| 2026-12-18 | 019 スイス／イタリア語（12巡目） | 00-foundations/switzerland-it-lugano-lighthouse-club.md | イタリア語資料（Ticinonlineほか）: 小さな言語圏のエリート出口を灯台クラブへ集約する設計 |
