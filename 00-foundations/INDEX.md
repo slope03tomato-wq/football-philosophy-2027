@@ -1198,3 +1198,5 @@
 | [training-six-tasks-ordering-coaching-futbol.md](training-six-tasks-ordering-coaching-futbol.md) | 6課題のセットと週への並べ方 | ロンドとパスの輪の6課題を、保持の日／出口とフィニッシュの日に並べ替えて使う（YouTube・Coaching Fútbolの動画解説、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-mini-goals-competition-easy2coach.md](training-mini-goals-competition-easy2coach.md) | ミニゴールの競争課題 | ラダー→ステップオーバー→側で決まる足のパス→インサイドでフィニッシュの連結。両足とボール無しの質が要点（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-individual-foundation-ozeki.md](training-individual-foundation-ozeki.md) | 個人スキルの土台 | 神経系コーディネーション（逆回転の腕×ドリブル）と、当たりに先に攻めるコンタクト。ボールは体の幅の外（YouTube・大関正貴のセッション解説、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-passing-circuit-mabrouk.md](training-passing-circuit-mabrouk.md) | ロンドの前のパス回路 | 身体の向き／先読みスキャン／タッチの方向／パスの重さとタイミング／リリース後の加速、の5柱をロンドの前に植える（Facebook・Coach Mabroukの投稿要約、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-video-learning-two-steps-c2.md](training-video-learning-two-steps-c2.md) | 映像学習を実践に変える2ステップ | 見るだけで終わらせず、1分のイメージと「試すことは1つだけ決める」を挟む（Instagram・C2 METHODの投稿要約、2026-12-18動画サイト調査・三巡目） | 1 |
