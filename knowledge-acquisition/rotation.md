@@ -2632,3 +2632,5 @@
 | 2026-12-19 | 024 オーストラリア（13巡目） | 00-foundations/australia-id-beyond-the-cities.md | 英語資料: 発掘の地理的な偏りの解消 |
 
 | 2026-12-19 | 025 スコットランド（13巡目） | 00-foundations/scotland-centres-where-no-pathway.md | 英語資料: 経路の空白へ置くセンター |
+
+| 2026-12-19 | 026 ウェールズ（13巡目） | 00-foundations/wales-rules-rewrite-the-pathway.md | ウェールズ語・英語資料: 規則変更による経路の作り替え |

@@ -1105,6 +1105,7 @@
 | [canada-excel-more-sinclairs-by-design.md](canada-excel-more-sinclairs-by-design.md) | シンクレアを、設計で、もっと多く | 女子EXCELは4つの角と国際基準（コンピテンシー＋測定）で育成を標準化。地域センター→NDCがLeague1へ参戦し、核は新プロクラブへ移管（英語資料、13巡目） |
 | [australia-id-beyond-the-cities.md](australia-id-beyond-the-cities.md) | 発掘を、都市の外へ広げる | 2024年の国スキームは認定指導者が6つのPで評価を中央DBへ入力し、全州で育成試合を頻繁に開催。都市偏重の捕捉を地理で解く（英語資料、13巡目） |
 | [scotland-centres-where-no-pathway.md](scotland-centres-where-no-pathway.md) | 経路が無い場所に、センターを置く | 2種類のタレントセンター（指導アクセス用280人・14か所と、経路の無い地域への特定用）を役割分担。実施はCoerverが担い、NextGenは認定クラブの育成環境（英語資料、13巡目） |
+| [wales-rules-rewrite-the-pathway.md](wales-rules-rewrite-the-pathway.md) | 規則の変更が、経路を作り替える | FAWは育成センターを廃止し男子同型のクラブ付属アカデミーへ移行（引き金はUEFAとFIFAの規則）。地域プログラムは所属を条件とせず国外の資格者も迎える（英語資料、13巡目） |
 | [canada-fr-sport-etudes-thirty-places.md](canada-fr-sport-etudes-thirty-places.md) | 午前は学校、午後は訓練 | ケベックのPEFは最大30人のスポーツ・エチュード（午前学校・午後週5訓練、専門職つき）。2023年にCFモントリオールが技術運営を引き継ぎリーグとカップの2冠（フランス語資料、13巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
 | [denmark-good-environment-six-advice.md](denmark-good-environment-six-advice.md) | 良い環境は、日常の配分で作る | DBUの4クラブ調査に基づく6つの助言は、心理的安全性を目標化し、練習時間・指導者・施設の配分で女子の優先を見える形にし、選手に実際の影響力を持たせることを環境の質の単位とする（デンマーク語資料、12巡目） |
