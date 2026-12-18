@@ -1213,3 +1213,4 @@
 | [training-coerver-session-lamasia.md](training-coerver-session-lamasia.md) | クーバー式セッションの構成要素 | 1人1球の個人技術→フィニッシュとスピード→テニスボール→5対5+5保持の積み上げ（YouTube・ラ・マシアの動画の仏語解説、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-circuit-with-ball-fcv.md](training-circuit-with-ball-fcv.md) | ボールつきサーキットトレーニング | 足さばき＋落とし20秒／20秒×6、ラダー＋落としは変数設計が本体。クッション使用への批判も併記（YouTube・仏語解説、2026-12-18動画サイト調査・三巡目） | 1 |
 | [principles-collective-intelligence-sacchi-gourcuff.md](principles-collective-intelligence-sacchi-gourcuff.md) | 集団の知性 | 全体は個人の総和を超える。ゾーン守備は頭脳を使う守備で、コーチはオーケストラの指揮者（Dailymotion・ドキュメンタリーの仏語解説、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-gk-flat-balls-dfb.md](training-gk-flat-balls-dfb.md) | GKの平らなボールの安全な受け方 | スクープ動作4局面（向く→下げる→手を出す→収める）と「1シリーズにフィードバックは1つ」（YouTube・DFBアカデミー教材のテキスト、2026-12-18動画サイト調査・三巡目） | 1 |
