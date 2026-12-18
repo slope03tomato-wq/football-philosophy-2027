@@ -2500,3 +2500,5 @@
 | 2026-12-19 | 056 台湾・香港（12巡目） | 00-foundations/hongkong-first-girls-fifa-academy.md | 中国語資料（HKFA公式年次報告ほか）: 世界初の女子専用FIFAアカデミーと二段階選抜 |
 
 | 2026-12-19 | 057 インドネシア（12巡目） | 00-foundations/indonesia-next-goal-systemic-shift.md | インドネシア語資料: 国際協力の発掘から仕組み作りへの転換 |
+
+| 2026-12-19 | 058 マレーシア（12巡目） | 00-foundations/malaysia-sugar-schools-nationwide.md | マレー語資料（FAM公式ほか）: 学校を入口にする全国巡回キャンペーン |
