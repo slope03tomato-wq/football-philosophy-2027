@@ -2406,3 +2406,5 @@
 | 2026-12-18 | 009 アルゼンチン（12巡目） | 00-foundations/argentina-inverted-pyramid-staggered.md | スペイン語資料（FIFA公式＋現地報道）: 土台の不在を出発点に、上から段階的に義務を降ろす逆ピラミッドと、最年少大会への出場保証の埋め込み |
 
 | 2026-12-18 | 010 ベルギー（12巡目） | 00-foundations/belgium-believe-achieve-joint-strategy.md | ベルギー資料（UEFA公式＋RBFA公式発表）: 女子戦略を4者の連名で所有し、年率の階段で点検可能にする設計 |
+
+| 2026-12-18 | 011 ベルギー／フランス語（12巡目） | 00-foundations/belgium-fr-fpj-invitation-for-all.md | フランス語資料（ACFF公式）: 発掘ピラミッドの土台を全員招待に置き、情報格差で入口が狭まらないようにする設計 |
