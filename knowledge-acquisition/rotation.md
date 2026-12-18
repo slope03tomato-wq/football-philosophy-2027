@@ -2816,3 +2816,5 @@
 | 2026-12-19 | 018 スイス（仏語圏）（14巡目） | 00-foundations/switzerland-regional-selections-below.md | フランス語資料: 地域選抜の土台 |
 
 | 2026-12-19 | 019 スイス（伊語圏）（14巡目） | 00-foundations/switzerland-built-to-grow-label.md | イタリア語資料: データで測る育成 |
+
+| 2026-12-19 | 020 日本（14巡目） | 00-foundations/japan-bring-it-back-to-your-team.md | 日本語資料: 還元の設計 |
