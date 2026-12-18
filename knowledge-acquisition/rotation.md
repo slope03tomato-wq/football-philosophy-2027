@@ -2810,3 +2810,5 @@
 | 2026-12-19 | 015 スウェーデン（14巡目） | 00-foundations/sweden-second-door-excludes-the-first.md | スウェーデン語資料: 除外規定の設計 |
 
 | 2026-12-19 | 016 オーストリア（14巡目） | 00-foundations/austria-fifty-in-one-place.md | ドイツ語資料: 集中の設計 |
+
+| 2026-12-19 | 017 スイス（独語圏）（14巡目） | 00-foundations/switzerland-weekdays-at-the-academy.md | ドイツ語資料: 平日と週末の分離 |

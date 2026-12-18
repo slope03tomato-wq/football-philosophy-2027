@@ -1185,6 +1185,7 @@
 | [norway-ownership-of-own-development.md](norway-ownership-of-own-development.md) | 目指すのは「自分の発達の持ち主」であること | NFFの代表学校は12〜16歳を特定し、自分の発達への持ち主意識を持つ選手を育てる。ゾーンの場はクラブが主催し日常を補完する（ノルウェー語資料、14巡目） |
 | [sweden-second-door-excludes-the-first.md](sweden-second-door-excludes-the-first.md) | 2つ目のドアは、1つ目に入れなかった者のために | SvFFの地域キャンプは直近の代表選手とトップリーグのレギュラーを明示的に除外し、追加の機会をまだ最高の環境にいない選手へ空ける（スウェーデン語資料、14巡目） |
 | [austria-fifty-in-one-place.md](austria-fifty-in-one-place.md) | 50人を1か所に集める | ÖFBはザンクト・ペルテンに寄宿制の国のアカデミーを置き、14〜19歳の最良の50人が学校と両立して育つ。卒業生80人超がトップへ進んだ（ドイツ語資料、14巡目） |
+| [switzerland-weekdays-at-the-academy.md](switzerland-weekdays-at-the-academy.md) | 平日はアカデミー、週末はクラブ | SFVは女子育成をビールのアカデミーに集中させ、平日は代表監督の指導、週末はクラブで試合。男子は分散を選んだ非対称の設計（ドイツ語資料、14巡目） |
 | [finland-design-the-starting-phase.md](finland-design-the-starting-phase.md) | 始める段階を、特別な設計にする | SPLのスーパーヒーローの道は少女の開始段階専用の設計。並ばせない練習と成功体験、女性指導者の増加を試行の参加条件に。リーグ名は性別を特定しない全国リーグへ（フィンランド語資料、13巡目） |
 | [canada-fr-sport-etudes-thirty-places.md](canada-fr-sport-etudes-thirty-places.md) | 午前は学校、午後は訓練 | ケベックのPEFは最大30人のスポーツ・エチュード（午前学校・午後週5訓練、専門職つき）。2023年にCFモントリオールが技術運営を引き継ぎリーグとカップの2冠（フランス語資料、13巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
