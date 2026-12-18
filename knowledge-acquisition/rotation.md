@@ -2726,3 +2726,5 @@
 | 2026-12-19 | 071 イスラエル（13巡目） | 00-foundations/israel-girls-inside-the-boys-centres.md | ヘブライ語資料: 男子センターへの統合 |
 
 | 2026-12-19 | 072 ウズベキスタン（13巡目） | 00-foundations/uzbekistan-plan-before-hosting.md | ウズベク語検索経由の英語資料: 開催前の計画 |
+
+| 2026-12-19 | 073 カザフスタン（13巡目） | 00-foundations/kazakhstan-a-name-for-every-age.md | カザフ語検索経由の英語資料: 年代別リーグの名前 |

@@ -1147,6 +1147,7 @@
 | [morocco-professional-by-contract.md](morocco-professional-by-contract.md) | 目標契約で、プロ化を買う | FRMFは2020年の目標契約で2部のプロリーグと条件付きクラブ支援金を導入し、競技人口9万人と女性幹部1万人を掲げた（アラビア語資料、13巡目） |
 | [israel-girls-inside-the-boys-centres.md](israel-girls-inside-the-boys-centres.md) | 少女は、1学年下の男子と混ぜる | IFAは女子専用の並行構造を作らず、少女を男子の育成センターへ1学年下で統合し、全員を追跡リストに記録する（ヘブライ語資料、13巡目） |
 | [uzbekistan-plan-before-hosting.md](uzbekistan-plan-before-hosting.md) | 開催国になる前に、計画を置く | 2029年女子アジア杯開催へ向けUFAが2025-2029計画（大会増・発掘・科学）を承認。年代別の参加費免除と、代表選手が開いたアカデミーも（英語資料・ウズベク語検索経由、13巡目） |
+| [kazakhstan-a-name-for-every-age.md](kazakhstan-a-name-for-every-age.md) | 年代ごとに、リーグの名前を持つ | KFFは年代別リーグに固有名と視覚的アイデンティティを与え全試合中継とファン投票を実施。リーグがWU-15代表の選抜に直結（英語資料・カザフ語検索経由、13巡目） |
 | [finland-design-the-starting-phase.md](finland-design-the-starting-phase.md) | 始める段階を、特別な設計にする | SPLのスーパーヒーローの道は少女の開始段階専用の設計。並ばせない練習と成功体験、女性指導者の増加を試行の参加条件に。リーグ名は性別を特定しない全国リーグへ（フィンランド語資料、13巡目） |
 | [canada-fr-sport-etudes-thirty-places.md](canada-fr-sport-etudes-thirty-places.md) | 午前は学校、午後は訓練 | ケベックのPEFは最大30人のスポーツ・エチュード（午前学校・午後週5訓練、専門職つき）。2023年にCFモントリオールが技術運営を引き継ぎリーグとカップの2冠（フランス語資料、13巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
