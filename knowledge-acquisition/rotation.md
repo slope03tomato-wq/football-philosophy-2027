@@ -2548,3 +2548,5 @@
 | 2026-12-19 | 080 ガーナ（12巡目） | 00-foundations/ghana-strategy-reviewed-before-it-ends.md | 英語資料: 戦略の周期運用とパイロット経由の拡大 |
 
 | 2026-12-19 | 081 カメルーン（12巡目） | 00-foundations/cameroon-bonus-paid-directly.md | フランス語資料: 直接払いのボーナスと国内リーグの供給率 |
+
+| 2026-12-19 | 082 西アフリカ仏語圏（12巡目） | 00-foundations/senegal-womens-plan-in-numbers.md（追記） | フランス語資料: セネガル戦略は8巡目・10巡目で既出のため重複ノートを作らず、検証前の協議手続きと費用内訳の詳細を既存ノートへ追記として統合 |

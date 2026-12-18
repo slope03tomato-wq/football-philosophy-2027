@@ -38,3 +38,10 @@ status: active
 - セネガル／フランス語。APS（セネガル通信社）「Football féminin : la FSF vise 15 000 jeunes filles formées d'ici à 2029」: https://aps.sn/football-feminin-la-fsf-vise-15-000-jeunes-filles-formees-dici-a-2029/ 、取得日 2026-12-16。出典の別: 報道（国営通信社）
 - セネガル／フランス語。Toutinfo「Stratégie nationale de développement du football féminin: 1,6 milliard pour faire entrer 15 000 filles dans le jeu」: https://toutinfo.net/?p=194088 、取得日 2026-12-16。出典の別: 報道（総額の数字が上の報道と異なるため併記）
 - ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地082 西アフリカ（セネガル）、10巡目深掘り）
+
+## 追記（12巡目、2026-12-19）: 検証前の協議と費用内訳の詳細
+
+12巡目の再訪で得た新しい角度は2点ある。第一に手順である。戦略2026-2029は、確定前に2日間のセミナー（2026年12月8〜9日、ワカム空軍基地）へ出され、クラブ会長・管理者・技術者ら約100人の関係者から提案を集めてロードマップを豊かにしてから検証（承認）へ進む形が取られた。女子委員会は、試合日程に選手の学校の制約を考慮することも協議の中で求めた。第二に費用内訳の詳細である。Toutinfoの報道では総必要額16億5,200万FCFAの内訳が項目ごとに示された（選手権8億8,500万、ユース選手権1億7,800万、U-13大会5,600万、指導者養成1億3,500万、その他養成1億9,500万、構造化6,500万、広報・ドキュメンタリー1億3,800万）。本ノート本文で併記した「総額の数字の食い違い」は、この内訳により、8億8,500万が選手権の枠、16億5,200万が全体の必要額という関係として読めるようになった。あわせて、1部クラブには医療部門の設置と自クラブの発展戦略の策定が求められた。
+
+- 西アフリカ仏語圏／フランス語、Toutinfo「STRATÉGIE NATIONALE DE DÉVELOPPEMENT DU FOOTBALL FÉMININ」、https://toutinfo.net/?p=194088 、2026-12-19取得
+- 西アフリカ仏語圏／フランス語、DSports「Football féminin sénégalais : une feuille de route de 885 millions FCFA pour 2026-2029」、https://dsports.sn/football-feminin-senegalais-une-feuille-de-route-de-885-millions-fcfa-pour-2026-2029/ 、2026-12-19取得
