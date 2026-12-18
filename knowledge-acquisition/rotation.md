@@ -2502,3 +2502,5 @@
 | 2026-12-19 | 057 インドネシア（12巡目） | 00-foundations/indonesia-next-goal-systemic-shift.md | インドネシア語資料: 国際協力の発掘から仕組み作りへの転換 |
 
 | 2026-12-19 | 058 マレーシア（12巡目） | 00-foundations/malaysia-sugar-schools-nationwide.md | マレー語資料（FAM公式ほか）: 学校を入口にする全国巡回キャンペーン |
+
+| 2026-12-19 | 059 シンガポール（12巡目） | 00-foundations/singapore-school-football-academy-girls.md | 英語資料: 学校内アカデミーと専門スタッフの配置 |
