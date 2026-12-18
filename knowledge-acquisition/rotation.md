@@ -2760,3 +2760,5 @@
 | 2026-12-19 | 088 マダガスカル（13巡目） | 00-foundations/madagascar-not-selected-still-recorded.md | フランス語資料: 落選者も記録に残す |
 
 | 2026-12-19 | 089 メキシコ（13巡目） | 00-foundations/mexico-from-tryouts-to-a-network.md | スペイン語資料: 検出網への移行 |
+
+| 2026-12-19 | 090 中央アメリカ（13巡目） | 00-foundations/costa-rica-chosen-for-the-pilot.md | スペイン語資料: 7か国のパイロット |
