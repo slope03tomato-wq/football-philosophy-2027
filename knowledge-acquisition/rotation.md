@@ -2804,3 +2804,5 @@
 | 2026-12-19 | 012 クロアチア（14巡目） | 00-foundations/croatia-pilot-finals-level-the-regions.md | クロアチア語検索経由のHNS公式英語版資料: パイロット大会 |
 
 | 2026-12-19 | 013 デンマーク（14巡目） | （既存ノートへ統合） 00-foundations/denmark-not-a-national-team.md | デンマーク語資料: 代表ではない制度と観察の窓は9巡目深掘りノートに既出のため重複を作らず統合処理 |
+
+| 2026-12-19 | 014 ノルウェー（14巡目） | 00-foundations/norway-ownership-of-own-development.md | ノルウェー語資料: 持ち主意識と補完 |

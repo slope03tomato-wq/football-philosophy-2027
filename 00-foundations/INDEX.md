@@ -1182,6 +1182,7 @@
 | [belgium-invitation-by-post.md](belgium-invitation-by-post.md) | 招待は、郵便で全員に届く | ACFFのタレントセンターは対象の全少女へ郵便で検出デーを知らせ、6つの基礎能力を州で観察する。経路は州からフル代表まで階段で示される（フランス語資料、14巡目） |
 | [belgium-talented-girls-stay-with-boys.md](belgium-talented-girls-stay-with-boys.md) | 才能のある子は、男子と続けさせる | ACFFはクラブ調査から女子の若年選手権を整えながら、才能のある選手は強度のため男子とのプレーを推奨する二層の設計を明記する（フランス語資料、14巡目） |
 | [croatia-pilot-finals-level-the-regions.md](croatia-pilot-finals-level-the-regions.md) | 地域のばらつきを、パイロット大会でならす | HNSはU-13の全国ファイナルを試行し、地域予選を経た12クラブで機会の平等と才能の特定を同時に進める（HNS公式英語版、14巡目） |
+| [norway-ownership-of-own-development.md](norway-ownership-of-own-development.md) | 目指すのは「自分の発達の持ち主」であること | NFFの代表学校は12〜16歳を特定し、自分の発達への持ち主意識を持つ選手を育てる。ゾーンの場はクラブが主催し日常を補完する（ノルウェー語資料、14巡目） |
 | [finland-design-the-starting-phase.md](finland-design-the-starting-phase.md) | 始める段階を、特別な設計にする | SPLのスーパーヒーローの道は少女の開始段階専用の設計。並ばせない練習と成功体験、女性指導者の増加を試行の参加条件に。リーグ名は性別を特定しない全国リーグへ（フィンランド語資料、13巡目） |
 | [canada-fr-sport-etudes-thirty-places.md](canada-fr-sport-etudes-thirty-places.md) | 午前は学校、午後は訓練 | ケベックのPEFは最大30人のスポーツ・エチュード（午前学校・午後週5訓練、専門職つき）。2023年にCFモントリオールが技術運営を引き継ぎリーグとカップの2冠（フランス語資料、13巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
