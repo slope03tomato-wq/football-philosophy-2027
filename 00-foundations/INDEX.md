@@ -1347,3 +1347,4 @@
 | [training-press-for-success-fa.md](training-press-for-success-fa.md) | 再開の設計でプレスを強制する | スローインとCKを無くし再開をGKに一本化することでビルドアップ対プレスを反復させ、敵陣奪回からの得点を3点として高い奪回を買う（FA Boot Room、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-mid-block-instincts-fifa.md](training-mid-block-instincts-fifa.md) | ミッドブロックの本能を小ユニットで仕込む | 中央の3×3mゾーンを守る4対4で「1人がプレスし3人がカバー」「最後の一歩で減速」を仕込み、4対4＋1の人数不利で検証する（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-defending-principles-johnson-fifa.md](training-defending-principles-johnson-fifa.md) | 守備原則はユニットごとに積む | FW・MFの局面→CBのペア→SB→11対11の順で焦点ユニットを絞って積み、ミッドブロックはボールがSBへ渡った瞬間に近いMFがプレス・遠いMFが絞る形へ組み替える（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
+| [training-mid-block-distances-fifa.md](training-mid-block-distances-fifa.md) | ミッドブロックの間合い | 味方との距離約3mで中央チャンネルを最優先に守り、開始ゾーンでは我慢しライン間は前向きに守る。構造の責任はCBや守備的MFの戦術リーダーが持つ（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
