@@ -1126,6 +1126,7 @@
 | [turkey-reality-based-candidate-centred.md](turkey-reality-based-candidate-centred.md) | 現実基盤・流れるゲーム・候補者中心 | TFFの2020年刷新が全プログラムの原則を現実基盤・流れるゲーム・候補者中心の3語に置き、評価を過程評価へ移し、UEFA課程の段階間に最低1か月のクラブ実習を全員に義務化した形を置く（トルコ語資料、11巡目深掘り） |
 | [turkey-committee-before-strategy.md](turkey-committee-before-strategy.md) | 戦略の前に、委員会とディレクター職を初めて作る | TFFは史上初の女子委員会とディレクター職・女性理事を戦略に先行させ、学校プロジェクトは省庁協定で16県50万人へ届ける形を置く（トルコ語資料、12巡目） |
 | [serbia-renewal-seminar-or-no-permit.md](serbia-renewal-seminar-or-no-permit.md) | 更新セミナーに出なければ、来季の労働許可は出ない | FSSの更新は地域センターの2日間セミナーへの出席が条件で、未更新では翌シーズンの労働許可が出ず、費用は段別（A30,000／B15,000／C10,000ディナール）、アマチュア水準は地域センターへ委譲する形を置く（セルビア語資料、11巡目深掘り） |
+| [serbia-development-on-and-off-pitch.md](serbia-development-on-and-off-pitch.md) | 育成は、ピッチの外の教育まで含めて1つ | ヴォイヴォディナ州連盟の教育的アプローチは栄養・睡眠・回復の教育と指導者・保護者の教育を合同練習と束ね、FSS戦略は芝と更衣室の最低条件を定める形を置く（セルビア語資料、12巡目） |
 | [bosnia-two-windows-full-attendance.md](bosnia-two-windows-full-attendance.md) | 更新の窓は、年4回から2回へ絞る | NS/FS BiHの更新は15時間・2日間セミナーへの100%出席が条件で、応答が薄い時期を切って年2回へ集約し事前申込不要・当日受付とし、国内C→UEFA C適応では最低6か月の実務を条件にする形を置く（ボスニア語資料、11巡目深掘り） |
 | [montenegro-one-season-work-licence.md](montenegro-one-season-work-licence.md) | 労働ライセンスは、1シーズンだけの身分証 | FSCGはディプロマと労働許可を分け、許可は1シーズン有効のCOMETデータ入りIDカード、二重登録禁止、Pro入学はA試験8以上等の追加基準で落とす形を置く（モンテネグロ語資料、11巡目深掘り） |
 | [north-macedonia-forum-split-by-licence-online-double.md](north-macedonia-forum-split-by-licence-online-double.md) | 更新フォーラムは、ライセンス別に日を分ける | FFMの継続教育フォーラムは段別に日を分け外国人講師を置き、国内者は対面義務・国外者は同時刻Zoom義務でオンライン参加費は対面より高い（Proは2倍）形を置く（マケドニア語資料、11巡目深掘り） |
