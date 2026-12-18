@@ -2538,3 +2538,5 @@
 | 2026-12-19 | 075 モンゴル（12巡目） | 00-foundations/mongolia-air-dome-year-round.md | 英語資料（FIFA公式）: 気候への施設での回答と通年化 |
 
 | 2026-12-19 | 076 ニュージーランド（12巡目） | 00-foundations/newzealand-legacy-starts-now.md | 英語資料: 大会前から始める遺産計画と先住民の原則 |
+
+| 2026-12-19 | 077 エチオピア（12巡目） | 00-foundations/ethiopia-f4s-balls-and-educators.md | 英語資料（FIFA公式）: 学校網を使った普及の規模設計 |
