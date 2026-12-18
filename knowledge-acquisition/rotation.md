@@ -2640,3 +2640,5 @@
 | 2026-12-19 | 028 北アイルランド（13巡目） | 00-foundations/northern-ireland-connected-stages.md | 英語資料: 段階の接続とデータ基盤 |
 
 | 2026-12-19 | 029 ポーランド（13巡目） | 00-foundations/poland-first-strategy-starts-with-a-map.md | ポーランド語資料: 初の女子専用戦略と供給の地図 |
+
+| 2026-12-19 | 030 チェコ（13巡目） | 00-foundations/czechia-recruitment-in-two-months.md | 英語資料: 募集の集中期間とユース大会招致 |
