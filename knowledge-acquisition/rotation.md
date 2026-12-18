@@ -2584,3 +2584,5 @@
 | 2026-12-19 | 098 グリーンランド（12巡目） | 00-foundations/greenland-strategy-without-membership.md（追記統合） | デンマーク語資料: 戦略本文の再読で少女の少なさ・10代離脱・健康目的・4代表整備を追記。新規ノートは作らず5巡目ノートへ統合 |
 
 | 2026-12-19 | 001 スペイン（13巡目） | 00-foundations/spain-capture-starts-with-regions.md | スペイン語資料: 早期捕捉と段階構造 |
+
+| 2026-12-19 | 002 ドイツ（13巡目） | 00-foundations/germany-bases-and-one-tournament.md | ドイツ語資料: 拠点網と選抜大会の漏斗 |
