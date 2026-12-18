@@ -2614,3 +2614,5 @@
 | 2026-12-19 | 015 スウェーデン（13巡目） | 00-foundations/sweden-benchmark-found-the-midfield-gap.md | スウェーデン語資料: 映像ベンチマークで見つけた中央MFの課題 |
 
 | 2026-12-19 | 016 オーストリア（13巡目） | 00-foundations/austria-concept-from-evaluation.md | ドイツ語資料: 評価から作り直す年代別コンセプト |
+
+| 2026-12-19 | 017 スイス（ドイツ語）（13巡目） | 00-foundations/switzerland-align-girls-structure-with-boys.md | ドイツ語資料: 構造の同等化を掲げる新戦略 |
