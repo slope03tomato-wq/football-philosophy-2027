@@ -2648,3 +2648,5 @@
 | 2026-12-19 | 032 ハンガリー（13巡目） | 00-foundations/hungary-obligation-and-school-legacy.md | ハンガリー語資料: 義務化と学校への遺産 |
 
 | 2026-12-19 | 033 ギリシャ（13巡目） | 00-foundations/greece-strategy-starts-with-u15-championship.md | ギリシャ語資料: 初の戦略とU-15選手権の創設 |
+
+| 2026-12-19 | 034 トルコ（13巡目） | 00-foundations/turkey-board-seat-and-school-lesson.md | トルコ語資料: 理事会の担当席と学校事業 |
