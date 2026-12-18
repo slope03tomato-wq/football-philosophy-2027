@@ -36,3 +36,13 @@ status: active
 
 - イングランド／英語、Somerset FA公式「Girls Emerging Talent Centre - Talent ID Events」（2026年5月）、http://www.somersetfa.com/news/2026/may/11/girls-emerging-talent-centre---talent-id-events 、2026-12-18取得（公式資料。無料参加、クラブと並行、36週・週1回の運営、スタッフ構成、試合を休暇期間に置く設計）
 - イングランド／英語、FindMeFootball「Girls' football talent pathway in England: ETCs and academies」（2026年10月確認）、https://findmefootball.com/guides/girls-football-talent-pathway 、2026-12-18取得（実践者記録。ETCの最低基準、70か所・95%が1時間以内という目標、Discover My Talent の推薦条件、PGAの位置づけ）
+
+## 追記（13巡目、2026-12-19）
+
+13巡目では経路の現行資料を再読し、新規ノートは作らず本ノートへ追記統合する。新たに確認した具体は次のとおり。
+
+- 紹介制度（Discover My Talent）の実績: 数千件の紹介から320人が「真の関心対象」として特定され、75人がU-15〜U-17代表選抜の最終段階に進んだ。2026/27の紹介窓口は2011〜2013年生まれの少女が対象で、紹介はグラスルーツや学校など、どのプレー環境からでも可能とされる
+- ETCの運営基準: 週1回90分以上の訓練と、6週間ごとに少なくとも1試合（フェスティバルを含む）を最低要件とし、運営主体（プロクラブ、ナショナルリーグのクラブ、カウンティ連盟、大学等）は毎年、専門の監査会社による監査を受ける
+- 経路改革の規模: 才能プログラムに関わる若年選手は1,722人から4,200人超へ倍増する見通しが改革時に示され、テクニカルスタッフも約350人から約560人へ増員された
+
+- 参照（追記分）: England Football公式「'We want every young girl to have the opportunity to fulfil their dream'」、https://www.englandfootball.com/articles/2023/feb/09/kay-cossington-womens-girls-player-pathway-20230209 、2026-12-19取得／FindMeFootball「Girls' football talent pathway in England: ETCs and academies」、https://findmefootball.com/guides/girls-football-talent-pathway 、2026-12-19取得
