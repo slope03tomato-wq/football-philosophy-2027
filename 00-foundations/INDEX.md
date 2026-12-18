@@ -1110,6 +1110,7 @@
 | [northern-ireland-connected-stages.md](northern-ireland-connected-stages.md) | 小さな国は、段階をつなげて見せる | NPP（11〜14歳・200人超・4地域）→エリートアカデミー（地元クラブ登録のまま）。福利・教育を各段階に付け、データ・資格・スカウト報告を1つの基盤へ統合（英語資料、13巡目） |
 | [poland-first-strategy-starts-with-a-map.md](poland-first-strategy-starts-with-a-map.md) | 最初の戦略は、地図から始める | PZPN初の女子専用戦略2022-2026は協議と調査で策定。女子への提供のあるアカデミーとクラブの地図化が主要行動で、育成は若鷲アカデミー年240人→Talent Pro 80人の2段（ポーランド語資料、13巡目） |
 | [czechia-recruitment-in-two-months.md](czechia-recruitment-in-two-months.md) | 募集は、年に2か月へ集中させる | FAČRは募集を5月と9月に集中し連盟がクラブを全面支援（7クラブ中2クラブが女子チームを新設）。身の丈に合うユース欧州選手権の招致も発展の手に（英語資料、13巡目） |
+| [greece-strategy-starts-with-u15-championship.md](greece-strategy-starts-with-u15-championship.md) | 戦略の最初の一手は、U-15の全国選手権 | EPOは2024年に初の女子戦略を発表し、史上初のU-15全国選手権を創設。生態系全体（運営者・指導者・選手）を対象に選抜基準まで教えるオンライン研修を実施（ギリシャ語資料、13巡目） |
 | [canada-fr-sport-etudes-thirty-places.md](canada-fr-sport-etudes-thirty-places.md) | 午前は学校、午後は訓練 | ケベックのPEFは最大30人のスポーツ・エチュード（午前学校・午後週5訓練、専門職つき）。2023年にCFモントリオールが技術運営を引き継ぎリーグとカップの2冠（フランス語資料、13巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
 | [denmark-good-environment-six-advice.md](denmark-good-environment-six-advice.md) | 良い環境は、日常の配分で作る | DBUの4クラブ調査に基づく6つの助言は、心理的安全性を目標化し、練習時間・指導者・施設の配分で女子の優先を見える形にし、選手に実際の影響力を持たせることを環境の質の単位とする（デンマーク語資料、12巡目） |
