@@ -2730,3 +2730,5 @@
 | 2026-12-19 | 073 カザフスタン（13巡目） | 00-foundations/kazakhstan-a-name-for-every-age.md | カザフ語検索経由の英語資料: 年代別リーグの名前 |
 
 | 2026-12-19 | 074 キルギス／タジキスタン（13巡目） | 00-foundations/kyrgyzstan-girls-enter-combined.md | ロシア語検索経由の英語資料: 混合年代での参入 |
+
+| 2026-12-19 | 075 モンゴル（13巡目） | 00-foundations/mongolia-the-season-decides.md | モンゴル語検索経由の英語資料: 季節が決める暦 |
