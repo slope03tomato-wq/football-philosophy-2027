@@ -1317,3 +1317,5 @@
 | [training-gk-video-feedback-rfef.md](training-gk-video-feedback-rfef.md) | GK練習の映像フィードバック | 全ドリルを録画し本人と見返すことで、技術の修正と進歩の可視化を日々の習慣にする（YouTube・RFEF、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-attacking-corners-fifa-tsg.md](training-attacking-corners-fifa-tsg.md) | 攻撃コーナーの設計原則 | 相手がゾーンか人対人かで型を変え、守備者の最も少ないゾーンを過負荷にする。フリックはゴール前を横切らせる（FIFA TSG分析、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-playing-out-centrally-fifa.md](training-playing-out-centrally-fifa.md) | 中央から運ぶビルドアップ | CBの踏み込みと余った選手の発見を、圧力を段階的に強めてGK起点の5対4へ統合する（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-matchday-minus2-uae-fifa.md](training-matchday-minus2-uae-fifa.md) | 試合前日（MD-2）のセッション設計 | 相手のダイヤモンド型に絞り強度を保ち、攻守セットプレー（ニアポスト攻撃・混合マーキング）で締める（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-coaching-cycle-jfa.md](training-coaching-cycle-jfa.md) | JFA指導者養成のコーチングサイクル | 分析→計画→指導（動画提出）→振り返りを1周とし、C級では指導実践22時間が講義・実技を上回る（JFA、2026-12-18動画サイト調査・第2ラウンド） | 1 |
