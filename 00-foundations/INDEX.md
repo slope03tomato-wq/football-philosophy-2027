@@ -1080,6 +1080,7 @@
 | [belgium-believe-achieve-joint-strategy.md](belgium-believe-achieve-joint-strategy.md) | 女子戦略は、言語圏の連盟が連名で持つ | RBFA・Pro League・両言語圏連盟の4者が連名で持つ「Believe and Achieve」は年10%増の階段と順位目標を数値で置き、クラブ伴走者・アンバサダーとhigh potentialの個別追跡を備える（英語・フランス語資料、12巡目） |
 | [belgium-fr-fpj-invitation-for-all.md](belgium-fr-fpj-invitation-for-all.md) | 発掘の入口は、全員への招待状である | ACFFのFPJは対象学年の全選手へ郵便で招待を送り、州→州間→全国検出の階段をクラブ所属のまま上がる補完的育成として設計する（フランス語資料、12巡目） |
 | [croatia-dinamo-capellas-system-2030.md](croatia-dinamo-capellas-system-2030.md) | 誰もシステムの上に立たない | ディナモ・ザグレブの2030年計画はU7〜トップを1方法論でつなぎ、自前50%目標・年代別の課題配分・喪失後5秒・ポジション別プロフィールを置く（クロアチア語資料、11巡目深掘り） |
+| [croatia-u13-pilot-competition.md](croatia-u13-pilot-competition.md) | 全国大会は、まず試行として作る | HNSは女子U-13の全国大会をパイロットとして設計し、地域予選→全国決勝でクラブ・地域センター・国の発掘を接続し、形式は発達優先（試合数・環境・継続）に置く（英語資料＝連盟公式の英語版、12巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
 | [norway-grasrottreneren-four-age-parts.md](norway-grasrottreneren-four-age-parts.md) | 最初の資格は、担当する年代ごとに4つに割る | Grasrottrenerenは年代別4部分課程（15時間＋各20時間）に割り、単独では無期限・更新不要、4部完了でUEFA C（3年・更新16時間）、実技12時間は自チームで受講者3人以上と認定指導員と行う形を置く（ノルウェー語資料、11巡目深掘り） |
 | [sweden-uefa-c-homework-microgroups.md](sweden-uefa-c-homework-microgroups.md) | 試験はない。自分のチームの宿題と相互訪問で通す | SvFFのUEFA Cは課程日と自チームでの宿題の往復＋ミクログループ相互訪問で構成し終了試験はなく、SUPは推奨資格を試合形式に対応付ける形を置く（スウェーデン語資料、11巡目深掘り） |

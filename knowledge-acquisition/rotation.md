@@ -2408,3 +2408,5 @@
 | 2026-12-18 | 010 ベルギー（12巡目） | 00-foundations/belgium-believe-achieve-joint-strategy.md | ベルギー資料（UEFA公式＋RBFA公式発表）: 女子戦略を4者の連名で所有し、年率の階段で点検可能にする設計 |
 
 | 2026-12-18 | 011 ベルギー／フランス語（12巡目） | 00-foundations/belgium-fr-fpj-invitation-for-all.md | フランス語資料（ACFF公式）: 発掘ピラミッドの土台を全員招待に置き、情報格差で入口が狭まらないようにする設計 |
+
+| 2026-12-18 | 012 クロアチア（12巡目） | 00-foundations/croatia-u13-pilot-competition.md | クロアチア資料（HNS公式の英語版）: 全国構造が無い年代にパイロット大会を置き、地域格差を可視化しながら接続を検証する進め方 |
