@@ -2488,3 +2488,5 @@
 | 2026-12-19 | 050 フェロー諸島（12巡目） | 00-foundations/faroe-legacy-individual-plans.md | デンマーク語資料（UEFA公式）: 大会遺産の個人発展計画への変換 |
 
 | 2026-12-19 | 051 ジョージア（12巡目） | 00-foundations/georgia-league-before-strategy.md | ジョージア語資料（GFF公式戦略）: 競う場を先に作る順序 |
+
+| 2026-12-19 | 052 アルメニア（12巡目） | 00-foundations/armenia-strategy-names-acceptance.md | アルメニア語資料: 女子専用戦略の発表と社会的受容の目標化 |

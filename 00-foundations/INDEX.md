@@ -1160,6 +1160,7 @@
 | [slovenia-sixty-points-licence-plus-improvement.md](slovenia-sixty-points-licence-plus-improvement.md) | ライセンスは、60点で買う | ZNTSの通常ライセンスは60点（ライセンス・セミナー50点＋向上セミナー最低10点）で、向上点だけ2年以内の持ち越し可、昇格時は1段下で最低6か月の猶予がある形を置く（スロベニア語資料、11巡目深掘り） |
 | [slovenia-cofinance-youth-leader.md](slovenia-cofinance-youth-leader.md) | 助成は、ユース責任者の雇用に結びつける | NZSの共同出資は3選抜以上（U17・U15必須）を持つクラブのユース責任者へ7,200ユーロ、他クラブには選抜ごとに1,000ユーロを基準つきで出す形を置く（スロベニア語資料、12巡目） |
 | [armenia-a-seven-modules-microgroups.md](armenia-a-seven-modules-microgroups.md) | Aは7モジュールとマイクログループで仕上げる | FFAのUEFA Aは7モジュール＋最終試験で、モジュール間に自分のチームでの中間実務をマイクログループで行い継続評価し、入学は有効なB＋B後11対11で最低1年の実務と実務課題を行えるチームの確保、受講料100万ドラム（アルメニア語資料、11巡目深掘り） |
+| [armenia-strategy-names-acceptance.md](armenia-strategy-names-acceptance.md) | 目標に「社会に受け入れられること」を入れる | FFA女子戦略2026-2030は発展・競争力と並んで社会的受容と平等な機会を主目標に明記し、大衆サッカーの発展を柱に置く形を置く（アルメニア語資料、12巡目） |
 | [azerbaijan-b-222-hours-sixteen-places.md](azerbaijan-b-222-hours-sixteen-places.md) | Bは222時間で、席は16だけ | AFFAのUEFA Bは4か月222時間（理論34%・実技66%、実技は自環境でも実施）、入学はC＋C後最低1年、選考テスト等の総合評価で上位16人のみ、受講料1,000 AZN（アゼルバイジャン語資料、11巡目深掘り） |
 | [korea-pre-course-gate-and-seventy-points.md](korea-pre-course-gate-and-seventy-points.md) | 現場の前に、まず事前教育 | KFA規程（2026年改正）は全級に申込前の事前教育を義務化し、合格は評価合計70点以上・60点台だけ2年以内の再試験、進級はB→Aで2年・A→Pで36か月＋指導経歴、維持点数はP50／A40／B30／C20／D10（韓国語資料、11巡目深掘り） |
 | [china-instructor-ladder-twelve-months.md](china-instructor-ladder-twelve-months.md) | 教える側にも、12か月の梯子がある | CFA講師管理規定（2023年版）は講師を等級6段＋守門員・体能の専門線とし、現級12か月＋授課3回で上級の助理資格を自動取得、正講師への進級は異なる主講師の下での助理回数と優秀1回を含む評価が門、資格は12か月有効で継続教育32／40学時と年2〜3回の授課で延長する（中国語資料、11巡目深掘り） |
