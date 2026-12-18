@@ -1330,3 +1330,4 @@
 | [training-camp-week-france-u17-fifa.md](training-camp-week-france-u17-fifa.md) | 短期キャンプの週設計 | 相手分析から週を組み、会議とピッチを1日で往復。試合日はセットプレーのみ、翌日は回復と次戦準備を同日に置く（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-transition-recognition-fifa.md](training-transition-recognition-fifa.md) | トランジションの機会の認識 | 実行より認識と心構えの切り替えを主題にし、待機選手の準備まで課題化。人数が段階的に増える2対2→4対4と3対2ウェーブで反復する（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-forward-defending-fifa.md](training-forward-defending-fifa.md) | 前方守備の段階化 | スプリント準備を土台に、踏み出す者とカバー（中央は三角形・サイドは弧）を分けて教え、投入人数が少ないうちの奪取ほど高得点にして早さを報いる（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
+| [training-overload-contrast-gilberto-fifa.md](training-overload-contrast-gilberto-fifa.md) | 人数の対照で能力を分ける | 同じ保持でも4対4＋2の優位形は位置取りとスキャンを、同数の5対5は圧力下のコントロールと粘りを育てる。対照を1セッションに置く（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
