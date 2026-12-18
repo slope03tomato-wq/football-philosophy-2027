@@ -1220,3 +1220,5 @@
 | [training-passing-in-threes-easy2coach.md](training-passing-in-threes-easy2coach.md) | 3人組パッシング | 中央の落としは斜めの角度・外側の足・一拍置いて追う。第3の男の最小形（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-dribbling-square-easy2coach.md](training-dribbling-square-easy2coach.md) | 正方形でのドリブル＋パス | 内側で運び外側の空いたサポートへ出し、入れ替わり続ける二重正方形（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-dribbling-reactions-easy2coach.md](training-dribbling-reactions-easy2coach.md) | 反応つきドリブルエリア | 番号＋左右のコールで外を回って戻る。顔を上げる指導を構造で実現する（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-warmup-ball-coordination-easy2coach.md](training-warmup-ball-coordination-easy2coach.md) | ウォームアップ ― ボールとコーディネーション | ゲート通過パスとハードル／ラダーを交互に回す連続形。指示は変数として差し替える（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-star-passing-easy2coach.md](training-star-passing-easy2coach.md) | スターパッシング | 開始位置と対角だけが中央とワンツーを行う星型。全パスに声かけ、外側の足へクリーンに（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査・三巡目） | 1 |
