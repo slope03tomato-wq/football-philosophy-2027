@@ -2444,3 +2444,5 @@
 | 2026-12-18 | 028 北アイルランド（12巡目） | 00-foundations/northern-ireland-academy-stay-with-club.md | 英語資料（Irish FA公式ほか）: 選抜層の二重所属で地域クラブを空洞化させない設計（キューQ-461の表記は北欧／デンマーク語だったが、ローテーション正本の028=北アイルランド／英語で実施） |
 
 | 2026-12-18 | 029 ポーランド（12巡目） | 00-foundations/poland-time-for-us-first-strategy.md | ポーランド語資料（PZPN公式）: 女子専用戦略を調査から作り、地図と助成で実施する設計 |
+
+| 2026-12-18 | 030 チェコ（12巡目） | 00-foundations/czechia-recruitment-months.md | チェコ語資料（FIFA公式インタビューほか）: 募集を期間集中させ、実施の主役をクラブに置く設計 |

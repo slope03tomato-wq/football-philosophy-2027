@@ -1116,6 +1116,7 @@
 | [poland-two-commissions-renewal-price.md](poland-two-commissions-renewal-price.md) | 遅れた更新は、高い委員会で買う | PZPNの更新は通常委員会（A無料・B300・C150ズウォティ）と特別委員会（Pro5000・A2000・B900・C450ズウォティ）の二本立てで、どちらの窓でも研修15時間（オンライン上限5時間）と身分確認書類は免除されない形を置く（ポーランド語資料、11巡目深掘り） |
 | [poland-time-for-us-first-strategy.md](poland-time-for-us-first-strategy.md) | 初の女子専用戦略は、調査から作り地域へ助成する | PZPN初の女子専用戦略Time for us!（2022-26）は調査から4つの優先領域を決め、受け皿の地図と地域連盟への助成を道具として備える形を置く（ポーランド語資料、12巡目） |
 | [czechia-credit-licences-main-seminar-gate.md](czechia-credit-licences-main-seminar-gate.md) | クレジット制は上位だけに掛ける | FAČRはクレジット制を上位5種（A／PRO／ユースB・A／GK A）に限定し15点（本セミナー7点・副4点、本セミナーは失効前12か月以内が必須で次周期分も付与）、下位は再研修参加制、失効後の回復は不足期間に比例する形を置く（チェコ語資料、11巡目深掘り） |
+| [czechia-recruitment-months.md](czechia-recruitment-months.md) | 募集は、年に2か月へ集中させる | FAČRの「募集の月」は5月と9月に支援を集中させ主役をクラブに置き、初回は7クラブ中2クラブが女子チームを新設した形を置く（チェコ語資料、12巡目） |
 | [slovakia-delay-costs-five-hours.md](slovakia-delay-costs-five-hours.md) | 遅れた更新は、3年ごとに5時間ずつ高くなる | SFZの更新は本人がISSFから申請し、未更新の3年周期ごとに必要活動+5時間、子どもの保護課程はPRO除く全ライセンス必須で継続教育に算入、TRÉNER DETÍの算入はA5時間／B10時間／C15時間で1回限り、専門は基礎の更新後の形を置く（スロバキア語資料、11巡目深掘り） |
 | [hungary-credits-without-exam.md](hungary-credits-without-exam.md) | 点数は残し、試験は捨てる | MLSZは更新のeラーニング試験を廃止しクレジットだけを門に残し（A／B 35点・PRO／Elite Youth A 45点）、クレジット制で増えた負担に配慮してカード料金を引き下げた形を置く。数値は理事会決定のクラブ転載に基づき現行規則は未確認と明記（ハンガリー語資料、11巡目深掘り） |
 | [greece-renewal-schools-online-15-hours.md](greece-renewal-schools-online-15-hours.md) | 更新は、15時間のオンライン学校で回す | EPOの更新は活動の積み上げでなく連盟が開く15時間のオンライン更新学校の修了が単位で、登録は本人が連盟へ直接、新身分証は地域協会へ配送、対象は失効者とProから段階分けする形を置く（ギリシャ語資料、11巡目深掘り） |
