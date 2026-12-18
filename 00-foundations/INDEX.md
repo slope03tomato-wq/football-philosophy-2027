@@ -1349,3 +1349,4 @@
 | [training-defending-principles-johnson-fifa.md](training-defending-principles-johnson-fifa.md) | 守備原則はユニットごとに積む | FW・MFの局面→CBのペア→SB→11対11の順で焦点ユニットを絞って積み、ミッドブロックはボールがSBへ渡った瞬間に近いMFがプレス・遠いMFが絞る形へ組み替える（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-mid-block-distances-fifa.md](training-mid-block-distances-fifa.md) | ミッドブロックの間合い | 味方との距離約3mで中央チャンネルを最優先に守り、開始ゾーンでは我慢しライン間は前向きに守る。構造の責任はCBや守備的MFの戦術リーダーが持つ（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-final-third-solutions-nielsen-fifa.md](training-final-third-solutions-nielsen-fifa.md) | ファイナルサードの解決策は連携で作る | 数的優位を守備者のピン留めに使い、デコイランで味方のスペースを開ける。開始の型を固定して連携を反復し、守備の人数を増やして同じ課題を試す（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
+| [training-creating-finishing-chances-fifa.md](training-creating-finishing-chances-fifa.md) | 決め方の条件をチームごとに変える | エリア外ゴール3点・アシスト追加点の得点設計と、クロス限定／エリア外・ファーストタイム限定という非対称のフィニッシュ条件で、両チームに異なる解決策を探させる（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
