@@ -1124,6 +1124,7 @@
 | [greece-renewal-schools-online-15-hours.md](greece-renewal-schools-online-15-hours.md) | 更新は、15時間のオンライン学校で回す | EPOの更新は活動の積み上げでなく連盟が開く15時間のオンライン更新学校の修了が単位で、登録は本人が連盟へ直接、新身分証は地域協会へ配送、対象は失効者とProから段階分けする形を置く（ギリシャ語資料、11巡目深掘り） |
 | [greece-first-u15-championship.md](greece-first-u15-championship.md) | 戦略の要石は、初のU-15全国選手権 | EPOはFIFAの支援で女子戦略を立ち上げ、要石として史上初のU-15女子全国選手権（FIFA Forward資金）を創設した形を置く（ギリシャ語資料、12巡目） |
 | [turkey-reality-based-candidate-centred.md](turkey-reality-based-candidate-centred.md) | 現実基盤・流れるゲーム・候補者中心 | TFFの2020年刷新が全プログラムの原則を現実基盤・流れるゲーム・候補者中心の3語に置き、評価を過程評価へ移し、UEFA課程の段階間に最低1か月のクラブ実習を全員に義務化した形を置く（トルコ語資料、11巡目深掘り） |
+| [turkey-committee-before-strategy.md](turkey-committee-before-strategy.md) | 戦略の前に、委員会とディレクター職を初めて作る | TFFは史上初の女子委員会とディレクター職・女性理事を戦略に先行させ、学校プロジェクトは省庁協定で16県50万人へ届ける形を置く（トルコ語資料、12巡目） |
 | [serbia-renewal-seminar-or-no-permit.md](serbia-renewal-seminar-or-no-permit.md) | 更新セミナーに出なければ、来季の労働許可は出ない | FSSの更新は地域センターの2日間セミナーへの出席が条件で、未更新では翌シーズンの労働許可が出ず、費用は段別（A30,000／B15,000／C10,000ディナール）、アマチュア水準は地域センターへ委譲する形を置く（セルビア語資料、11巡目深掘り） |
 | [bosnia-two-windows-full-attendance.md](bosnia-two-windows-full-attendance.md) | 更新の窓は、年4回から2回へ絞る | NS/FS BiHの更新は15時間・2日間セミナーへの100%出席が条件で、応答が薄い時期を切って年2回へ集約し事前申込不要・当日受付とし、国内C→UEFA C適応では最低6か月の実務を条件にする形を置く（ボスニア語資料、11巡目深掘り） |
 | [montenegro-one-season-work-licence.md](montenegro-one-season-work-licence.md) | 労働ライセンスは、1シーズンだけの身分証 | FSCGはディプロマと労働許可を分け、許可は1シーズン有効のCOMETデータ入りIDカード、二重登録禁止、Pro入学はA試験8以上等の追加基準で落とす形を置く（モンテネグロ語資料、11巡目深掘り） |

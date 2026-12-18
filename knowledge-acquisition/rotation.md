@@ -2452,3 +2452,5 @@
 | 2026-12-18 | 032 ハンガリー（12巡目） | 00-foundations/hungary-obliged-junior-womens-teams.md | ハンガリー語圏資料（UEFA公式）: 受け皿を義務化で作る設計と学校への人の残し方 |
 
 | 2026-12-18 | 033 ギリシャ（12巡目） | 00-foundations/greece-first-u15-championship.md | ギリシャ語圏資料（FIFA・EPO公式）: 後発の戦略の要石として年齢別全国大会を作る設計 |
+
+| 2026-12-18 | 034 トルコ（12巡目） | 00-foundations/turkey-committee-before-strategy.md | トルコ語資料（報道）: 戦略に先行する組織の前提工事と省庁協定の入口 |
