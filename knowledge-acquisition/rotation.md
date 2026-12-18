@@ -2598,3 +2598,5 @@
 | 2026-12-19 | 007 ポルトガル（13巡目） | 00-foundations/portugal-centres-report-monthly.md | ポルトガル語資料: 地域センターと月次報告 |
 
 | 2026-12-19 | 008 ブラジル（13巡目） | 00-foundations/brazil-federation-funds-state-tournaments.md | ポルトガル語資料: 州大会への資金と混合の規則化 |
+
+| 2026-12-19 | 009 アルゼンチン（13巡目） | 00-foundations/argentina-u12-on-weekdays.md | スペイン語資料: U-12公式化と平日開催の設計 |
