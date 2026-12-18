@@ -1076,3 +1076,4 @@
 | [switzerland-dual-track-js-bridges.md](switzerland-dual-track-js-bridges.md) | 梯子は連盟と国のスポーツ制度の二重で回り、橋で横へ渡れる | SFVとJ+Sの二重運営で入口は4時間・理論のみの入門課程を全員必須とし、5〜10歳のDと10〜20歳のC-Basicへ年齢で分け、両間は2日間の橋渡しで渡れる形を置く（ドイツ語資料、11巡目深掘り） |
 | [switzerland-diploma-suspended-not-revoked.md](switzerland-diploma-suspended-not-revoked.md) | 資格は取り消されず、止まるだけである | ASFではディプロマの有効性が本人の継続学習（主要資格は2年ごと）に連動し、未履行では失効状態に止まるが研修1回で回復し、各資格に指導できるリーグ範囲が対応する形を置く（フランス語資料、11巡目深掘り） |
 | [switzerland-2027-reform-merges-groups.md](switzerland-2027-reform-merges-groups.md) | 2027年改革は、子どもとユースを1つの群に束ね直す | ASFの2027年改革はG+Sの2群（5〜10歳／10〜20歳）を1群へ統合し、導入課程を廃して基礎課程へ直接入学、旧DをC Basic Kidsへ改称し、C Kids 6日間・B Kids 13日間をモジュール制で新設、更新はG+S認定とASFディプロマで分離する形を置く（イタリア語資料、11巡目深掘り） |
+| [japan-refresh-points-keep-licence-alive.md](japan-refresh-points-keep-licence-alive.md) | ライセンスは、取り続けるポイントで生き続ける | JFAはC以上に40ポイントの獲得義務（Proは2年・他は4年、Dとキッズリーダーは対象外）を課し、C・D・キッズリーダーは15歳以上でCは直接受講可、登録者は2025年度101,764人という形を置く（日本語資料、11巡目深掘り） |
