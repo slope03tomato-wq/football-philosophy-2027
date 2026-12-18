@@ -1154,3 +1154,4 @@
 | [paraguay-season-enablement-day.md](paraguay-season-enablement-day.md) | ライセンスは、シーズンごとに有効化する | パラグアイAPFはライセンス維持を毎シーズンの研修日（全国800人超、満席時は有料オンライン追加）への参加登録と結びつけ、参加証明が翌シーズンの有効化になる。学位は教育省認可のENEFが担い、APFはCONMEBOL–UEFA相互承認にも加盟（スペイン語資料、11巡目深掘り） |
 | [jamaica-deadline-2030-runs-backwards.md](jamaica-deadline-2030-runs-backwards.md) | 2030年の期限から、逆算する | ジャマイカJFFは2025年にConcacaf条約へCレベル加盟（Cは41協会で通用）、ライセンス制度は2026年8月23日開始を宣言。有効3年・更新はCPD15時間、背景には2030年のPro必須化から逆算する約4年の道のり（英語資料、11巡目深掘り） |
 | [haiti-c-becomes-the-gate.md](haiti-c-becomes-the-gate.md) | Cが、門になる | ハイチFHFは正常化委員会の下でConcacaf C課程を2026年12月開始し、第1期後はC合格者だけがD1・D2の指導職に就ける義務化を宣言。選抜は準備段階→評価の2段階で、下にはCの前提となる連盟ディプロマ（若年層向け）を新設（フランス語資料、11巡目深掘り） |
+| [greenland-through-denmarks-ladder.md](greenland-through-denmarks-ladder.md) | 階段は、デンマークにある | グリーンランド自体のライセンス制度の一次資料は本巡で未達のため、実際に使われるデンマークDBUの階段を参照枠として記録: Cは3段（C1 10時間・13歳から）、更新は課程ごとの点数制（専門課程21点等）、英語のC課程も新設（デンマーク語資料・DBU公式、11巡目深掘り） |
