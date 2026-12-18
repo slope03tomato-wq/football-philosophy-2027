@@ -2506,3 +2506,5 @@
 | 2026-12-19 | 059 シンガポール（12巡目） | 00-foundations/singapore-school-football-academy-girls.md | 英語資料: 学校内アカデミーと専門スタッフの配置 |
 
 | 2026-12-19 | 060 タイ（12巡目） | 00-foundations/thailand-campaign-bundles-safeguarding.md | タイ語資料: 入口行事と指導者訓練・子どもの保護の束ね |
+
+| 2026-12-19 | 061 ベトナム（12巡目） | 00-foundations/vietnam-strategy-counts-officials.md | ベトナム語資料: 戦略目標の役割別数値化 |
