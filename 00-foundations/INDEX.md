@@ -1154,6 +1154,7 @@
 | [ethiopia-beyond-the-game.md](ethiopia-beyond-the-game.md) | 指導者の仕事は、ピッチの外にもある | 女性指導者研修は地域への影響と責任を主題に据え、元選手も参加。女性対象のCライセンスは定員30人で就業を条件に（アムハラ語資料、13巡目） |
 | [kenya-bridge-the-drop-off.md](kenya-bridge-the-drop-off.md) | 学校と代表の間で、選手を失わない | FKF戦略2026-2029は学校とシニアの間の脱落を名指しし、U-17全国リーグの新設と全47県への特定拡大で埋める（英語資料・スワヒリ語検索経由、13巡目） |
 | [nigeria-keep-the-champions-together.md](nigeria-keep-the-champions-together.md) | 勝った世代は、解散しない | U-17女子W杯優勝の直後、連盟は世代を一緒に保ち監視し続け、年齢で扱いを分けて上へ進める方針を明言（英語資料、13巡目） |
+| [ghana-developmental-national-teams.md](ghana-developmental-national-teams.md) | 競技の代表の間に、育成の代表を挟む | GFAは競技の代表の間に育成を使命とするU-16・U-18・U-19・U-21・U-23を新設し、漏れた選手を仕組みの中で保持する（英語資料、13巡目） |
 | [finland-design-the-starting-phase.md](finland-design-the-starting-phase.md) | 始める段階を、特別な設計にする | SPLのスーパーヒーローの道は少女の開始段階専用の設計。並ばせない練習と成功体験、女性指導者の増加を試行の参加条件に。リーグ名は性別を特定しない全国リーグへ（フィンランド語資料、13巡目） |
 | [canada-fr-sport-etudes-thirty-places.md](canada-fr-sport-etudes-thirty-places.md) | 午前は学校、午後は訓練 | ケベックのPEFは最大30人のスポーツ・エチュード（午前学校・午後週5訓練、専門職つき）。2023年にCFモントリオールが技術運営を引き継ぎリーグとカップの2冠（フランス語資料、13巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
