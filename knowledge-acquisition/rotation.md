@@ -2508,3 +2508,5 @@
 | 2026-12-19 | 060 タイ（12巡目） | 00-foundations/thailand-campaign-bundles-safeguarding.md | タイ語資料: 入口行事と指導者訓練・子どもの保護の束ね |
 
 | 2026-12-19 | 061 ベトナム（12巡目） | 00-foundations/vietnam-strategy-counts-officials.md | ベトナム語資料: 戦略目標の役割別数値化 |
+
+| 2026-12-19 | 062 フィリピン（12巡目） | 00-foundations/philippines-strategy-built-in-workshops.md | 英語資料（PFF公式）: 戦略策定の過程設計と全国棚卸し |
