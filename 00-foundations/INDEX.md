@@ -955,6 +955,7 @@
 | [france-qualifications-in-small-towns.md](france-qualifications-in-small-towns.md) | 資格は、町に置かれる | 連邦資格の課程を地区の小さな町に分散させる領土展開戦略、旧証明書から新資格への期限つきの橋（8時間の補完日、2027年6月まで）、女性指導者への教育費全額の養成券を置く（フランス語資料、10巡目深掘り） |
 | [italy-incentives-not-obligations.md](italy-incentives-not-obligations.md) | 義務ではなく、誘因で | 新会長のプログラムにおけるユースの設計（正式な義務を設けず誘因で若者の起用を促す連鎖、U-23セカンドチーム、指導者の経路を開くことと5〜12歳の指導者への注意、育成投資を報いる配分基準の検討）を、選挙プログラムである留保つきで置く（イタリア語資料、10巡目深掘り） |
 | [germany-girls-own-top.md](germany-girls-own-top.md) | 女子には、女子の頂点がある | 2024/25年から女子専用のパフォーマンス・才能育成センター（2025/26年は11クラブ認定、U16/U17から）が頂点に置かれたこと、拠点では女子がU16まで1年長く留まること、選抜は11歳から・土台は3歳からという線引きを置く（ドイツ語資料、10巡目深掘り） |
+| [germany-state-strategy-midcourse-evaluation.md](germany-state-strategy-midcourse-evaluation.md) | 州の女子戦略は、中間で評価して直す | 南バーデンの戦略「Jede findet ihren Platz」は5つの行動領域ごとに到達度を点検する評価ワークショップを途中で開き、無料の女性向けC養成・モバイル体験・リーダーシッププログラムを別々の供給線として回し、課題を明示して2027年の再評価へ渡す（ドイツ語資料、12巡目） |
 | [germany-all-day-school-opens.md](germany-all-day-school-opens.md) | 全日制が、クラブの機会になる | 全日制の導入を機会と読む州協会の学校連携助成（体育の外側のAG・才能育成グループ・女子AGが対象、有資格指導者と10人以上の条件）と、学校プロジェクトの成果を新しいクラブ会員（146人）で測る実践を置く（ドイツ語資料、10巡目深掘り） |
 | [portugal-two-roads-never-cross.md](portugal-two-roads-never-cross.md) | 2つの道は、交わらない | 指導者学位の2つの道（連盟のUEFA学位と、スポーツ庁認定の民間による国内職業資格）が単位移行なしに封じられている設計と、スカウティングと指導者養成が独立の小計画として立つ戦略の粒度を置く（ポルトガル語資料、10巡目深掘り） |
 | [brazil-licence-while-playing.md](brazil-licence-while-playing.md) | 現役のまま、免許を取る | ライセンスが担える年代と結びつく実践（B級=U-17までの育成、A級=U-20と国内大会、PRO=大陸大会の要件）と、現役選手が引退前に梯子を上る型、外国資格への暫定ライセンスの橋を置く（ポルトガル語資料、10巡目深掘り） |
