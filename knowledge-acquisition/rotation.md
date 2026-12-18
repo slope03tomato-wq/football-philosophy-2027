@@ -2772,3 +2772,5 @@
 | 2026-12-19 | 094 チリ／ウルグアイ（13巡目） | 00-foundations/uruguay-childrens-football-by-law.md | スペイン語資料: 法律で分ける統治 |
 
 | 2026-12-19 | 095 パラグアイ（13巡目） | 00-foundations/paraguay-everyone-on-the-sheet-plays.md | スペイン語資料: 全員出場の形式 |
+
+| 2026-12-19 | 096 ジャマイカ／カリブ海英語圏（13巡目） | 00-foundations/jamaica-the-missing-u20-layer.md | 英語資料: 欠けた年代の名指し |
