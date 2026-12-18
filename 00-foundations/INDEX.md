@@ -1202,3 +1202,5 @@
 | [training-video-learning-two-steps-c2.md](training-video-learning-two-steps-c2.md) | 映像学習を実践に変える2ステップ | 見るだけで終わらせず、1分のイメージと「試すことは1つだけ決める」を挟む（Instagram・C2 METHODの投稿要約、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-youth-session-hobbit-academy.md](training-youth-session-hobbit-academy.md) | 低年代セッションの型 | U5〜U10は60分・4フェーズ・行列なし・1人あたり数百タッチが設計の物差し（YouTube・Hobbit Academyのセッション解説、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-gk-defence-communication-dfb.md](training-gk-defence-communication-dfb.md) | GKと守備陣のコミュニケーション | 声かけは短く・明確に・早く・敬意を持って。知覚→決定→伝達→フィードバックの4要素で教える（YouTube・DFB動画の教材化テキスト、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-gk-safety-organization.md](training-gk-safety-organization.md) | GKトレーニングの安全な組織 | 開始前の点検と安全信号（緑黄赤）、一方通行ルール、ボールの通り道を重ねない配置（YouTube・DFB系教材のテキスト、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-dribbling-two-parts-cfa.md](training-dribbling-two-parts-cfa.md) | ドリブル練習の二部構成 | 技術部は多触球と面の使い分け、技能部は尾つかみゲームで観察を常態化。ターンは7種の型（Bilibili・中国足協D級ノート本文、2026-12-18動画サイト調査・三巡目） | 1 |
