@@ -1319,3 +1319,5 @@
 | [training-playing-out-centrally-fifa.md](training-playing-out-centrally-fifa.md) | 中央から運ぶビルドアップ | CBの踏み込みと余った選手の発見を、圧力を段階的に強めてGK起点の5対4へ統合する（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-matchday-minus2-uae-fifa.md](training-matchday-minus2-uae-fifa.md) | 試合前日（MD-2）のセッション設計 | 相手のダイヤモンド型に絞り強度を保ち、攻守セットプレー（ニアポスト攻撃・混合マーキング）で締める（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-coaching-cycle-jfa.md](training-coaching-cycle-jfa.md) | JFA指導者養成のコーチングサイクル | 分析→計画→指導（動画提出）→振り返りを1周とし、C級では指導実践22時間が講義・実技を上回る（JFA、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-defending-as-unit-fifa.md](training-defending-as-unit-fifa.md) | ユニットで守る | 前進パスを防ぐプレスと第2・第3プレスの役割交代を、コーチングなしの8対8で自律運用まで確かめる（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-regaining-high-fifa.md](training-regaining-high-fifa.md) | 高い位置で奪い返す | ロスト直後のカウンタープレスを90秒×5ブロックと6秒奪回2ゴールの得点設計で習慣化する（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
