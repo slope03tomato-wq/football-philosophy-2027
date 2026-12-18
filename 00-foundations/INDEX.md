@@ -1082,3 +1082,4 @@
 | [canada-fr-cep-provincial-certificate-roles.md](canada-fr-cep-provincial-certificate-roles.md) | 州の証明書は、役割に結ばれる | Soccer Québecの新証明書CEP（U11〜U14対象、25時間ハイブリッド、映像評価で認定）がCDCと競技構造の役割要件に結ばれ、あわせてCディプロマ前提条件の見直しで1人340ドルの費用引き下げが行われる形を置く（フランス語資料、11巡目深掘り） |
 | [australia-coaching-no-longer-counts-cpd.md](australia-coaching-no-longer-counts-cpd.md) | 指導すること自体は、もう数えない | Football Australiaの2026年12月CPD改革で2027年から指導経験へのCPD付与が0時間となり、維持は承認活動のみ、連盟製オンライン最低5時間が段階的に義務化され、現場側の批判も併記される形を置く（英語資料、11巡目深掘り） |
 | [scotland-two-gears-ccd-cpd.md](scotland-two-gears-ccd-cpd.md) | 有効性は2つの歯車で回る | スコットランドFAは資格の有効性を層で分けて管理し、レベル1層はCCD（3年ごとに認定イベント1回か進級）、ライセンス層はCPD（3年ごとに15時間・繰り越し不可・外部は1件最大5時間）、全資格は修了から3暦年で12月31日まで有効とする形を置く（英語資料、11巡目深掘り） |
+| [wales-credits-and-mandatory-conference.md](wales-credits-and-mandatory-conference.md) | クレジットに重みがあり、会議への出席が必須になる | FAWの再検証は重み付きクレジット制（eラーニング1／クリニック1／全国会議6）で、資格ごとに6／12／15クレジット、レベル2は全国会議への3シーズン中1回の参加が別途必須、失効は不活性化で積み上げれば復帰する形を置く（英語資料、11巡目深掘り） |
