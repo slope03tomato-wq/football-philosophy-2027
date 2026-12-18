@@ -2634,3 +2634,5 @@
 | 2026-12-19 | 025 スコットランド（13巡目） | 00-foundations/scotland-centres-where-no-pathway.md | 英語資料: 経路の空白へ置くセンター |
 
 | 2026-12-19 | 026 ウェールズ（13巡目） | 00-foundations/wales-rules-rewrite-the-pathway.md | ウェールズ語・英語資料: 規則変更による経路の作り替え |
+
+| 2026-12-19 | 027 アイルランド（13巡目） | 00-foundations/ireland-money-into-coaching-time.md | 英語資料: 制度の解体と指導時間への組み替え |
