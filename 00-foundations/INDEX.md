@@ -1266,3 +1266,9 @@
 | [training-one-goal-clear-out-hobbit.md](training-one-goal-clear-out-hobbit.md) | ゴールは1つだけ | 両チームが同じゴールを攻め、奪ったらまずラインの外へ出す。ファウルは自己申告（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-recovery-race-hobbit.md](training-recovery-race-hobbit.md) | リカバリー競争 | 守備者が自分のハンデ（後方1・3・5m）を自分で選び、得点は距離で変わる。行く先へ走り、数歩手前で減速する（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-passing-foundations-week-easy2coach.md](training-passing-foundations-week-easy2coach.md) | パスの基礎の週 | 遠い足=背後に相手、前足=空間あり。どの足へ出すかが情報を伝え、「回れ／落とせ」の声が裏付ける（Vimeo・easy2coach週プラン、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-passing-competitions-week-easy2coach.md](training-passing-competitions-week-easy2coach.md) | 競争形式のパス週 | 出す側の3つの問い（どちらの足へ／走路か足元か／声で支援できるか）を競争の中で問う（Vimeo・easy2coach週プラン、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-funino-hobbit.md](training-funino-hobbit.md) | フニーニョ | ゴールが各端に2つ。守備者3人は両方を守れないため常により空いた側がある（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-rebatida-hobbit.md](training-rebatida-hobbit.md) | レバティーダ | 直接ゴール1点・こぼれ球2点・枠に当てて入れば最大10点。得点表が狙う場所の判断を訓練する（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-2v2-recovery-hobbit.md](training-2v2-recovery-hobbit.md) | 巻き返し付き2対2 | 守備者がコーンを回る間は2対0/2対1。戻った守備者は最初はゴール、2人目はカバーの後（YouTube・Hobbit Footballのドリル、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-fifa-tc-rondos.md](training-fifa-tc-rondos.md) | FIFA TCのロンド2形式 | 4分割グリッド（8本連続=1点、奪って決めれば守備者5点）と2ゾーン切替の4対2（Instagram・FIFA Training Centreの投稿要約、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-rondos-academy-drills.md](training-rondos-academy-drills.md) | Rondos Academyの2形式 | 守備者の位置で決める2対2と、守備者の圧力を3段階で上げるドリル（Facebook・Rondos Academyの動画要約、2026-12-18動画サイト調査・三巡目） | 1 |
