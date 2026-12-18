@@ -2778,3 +2778,5 @@
 | 2026-12-19 | 097 ハイチ（13巡目） | 00-foundations/haiti-the-academy-that-closed.md | フランス語・スペイン語資料: 集中の成果と脆弱性 |
 
 | 2026-12-19 | 098 グリーンランド（13巡目） | 00-foundations/greenland-strategy-without-membership.md（追記統合） | デンマーク語検索経由の英語資料: CONCACAF申請の却下を確認 |
+
+| 2026-12-19 | 001 スペイン（14巡目） | 00-foundations/spain-watched-from-twelve.md | スペイン語資料: 競争前の2年 |
