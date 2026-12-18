@@ -1339,3 +1339,4 @@
 | [training-bypass-first-line-twente-fifa.md](training-bypass-first-line-twente-fifa.md) | 第1ラインの裏はプレスが作る | 2人プレスの副産物として背後に生まれるスペースへ、第3の選手のレイオフ経由で縦に抜け、抜けた先の攻撃局面までを同じセッションでつなげる（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-net-playing-time-fifa.md](training-net-playing-time-fifa.md) | 正味プレー時間の最大化 | 休憩90秒以内・次のボール5秒以内の運営規律で反復回数を確保し、週の計画は週初に、最後の10%は当日の人数で決める。負荷は補完練習で全員に均す（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-jokers-free-players-france-fifa.md](training-jokers-free-players-france-fifa.md) | ジョーカーに試合のフリーな選手の役を持たせる | 練習のジョーカー2人に次の試合でフリーになると見込む両SBの役割を割り当て、小集団の保持ゲームの中に試合の構造を先取りする（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
+| [training-wide-attacking-gygax-fifa.md](training-wide-attacking-gygax-fifa.md) | 中央が締まったら幅で解く | 中央の保持で相手を寄せてから幅へ展開し、八角形ピッチの9対9でワイド経由の得点を2点として狙う経路を得点価値で誘導する（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
