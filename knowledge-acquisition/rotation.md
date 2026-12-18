@@ -2674,3 +2674,5 @@
 | 2026-12-19 | 045 リトアニア（13巡目） | 00-foundations/lithuania-open-training-equal-footing.md | リトアニア語資料: 開いた練習と平等の実装 |
 
 | 2026-12-19 | 046 ラトビア（13巡目） | 00-foundations/latvia-overtake-basketball.md | ラトビア語資料: 既存ノートと同一テーマ（バスケットボールを抜く目標とFIFAプログラムの使い分け）のため新規ノートは作らず既存ノートへ統合（重複回避） |
+
+| 2026-12-19 | 047 エストニア（13巡目） | 00-foundations/estonia-import-the-coaching-course.md | エストニア語資料: 隣国からのコース輸入 |
