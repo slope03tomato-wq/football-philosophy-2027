@@ -1183,3 +1183,4 @@
 | [training-week-three-session-types-pizarra.md](training-week-three-session-types-pizarra.md) | 週は1目標、セッションは3型 | A学ぶ／B負荷／C試合準備の3型で週を回し、月は4週の弧にする。キーメッセージは1日3つ（TikTok・Pizarra y Gol月間計画サンプル、2026-12-18動画サイト調査・二巡目） | 1 |
 | [training-1v1-session-design-middleton.md](training-1v1-session-design-middleton.md) | 1対1セッションの3つの作り方 | カルーセル／打ってから守る／試合らしく、の3方式と5原則（攻撃・守備・判断・試合らしさ・身体と心理）（X・Kevin Middletonのスレッド、Thread Reader経由、2026-12-18動画サイト調査・二巡目） | 1 |
 | [training-finishing-time-crisis.md](training-finishing-time-crisis.md) | フィニッシュは時間の危機と最大2タッチで | ゴール分析から練習設計へ: フィニッシュ作業はエリア内を主戦場に、時間圧と最大2タッチの義務で設計する（Dailymotion・FIFA360のW杯ゴール分析動画への仏語解説、2026-12-18動画サイト調査・二巡目） | 1 |
+| [training-video-to-plan-talenttech.md](training-video-to-plan-talenttech.md) | 試合映像から練習計画へ | 1つの問い→タグ付け→クリップ選択→練習化→フィードバック→次戦準備の循環（Vimeo・TalentTECHの実演動画、2026-12-18動画サイト調査・二巡目） | 1 |
