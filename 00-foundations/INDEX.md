@@ -1288,3 +1288,6 @@
 | [training-gk-goal-or-space-fifa.md](training-gk-goal-or-space-fifa.md) | GKはゴールとスペースのどちらを守るか | 位置→判断→動作の連鎖を、守る広さを変えて訓練する。合図はパスが出る瞬間・抜け出す動き・パスの種類（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-gk-buildup-fifa.md](training-gk-buildup-fifa.md) | GKのビルドアップ参加 | 受ける前にスキャンし、相手から距離を取り安全な角度を開く。喪失時の守備位置への復帰までが参加の範囲（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-gk-1v1-game-fifa-instagram.md](training-gk-1v1-game-fifa-instagram.md) | GKの1対1スモールゲーム | 非保持者は手でだけ奪い返せる非対称ルールと10秒制限で、包み込みと低く広いブロック姿勢を引き出す（Instagram・FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-game-forms-fff.md](training-game-forms-fff.md) | FFFの4つのゲーム形式 | ゲームの意味の有無と目的の共有・分岐でF1〜F4に分け、1セッション1テーマ・制約は1回に1つだけ足す（Facebook・DTN枠組みの図解、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-session-fff-u17-combined-play.md](training-session-fff-u17-combined-play.md) | FFF U17代表セッション | 高い選手とのワンツーを2点に値付けし、得点規則で学ばせたい関係を直接作る（Facebook・FFFtv、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-annual-plan-easy2coach.md](training-annual-plan-easy2coach.md) | easy2coachの年間プラン構造 | 52週×週3セッション×4ドリルの格子に週テーマを1つ割り当て、各ドリルに時間・人数・指導点を必須化する（Vimeo連動easy2coach、2026-12-18動画サイト調査・第2ラウンド） | 1 |
