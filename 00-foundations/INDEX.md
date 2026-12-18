@@ -1346,3 +1346,4 @@
 | [training-attacking-technique-fifa.md](training-attacking-technique-fifa.md) | 始動の設計で反応を作る | 合図→連携動作→50-50ボールへのスプリントという始動で、反応・競り合い・切り替えを3対3の内側に埋め込む（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-press-for-success-fa.md](training-press-for-success-fa.md) | 再開の設計でプレスを強制する | スローインとCKを無くし再開をGKに一本化することでビルドアップ対プレスを反復させ、敵陣奪回からの得点を3点として高い奪回を買う（FA Boot Room、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-mid-block-instincts-fifa.md](training-mid-block-instincts-fifa.md) | ミッドブロックの本能を小ユニットで仕込む | 中央の3×3mゾーンを守る4対4で「1人がプレスし3人がカバー」「最後の一歩で減速」を仕込み、4対4＋1の人数不利で検証する（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
+| [training-defending-principles-johnson-fifa.md](training-defending-principles-johnson-fifa.md) | 守備原則はユニットごとに積む | FW・MFの局面→CBのペア→SB→11対11の順で焦点ユニットを絞って積み、ミッドブロックはボールがSBへ渡った瞬間に近いMFがプレス・遠いMFが絞る形へ組み替える（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
