@@ -1145,6 +1145,7 @@
 | [jordan-relaunch-the-centres-wider.md](jordan-relaunch-the-centres-wider.md) | センター網は、止めてから広げて再開する | アリ王子センターは三者協定で65拠点（女子専用8）へ再始動しAFC3つ星を取得。EmpowerHerで女子拠点を12へ拡大計画（アラビア語資料、13巡目） |
 | [egypt-one-cohort-one-team.md](egypt-one-cohort-one-team.md) | 代表は、一つの学年から作る | EFAは2011年生まれ単一学年の選抜を県トライアルから閉鎖合宿の3段で進め、女性指導者24人の育成を並行させる（アラビア語資料、13巡目） |
 | [morocco-professional-by-contract.md](morocco-professional-by-contract.md) | 目標契約で、プロ化を買う | FRMFは2020年の目標契約で2部のプロリーグと条件付きクラブ支援金を導入し、競技人口9万人と女性幹部1万人を掲げた（アラビア語資料、13巡目） |
+| [israel-girls-inside-the-boys-centres.md](israel-girls-inside-the-boys-centres.md) | 少女は、1学年下の男子と混ぜる | IFAは女子専用の並行構造を作らず、少女を男子の育成センターへ1学年下で統合し、全員を追跡リストに記録する（ヘブライ語資料、13巡目） |
 | [finland-design-the-starting-phase.md](finland-design-the-starting-phase.md) | 始める段階を、特別な設計にする | SPLのスーパーヒーローの道は少女の開始段階専用の設計。並ばせない練習と成功体験、女性指導者の増加を試行の参加条件に。リーグ名は性別を特定しない全国リーグへ（フィンランド語資料、13巡目） |
 | [canada-fr-sport-etudes-thirty-places.md](canada-fr-sport-etudes-thirty-places.md) | 午前は学校、午後は訓練 | ケベックのPEFは最大30人のスポーツ・エチュード（午前学校・午後週5訓練、専門職つき）。2023年にCFモントリオールが技術運営を引き継ぎリーグとカップの2冠（フランス語資料、13巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
