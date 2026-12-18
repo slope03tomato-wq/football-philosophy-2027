@@ -2762,3 +2762,5 @@
 | 2026-12-19 | 089 メキシコ（13巡目） | 00-foundations/mexico-from-tryouts-to-a-network.md | スペイン語資料: 検出網への移行 |
 
 | 2026-12-19 | 090 中央アメリカ（13巡目） | 00-foundations/costa-rica-chosen-for-the-pilot.md | スペイン語資料: 7か国のパイロット |
+
+| 2026-12-19 | 091 カリブ・スペイン語圏（13巡目） | 00-foundations/dominican-tryouts-go-to-atlanta.md | スペイン語資料: 街へ行くトライアウト |
