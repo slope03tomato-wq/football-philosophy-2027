@@ -2782,3 +2782,5 @@
 | 2026-12-19 | 001 スペイン（14巡目） | 00-foundations/spain-watched-from-twelve.md | スペイン語資料: 競争前の2年 |
 
 | 2026-12-19 | 002 ポルトガル（14巡目） | 00-foundations/portugal-observation-as-a-public-act.md | ポルトガル語資料: 公の観察練習 |
+
+| 2026-12-19 | 003 オランダ（14巡目） | 00-foundations/netherlands-otm-regional-route-potential.md（追記統合） | オランダ語資料: 選抜しないO11事業を追記 |
