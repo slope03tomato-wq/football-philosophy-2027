@@ -2704,3 +2704,5 @@
 | 2026-12-19 | 060 タイ（13巡目） | 00-foundations/thailand-scouts-tour-the-country.md | タイ語資料: 巡回スカウトとデータベース |
 
 | 2026-12-19 | 061 ベトナム（13巡目） | 00-foundations/vietnam-targets-in-numbers.md | ベトナム語資料: 数字で書く目標 |
+
+| 2026-12-19 | 062 フィリピン（13巡目） | 00-foundations/philippines-one-pathway-for-the-diaspora.md | 英語資料: 在外の才能を一つの経路へ |
