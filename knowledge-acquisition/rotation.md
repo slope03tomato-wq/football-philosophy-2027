@@ -2482,3 +2482,5 @@
 | 2026-12-19 | 047 エストニア（12巡目） | 00-foundations/estonia-imports-norway-course.md | エストニア語資料（EEA Grants公式ほか）: 検証済み課程の輸入と二国間協力 |
 
 | 2026-12-19 | 048 フィンランド（12巡目） | 00-foundations/finland-supersankaripolku-starting-phase.md | フィンランド語資料（リーグ・連盟公式）: 開始段階の設計と継続率 |
+
+| 2026-12-19 | 049 アイスランド（12巡目） | 00-foundations/iceland-equality-as-standard.md | アイスランド語資料（報道・UEFA公式）: 平等の運用標準と戦略の現状報告 |
