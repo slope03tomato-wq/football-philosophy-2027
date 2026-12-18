@@ -1077,6 +1077,7 @@
 | [france-age-band-moves-down.md](france-age-band-moves-down.md) | 年齢の帯を、下へずらす | ポール・エスポワールは16〜18歳から13〜15歳へ移行し上の帯はクラブ育成へ。INF女子の漏斗は地区160人→約60人→18〜20人で、最終選抜は学業と離家適性も見る（フランス語資料、13巡目） |
 | [portugal-uefa-c-raizes-three-phases.md](portugal-uefa-c-raizes-three-phases.md) | 最初の資格は、一般・専門・実習の3つの独立した部品で作る | UEFA C「Raízes」（Grau I）は一般7時間・専門100時間・実習最低6か月の3部品で構成し、平日夜と土曜の労働後時間割、部品ごとの費用と出席管理、実施は地区協会が担う形を置く（ポルトガル語資料、11巡目深掘り） |
 | [portugal-certification-alternative-thresholds.md](portugal-certification-alternative-thresholds.md) | 認定の最低要件は、「チーム数か、選手数か」を選べる | FPF育成機関認定の女子等級は、チーム数と登録選手数を代替条件として並べ、小規模クラブでも到達できる道を残し、継続性は5年窓の参加実績で測る（ポルトガル語資料、12巡目） |
+| [portugal-centres-report-monthly.md](portugal-centres-report-monthly.md) | 地域センターは、月次報告で学ぶ | 12〜17歳の地域センター20か所はクラブ訓練への週1回追加型で、各センターの月次技術報告が学びを持ち越す。競争の無い地域にはU-15選手権を新設（ポルトガル語資料、13巡目） |
 | [brazil-cbf-licence-ladder-scope.md](brazil-cbf-licence-ladder-scope.md) | ライセンスは、指導できる舞台の範囲で階段を切る | CBFアカデミーの4段（C210時間＝U-11まで／B260時間＝U-12〜U-17／A330時間＝U-20と州・セリエC/D、A/Bではアシスタント／PRO450時間）は指導可能範囲と結びつき、全段が半対面＋修了課題で構成される形を置く（ポルトガル語資料、11巡目深掘り） |
 | [brazil-licensing-rises-gradually.md](brazil-licensing-rises-gradually.md) | ライセンスは、毎年少しずつ上がる規則の冊子である | パウリスタ女子のライセンシングは推奨→要求の格上げを年度ごとに進め、専門職配置や全試合VARを階段の上に置き、参加数を絞っても外れたクラブへの支援は続けると明言する（ポルトガル語資料、12巡目） |
 | [argentina-atfa-three-year-career.md](argentina-atfa-three-year-career.md) | ライセンスは、3年間の学位課程の中に段ごとに埋め込む | ATFAの監督課程は3年間の中にC（120時間）／B（180時間）／A（240時間）／PRO（300時間）を段ごとに埋め込み、各段が中間修了証として独立し指導可能範囲が広がる形を置く（スペイン語資料、11巡目深掘り） |

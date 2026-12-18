@@ -2594,3 +2594,5 @@
 | 2026-12-19 | 005 イタリア（13巡目） | 00-foundations/italy-calcio-plus-three-in-four.md | イタリア語資料: 課程の供給率と漏斗 |
 
 | 2026-12-19 | 006 フランス（13巡目） | 00-foundations/france-age-band-moves-down.md | フランス語資料: 年齢帯の再配置と選抜の漏斗 |
+
+| 2026-12-19 | 007 ポルトガル（13巡目） | 00-foundations/portugal-centres-report-monthly.md | ポルトガル語資料: 地域センターと月次報告 |
