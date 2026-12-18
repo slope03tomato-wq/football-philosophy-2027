@@ -2432,3 +2432,5 @@
 | 2026-12-18 | 022 カナダ／英語（12巡目） | 00-foundations/canada-ndc-handover-to-pro-clubs.md | 英語資料（連盟・クラブ公式ほか）: 連盟直営の育成拠点をプロクラブへ引き継ぐ孵化の設計 |
 
 | 2026-12-18 | 023 カナダ／フランス語（12巡目） | 00-foundations/canada-fr-montreal-takes-over-pef.md | フランス語資料（クラブ・スポンサー公式発表ほか）: 州拠点の技術移管と可視化を柱に含める設計 |
+
+| 2026-12-18 | 024 オーストラリア（12巡目） | 00-foundations/australia-future-matildas-fill-the-void.md | 英語資料（Football Australia公式）: 経路の継ぎ目の空白を環境の提供で埋める設計 |
