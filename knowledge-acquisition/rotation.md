@@ -2392,3 +2392,5 @@
 | 2026-12-18 | 002 ドイツ（12巡目） | 00-foundations/germany-state-strategy-midcourse-evaluation.md | ドイツ語資料（SBFV公式）: 州の女子戦略は実施途中に連盟担当者を招いた評価ワークショップで5つの行動領域ごとに到達度を点検し、課題（利用の広がり・都市農村差・ユース基盤）を明示したまま2027年の再評価へ渡す二段階設計 |
 
 | 2026-12-18 | 003 オランダ（12巡目） | 00-foundations/netherlands-otm-regional-route-potential.md | オランダ語資料（KNVB公式）: 女子育成路OTMは地域編成で機会の地域差を消し、選抜を潜在能力・非線形発達の前提で行い、U11〜U14の段階設計でアマチュア・プロ・代表を接続する |
+
+| 2026-12-18 | 004 イングランド（12巡目） | 00-foundations/england-etc-alongside-club-free.md | 英語資料（Somerset FA公式ほか）: ETCはクラブを置き換えず横に置く追加機会で、無料・地理の近さ・複数の発見入口・潜在能力選抜を設計の核とする |
