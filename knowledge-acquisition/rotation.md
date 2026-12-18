@@ -2642,3 +2642,5 @@
 | 2026-12-19 | 029 ポーランド（13巡目） | 00-foundations/poland-first-strategy-starts-with-a-map.md | ポーランド語資料: 初の女子専用戦略と供給の地図 |
 
 | 2026-12-19 | 030 チェコ（13巡目） | 00-foundations/czechia-recruitment-in-two-months.md | 英語資料: 募集の集中期間とユース大会招致 |
+
+| 2026-12-19 | 031 スロバキア（13巡目） | 00-foundations/slovakia-start-from-the-top.md へ追記統合 | スロバキア語資料: 既出テーマのため追記統合（ユースライセンス3層と書面プログラム要件、登録女子13%増、小国の見逃し防止） |
