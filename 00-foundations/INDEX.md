@@ -1312,3 +1312,5 @@
 | [training-set-piece-20min-block.md](training-set-piece-20min-block.md) | セットプレーの20分ブロック | 型は3つに絞り、攻撃側に5つの仕事を持たせる。評価はゴールでなく配給→コンタクト→シュート→カウンター防止の連鎖で行う（Soccer Science、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-drill-library-hobbit.md](training-drill-library-hobbit.md) | ドリルライブラリの設計 | 世界40か国の路上ゲームを、年代・人数と「鍛える判断」の認知タグで索引し、調整と問いと出典を必須欄にする（Hobbit、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-rondo-breakout-tiktok.md](training-rondo-breakout-tiktok.md) | ロンドから実戦へつなぐ抜け出し | 6対2ロンドで8本のパスを回すとファイナルサードの6対4が発動し、守備側は奪えばミニゴールへ決める（TikTok・Touchtight Coaching、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-three-square-rondo-fifa-instagram.md](training-three-square-rondo-fifa-instagram.md) | 3スクエア・ロンド | 3ゾーンで6対3の保持を行い5本のパスでゾーンを切り替える。失ったチームが即座に守備者になる（Instagram・FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-play-practice-play-ussoccer.md](training-play-practice-play-ussoccer.md) | Play-Practice-Play | セッションは小さなゲームで始め、狙いのある活動を挟み、試合で終わる。到着した選手から即プレーさせる（U.S. Soccer、2026-12-18動画サイト調査・第2ラウンド） | 1 |
