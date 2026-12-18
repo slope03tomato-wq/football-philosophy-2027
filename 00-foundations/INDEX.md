@@ -1316,3 +1316,4 @@
 | [training-play-practice-play-ussoccer.md](training-play-practice-play-ussoccer.md) | Play-Practice-Play | セッションは小さなゲームで始め、狙いのある活動を挟み、試合で終わる。到着した選手から即プレーさせる（U.S. Soccer、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-gk-video-feedback-rfef.md](training-gk-video-feedback-rfef.md) | GK練習の映像フィードバック | 全ドリルを録画し本人と見返すことで、技術の修正と進歩の可視化を日々の習慣にする（YouTube・RFEF、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-attacking-corners-fifa-tsg.md](training-attacking-corners-fifa-tsg.md) | 攻撃コーナーの設計原則 | 相手がゾーンか人対人かで型を変え、守備者の最も少ないゾーンを過負荷にする。フリックはゴール前を横切らせる（FIFA TSG分析、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-playing-out-centrally-fifa.md](training-playing-out-centrally-fifa.md) | 中央から運ぶビルドアップ | CBの踏み込みと余った選手の発見を、圧力を段階的に強めてGK起点の5対4へ統合する（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
