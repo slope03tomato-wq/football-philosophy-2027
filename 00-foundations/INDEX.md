@@ -1168,3 +1168,4 @@
 | [training-scanning-six-rondo.md](training-scanning-six-rondo.md) | スキャニング6ロンド | 隣接2面をピボットが兼ねる7対2。4本連続パス=1点、守備者の奪取後の持ち出しにも+1点（Facebook・Coaching the 4-3-3の投稿要約、2026-12-18動画サイト調査） | 1 |
 | [training-pattern-play-choice-easy2coach.md](training-pattern-play-choice-easy2coach.md) | パターンに毎回違う選択肢を強制 | 攻撃パターンの3バリエーションを選手の自己選択で回し、前回と同案を禁止して判断を埋め込む（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査） | 1 |
 | [training-overload-support-exit-easy2coach.md](training-overload-support-exit-easy2coach.md) | 最も遠いサポートは後ろの出口 | 数的優位ゲームでボールから最も遠いサポート選手を常時バックパスの受け皿に固定し、前進と保険を分担（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査） | 1 |
+| [training-circuit-endutech-dijon.md](training-circuit-endutech-dijon.md) | サーキット＋エンデュテック | 5アトリエの固有受容サーキット（4人組・2〜3分回転）と、心拍120〜150拍を保つ25〜40分の技術作業を同居させる統合セッション（Dailymotion・ディジョンFCO公式動画の仏語解説、2026-12-18動画サイト調査） | 1 |
