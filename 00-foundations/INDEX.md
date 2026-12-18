@@ -1218,3 +1218,5 @@
 | [training-possession-transfer-finalthird.md](training-possession-transfer-finalthird.md) | 5対5+5 ポゼッション・トランスファーゲーム | 5本つないだら反対側の組へ移して前進を模す。奪われたら即カウンタープレス（Facebook・Finalthirdの投稿要約、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-passing-warmup-rotation-easy2coach.md](training-passing-warmup-rotation-easy2coach.md) | ウォームアップとしてのパス回し | 7ステーション巡回に落としと走路への配球を埋め込み、遅く2タッチからワンタッチ＋速度へ（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-passing-in-threes-easy2coach.md](training-passing-in-threes-easy2coach.md) | 3人組パッシング | 中央の落としは斜めの角度・外側の足・一拍置いて追う。第3の男の最小形（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-dribbling-square-easy2coach.md](training-dribbling-square-easy2coach.md) | 正方形でのドリブル＋パス | 内側で運び外側の空いたサポートへ出し、入れ替わり続ける二重正方形（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-dribbling-reactions-easy2coach.md](training-dribbling-reactions-easy2coach.md) | 反応つきドリブルエリア | 番号＋左右のコールで外を回って戻る。顔を上げる指導を構造で実現する（Vimeo・easy2coachの動画＋解説、2026-12-18動画サイト調査・三巡目） | 1 |
