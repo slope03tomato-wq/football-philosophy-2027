@@ -1304,3 +1304,5 @@
 | [training-nec-442-central-fifa.md](training-nec-442-central-fifa.md) | 中央を守る4-4-2の段階的構築 | 2-2-2から11対11へ段階化し、前線2人は寄せと中央遮蔽を交代する。寄せは曲線で外へ追い出す（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-counter-pressing-fifa.md](training-counter-pressing-fifa.md) | カウンタープレスのセッション | ロスト直後の第一優先は中央を守ること。最も近い選手が即プレスし、奪い返しは5秒を目安にエリアへ集まる（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
 | [training-finishing-confidence-fifa.md](training-finishing-confidence-fifa.md) | フィニッシュのセッション設計 | 認知の準備（自分の最高のゴールを語る）から始め、得点の種類への点差で多様な決め方と作る側の判断を奨励する（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-transition-attack-fifa.md](training-transition-attack-fifa.md) | 攻撃へのトランジション | 前を見て・前へ出し・前へ走り・速く、を合言葉にし、守備側のコンパクトさまで含めて両面から設計する（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
+| [training-whole-part-whole-fifa.md](training-whole-part-whole-fifa.md) | Whole-Part-Wholeのセッション構成 | ゲームで課題を体験→部分を磨く→ゲームへ戻す。前へのパスは心構えと位置取りの問題として扱う（FIFA Training Centre、2026-12-18動画サイト調査・第2ラウンド） | 1 |
