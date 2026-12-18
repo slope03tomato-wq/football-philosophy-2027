@@ -1237,3 +1237,6 @@
 | [training-age-methodology-hobbit.md](training-age-methodology-hobbit.md) | 年代別の方法論と90分構成 | 開始期は1対1を乱用し固定位置に閉じ込めない。90分は4対2ロンド→6対6+3→7対7修正試合（YouTube・Hobbit Weeklyの方法論記事、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-active-defending-osku.md](training-active-defending-osku.md) | アクティブ・ディフェンディング | 全員が失った瞬間に反応する。6秒以内の回復回数をチームKPIとして数える（X・Coach Oskuのスレッド、2026-12-18動画サイト調査・三巡目） | 1 |
 | [training-principles-first-osku.md](training-principles-first-osku.md) | 原則が先、システムは後 | 有名監督の形を持ち込む前に、スキャンやトリガー認識などの原則を確認する。設計対象はパターンでなく判断（X・Coach Oskuのスレッド、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-rondo-field-switch-1x1sport.md](training-rondo-field-switch-1x1sport.md) | フィールド移動ロンド 8対3 | 引きつけてから隣のフィールドへ移す。キーワードは3タッチ／引きつけ／移動／高強度（Instagram・1x1SPORTの投稿要約、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-rondo-silent-gawron.md](training-rondo-silent-gawron.md) | ロンドのタッチ数カウントダウンと無言プレー | 声を奪って認知的関与を強制する。守備の緩みには腕立てのペナルティ（Instagram・Adam Gawronの投稿要約、2026-12-18動画サイト調査・三巡目） | 1 |
+| [training-why-rondo-finaifutbol.md](training-why-rondo-finaifutbol.md) | なぜロンドをするのか | 鍛える判断の列挙と、ゴールも攻撃方向もないという限界。ポジションゲームとの併用が推奨（Facebook・Finaifutbolの投稿要約、2026-12-18動画サイト調査・三巡目） | 1 |
