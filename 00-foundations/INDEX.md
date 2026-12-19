@@ -552,6 +552,7 @@
 | [azerbaijan-strategy-and-grass.md](azerbaijan-strategy-and-grass.md) | 戦略の次に、足りないのは芝である（アゼルバイジャン5巡目深掘り） | 1 |
 | [korea-golden-age-pyramid.md](korea-golden-age-pyramid.md) | ゴールデンエイジは、ピラミッドで測る（韓国5巡目深掘り） | 1 |
 | [china-campus-scale-coach-ceiling.md](china-campus-scale-coach-ceiling.md) | 特色学校3万校と、指導者の天井（中国5巡目深掘り） | 1 |
+| [china-campus-c-adds-school-scenes.md](china-campus-c-adds-school-scenes.md) | 校园足球専用のC級は「学校の場面」を足して作る | 基準は通常C級と統一したまま、体育授業・大課間・安全・体教融合のモジュールを特設する（中国語資料、15巡目055） |
 | [hong-kong-funding-with-audit.md](hong-kong-funding-with-audit.md) | 助成は、監査とセットで渡される（香港5巡目深掘り） | 1 |
 | [indonesia-filanesia-philosophy-league.md](indonesia-filanesia-philosophy-league.md) | 哲学に名前をつけ、リーグで試す（インドネシア5巡目深掘り） | 1 |
 | [malaysia-nfdp-not-instant.md](malaysia-nfdp-not-instant.md) | インスタント麺プロジェクト、とは呼ばせない（マレーシア5巡目深掘り） | 1 |

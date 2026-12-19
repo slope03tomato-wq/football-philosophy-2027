@@ -2946,3 +2946,4 @@
 | 15巡目048 | フィンランド（フィンランド語） | finland-experience-card-in-every-rung | 評価を最終試験に寄せず、現場実践の記録と伴走に分散させる |
 | 15巡目051 | ジョージア（ジョージア語） | georgia-ba-combined-for-internationals | 飛び級は免除でなく圧縮であり、欠ける基礎を中に埋め込む設計が成否を決める |
 | 15巡目053 | アゼルバイジャン（アゼルバイジャン語） | azerbaijan-c-needs-a-real-team-logbook | 入口を開く代わりに出口で厳しくする設計は、実習と記録を修了条件に埋め込む |
+| 15巡目055 | 中国（中国語） | china-campus-c-adds-school-scenes | 水準は下げず場面を足すことが、資格の通用性と現場適合を両立させる |
