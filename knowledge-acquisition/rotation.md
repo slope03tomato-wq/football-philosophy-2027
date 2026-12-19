@@ -2862,3 +2862,4 @@
 | 2026-12-19 | 060 タイ（14巡目） | 00-foundations/thailand-licence-paid-by-the-sponsor.md | タイ語資料: ライセンスの学費は、スポンサーが払う |
 | 2026-12-19 | 061 ベトナム（14巡目） | 00-foundations/vietnam-licence-expires-in-three-years.md | ベトナム語資料: ライセンスには、3年の賞味期限がある |
 | 2026-12-19 | 062 フィリピン（14巡目） | 00-foundations/philippines-count-the-grassroots.md | 英語資料: 草の根は、数えて報告する |
+| 2026-12-19 | 063 インド（14巡目） | 00-foundations/india-accreditation-starts-with-nine-points.md | 英語資料: 認定は、9点の入口から始める |
