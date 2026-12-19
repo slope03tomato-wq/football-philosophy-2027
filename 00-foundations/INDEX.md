@@ -970,6 +970,7 @@
 | [iraq-leagues-came-first.md](iraq-leagues-came-first.md) | 初めて、リーグができた | ラ・リーガとの長期事業の中で欠けた層を下から作る順序（2023年に初めての年齢別リーグ5区分・4,000人、U-16代表は800人を観察、2025年に初のハイパフォーマンス・アカデミー97人、国内専門家350人→700人の目標）を置く（アラビア語資料、9巡目深掘り） |
 | [egypt-television-as-scout.md](egypt-television-as-scout.md) | テレビが、スカウトになる | 省とメディア企業の公開選考番組「カピターノ」（漏斗50,000人→168人、クラブ未登録が参加条件、第4期は辺境の県を巡回、出口はクラブ加入約170人）と、縁故への疑いの声を併記する（アラビア語資料、9巡目深掘り） |
 | [morocco-dtn-as-backbone.md](morocco-dtn-as-backbone.md) | 技術局は、背骨である | 技術局の横断的技術セルが特定（国内・国外）から選抜・計画・伴走までを担う背骨の設計と、地域／センター（U-21ポストフォーメーションを含む）／国の舵取りの3水準、アカデミー再編の自認を置く（フランス語資料、9巡目深掘り） |
+| [morocco-two-years-of-practice-between-licences.md](morocco-two-years-of-practice-between-licences.md) | 次の級の門は「2年」と「実際に指導していたこと」 | 地域リーグ実施・DTN監督の下で、間隔と実践証明を進級の門にする（アラビア語資料、15巡目070） |
 | [uzbekistan-next-decree-in-draft.md](uzbekistan-next-decree-in-draft.md) | 次の大統領令は、草案で読める | 公開ポータルの大統領令草案（2026年11月、案の段階と明記）の前文が選抜の仕組みと専門家の待遇を未解決の課題と認め、方向に「選手の輸出」の仕組みとマハッラでの大会を置く自己診断の形を読む（ウズベク語資料、9巡目深掘り） |
 | [kazakhstan-status-for-existing-schools.md](kazakhstan-status-for-existing-schools.md) | 認定は、既存の学校に与えられる | 連盟が自前の網を建てる代わりに既存の私立アカデミーへ地域センターの地位を与え、方法論と監視 対 基盤とスタッフの交換で広さの層（8センター400人、対象は12〜13歳まで）を担う設計を置く（カザフ語検索・連盟公式資料、9巡目深掘り） |
 | [tajikistan-a-youngster-starts.md](tajikistan-a-youngster-starts.md) | 先発に、若者を1人 | トップリーグの先発に2008年以降生まれを1人入れ交代は同年齢に限る規則と、2027年パッケージ（U-13チーム義務・GPS・指導者1,517人のライセンス一斉更新・アナリスト等の新設）を置く（タジク語資料、9巡目深掘り） |

@@ -2956,3 +2956,4 @@
 | 15巡目067 | 湾岸アラブ（アラビア語） | saudi-c-in-twelve-cities-at-once | 標準化は中央の質でなく、同時展開の同一性と評価の較正で作る |
 | 15巡目068 | レバント・イラク（アラビア語） | jordan-women-coaches-in-phases | 拠点の増設ペースと指導者養成のペースを、段階制で合わせる |
 | 15巡目069 | ナイル圏・エジプト（アラビア語） | egypt-demand-by-registration-supply-by-quota | 需要は登録の門で、供給は課程数の計画で、対にして作る |
+| 15巡目070 | マグリブ・モロッコ（アラビア語） | morocco-two-years-of-practice-between-licences | 進級の門は時間でなく、時間と実践の証明の両方で作る |
