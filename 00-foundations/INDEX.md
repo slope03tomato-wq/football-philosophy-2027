@@ -1199,6 +1199,7 @@
 | [india-bengal-ten-years-not-a-visit.md](india-bengal-ten-years-not-a-visit.md) | 10年居る、と約束してから始める（インド／ベンガル14巡目） | 1 |
 | [india-bengal-coaches-have-a-federation.md](india-bengal-coaches-have-a-federation.md) | 指導者の側にも「連盟」ができた | FFCIが公式課程の開催と地区ワークショップ・スポンサー席で供給を下支えする（ベンガル語／英語資料、15巡目064） |
 | [bangladesh-285-academies-on-the-register.md](bangladesh-285-academies-on-the-register.md) | 登録簿には、285のアカデミーが載る（バングラデシュ14巡目） | 1 |
+| [bangladesh-instructors-start-on-probation.md](bangladesh-instructors-start-on-probation.md) | 講師の誕生には「試用期間」がある | 初の講師課程は見学→モジュール担当→フィードバックの試用期間で完成する（ベンガル語／英語資料、15巡目065） |
 | [iran-youth-coaching-becomes-a-specialism.md](iran-youth-coaching-becomes-a-specialism.md) | 育成年代の指導は、専門職になる（イラン14巡目） | 1 |
 | [qatar-aspire-session-starts-with-mentoring.md](qatar-aspire-session-starts-with-mentoring.md) | 練習は、メンタリングから始まる（湾岸／カタール14巡目） | 1 |
 | [jordan-three-stars-for-the-system.md](jordan-three-stars-for-the-system.md) | 星は、制度全体につく（レバント／ヨルダン14巡目） | 1 |
