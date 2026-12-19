@@ -31,6 +31,7 @@ status: active
 ## 競合する見解
 
 - **日数と時数の表記の揺れ**: 解説資料の間で、Bの日数（19日／20日）やAの日数（27日／30日）、Cの前提経験（3か月／推奨6か月）などに表記の差がある。AIFF公式の課程ページが正本であり、モジュール構成（C 7+5日、B 7+7+5日、A 9+9+6日）は連盟の改革発表（2019年）に基づく形として記録する
+- **更新条件の新しい版（2026-12-19追記）**: AIFF公式の指導者教育ページの現在の記載では、更新に必要なCPDは**24点**（3年）とされ、期間内に24点を満たせなかった場合は「不足分を2年以内に積めば再検証できる」形になっている。再検証が済むまではAIFF加盟の公式行事で指導できない。更新の申請は失効の少なくとも6か月前に連盟へ行う。本文の2019年改革発表に基づく「21点・年4〜7点・未達は取消」とは点数も帰結も異なるため、決着させず両方を記録する（制度が緩和・改訂された可能性と、ページ側の記載が先行している可能性の両方がある）
 
 ## 関連ノート
 
@@ -42,4 +43,5 @@ status: active
 - インド／英語（公用語）。AIFF公式「AIFF JOINS HAND WITH AFC IN TERMS OF REFURBISHING COACHING EDUCATION SYSTEM」（2019-04-22）: 2020年からのモジュール化（C 7日＋2か月＋5日、B 7日＋2か月＋7日＋2か月＋5日、A 9日＋2か月＋9日＋2か月＋6日）、ライセンスは3年有効でCPD 21点（年最低4点・最大7点）を積まなければ取消、応急手当CPRの有効保持が条件: https://www.the-aiff.com/article/aiff-joins-hand-with-afc-in-terms-of-refurbishing-coaching-education-system 、取得日 2026-12-18
 - インド／英語。AIFF公式インタビュー「Being an AFC Coaching Convention approved member is biggest credit for coach education in India: Savio Medeira」（2020-09-23）: E証書は4日間で条件は18歳以上のみ、E→Dは3か月後、D→Cは6か月の間隔、C→Bはクラブ／アカデミーで2年、A→プロは2年の間隔、D課程は年約100課程、モジュール間には課題が出る: https://www.the-aiff.com/article/being-an-afc-coaching-convention-approved-member-is-biggest-credit-for-coach-education-in-india-savio-medeira 、取得日 2026-12-18
 - インド／英語。Sporting Club解説「AIFF Coaching Licence Explained: D, C, B, A and Pro」: 段ごとの日数と担当大会の対応表（D 6日=学校、C 12日=学校とジュニア、B 20日・2モジュール=エリートユースと下位リーグ、A 30日・3モジュール=ISL・2部・代表、プロは5モジュールで国外視察を含む）、B・A・プロは3年有効: https://www.schr.in/blog/aiff-coaching-licence-explained 、取得日 2026-12-18
+- インド／英語。AIFF公式の指導者教育ページ（Licences／Licenses Renewal節、2026-12-19取得時点の記載）: ライセンスは3年有効、更新にはCPD 24点、未達分は2年以内に積んで再検証、再検証までは公式行事で指導不可、申請は失効6か月前まで: https://www.the-aiff.com/coaching-education 、取得日 2026-12-19
 - ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地063 インド／英語、11巡目深掘り）

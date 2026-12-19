@@ -2988,3 +2988,4 @@
 | 16巡目036 | ボスニア・ヘルツェゴビナ（ボスニア語） | bosnia-permit-follows-the-job | 資格と許可を分ける設計は、台帳の鮮度と引き換えに労使の力関係を内蔵する |
 | 16巡目045 | リトアニア（リトアニア語） | lithuania-renewal-needs-practice-and-proof | 実践は算入するか関門にするかで制度の性格が変わり、復活の重さは再試験で担保する |
 | 16巡目057 | インドネシア（インドネシア語） | indonesia-validation-rides-on-the-conference | 更新を行事に埋め込む設計は、集めるコストを1回で済ませる代わりに機会の回数を犠牲にする |
+| 16巡目063 | インド（英語） | india-modules-two-month-gaps-cpd-points（追記） | 更新条件は版によって点数も帰結も変わるため、決着させず出典ごとに併記する |
