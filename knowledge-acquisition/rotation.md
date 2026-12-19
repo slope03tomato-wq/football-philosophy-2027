@@ -2981,3 +2981,4 @@
 | 16巡目014 | ノルウェー（ノルウェー語） | norway-parts-never-expire | 細切れに提供する学びは、細切れのまま保存できて初めて届く |
 | 16巡目015 | スウェーデン（スウェーデン語） | sweden-renewal-window-opens-late | 早く受けさせないことも、鮮度のための設計になる |
 | 16巡目016 | オーストリア（ドイツ語） | austria-cpd-counts-only-in-full | 厳しい数え方は、供給の冗長性とセットで初めて機能する |
+| 16巡目020 | 日本（日本語） | japan-half-the-points-come-from-coaching | 更新制度は、学んだ量と現場にいる量の合計を測れる |
