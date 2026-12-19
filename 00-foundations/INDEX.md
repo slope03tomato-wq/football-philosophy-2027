@@ -221,6 +221,7 @@
 | [poland-a-model-as-a-fishing-rod.md](poland-a-model-as-a-fishing-rod.md) | 国家ゲームモデルNMG（ポーランド14巡目）。釣り竿であって魚ではない | 1 |
 | [czechia-rfa-academies.md](czechia-rfa-academies.md) | 地域アカデミーRFA、午前非特異的と午後特異的（チェコ深掘り） | 1 |
 | [slovakia-sfz-licensing.md](slovakia-sfz-licensing.md) | SFZユースライセンスと育成プログラムの書面化（スロバキア深掘り） | 1 |
+| [slovakia-admission-is-a-queue.md](slovakia-admission-is-a-queue.md) | UEFA Cの入学は試験でなく「先着の列」 | 入学試験なし・定員まで申込順、地域優先を明記し平日夕方に開く（スロバキア語資料、15巡目031） |
 | [slovakia-coach-staffing-as-a-procedure.md](slovakia-coach-staffing-as-a-procedure.md) | 指導者の確保は手順として書く（スロバキア14巡目）。まず試して、免許は後 | 1 |
 | [hungary-double-pass-audit.md](hungary-double-pass-audit.md) | ダブルパス監査と生産性（ハンガリー深掘り） | 1 |
 | [greece-anagennisi-programme.md](greece-anagennisi-programme.md) | アナゲニシ、子ども中心と年齢別の試合形式（ギリシャ深掘り） | 1 |
