@@ -2974,3 +2974,4 @@
 | 16巡目006 | フランス（フランス語） | france-renewal-by-commitment-first | 寛容な執行ほど、記録の精度を要求する |
 | 16巡目007 | ポルトガル（ポルトガル語） | portugal-one-course-two-credentials | 2つの物差しは、受ける側でなく供給する側で束ねる |
 | 16巡目008 | ブラジル（ポルトガル語） | brazil-renewal-is-a-reassessment | 更新を評価にすると、資格は過去の証明でなく現在の証明になる |
+| 16巡目009 | アルゼンチン（スペイン語） | argentina-licence-lives-in-labour-law | 資格の土台をどこに置くかで、制度の広がり方が変わる |
