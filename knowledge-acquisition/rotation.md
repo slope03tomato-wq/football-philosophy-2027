@@ -2892,3 +2892,4 @@
 | 2026-12-19 | 089 メキシコ（14巡目） | 00-foundations/mexico-school-cup-to-a-million.md | スペイン語資料: 学校大会を、100万人の入口にする |
 | 2026-12-19 | 090 中央アメリカ（14巡目） | 00-foundations/costa-rica-renewal-by-hours-online.md | スペイン語資料（コスタリカ中心）: 更新は、時間でオンラインに |
 | 2026-12-19 | 091 カリブ（14巡目） | 00-foundations/cuba-seventeen-instructors-first.md | スペイン語資料（キューバ中心）: まず、教える人を17人 |
+| 2026-12-19 | 092 アンデス北部（14巡目） | 00-foundations/colombia-regularise-dont-exclude.md | スペイン語資料（コロンビア中心）: 排除でなく、正規化する |
