@@ -2979,3 +2979,4 @@
 | 16巡目012 | クロアチア（クロアチア語） | croatia-micro-qualification-bridges-the-old-titles | 物差しを変えるとき、旧い物差しの人々の着地先を用意する |
 | 16巡目013 | デンマーク（デンマーク語） | denmark-renewal-is-a-named-course | 更新の場に名前と顔ぶれがあると、義務は会いに行く理由になる |
 | 16巡目014 | ノルウェー（ノルウェー語） | norway-parts-never-expire | 細切れに提供する学びは、細切れのまま保存できて初めて届く |
+| 16巡目015 | スウェーデン（スウェーデン語） | sweden-renewal-window-opens-late | 早く受けさせないことも、鮮度のための設計になる |
