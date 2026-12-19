@@ -2840,3 +2840,4 @@
 | 2026-12-19 | 038 北マケドニア（14巡目） | 00-foundations/north-macedonia-sroi-counts-the-return.md | マケドニア語で検索し、実質資料はUEFA公式の協会紹介（英語）で確認: 価値を投資への見返りで示す |
 | 2026-12-19 | 039 スロベニア（14巡目） | 00-foundations/slovenia-cofinanced-coaches-three-years.md | スロベニア語資料: 若年指導者は連盟とクラブで3年雇う |
 | 2026-12-19 | 040 アルバニア（14巡目） | 00-foundations/albania-referees-are-developed-too.md | アルバニア語で検索し、実質資料は現地メディアの英語報道で確認: 審判も育成の対象である |
+| 2026-12-19 | 041 ルーマニア（14巡目） | 00-foundations/romania-vision-never-arrived.md | ルーマニア語資料（起草者本人の回顧記事）: ビジョンは届かなければ無いのと同じ |

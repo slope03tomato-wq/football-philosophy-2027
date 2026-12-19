@@ -93,6 +93,7 @@
 | [albania-access-design.md](albania-access-design.md) | アクセスの設計（アルバニア）。教育は権利、用具と費用を協会が持つ | 1 |
 | [albania-referees-are-developed-too.md](albania-referees-are-developed-too.md) | 審判も育成の対象である（アルバニア14巡目）。レフェリーアカデミー第6期 | 1 |
 | [romania-development-vision.md](romania-development-vision.md) | 育成ビジョン（ルーマニア）。最も重要な材料はコーチのメンタリティ | 1 |
+| [romania-vision-never-arrived.md](romania-vision-never-arrived.md) | ビジョンは届かなければ無いのと同じ（ルーマニア14巡目）。2016年ビジョンの10年後検証 | 1 |
 | [romania-b-juniori-biobanding.md](romania-b-juniori-biobanding.md) | UEFA Bジュニア（ルーマニア）。相対年齢効果とバイオバンディング | 1 |
 | [bulgaria-development-concept.md](bulgaria-development-concept.md) | 若年選手育成コンセプト（ブルガリア）。ピッチで学ぶ、間違う権利 | 1 |
 | [ukraine-development-centre.md](ukraine-development-centre.md) | 発展センターと地域セミナー（ウクライナ）。方法論の持ち帰りと普及 | 1 |
