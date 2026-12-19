@@ -2877,3 +2877,4 @@
 | 2026-12-19 | 075 モンゴル（14巡目） | 00-foundations/mongolia-teachers-from-all-21-provinces.md | モンゴル語で検索し、実質資料はAFC公式の英語記事で確認: 教師は、全21県から集まる |
 | 2026-12-19 | 076 ニュージーランド（14巡目） | 00-foundations/new-zealand-3800-more-touches.md | 英語資料（NZF公式）: 触球は、3,800回増える |
 | 2026-12-19 | 077 エチオピア（14巡目） | 00-foundations/ethiopia-from-60-schools-to-30000.md | アムハラ語で検索し、実質資料はFIFA公式の英語記事で確認: 60校から、30,000校へ |
+| 2026-12-19 | 078 東アフリカ（14巡目） | 00-foundations/kenya-one-cohort-to-2027.md | スワヒリ語で検索し、実質資料は国営通信の英語記事で確認: 一つの学年を、2027年まで育てる |
