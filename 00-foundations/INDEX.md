@@ -1175,6 +1175,7 @@
 | [egypt-five-centres-one-standard.md](egypt-five-centres-one-standard.md) | センターは5つ、物差しは1つ（ナイル圏／エジプト14巡目） | 1 |
 | [morocco-success-is-continuity.md](morocco-success-is-continuity.md) | 成功は、契約でなく継続で測る（マグリブ／モロッコ14巡目） | 1 |
 | [israel-centres-to-every-corner.md](israel-centres-to-every-corner.md) | センターは、国の隅々まで置く（イスラエル14巡目） | 1 |
+| [uzbekistan-selection-goes-digital.md](uzbekistan-selection-goes-digital.md) | 選抜は、デジタルで透明にする（ウズベキスタン14巡目） | 1 |
 | [singapore-role-models-in-every-layer.md](singapore-role-models-in-every-layer.md) | 手本は、女性の指導者で揃える | 女子だけのアカデミーは女性TDと女性指導者とメンターで全層を女性で支え、水準を2段階に分ける。代表の多くが育成年代を経ていない欠落も公言（英語資料、13巡目） |
 | [thailand-scouts-tour-the-country.md](thailand-scouts-tour-the-country.md) | スカウトが全国を回る | 連盟のスカウトが全国を巡回して才能を特定しデータベース化。TDSの原則を国内事業Grow Togetherの土台にし、体育教師を伝達者にする（タイ語資料、13巡目） |
 | [vietnam-targets-in-numbers.md](vietnam-targets-in-numbers.md) | 目標は、数字で書く | VFF戦略2024-2027はリーグ10チーム・基準適合3クラブ・審判W杯1人・プロ指導者4人と到達点を数字で明記。若手育成は「代表の成功の継承」と名づけた（ベトナム語資料、13巡目） |
