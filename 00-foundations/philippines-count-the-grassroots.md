@@ -31,7 +31,7 @@ status: active
 ## 関連ノート
 
 - [在外の才能を、一つの経路へ（フィリピン）](philippines-one-pathway-for-the-diaspora.md): 在外選手の経路の設計
-- [連盟がクラブを持つ形（フィリピン）](philippines-federation-owns-a-club.md): 連盟自身が育成の受け皿を持つ形
+- [連盟がクラブを持つ形（フィリピン）](philippines-adt-coe.md): 連盟自身が育成の受け皿を持つ形
 - [10年を数字で書く（ウェールズ）](wales-a-decade-in-numbers.md): 進みを数字で示す点で近い
 
 ## 参照

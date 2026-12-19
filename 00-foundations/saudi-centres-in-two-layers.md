@@ -30,7 +30,7 @@ status: active
 
 - [iran-no-rungs-below.md](iran-no-rungs-below.md)（イランの欠けた段。対照）
 - [india-academy-by-three-signatures.md](india-academy-by-three-signatures.md)（インドのアカデミー。対照）
-- [uzbekistan-presidential-blueprint.md](uzbekistan-presidential-blueprint.md)（ウズベキスタンの国家設計。対照）
+- [選抜は、デジタルになる（ウズベキスタン）](uzbekistan-selection-goes-digital.md)（ウズベキスタンの国家設計。対照）
 
 ## 参照
 

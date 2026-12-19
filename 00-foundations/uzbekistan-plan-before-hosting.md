@@ -30,7 +30,7 @@ status: active
 
 - [israel-girls-inside-the-boys-centres.md](israel-girls-inside-the-boys-centres.md)（イスラエルの統合。対照）
 - [morocco-professional-by-contract.md](morocco-professional-by-contract.md)（モロッコの目標契約。対照）
-- [uzbekistan-presidential-blueprint.md](uzbekistan-presidential-blueprint.md)（ウズベキスタンの国家設計。本ノートは女子の計画の側）
+- [選抜は、デジタルになる（ウズベキスタン）](uzbekistan-selection-goes-digital.md)（ウズベキスタンの国家設計＝大統領令PQ-262の側。本ノートは女子の計画の側）
 
 ## 参照
 

@@ -30,7 +30,7 @@ status: active
 
 ## 関連ノート
 
-- [ピッチサイドは、教室である（タイ）](thailand-touchline-is-a-classroom.md): タイの指導者教育の別の形
+- [ピッチサイドは、教室である（タイ）](thailand-pitchside-classroom.md): タイの指導者教育の別の形
 - [スカウトが全国を回る（タイ）](thailand-scouts-tour-the-country.md): 全国を対象に置く設計
 - [ライセンスの値段と、待つ時間（韓国）](korea-licence-price-and-waiting.md): 資格の価格を公開する形との対照
 

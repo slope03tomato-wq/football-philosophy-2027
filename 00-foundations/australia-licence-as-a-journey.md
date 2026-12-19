@@ -32,7 +32,7 @@ status: active
 
 ## 関連ノート
 
-- [australia-national-curriculum.md](australia-national-curriculum.md)（全国カリキュラム。課程の内容側の正本）
+- [australia-building-blocks.md](australia-building-blocks.md)（全国カリキュラムの構成要素。課程の内容側）
 - [canada-concacaf-c-diploma-seventy-five-hours.md](canada-concacaf-c-diploma-seventy-five-hours.md)（カナダのC。入口資格の置き換えという対照）
 
 ## 参照
