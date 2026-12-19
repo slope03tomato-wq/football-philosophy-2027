@@ -867,6 +867,7 @@
 | [bangladesh-bring-the-festival-home.md](bangladesh-bring-the-festival-home.md) | 祭典を、持ち帰る | FIFA U-15フェスティバルの形式を国内大会と分けて移植し、日程の遅延解消と年齢確認の厳格化、祭典世代の追跡を約束する（ベンガル語資料、8巡目深掘り） |
 | [iran-youngest-team-returns.md](iran-youngest-team-returns.md) | 一番下の代表が、戻ってきた | 2018年以降不在だった最年少代表を病理分析に基づいて再開し、基礎年代の指導を3年移行で専門ライセンス必須化する（ペルシア語資料、8巡目深掘り） |
 | [gulf-saudi-one-path-to-2034.md](gulf-saudi-one-path-to-2034.md) | 2034年への、一本の道 | 学校リーグ20万人から国外の仕上げまでを一本の経路として公表し、地域センター17か所と無料の段階的トライアウトで中間を埋める（アラビア語資料、8巡目深掘り） |
+| [saudi-c-in-twelve-cities-at-once.md](saudi-c-in-twelve-cities-at-once.md) | C級を12都市で同時に開く | 統一方法論で316人へ同時展開し、標準化を開催の同一性で作る（アラビア語資料、15巡目067） |
 | [levant-jordan-centres-three-owners.md](levant-jordan-centres-three-owners.md) | 65のセンター、3者の運営 | 有望選手センターを省・自治体・連盟の三者分担で再始動し、地域ごとの技術監督者でカリキュラムの実施を担保する一方、配置の公平が公に争われる（アラビア語資料、8巡目深掘り） |
 | [egypt-searching-for-the-next-salah.md](egypt-searching-for-the-next-salah.md) | 次のサラーを探す、国の仕組み | 省が国際的アカデミーモデルに技術を委託して5つの地域センター網を作り、連盟も8センター・10年の独自計画を並行させる（アラビア語資料、8巡目深掘り） |
 | [morocco-university-runs-the-academies.md](morocco-university-runs-the-academies.md) | 育成は、大学の子会社に委託された | クラブ育成センターの運営を大学の子会社が担い、対価はプロ契約時に発生し、48人のプロ契約にも帰属の留保が付けられる（フランス語資料、8巡目深掘り） |

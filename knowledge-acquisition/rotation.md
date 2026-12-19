@@ -2953,3 +2953,4 @@
 | 15巡目063 | インド（ヒンディー語） | india-referees-in-the-coaching-classroom | 共通の土台の範囲だけ役割の壁を開き、専門分化の地点で閉じる |
 | 15巡目064 | インド・ベンガル（ベンガル語） | india-bengal-coaches-have-a-federation | 公式制度の手前に指導者同士の組織を置くと、開催数と裾野が広がる |
 | 15巡目065 | バングラデシュ（ベンガル語） | bangladesh-instructors-start-on-probation | 教える人の質は課程でなく、現場の担当実績とフィードバックで担保する |
+| 15巡目067 | 湾岸アラブ（アラビア語） | saudi-c-in-twelve-cities-at-once | 標準化は中央の質でなく、同時展開の同一性と評価の較正で作る |
