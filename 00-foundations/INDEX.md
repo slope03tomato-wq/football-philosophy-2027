@@ -197,6 +197,7 @@
 | [slovakia-coach-staffing-as-a-procedure.md](slovakia-coach-staffing-as-a-procedure.md) | 指導者の確保は手順として書く（スロバキア14巡目）。まず試して、免許は後 | 1 |
 | [hungary-double-pass-audit.md](hungary-double-pass-audit.md) | ダブルパス監査と生産性（ハンガリー深掘り） | 1 |
 | [greece-anagennisi-programme.md](greece-anagennisi-programme.md) | アナゲニシ、子ども中心と年齢別の試合形式（ギリシャ深掘り） | 1 |
+| [greece-academy-operating-charter.md](greece-academy-operating-charter.md) | アカデミー運営の憲章（ギリシャ14巡目）。安定した安全な学習環境 | 1 |
 | [turkey-altinordu-model.md](turkey-altinordu-model.md) | アルティノルドゥの自前資源システム（トルコ深掘り） | 1 |
 | [serbia-partizan-school.md](serbia-partizan-school.md) | パルチザンのユース・スクール（セルビア深掘り） | 1 |
 | [bosnia-sarajevo-academy.md](bosnia-sarajevo-academy.md) | FKサラエボ・アカデミー、閉じた練習と年齢別のコーチ役割（ボスニア深掘り） | 1 |
