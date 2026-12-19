@@ -2969,3 +2969,4 @@
 | 15巡目097 | ホンジュラス（スペイン語） | honduras-a-licence-ends-with-a-thesis | 認定の最後に学術の作法を持ち込むと、正統性は外の目に支えられる |
 | 16巡目002 | ドイツ（ドイツ語） | germany-renewal-anchored-to-old-expiry | 更新の数え方ひとつで、学習の時期の分布が変わる |
 | 16巡目003 | オランダ（オランダ語） | netherlands-points-with-a-specialist-quota | ポイント制度は量の物差しでなく、中身の配分表にもなる |
+| 16巡目004 | イングランド（英語） | england-cpd-duty-starts-at-level-three | 義務は一律でなく、資格が職業に直結する所から課す |
