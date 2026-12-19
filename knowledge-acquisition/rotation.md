@@ -2940,3 +2940,4 @@
 | 15巡目039 | スロベニア（スロベニア語） | slovenia-fee-returns-on-completion | 助成は「取る」まででなく「使い続ける」ところまで契約に含められる |
 | 15巡目041 | ルーマニア（ルーマニア語） | romania-renewal-at-the-county | 更新の摩擦は、実施場所を県へ降ろし時間を夕方へ寄せることで下げられる |
 | 15巡目043 | ウクライナ（ウクライナ語） | ukraine-free-c-course-for-the-displaced | 資格課程は、非常時には再就労と社会再接続の道具にもなる |
+| 15巡目044 | ロシア（ロシア語） | russia-c-course-starts-small-sided | 課程の時間配分は、その資格が「何の資格か」の宣言である |
