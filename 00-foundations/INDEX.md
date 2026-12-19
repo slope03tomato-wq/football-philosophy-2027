@@ -189,6 +189,7 @@
 | [canada-sport-etudes-quebec.md](canada-sport-etudes-quebec.md) | スポール・エチュード（カナダ仏語圏深掘り）。省認定と時間割の解放 | 1 |
 | [australia-skill-acquisition-phase.md](australia-skill-acquisition-phase.md) | スキル獲得フェーズ（オーストラリア深掘り）。4つのコアスキルとGIG | 1 |
 | [poland-pzpn-certification.md](poland-pzpn-certification.md) | PZPN認証とグループ人数の上限（ポーランド深掘り） | 1 |
+| [poland-a-model-as-a-fishing-rod.md](poland-a-model-as-a-fishing-rod.md) | 国家ゲームモデルNMG（ポーランド14巡目）。釣り竿であって魚ではない | 1 |
 | [czechia-rfa-academies.md](czechia-rfa-academies.md) | 地域アカデミーRFA、午前非特異的と午後特異的（チェコ深掘り） | 1 |
 | [slovakia-sfz-licensing.md](slovakia-sfz-licensing.md) | SFZユースライセンスと育成プログラムの書面化（スロバキア深掘り） | 1 |
 | [hungary-double-pass-audit.md](hungary-double-pass-audit.md) | ダブルパス監査と生産性（ハンガリー深掘り） | 1 |
