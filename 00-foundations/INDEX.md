@@ -1197,6 +1197,7 @@
 | [india-accreditation-starts-with-nine-points.md](india-accreditation-starts-with-nine-points.md) | 認定は、9点の入口から始める（インド14巡目） | 1 |
 | [india-referees-in-the-coaching-classroom.md](india-referees-in-the-coaching-classroom.md) | 現役審判はC級まで指導者課程に入れる | 審判と指導者が基礎段階では同じ教室で学び、B以降は記録された実践で門を作る（ヒンディー語／英語資料、15巡目063） |
 | [india-bengal-ten-years-not-a-visit.md](india-bengal-ten-years-not-a-visit.md) | 10年居る、と約束してから始める（インド／ベンガル14巡目） | 1 |
+| [india-bengal-coaches-have-a-federation.md](india-bengal-coaches-have-a-federation.md) | 指導者の側にも「連盟」ができた | FFCIが公式課程の開催と地区ワークショップ・スポンサー席で供給を下支えする（ベンガル語／英語資料、15巡目064） |
 | [bangladesh-285-academies-on-the-register.md](bangladesh-285-academies-on-the-register.md) | 登録簿には、285のアカデミーが載る（バングラデシュ14巡目） | 1 |
 | [iran-youth-coaching-becomes-a-specialism.md](iran-youth-coaching-becomes-a-specialism.md) | 育成年代の指導は、専門職になる（イラン14巡目） | 1 |
 | [qatar-aspire-session-starts-with-mentoring.md](qatar-aspire-session-starts-with-mentoring.md) | 練習は、メンタリングから始まる（湾岸／カタール14巡目） | 1 |
