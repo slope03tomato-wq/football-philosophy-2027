@@ -113,6 +113,7 @@
 | [finland-childhood-phase.md](finland-childhood-phase.md) | 幼児期フェーズのコーチングライン（フィンランド）。6人＋1コーチ、列を作らない | 1 |
 | [iceland-ten-tips.md](iceland-ten-tips.md) | 子どもコーチへの10の助言（アイスランド）。見せて、ほめて、笑え | 1 |
 | [iceland-technical-school.md](iceland-technical-school.md) | テクニカルスクール（アイスランド）。全選手への教材配布と反転学習のC課程 | 1 |
+| [iceland-awards-make-volunteers-visible.md](iceland-awards-make-volunteers-visible.md) | 良い実践は表彰して見える化する（アイスランド14巡目）。KSÍグラスルーツ賞 | 1 |
 | [faroe-participation-legacy.md](faroe-participation-legacy.md) | 参加率で世界一を目指す（フェロー諸島）。大会レガシーと個人発達計画 | 1 |
 | [georgia-category-d.md](georgia-category-d.md) | Dカテゴリー（ジョージア）。入口資格は6〜9歳専用、教育学と安全な環境 | 1 |
 | [georgia-regional-academies.md](georgia-regional-academies.md) | 地域アカデミー（ジョージア）。才能ある子が地域を離れなくてよいように | 1 |

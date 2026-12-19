@@ -2848,3 +2848,4 @@
 | 2026-12-19 | 046 ラトビア（14巡目） | 00-foundations/latvia-seminar-comes-to-the-region.md | ラトビア語で検索し、実質資料は地域メディアの英語報道で確認: セミナーは地域へ連盟が出向く |
 | 2026-12-19 | 047 エストニア（14巡目） | 00-foundations/estonia-youth-leaders-hold-fifteen-years.md | エストニア語資料: 次の15年はユース責任者の手の中にある |
 | 2026-12-19 | 048 フィンランド（14巡目） | 00-foundations/finland-education-for-every-role.md | フィンランド語資料（連盟教育カタログ）: 教育の相手は指導者だけではない |
+| 2026-12-19 | 049 アイスランド（14巡目） | 00-foundations/iceland-awards-make-volunteers-visible.md | アイスランド語で検索し、実質資料はUEFA公式記事（英語）で確認: 良い実践は表彰して見える化する |
