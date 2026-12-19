@@ -54,6 +54,7 @@
 | [switzerland-childrens-football.md](switzerland-childrens-football.md) | 子どものサッカー（スイス）。3L＝笑う・学ぶ・成し遂げる | 1 |
 | [footeco-switzerland.md](footeco-switzerland.md) | Footeco（スイス）。FE-12/13/14、リードクラブと地元クラブの二重環境 | 1 |
 | [coach-education-switzerland.md](coach-education-switzerland.md) | 指導者教育（スイス）。SFVとユーゲント+スポーツの二重構造 | 1 |
+| [switzerland-diploma-carries-its-scope.md](switzerland-diploma-carries-its-scope.md) | ディプロマには「担当できる範囲」が印刷されている | Trainerreglement 2026が全資格に有効範囲（管轄表）と役職別の最低ディプロマを定める（ドイツ語資料、15巡目017） |
 | [switzerland-session-architecture.md](switzerland-session-architecture.md) | セッション設計（スイス仏語圏）。3L＝RARとJ+Sのブロック構造の数値化 | 1 |
 | [ticino-italian-principles.md](ticino-italian-principles.md) | 子どものサッカー（スイス伊語圏）。「3per3」と生物学的忍耐 | 1 |
 | [japan-tracen-system.md](japan-tracen-system.md) | トレセン制度（日本）。ピラミッド型の育成と認定比率 | 1 |
