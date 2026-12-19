@@ -2880,7 +2880,7 @@
 | 2026-12-19 | 078 東アフリカ（14巡目） | 00-foundations/kenya-one-cohort-to-2027.md | スワヒリ語で検索し、実質資料は国営通信の英語記事で確認: 一つの学年を、2027年まで育てる |
 | 2026-12-19 | 079 ナイジェリア（14巡目） | 00-foundations/nigeria-courses-at-your-doorstep.md | 英語資料: 課程は、玄関先まで来る |
 | 2026-12-19 | 080 ガーナ（14巡目） | 00-foundations/ghana-dna-has-not-arrived.md | 英語資料: 哲学は、届かなければ棚の中にある（競合する見解を併記） |
-| 2026-12-19 | 081 カメルーン（14巡目） | 00-foundations/cameroon-3000-coaches-by-2030.md | フランス語資料（FECAFOOT公式）: 2030年までに、指導者3,000人 |
+| 2026-12-19 | 081 カメルーン（14巡目） | 00-foundations/cameroon-three-thousand-by-2030.md（既存ノートへ統合） | フランス語資料（FECAFOOT公式）: 2030年までに、指導者3,000人 |
 | 2026-12-19 | 082 セネガル（14巡目） | 00-foundations/senegal-academies-do-the-national-teams-work.md | フランス語資料: 代表の仕事は、アカデミーが肩代わりする |
 | 2026-12-19 | 083 コンゴ民主共和国（14巡目） | 00-foundations/rdc-200-academies-one-requirement.md | フランス語資料: 200のアカデミーに、一つの要求水準を |
 | 2026-12-19 | 084 アンゴラ（14巡目） | 00-foundations/angola-thirteen-years-one-method.md | ポルトガル語で検索、実質資料はスペイン語（Diario Global、AFAの13年）: 13年、一つの方法 |
@@ -2889,16 +2889,16 @@
 | 2026-12-19 | 087 マダガスカル（14巡目） | 00-foundations/madagascar-180-to-25-funnel.md | フランス語資料: 180人から25人へ |
 | 2026-12-19 | 088 ジンバブエ（14巡目） | 00-foundations/zimbabwe-train-the-adults-too.md | 英語資料: リーグの次は、大人を育てる |
 | 2026-12-19 | 086 南アフリカ現地言語（14巡目） | 00-foundations/south-africa-57000-balls-and-a-lost-structure.md | ズールー語で検索、実質資料は英語（SAFA公式・国内論評）: 57,000個のボールと、失われた構造（競合する見解つき） |
-| 2026-12-19 | 089 メキシコ（14巡目） | 00-foundations/mexico-school-cup-to-a-million.md | スペイン語資料: 学校大会を、100万人の入口にする |
-| 2026-12-19 | 090 中央アメリカ（14巡目） | 00-foundations/costa-rica-renewal-by-hours-online.md | スペイン語資料（コスタリカ中心）: 更新は、時間でオンラインに |
+| 2026-12-19 | 089 メキシコ（14巡目） | 00-foundations/mexico-pathway-announced-at-mananera.md（既存ノートへ統合） | スペイン語資料: 学校大会を、100万人の入口にする |
+| 2026-12-19 | 090 中央アメリカ（14巡目） | 00-foundations/costa-rica-renewal-hours-online.md（既存ノートへ統合・専門化課程を追記） | スペイン語資料（コスタリカ中心）: 更新は、時間でオンラインに |
 | 2026-12-19 | 091 カリブ（14巡目） | 00-foundations/cuba-seventeen-instructors-first.md | スペイン語資料（キューバ中心）: まず、教える人を17人 |
 | 2026-12-19 | 092 アンデス北部（14巡目） | 00-foundations/colombia-regularise-dont-exclude.md | スペイン語資料（コロンビア中心）: 排除でなく、正規化する |
 | 2026-12-19 | 093 ペルー／ボリビア（14巡目） | 00-foundations/peru-knowledge-as-a-seed.md | スペイン語資料（ペルー中心）: 知識を、種として植える |
 | 2026-12-19 | 094 チリ／ウルグアイ（14巡目） | 00-foundations/uruguay-night-school-at-the-complex.md | スペイン語資料（ウルグアイ中心）: 代表の施設で、夜に学ぶ |
-| 2026-12-19 | 095 パラグアイ（14巡目） | 00-foundations/paraguay-licence-day-1800-coaches.md | スペイン語資料（グアラニー語資料は未確認）: ライセンスは、1,800人の研修日に宿る |
+| 2026-12-19 | 095 パラグアイ（14巡目） | 00-foundations/paraguay-season-enablement-day.md（既存ノートへ統合・最新回の規模を追記） | スペイン語資料（グアラニー語資料は未確認）: ライセンスは、1,800人の研修日に宿る |
 | 2026-12-19 | 096 ジャマイカ／カリブ英語圏（14巡目） | 00-foundations/jamaica-every-primary-coach-licensed.md | 英語資料: 小学校の指導者は、全員ライセンスを |
-| 2026-12-19 | 097 ハイチ（14巡目） | 00-foundations/haiti-diploma-before-the-licence.md | フランス語資料: ライセンスの前に、連盟ディプロマを |
-| 2026-12-19 | 098 グリーンランド（14巡目） | 00-foundations/greenland-borrow-a-ladder.md | デンマーク語資料: 制度の外で、梯子を借りる。14巡目完走 |
+| 2026-12-19 | 097 ハイチ（14巡目） | 00-foundations/haiti-c-licence-gate-and-federal-diploma.md（既存ノートへ統合） | フランス語資料: ライセンスの前に、連盟ディプロマを |
+| 2026-12-19 | 098 グリーンランド（14巡目） | 00-foundations/greenland-through-denmarks-ladder.md ほか（既存ノートへ統合） | デンマーク語資料: 制度の外で、梯子を借りる。14巡目完走 |
 | 2026-12-19 | 001 スペイン（15巡目） | 00-foundations/spain-same-licence-different-price.md | スペイン語資料: ライセンスは同じ、価格が違う |
 | 2026-12-19 | 002 ドイツ（15巡目） | 00-foundations/germany-junior-coach-at-school.md | ドイツ語資料: 指導者は、15歳の生徒から |
 | 2026-12-19 | 003 オランダ（15巡目） | 00-foundations/netherlands-one-evening-and-a-dashboard.md | オランダ語資料: 入口は、一晩とダッシュボード |
