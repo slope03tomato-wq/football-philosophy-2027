@@ -2881,3 +2881,4 @@
 | 2026-12-19 | 079 ナイジェリア（14巡目） | 00-foundations/nigeria-courses-at-your-doorstep.md | 英語資料: 課程は、玄関先まで来る |
 | 2026-12-19 | 080 ガーナ（14巡目） | 00-foundations/ghana-dna-has-not-arrived.md | 英語資料: 哲学は、届かなければ棚の中にある（競合する見解を併記） |
 | 2026-12-19 | 081 カメルーン（14巡目） | 00-foundations/cameroon-3000-coaches-by-2030.md | フランス語資料（FECAFOOT公式）: 2030年までに、指導者3,000人 |
+| 2026-12-19 | 082 セネガル（14巡目） | 00-foundations/senegal-academies-do-the-national-teams-work.md | フランス語資料: 代表の仕事は、アカデミーが肩代わりする |
