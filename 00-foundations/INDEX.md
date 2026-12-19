@@ -1358,6 +1358,7 @@
 | [russia-c-course-starts-small-sided.md](russia-c-course-starts-small-sided.md) | C課程100時間の内訳は「小形式58時間、11対11は41時間」 | 入口資格の本分を少人数制と子どもに置く時間配分と、申請に要る教育歴ディプロマの二層市場（ロシア語資料、15巡目044） |
 | [russia-federal-girls-u16-league.md](russia-federal-girls-u16-league.md) | 少女だけの全国リーグを、新しい段として作る | RFSは少女U-16の連邦ユースリーグを複数年規程つきで新設し、全国レベルの競争の段を経路に加える形を置く（ロシア語資料、12巡目） |
 | [lithuania-c-in-three-cities-and-abroad.md](lithuania-c-in-three-cities-and-abroad.md) | Cは3都市と国外向けに開く | LFFはC入口にDと子どもの保護を置き選考基準でC100時間・Pro440時間と複数入口経路を定め、実施は3都市3か月7モジュール＋国外向けオンライン＋4日集中（リトアニア語基準＋実施案内、11巡目深掘り） |
+| [lithuania-c-track-for-long-served-pros.md](lithuania-c-track-for-long-served-pros.md) | UEFA Cには「長期プロ選手専用」の別枠がある | トップリーグ7季以上の選手向け専用コホートと、更新に算入できる公開専門講座（英語資料、15巡目045） |
 | [lithuania-grants-follow-certification.md](lithuania-grants-follow-certification.md) | 補助金は認証の段に、外国人登録料は育成の誘因に | LFF戦略2030はアカデミー補助金を認証の段（年3,000〜80,000ユーロ）に連動させ、若手の義務時間を1,400分へ上げ、外国人登録料を引き上げる資金設計を置く（リトアニア語資料、12巡目） |
 | [latvia-state-certification-before-federation.md](latvia-state-certification-before-federation.md) | 資格の前に国の認定がある | 課程修了（C証明・5か月）だけでは独立就業できず、公認連盟の意見＋スポーツ連盟評議会の対面コンピュータ試験を通る国の認定が門になる（ラトビア語資料、11巡目深掘り） |
 | [latvia-overtake-basketball.md](latvia-overtake-basketball.md) | 目標は「女子参加スポーツの1位を奪うこと」と名指しする | LFFはバスケットボールを抜く目標を掲げ、資金をトップリーグ強化・移行支援・担い手育成の段階別に配る形を置く（ラトビア語資料、12巡目） |
