@@ -29,6 +29,14 @@ status: stocked
 - [spain-dual-route-licensing](spain-dual-route-licensing.md)
 - [brazil-renewal-is-a-reassessment](brazil-renewal-is-a-reassessment.md)
 
+## 就労許可の有効期間についての追記（2026-12-19、17巡目012）
+
+本文の判断基準では就労許可を「競技年度ごと」としたが、HNSの2023年の規則（Glasnik 28-2023「指導者の就労許可とチーム登録に関する規則」）は別の定めを置いている。決着させず、出典ごとに併記する。
+
+- **2023年規則の版**: 就労許可は**発行日から3年間**有効で、延長の手続きは専門研修（セミナー）で行い、合計**最低20時間**を要する。許可の登録と有効性はCOMETシステムへ入力され、指導者委員会の事務局が監督・認証する。大会で指揮を取るには、義務のライセンスセミナーへの出席がCOMET上で見えることも条件になる。
+- UEFA条約の標準（3年で15時間）より、クロアチアの延長要件は20時間と重い。
+
 ## 参照
 
 - カルロヴァツ県連盟「MIKROKVALIFIKACIJA TRENERSKIH LICENCI "C"」（旧 Voditelj C から UEFA C への移行手続き・書類・試験・80ユーロ）http://nskz.hr/wp-content/uploads/2026/02/Mikrokvalifikacija-prijelaz-Voditelj-C-UEFA-C.pdf
+- HNS公式 Glasnik 28-2023「Pravilnik o dozvolama za rad nogometnih trenera…」（就労許可は発行から3年有効、延長はセミナー合計20時間以上、COMETで管理）https://hns.family/files/documents/27756/Glasnik_28-2023.pdf 、取得日 2026-12-19
