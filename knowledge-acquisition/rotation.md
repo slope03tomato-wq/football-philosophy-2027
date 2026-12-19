@@ -3032,3 +3032,4 @@
 | 20巡目 | 深掘り8 | イタリア（イタリア語） | 新規 | italy-combined-course-adds-an-appearance-gate |
 | 20巡目 | 深掘り8 | ベルギー（オランダ語） | 新規 | belgium-classroom-moves-into-the-national-team |
 | 20巡目 | 深掘り9 | イングランド（英語） | 新規 | england-union-delivers-the-licence |
+| 20巡目 | 深掘り9 | ポルトガル（ポルトガル語） | 新規 | portugal-caps-buy-a-place-in-the-queue |

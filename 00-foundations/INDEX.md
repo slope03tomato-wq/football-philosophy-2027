@@ -1031,6 +1031,7 @@
 | [portugal-two-roads-never-cross.md](portugal-two-roads-never-cross.md) | 2つの道は、交わらない | 指導者学位の2つの道（連盟のUEFA学位と、スポーツ庁認定の民間による国内職業資格）が単位移行なしに封じられている設計と、スカウティングと指導者養成が独立の小計画として立つ戦略の粒度を置く（ポルトガル語資料、10巡目深掘り） |
 | [portugal-one-course-two-credentials.md](portugal-one-course-two-credentials.md) | 1回の学びで、国家資格とUEFAライセンスの両方を生かし続ける | 資格の重複の負担は、供給側の二重認定で吸収する（ポルトガル語資料、16巡目007） |
 | [portugal-recognition-two-tracks-by-origin.md](portugal-recognition-two-tracks-by-origin.md) | 職業資格は国の機関が出し、外国資格の認定は「EU圏内」と「第三国」で道を分ける | TPTDはIPDJが発行する全競技共通の職業資格。国外資格の認定もIPDJが担い、EU／EEA／スイス向けと第三国向けで規則を分け、一時的提供でも認定が要る（ポルトガル語資料、20巡目） |
+| [portugal-caps-buy-a-place-in-the-queue.md](portugal-caps-buy-a-place-in-the-queue.md) | 代表キャップが課程の「列の順番」を買う | B課程の選考基準でA代表15キャップ以上の元代表が第3位の優先。内容の免除でなく希少な席の配分としてキャリアが効く（ポルトガル語資料、20巡目深掘り9） |
 | [brazil-licence-while-playing.md](brazil-licence-while-playing.md) | 現役のまま、免許を取る | ライセンスが担える年代と結びつく実践（B級=U-17までの育成、A級=U-20と国内大会、PRO=大陸大会の要件）と、現役選手が引退前に梯子を上る型、外国資格への暫定ライセンスの橋を置く（ポルトガル語資料、10巡目深掘り） |
 | [argentina-twenty-six-percent-too-young.md](argentina-twenty-six-percent-too-young.md) | 26.9%は、若すぎる | トップ登録選手の26.9%（314/1,166人）が20歳以下という若年化の実数と、「早く売ることが問題の根」という専門家の診断（準備でなく売却が昇格を駆動する構造、入口前段階への代理人の到達）を置く（スペイン語資料、10巡目深掘り） |
 | [belgium-fast-ladder-for-ex-pros.md](belgium-fast-ladder-for-ex-pros.md) | 元プロの女性に、速い梯子を | （元）プロの女性選手専用の加速・短縮されたUEFA C-B養成（国内シニア3シーズンの経験が条件、1年3部制、UEFA奨学金）を置く（オランダ語資料、10巡目深掘り） |
