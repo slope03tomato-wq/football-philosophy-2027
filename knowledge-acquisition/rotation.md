@@ -2993,3 +2993,4 @@
 | 16巡目093 | ペルー／ボリビア（スペイン語） | peru-diploma-is-not-license（追記） | 更新は指定専門課程の合格を入口にした行政手続きで、審査と是正の期限まで規則に書かれている |
 | 16巡目094 | チリ／ウルグアイ（スペイン語） | chile-renewal-twenty-hours | 更新条件が「時間の証拠」に一本化されると、実績の多寡は更新の可否に入らない |
 | 17巡目012 | クロアチア（クロアチア語） | croatia-micro-qualification-bridges-the-old-titles（追記） | 同じ許可でも「年度ごと」と「3年＋20時間」で出典が割れるため、決着させず併記する |
+| 17巡目 | 045 | ベラルーシ（ロシア語） | 新規 | belarus-renewal-inside-the-conference |

@@ -1204,6 +1204,7 @@
 | [bulgaria-measure-the-ecosystem-first.md](bulgaria-measure-the-ecosystem-first.md) | まず生態系を測ってから、格付けする | BFSとDouble Passの生態系分析は在籍22%対出場時間12%の詰まりを発見。18クラブを5柱・約500基準で監査し、評価→教育→伴走→再評価の周期で回す（ブルガリア語資料、13巡目） |
 | [ukraine-fewer-teams-stronger-league.md](ukraine-fewer-teams-stronger-league.md) | リーグは、チーム数を減らして強くする | UAFはPrime Leagueへ再始動し全クラブへ中継を保証、競争のため9チームへ削減。WU-15〜19の指導者を縦に統合し、無所属選手のキャンプと権利救済も（ウクライナ語資料、13巡目） |
 | [belarus-league-for-the-missing-rung.md](belarus-league-for-the-missing-rung.md) | 欠けた段に、リーグを新設する | ABFFのU-13リーグはWU-16との空白を埋める設計。初年度60チーム・1,200人・418試合で若年層30%増、指導者60人も同時育成（ロシア語資料、13巡目） |
+| [belarus-renewal-inside-the-conference.md](belarus-renewal-inside-the-conference.md) | ライセンス更新は、旗艦カンファレンスの中に埋め込む | ABFFはPRO・Aの更新を年次カンファレンス（3日間・講義＋実習＋交流）のプログラムに内蔵し、更新はミンスクでの対面参加のみ認める（ロシア語資料、17巡目） |
 | [lithuania-open-training-equal-footing.md](lithuania-open-training-equal-footing.md) | 門戸は、開いた練習で開く | LFFはベルギー人責任者の下でオープン・トレーニングを全国展開し男女を同じ場で扱う。公式代表の外にも選抜を編成して一人も失わない設計（リトアニア語資料、13巡目） |
 | [estonia-import-the-coaching-course.md](estonia-import-the-coaching-course.md) | 指導者コースは、隣国から輸入する | EJLはNFFの実績ある女性専用草の根コースをMoUのもとで輸入。フェスティバル運営を実習に組み込み、大会遺産も女性指導者の募集と教育へ（エストニア語資料、13巡目） |
 | [faroe-employers-as-allies.md](faroe-employers-as-allies.md) | 雇い主まで、味方にする | FSFのU-17欧州選手権遺産計画は経路136人全員へ個人計画を作り、保護者と雇い主を関与させ、練習中止の日を教育に変える（フェロー語資料、13巡目） |
