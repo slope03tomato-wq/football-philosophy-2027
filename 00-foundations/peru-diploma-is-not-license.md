@@ -35,6 +35,15 @@ status: active
 - **週数と現行運用**: 週数（C 14週・B 29週・A 33週・PRO 49週）はFUTEC発足時の発表値であり、現在の各期の実際の期間は期ごとに異なる可能性がある。現行の要件はFUTEC公式の各課程ページを正とする
 - **ボリビア**: 本停車地はペルー／ボリビアが対象だが、本巡で深く確認できたのはペルーである。ボリビア（FBF）の制度確認は次巡の課題として残す
 
+## 更新の手続き（2026-12-19追記、16巡目093）
+
+更新は「学び直し」ではなく、指定された専門課程の修了を入口にした行政手続きとして設計されている。
+
+- 更新するには、自分のライセンスのラインとカテゴリーに対応してFUTECが指定した**専門課程（curso de especialización）を1つ受講し合格する**ことが必須で、修了すると証明書が登録メールへ通知される
+- その後、プラットフォーム上で個人情報・学歴情報と必須書類（顔写真、警察証明、最新のCV）を提出する。2024年1月1日以降に専門課程を修了した場合は手数料が課程費用に含まれ、2023年12月31日以前の修了者は更新手数料として100ソルを払う
+- 審査はADAが行い、提出から30日以内に評価する。不備があれば15日間の是正期間が与えられ、是正できなければ手続きは却下され、最初からやり直しになる
+- 申請は宣誓書の性格を持ち、FPFは事後の監査で虚偽を確認する権利を留保する
+
 ## 関連ノート
 
 - [ライセンスは、大学で取る](colombia-licenses-through-universities.md): コロンビアも教育の分散と発行の分離がある。本ノートは学校と連盟の分業が論点
@@ -47,4 +56,5 @@ status: active
 - ペルー／スペイン語（FUTEC公式）「Programa para Entrenador de Fútbol Avanzado - Licencia A」: A課程は半対面でリマでの対面15日間の出席が必須、入学要件は有効なBライセンスと専門実践80時間、修了でディプロマが得られライセンス発行手続きへ進む（検索結果で確認）: https://www.futec.pe/cursos/licencias/entrenador-de-futbol/programa-para-entrenador-de-futbol-avanzado-licencia-a/ 、取得日 2026-12-18
 - ペルー／スペイン語（FUTEC公式）「Programa para Entrenador de Fútbol Profesional - Licencia PRO」: PRO課程は半対面で対面25日間の出席が必須、要件は有効なAライセンスと専門実践80時間（検索結果で確認）: https://www.futec.pe/cursos/licencias/entrenador-de-futbol/programa-para-entrenador-de-futbol-profesional-licencia-pro/ 、取得日 2026-12-18
 - ペルー／スペイン語（El Comercio）「La FPF presenta la nueva escuela para entrenadores de fútbol」: FUTECはMBP School of Coachesと提携して発足し、CONMEBOLの指針に沿う4課程（C 14週・B 29週・A 33週・PRO 49週）として発表された（検索結果で確認）: https://elcomercio.pe/deporte-total/futbol-peruano/fpf-presenta-nueva-escuela-entrenadores-futbol-noticia-600624-noticia/?ref=amp&source=relacionadas&outputType=amp 、取得日 2026-12-18
+- ペルー／スペイン語（FUTEC公式）「Renovación de Licencia DT」: 更新はライン・カテゴリーごとに指定された専門課程の合格が入口、手数料は2024年以降の修了者は課程費用に含み、それ以前は100ソル、ADAが30日以内に審査し不備の是正期間は15日（検索結果で確認）: https://www.futec.pe/servicios/tramites/renovacion/renovacion-de-licencia-dt/ 、取得日 2026-12-19
 - ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地093 ペルー／ボリビア、11巡目深掘りはペルーを中心に記録）

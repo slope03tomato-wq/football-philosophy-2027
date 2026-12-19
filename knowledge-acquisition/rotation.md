@@ -2990,3 +2990,4 @@
 | 16巡目057 | インドネシア（インドネシア語） | indonesia-validation-rides-on-the-conference | 更新を行事に埋め込む設計は、集めるコストを1回で済ませる代わりに機会の回数を犠牲にする |
 | 16巡目063 | インド（英語） | india-modules-two-month-gaps-cpd-points（追記） | 更新条件は版によって点数も帰結も変わるため、決着させず出典ごとに併記する |
 | 16巡目087 | ジンバブエ（英語） | zimbabwe-licence-expires-unless-refreshed | 更新の条件が「講習の開催」に懸かると、失効は個人の怠慢でなく供給側の停止で起きる |
+| 16巡目093 | ペルー／ボリビア（スペイン語） | peru-diploma-is-not-license（追記） | 更新は指定専門課程の合格を入口にした行政手続きで、審査と是正の期限まで規則に書かれている |
