@@ -1401,6 +1401,7 @@
 | [malaysia-pathway-age-scope-and-interval-work.md](malaysia-pathway-age-scope-and-interval-work.md) | 階段は、年代と現場で切られる | FAM経路文書（2021）は段ごとに対象年代を割り当て（グラスルーツ6〜11歳／Dは12歳以上の11対11／Cはパフォーマンス期）、Cの受講には現役の指導証明が要り、課程の約6週間の合間にログブック・セッション計画・ハーフタイム映像を課す（マレー語資料、11巡目深掘り） |
 | [malaysia-sugar-schools-nationwide.md](malaysia-sugar-schools-nationwide.md) | 入口は学校に置き、全国16州へ一斉に回す | FAMは教育省とのSUGARでFIFA女子キャンペーン2026を全16州で巡回し、学校を入口と発掘の場に兼ねさせ、管理者の能力構築も並行する形を置く（マレー語資料、12巡目） |
 | [singapore-fas-diploma-sgcoach-full-integration.md](singapore-fas-diploma-sgcoach-full-integration.md) | 連盟の階段は、国の登録と噛み合う | FASのC／BディプロマはSG-Coachレベル1／2と完全統合、進級の門は対象年代での文書化された指導時間（Bは2年×60時間・Aは1年×80時間）、Aは6パート制、維持はNROCの3年CCE（実践＋教育、レベル別）が担う（英語資料、11巡目深掘り） |
+| [singapore-c-needs-a-mentor-signoff.md](singapore-c-needs-a-mentor-signoff.md) | C級の申込には「メンターの評価票」が要る | ICC後の1年経験と18時間メンターシップ＋評価票がC申込の門になる（英語資料、15巡目060） |
 | [singapore-school-football-academy-girls.md](singapore-school-football-academy-girls.md) | 学校の中に、常勤コーチつきのアカデミーを作る | Unleash the Roar!の学校フットボールアカデミーは2023年から女子を含み、常勤コーチと専門スタッフを学校へ置き、女子クラブのライセンスは2年の教育期間を置いて施行する形を置く（英語資料、12巡目） |
 | [thailand-licence-maps-to-league-tier.md](thailand-licence-maps-to-league-tier.md) | 段は、リーグの階層に結ばれる | ライセンスごとに就任可能ポストがリーグ階層で切られ（CはT3・T4監督、BはT1アシスタント／T2監督、AはT1監督）、各進級に取得後の最低2年の経験が要りプロまで最短8年、課程は2期間分割で費用公表（タイ語資料、11巡目深掘り） |
 | [thailand-campaign-bundles-safeguarding.md](thailand-campaign-bundles-safeguarding.md) | 入口の行事には、子どもの保護とボランティア指導者の訓練を束ねる | FATのFIFA女子キャンペーン2026は少女の活動とボランティア指導者への哲学・子どもの保護の訓練を同じ行事に入れ、代表選手を講師に置く形を置く（タイ語資料、12巡目） |
