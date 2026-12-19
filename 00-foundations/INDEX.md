@@ -1169,6 +1169,7 @@
 | [india-accreditation-starts-with-nine-points.md](india-accreditation-starts-with-nine-points.md) | 認定は、9点の入口から始める（インド14巡目） | 1 |
 | [india-bengal-ten-years-not-a-visit.md](india-bengal-ten-years-not-a-visit.md) | 10年居る、と約束してから始める（インド／ベンガル14巡目） | 1 |
 | [bangladesh-285-academies-on-the-register.md](bangladesh-285-academies-on-the-register.md) | 登録簿には、285のアカデミーが載る（バングラデシュ14巡目） | 1 |
+| [iran-youth-coaching-becomes-a-specialism.md](iran-youth-coaching-becomes-a-specialism.md) | 育成年代の指導は、専門職になる（イラン14巡目） | 1 |
 | [singapore-role-models-in-every-layer.md](singapore-role-models-in-every-layer.md) | 手本は、女性の指導者で揃える | 女子だけのアカデミーは女性TDと女性指導者とメンターで全層を女性で支え、水準を2段階に分ける。代表の多くが育成年代を経ていない欠落も公言（英語資料、13巡目） |
 | [thailand-scouts-tour-the-country.md](thailand-scouts-tour-the-country.md) | スカウトが全国を回る | 連盟のスカウトが全国を巡回して才能を特定しデータベース化。TDSの原則を国内事業Grow Togetherの土台にし、体育教師を伝達者にする（タイ語資料、13巡目） |
 | [vietnam-targets-in-numbers.md](vietnam-targets-in-numbers.md) | 目標は、数字で書く | VFF戦略2024-2027はリーグ10チーム・基準適合3クラブ・審判W杯1人・プロ指導者4人と到達点を数字で明記。若手育成は「代表の成功の継承」と名づけた（ベトナム語資料、13巡目） |

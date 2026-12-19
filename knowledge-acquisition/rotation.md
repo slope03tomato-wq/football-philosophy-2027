@@ -2865,3 +2865,4 @@
 | 2026-12-19 | 063 インド（14巡目） | 00-foundations/india-accreditation-starts-with-nine-points.md | 英語資料: 認定は、9点の入口から始める |
 | 2026-12-19 | 064 インド／ベンガル語（14巡目） | 00-foundations/india-bengal-ten-years-not-a-visit.md | ベンガル語で検索し、実質資料は現地紙の英語報道で確認: 10年居る、と約束してから始める |
 | 2026-12-19 | 065 バングラデシュ（14巡目） | 00-foundations/bangladesh-285-academies-on-the-register.md | ベンガル語で検索し、実質資料は現地メディアの英語報道で確認: 登録簿には、285のアカデミーが載る |
+| 2026-12-19 | 066 イラン（14巡目） | 00-foundations/iran-youth-coaching-becomes-a-specialism.md | ペルシア語資料: 育成年代の指導は、専門職になる |
