@@ -2971,3 +2971,4 @@
 | 16巡目003 | オランダ（オランダ語） | netherlands-points-with-a-specialist-quota | ポイント制度は量の物差しでなく、中身の配分表にもなる |
 | 16巡目004 | イングランド（英語） | england-cpd-duty-starts-at-level-three | 義務は一律でなく、資格が職業に直結する所から課す |
 | 16巡目005 | イタリア（イタリア語） | italy-licence-goes-annual | 制度の暦を競技の暦に合わせると、摩擦は静かに減る |
+| 16巡目006 | フランス（フランス語） | france-renewal-by-commitment-first | 寛容な執行ほど、記録の精度を要求する |

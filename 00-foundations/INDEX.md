@@ -1136,6 +1136,7 @@
 | [italy-calcio-plus-three-in-four.md](italy-calcio-plus-three-in-four.md) | 代表の4人に3人は、連盟の育成課程から | FIGCの育成課程カルチョ・ピウは代表招集126人中93人の供給元で、漏斗は観察1,200人超→地域課程約600人→大会約400人。地域センターは12〜14歳・週1回の追加の場（イタリア語資料、13巡目） |
 | [france-diplomes-federaux-volunteer-pathway.md](france-diplomes-federaux-volunteer-pathway.md) | ボランティアの道を、役割ごとの連盟ディプロマで組み直す | FFFは2023/24からボランティア経路をAF／CFI／DFの3層へ再設計し、DF（UEFA C対応）を役割別3種（REF161.5時間／CJ・CS各116時間）に分け、理論＋遠隔＋クラブ実地の混合とFAFA最大75%助成を置く（フランス語資料、11巡目深掘り） |
 | [france-cfi-one-month-alternation.md](france-cfi-one-month-alternation.md) | 入門証明は「1か月の交互形式」で届ける | CFIは対面12h＋実地8h＋遠隔4hを1か月に圧縮し、実施はディストリクト、募集はシーズン通じて分散（フランス語資料、15巡目006） |
+| [france-renewal-by-commitment-first.md](france-renewal-by-commitment-first.md) | 継続教育に遅れたら、まず「次は受ける」という約束でライセンスが戻る | 制裁の目的を罰でなく次の学習の確保に置く執行設計（フランス語資料、16巡目006） |
 | [france-toutes-en-jeu-funding-share.md](france-toutes-en-jeu-funding-share.md) | 女子の計画は、資金の配分率まで先に決める | FFF「Toutes en Jeu」は50万ライセンス等の野心と同時にFAFAの25%（2026-2028年1,680万ユーロ）を女子へ先に配分し、Pass'Footの無料体験と女性が担う場合の雇用ボーナスを置く（フランス語資料、12巡目） |
 | [france-age-band-moves-down.md](france-age-band-moves-down.md) | 年齢の帯を、下へずらす | ポール・エスポワールは16〜18歳から13〜15歳へ移行し上の帯はクラブ育成へ。INF女子の漏斗は地区160人→約60人→18〜20人で、最終選抜は学業と離家適性も見る（フランス語資料、13巡目） |
 | [portugal-uefa-c-raizes-three-phases.md](portugal-uefa-c-raizes-three-phases.md) | 最初の資格は、一般・専門・実習の3つの独立した部品で作る | UEFA C「Raízes」（Grau I）は一般7時間・専門100時間・実習最低6か月の3部品で構成し、平日夜と土曜の労働後時間割、部品ごとの費用と出席管理、実施は地区協会が担う形を置く（ポルトガル語資料、11巡目深掘り） |
