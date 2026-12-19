@@ -2837,3 +2837,4 @@
 | 2026-12-19 | 035 セルビア（14巡目） | 00-foundations/serbia-quality-needs-trust.md | セルビア語資料: 質は信頼の条件から出る |
 | 2026-12-19 | 036 ボスニア・ヘルツェゴビナ（14巡目） | 00-foundations/bosnia-everyone-mixes-at-the-centre.md | ボスニア語で検索し、実質資料はUEFA公式記事（英語）で確認: 国の中心で全員が混ざる |
 | 2026-12-19 | 037 モンテネグロ（14巡目） | 00-foundations/montenegro-strategy-starts-with-a-festival.md | モンテネグロ語で検索し、実質資料はUEFA公式記事（英語）で確認: 戦略は祭りから始まる |
+| 2026-12-19 | 038 北マケドニア（14巡目） | 00-foundations/north-macedonia-sroi-counts-the-return.md | マケドニア語で検索し、実質資料はUEFA公式の協会紹介（英語）で確認: 価値を投資への見返りで示す |

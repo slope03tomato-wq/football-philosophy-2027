@@ -88,6 +88,7 @@
 | [montenegro-healthy-relationships.md](montenegro-healthy-relationships.md) | 健全な関係（モンテネグロ）。保護者調査から生まれた指導モジュール | 1 |
 | [montenegro-strategy-starts-with-a-festival.md](montenegro-strategy-starts-with-a-festival.md) | 戦略は祭りから始まる（モンテネグロ14巡目）。2,500人のフェスティバル | 1 |
 | [north-macedonia-ffm-academy.md](north-macedonia-ffm-academy.md) | FFMアカデミー（北マケドニア）。全寮制・2世代制の協会アカデミー | 1 |
+| [north-macedonia-sroi-counts-the-return.md](north-macedonia-sroi-counts-the-return.md) | 価値を投資への見返りで示す（北マケドニア14巡目）。SROIモデル | 1 |
 | [slovenia-uefa-youth-b.md](slovenia-uefa-youth-b.md) | UEFAユースB（スロベニア）。移行期に特化した専門資格 | 1 |
 | [albania-access-design.md](albania-access-design.md) | アクセスの設計（アルバニア）。教育は権利、用具と費用を協会が持つ | 1 |
 | [romania-development-vision.md](romania-development-vision.md) | 育成ビジョン（ルーマニア）。最も重要な材料はコーチのメンタリティ | 1 |
