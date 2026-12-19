@@ -91,6 +91,7 @@
 | [north-macedonia-sroi-counts-the-return.md](north-macedonia-sroi-counts-the-return.md) | 価値を投資への見返りで示す（北マケドニア14巡目）。SROIモデル | 1 |
 | [slovenia-uefa-youth-b.md](slovenia-uefa-youth-b.md) | UEFAユースB（スロベニア）。移行期に特化した専門資格 | 1 |
 | [albania-access-design.md](albania-access-design.md) | アクセスの設計（アルバニア）。教育は権利、用具と費用を協会が持つ | 1 |
+| [albania-referees-are-developed-too.md](albania-referees-are-developed-too.md) | 審判も育成の対象である（アルバニア14巡目）。レフェリーアカデミー第6期 | 1 |
 | [romania-development-vision.md](romania-development-vision.md) | 育成ビジョン（ルーマニア）。最も重要な材料はコーチのメンタリティ | 1 |
 | [romania-b-juniori-biobanding.md](romania-b-juniori-biobanding.md) | UEFA Bジュニア（ルーマニア）。相対年齢効果とバイオバンディング | 1 |
 | [bulgaria-development-concept.md](bulgaria-development-concept.md) | 若年選手育成コンセプト（ブルガリア）。ピッチで学ぶ、間違う権利 | 1 |
