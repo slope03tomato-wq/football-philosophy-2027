@@ -2879,3 +2879,4 @@
 | 2026-12-19 | 077 エチオピア（14巡目） | 00-foundations/ethiopia-from-60-schools-to-30000.md | アムハラ語で検索し、実質資料はFIFA公式の英語記事で確認: 60校から、30,000校へ |
 | 2026-12-19 | 078 東アフリカ（14巡目） | 00-foundations/kenya-one-cohort-to-2027.md | スワヒリ語で検索し、実質資料は国営通信の英語記事で確認: 一つの学年を、2027年まで育てる |
 | 2026-12-19 | 079 ナイジェリア（14巡目） | 00-foundations/nigeria-courses-at-your-doorstep.md | 英語資料: 課程は、玄関先まで来る |
+| 2026-12-19 | 080 ガーナ（14巡目） | 00-foundations/ghana-dna-has-not-arrived.md | 英語資料: 哲学は、届かなければ棚の中にある（競合する見解を併記） |
