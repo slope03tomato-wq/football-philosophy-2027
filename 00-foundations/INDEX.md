@@ -1234,6 +1234,7 @@
 | [uruguay-night-school-at-the-complex.md](uruguay-night-school-at-the-complex.md) | 代表の施設で、夜に学ぶ（ウルグアイ／チリ圏14巡目） | 1 |
 | [spain-same-licence-different-price.md](spain-same-licence-different-price.md) | ライセンスは同じ、価格が違う（スペイン15巡目） | 1 |
 | [germany-junior-coach-at-school.md](germany-junior-coach-at-school.md) | 指導者は、15歳の生徒から（ドイツ15巡目） | 1 |
+| [germany-renewal-anchored-to-old-expiry.md](germany-renewal-anchored-to-old-expiry.md) | 更新は旧い有効期限から数え直す。早く学ぶほど長く効く | 期限アンカー型の延長と繰り越し上限で、学習を時間に分散させる（ドイツ語資料、16巡目002） |
 | [netherlands-one-evening-and-a-dashboard.md](netherlands-one-evening-and-a-dashboard.md) | 入口は、一晩とダッシュボード（オランダ15巡目） | 1 |
 | [singapore-role-models-in-every-layer.md](singapore-role-models-in-every-layer.md) | 手本は、女性の指導者で揃える | 女子だけのアカデミーは女性TDと女性指導者とメンターで全層を女性で支え、水準を2段階に分ける。代表の多くが育成年代を経ていない欠落も公言（英語資料、13巡目） |
 | [thailand-scouts-tour-the-country.md](thailand-scouts-tour-the-country.md) | スカウトが全国を回る | 連盟のスカウトが全国を巡回して才能を特定しデータベース化。TDSの原則を国内事業Grow Togetherの土台にし、体育教師を伝達者にする（タイ語資料、13巡目） |
