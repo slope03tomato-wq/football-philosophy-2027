@@ -3030,3 +3030,4 @@
 | 20巡目 | 深掘り8 | フランス（フランス語） | 新規 | france-playing-career-counted-in-matches |
 | 20巡目 | 深掘り8 | スペイン（スペイン語） | 新規 | spain-veterans-merge-b-and-a |
 | 20巡目 | 深掘り8 | イタリア（イタリア語） | 新規 | italy-combined-course-adds-an-appearance-gate |
+| 20巡目 | 深掘り8 | ベルギー（オランダ語） | 新規 | belgium-classroom-moves-into-the-national-team |
