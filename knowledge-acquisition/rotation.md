@@ -2916,3 +2916,4 @@
 | 15巡目015 | スウェーデン（スウェーデン語） | sweden-district-makes-it-mandatory | 資格の推奨を義務に変えるのは全国連盟でなく地区の議決で、執行は登録システムに載る |
 | 15巡目016 | オーストリア（ドイツ語） | austria-diploma-is-not-the-licence | 資格は修了証と指導許可に分かれ、入口の適性審査は書類の鮮度管理として実装される |
 | 15巡目017 | スイス（ドイツ語） | switzerland-diploma-carries-its-scope | 資格は能力の証明でなく、率いてよいチームの管轄として定義される |
+| 15巡目018 | スイス（フランス語） | switzerland-fr-cantonal-price-list | 全国制度でも実施と価格の顔は州連盟が持ち、申込はクラブ内の仲介者を通る |

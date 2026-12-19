@@ -1287,6 +1287,7 @@
 | [switzerland-diploma-suspended-not-revoked.md](switzerland-diploma-suspended-not-revoked.md) | 資格は取り消されず、止まるだけである | ASFではディプロマの有効性が本人の継続学習（主要資格は2年ごと）に連動し、未履行では失効状態に止まるが研修1回で回復し、各資格に指導できるリーグ範囲が対応する形を置く（フランス語資料、11巡目深掘り） |
 | [switzerland-2027-reform-merges-groups.md](switzerland-2027-reform-merges-groups.md) | 2027年改革は、子どもとユースを1つの群に束ね直す | ASFの2027年改革はG+Sの2群（5〜10歳／10〜20歳）を1群へ統合し、導入課程を廃して基礎課程へ直接入学、旧DをC Basic Kidsへ改称し、C Kids 6日間・B Kids 13日間をモジュール制で新設、更新はG+S認定とASFディプロマで分離する形を置く（イタリア語資料、11巡目深掘り） |
 | [switzerland-fr-honeyball-three-phases.md](switzerland-fr-honeyball-three-phases.md) | 遺産の実施は、州の委員会が3段階で運ぶ | ヴォー州ACVFのHoneyballは先行クラブへの還元→波の獲得→受け止めの伴走の3段階で、5地域に担当者を置き女子専用Sport-Étudesまで開く形を置く（フランス語資料、12巡目） |
+| [switzerland-fr-cantonal-price-list.md](switzerland-fr-cantonal-price-list.md) | 資格は州連盟の「価格表」で届く | 仏語圏の実施は州連盟が価格表つきで担い、申込はクラブのJ+Sコーチ経由、移行期の延長の罠も明記（フランス語資料、15巡目018） |
 | [switzerland-it-lugano-lighthouse-club.md](switzerland-it-lugano-lighthouse-club.md) | 小さな言語圏には、灯台クラブを1つ置く | ASF認定の灯台クラブFCルガーノとTeam Ticino Femminileの協働（3シーズン更新・共同技術委員会）と、クラブ自身が開く女子専用スクールの形を置く（イタリア語資料、12巡目） |
 | [japan-refresh-points-keep-licence-alive.md](japan-refresh-points-keep-licence-alive.md) | ライセンスは、取り続けるポイントで生き続ける | JFAはC以上に40ポイントの獲得義務（Proは2年・他は4年、Dとキッズリーダーは対象外）を課し、C・D・キッズリーダーは15歳以上でCは直接受講可、登録者は2025年度101,764人という形を置く（日本語資料、11巡目深掘り） |
 | [japan-her-team-create-the-team.md](japan-her-team-create-the-team.md) | 13歳の崖は、教え方でなく「チームが無い」ことで起きる | JFA・アディダスのHER TEAMは女子チーム2.8%・13歳で5人に1人が辞める診断から、選手でなくチームの新規創設そのものを支援し5回で88チームを設立した形を置く（日本語資料、12巡目） |
