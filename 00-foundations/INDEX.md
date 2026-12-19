@@ -839,6 +839,7 @@
 | [korea-youth-money-audited.md](korea-youth-money-audited.md) | ユースの金は、ユースに使われたか | 国家センターの完成と移転の一方で、ユース指定の大会残余財産の使途が国家監査の対象になり、地方拠点とリーグ標準体系が並走する（韓国語資料、8巡目深掘り） |
 | [china-no-more-last-minute-squads.md](china-no-more-last-minute-squads.md) | 国少は、臨時編成をやめた | 人材データベースと多重の観察による編成の体系化、週末ホーム＆アウェイの大会改革、四系統の並行と融合（中国語資料、8巡目深掘り） |
 | [taiwan-rebuild-the-base.md](taiwan-rebuild-the-base.md) | ピラミッドの底を、打ち直す | 中断していたエリート計画をTDSと結合して2.0として再起動し、全国の据点と性格を含む評価で底辺を作り直す（繁体字中国語資料、8巡目深掘り） |
+| [taiwan-handover-without-dropping-anyone.md](taiwan-handover-without-dropping-anyone.md) | 新計画は前の計画の人を捨てない（台湾14巡目）。FIFA TDSへの移行 | 1 |
 | [indonesia-twenty-three-scouters.md](indonesia-twenty-three-scouters.md) | スカウトは、23人の専門家になった | TDSの下で23人のエリートスカウターを任命し、成熟の偏りの補正を任務に掲げ、若い年代の代表拠点を地方に作る（インドネシア語資料、8巡目深掘り） |
 | [malaysia-league-with-a-scouting-kpi.md](malaysia-league-with-a-scouting-kpi.md) | リーグに、発掘の数値目標が付いた | 全国ユースリーグに60人の特定というKPIを設定し、制度の規模を研修生16,221人・指導者792人の数字で公表する（マレー語資料、8巡目深掘り） |
 | [singapore-who-owns-the-plan.md](singapore-who-owns-the-plan.md) | 誰が、全体の責任者なのか | 並存する育成制度の統合者不在と支出減が公に問われる一方、欠けていた毎週の競争の層として新ユースリーグが創設された（英語資料、8巡目深掘り） |
