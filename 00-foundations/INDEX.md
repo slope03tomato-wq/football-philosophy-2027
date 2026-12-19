@@ -73,6 +73,7 @@
 | [wales-mini-football.md](wales-mini-football.md) | ミニフットボール（ウェールズ）。1997年から子どものリーグ戦なし | 1 |
 | [ireland-player-development-plan.md](ireland-player-development-plan.md) | 選手育成計画PDP（アイルランド）。U12まで順位表なし、全員50%出場 | 1 |
 | [ireland-coach-education-pathway.md](ireland-coach-education-pathway.md) | 指導者教育パスウェイ（アイルランド）。教える年代の課程から入る | 1 |
+| [ireland-transition-year-makes-coaches.md](ireland-transition-year-makes-coaches.md) | 学校の「移行学年」が指導者を量産する | FAIと県議会のTYコースで15〜16歳がPDP1/2とフィットネス資格を取得し地域へ還元（英語資料、15巡目027） |
 | [northern-ireland-ssg-centres.md](northern-ireland-ssg-centres.md) | 小規模ゲームセンター（北アイルランド）。64会場とサイレント・サイドライン | 1 |
 | [northern-ireland-youth-framework.md](northern-ireland-youth-framework.md) | ユースサッカー枠組み（北アイルランド）。4本柱とフェスティバル形式 | 1 |
 | [poland-amo-programme.md](poland-amo-programme.md) | 育成プログラムAMO（ポーランド）。創造性・強度・個別化の3本柱 | 1 |
