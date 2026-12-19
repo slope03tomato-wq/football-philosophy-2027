@@ -102,6 +102,7 @@
 | [russia-football-in-school.md](russia-football-in-school.md) | 学校のサッカー（ロシア）。5要素モデルと教員の指導者化 | 1 |
 | [russia-pay-follows-results.md](russia-pay-follows-results.md) | 給料が結果に連動する限り（ロシア14巡目）。方法論と給与基準の二正面 | 1 |
 | [lithuania-certification-ecosystem.md](lithuania-certification-ecosystem.md) | 6方向1システム（リトアニア）。認証・モバイルアカデミー・指導者教育 | 1 |
+| [lithuania-five-parts-one-system.md](lithuania-five-parts-one-system.md) | 5つの仕組みを1つの循環に結ぶ（リトアニア14巡目）。LFF戦略2027–2030 | 1 |
 | [lithuania-auri-dohm.md](lithuania-auri-dohm.md) | Auri-Dohm方法論（リトアニア）。デンマーク生まれの方法論の大学導入 | 1 |
 | [latvia-centralised-academy.md](latvia-centralised-academy.md) | 集中アカデミー（ラトビア）。平日アカデミー・週末クラブの二重所属 | 1 |
 | [estonia-coaches-in-focus.md](estonia-coaches-in-focus.md) | コーチを焦点に（エストニア）。賃金・地位・教育学への投資 | 1 |

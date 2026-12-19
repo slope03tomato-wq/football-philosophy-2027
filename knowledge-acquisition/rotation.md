@@ -2844,3 +2844,4 @@
 | 2026-12-19 | 042 ブルガリア（14巡目） | 00-foundations/bulgaria-explains-itself-abroad.md | ブルガリア語資料: 自国の仕組みを外の物差しの場で説明する |
 | 2026-12-19 | 043 ウクライナ（14巡目） | 00-foundations/ukraine-bring-it-back-and-teach.md | ウクライナ語で検索し、実質資料はUAF公式の英語版記事で確認: 海外研修は持ち帰って教えるまでが仕事 |
 | 2026-12-19 | 044 ロシア（14巡目） | 00-foundations/russia-pay-follows-results.md | ロシア語資料（開発者インタビュー）: 指導者の給料が結果に連動する限り |
+| 2026-12-19 | 045 リトアニア（14巡目） | 00-foundations/lithuania-five-parts-one-system.md | リトアニア語資料: 5つの仕組みを1つの循環に結ぶ |
