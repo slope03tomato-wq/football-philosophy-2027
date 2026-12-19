@@ -77,6 +77,7 @@
 | [czechia-count-engagement-not-courses.md](czechia-count-engagement-not-courses.md) | グラスルーツの測り方（チェコ14巡目）。数えるのは受講者数ではない | 1 |
 | [slovakia-dajme-spolu-gol.md](slovakia-dajme-spolu-gol.md) | 一緒にゴールを決めよう（スロバキア）。幼稚園プロジェクトとグラスルーツリーダー | 1 |
 | [hungary-bozsik-programme.md](hungary-bozsik-programme.md) | ボジク・プログラム（ハンガリー）。大衆化→発掘→育成の階層 | 1 |
+| [hungary-staying-is-the-programme.md](hungary-staying-is-the-programme.md) | 立ち上がる集落FeTe（ハンガリー14巡目）。本体は居続けること | 1 |
 | [greece-play-enjoy-learn.md](greece-play-enjoy-learn.md) | 遊ぶ―楽しむ―学ぶ（ギリシャ）。EPOの子ども中心の再生計画 | 1 |
 | [turkey-development-project.md](turkey-development-project.md) | サッカー発展プロジェクト（トルコ）。学校サッカーと教師への無料研修 | 1 |
 | [serbia-regional-coordinators.md](serbia-regional-coordinators.md) | 地域コーディネーター網（セルビア）。協会と地域をつなぐ職 | 1 |
