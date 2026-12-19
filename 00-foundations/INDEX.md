@@ -1254,6 +1254,7 @@
 | [spain-recognition-for-coaches-going-abroad.md](spain-recognition-for-coaches-going-abroad.md) | 国外へ出る指導者には、資格でなく「能力の認定証」を別に発行する | RFEFのRoC（通達57号）は教育省ルートの資格者が国外で働く際にポートフォリオ＋面接で能力を認定しUEFA ROC認定証を出す。対象はB・A・Pro・フットサルB、認定証は3年有効で再評価に15時間（スペイン語資料、18巡目） |
 | [germany-junior-coach-at-school.md](germany-junior-coach-at-school.md) | 指導者は、15歳の生徒から（ドイツ15巡目） | 1 |
 | [germany-renewal-anchored-to-old-expiry.md](germany-renewal-anchored-to-old-expiry.md) | 更新は旧い有効期限から数え直す。早く学ぶほど長く効く | 期限アンカー型の延長と繰り越し上限で、学習を時間に分散させる（ドイツ語資料、16巡目002） |
+| [germany-recognition-is-a-letter-not-a-card.md](germany-recognition-is-a-letter-not-a-card.md) | 外国ライセンスの承認は「書状だけ」で、更新権は元の連盟に残す | DFBの承認ではドイツのカードを発行せず承認書状のみ。更新は発行連盟でのみ可。他連盟はUEFA–CONMEBOL／UEFA–AFC相互承認協定のある国だけが対象で、雇用オファーと3年経験が要件（ドイツ語資料、18巡目） |
 | [netherlands-one-evening-and-a-dashboard.md](netherlands-one-evening-and-a-dashboard.md) | 入口は、一晩とダッシュボード（オランダ15巡目） | 1 |
 | [singapore-role-models-in-every-layer.md](singapore-role-models-in-every-layer.md) | 手本は、女性の指導者で揃える | 女子だけのアカデミーは女性TDと女性指導者とメンターで全層を女性で支え、水準を2段階に分ける。代表の多くが育成年代を経ていない欠落も公言（英語資料、13巡目） |
 | [thailand-scouts-tour-the-country.md](thailand-scouts-tour-the-country.md) | スカウトが全国を回る | 連盟のスカウトが全国を巡回して才能を特定しデータベース化。TDSの原則を国内事業Grow Togetherの土台にし、体育教師を伝達者にする（タイ語資料、13巡目） |
