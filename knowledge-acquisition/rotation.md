@@ -2824,3 +2824,4 @@
 | 2026-12-19 | 022 カナダ（14巡目） | 00-foundations/canada-more-sinclairs-by-design.md | 英語資料: 4つの供給装置 |
 | 2026-12-19 | 023 カナダ／フランス語（14巡目） | 00-foundations/canada-fr-identification-by-recommendation.md | フランス語資料: 識別は推薦で始まる（PIR） |
 | 2026-12-19 | 024 オーストラリア（14巡目） | 00-foundations/australia-licence-as-a-journey.md | 英語資料: 資格は点でなく旅である |
+| 2026-12-19 | 025 スコットランド（14巡目） | 00-foundations/scotland-wellbeing-is-the-gate.md | 英語資料: 門は技術でなく子どもの権利である |
