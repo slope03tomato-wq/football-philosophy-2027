@@ -389,6 +389,7 @@
 | [madagascar-antsika-closure-bilan.md](madagascar-antsika-closure-bilan.md) | 閉校の収支（マダガスカル3巡目深掘り） | 1 |
 | [mexico-atlas-academia-captains.md](mexico-atlas-academia-captains.md) | アカデミーはキャプテンを作る（メキシコ3巡目深掘り） | 1 |
 | [panama-tauro-cantera-cartera.md](panama-tauro-cantera-cartera.md) | カンテラか財布か（パナマ3巡目深掘り） | 1 |
+| [panama-ladder-built-from-the-bottom.md](panama-ladder-built-from-the-bottom.md) | はしごは下から一級ずつ作り、A級は最後に届く | 級の開設は下位の受講者プールが需要を保証する順序で（スペイン語資料、15巡目096） |
 | [cuba-eide-continuous-selection.md](cuba-eide-continuous-selection.md) | 選抜は継続である（キューバ3巡目深掘り） | 1 |
 | [colombia-envigado-radical-trust.md](colombia-envigado-radical-trust.md) | 10代への徹底的な信頼（コロンビア3巡目深掘り） | 1 |
 | [peru-cristal-metodo-celeste.md](peru-cristal-metodo-celeste.md) | まず人、次に選手（ペルー3巡目深掘り） | 1 |
