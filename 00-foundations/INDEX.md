@@ -938,6 +938,7 @@
 | [canada-fr-state-recognised-school-programme.md](canada-fr-state-recognised-school-programme.md) | 州政府が認める学校育成 | ケベックのスポール・エチュードは州政府と教育省が認める唯一の学校育成で、週の形（月曜理論・火〜木実技・金曜身体づくり）、毎回の練習にGK指導者とセラピストという基準、価格の明示までが公開される形を置く（フランス語資料、9巡目深掘り） |
 | [australia-tournament-designed-for-watching.md](australia-tournament-designed-for-watching.md) | 全員を見せるための大会設計 | 国の発掘大会が出場時間の配分と交代を義務づけ、技術研究班が「見えていないもの」を含むフィードバックを毎日州のTDへ返す、観察のために設計された大会の形を置く（英語資料、9巡目深掘り） |
 | [scotland-beyond-the-tick-box.md](scotland-beyond-the-tick-box.md) | チェックボックスをやめる | 連盟レビューが27アカデミーへの基準型資金を「形式適合を報いるチェックボックス」と批判し、資源を12〜16歳から0〜12歳へ、代替として開かれた地域ハブと遅熟・田園部のためのフューチャーズを提案する構図を置く（英語資料、9巡目深掘り） |
+| [scotland-climbing-also-maintains.md](scotland-climbing-also-maintains.md) | 入門級の維持は「上がること」でも果たせる | 義務の重さは層の性質に合わせ、学びの形（横の更新か縦の進級か）は問わない（英語資料、16巡目025） |
 | [wales-girls-get-the-same-shape.md](wales-girls-get-the-same-shape.md) | 女子の経路を、男子と同じ形に | 女子の国家アカデミーを男子と同型（統一ライセンス、ビジネスとスポーツの2領域基準、11クラブ）で新設し、連盟直営の地域プログラムを所属不問の別の門として残す二重構造を置く（英語資料、9巡目深掘り） |
 | [ireland-buys-people-and-data-first.md](ireland-buys-people-and-data-first.md) | 常勤とデータを先に買う | 政府投資の最初の使い道がクラブごとの2つの常勤職（47職創出）とリーグ全体のデータ基盤（約2,800人の運動能力テストと年2回のベンチマーク）であり、遅熟への配慮が運用の言葉になる過程を置く（英語資料、9巡目深掘り） |
 | [northern-ireland-girls-pathway-redesigned.md](northern-ireland-girls-pathway-redesigned.md) | 女子の経路を、設計し直す | 女子の経路を地域NPP（11〜14歳・4地域・200人超）から地元クラブ登録を保つエリート・アカデミーへの2層で設計し直し、UEFAの再分配資金と選手情報の単一基盤で支える構図を置く（英語資料、9巡目深掘り） |
