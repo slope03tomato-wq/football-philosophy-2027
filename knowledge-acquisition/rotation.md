@@ -2870,3 +2870,4 @@
 | 2026-12-19 | 068 レバント・イラク（14巡目） | 00-foundations/jordan-three-stars-for-the-system.md | アラビア語資料（AFC公式）: 星は、制度全体につく |
 | 2026-12-19 | 069 ナイル圏（14巡目） | 00-foundations/egypt-five-centres-one-standard.md | アラビア語資料（青年スポーツ省公式）: センターは5つ、物差しは1つ |
 | 2026-12-19 | 070 マグリブ（14巡目） | 00-foundations/morocco-success-is-continuity.md | アラビア語資料: 成功は、契約でなく継続で測る |
+| 2026-12-19 | 071 イスラエル（14巡目） | 00-foundations/israel-centres-to-every-corner.md | ヘブライ語資料（IFA公式）: センターは、国の隅々まで置く |
