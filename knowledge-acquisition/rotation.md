@@ -3000,3 +3000,4 @@
 | 20巡目 | 深掘り | フランス（フランス語） | 新規 | france-equivalence-is-a-state-act |
 | 20巡目 | 深掘り | ポルトガル（ポルトガル語） | 新規 | portugal-recognition-two-tracks-by-origin |
 | 20巡目 | 深掘り | ブラジル（ポルトガル語） | 新規 | brazil-recognition-adds-an-experience-gate |
+| 20巡目 | 深掘り | 韓国（韓国語） | 新規 | korea-double-qualification-fixed-by-exemption |

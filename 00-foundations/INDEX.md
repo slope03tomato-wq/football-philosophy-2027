@@ -1433,6 +1433,7 @@
 | [azerbaijan-c-needs-a-real-team-logbook.md](azerbaijan-c-needs-a-real-team-logbook.md) | UEFA Cの修了には実チームのログブックが要る | 45日・モジュール間実習でU13までの実チームを指導し詳細記録を作成する（アゼルバイジャン語資料、15巡目053） |
 | [azerbaijan-split-league-format.md](azerbaijan-split-league-format.md) | 力の差があるリーグは、二つに割って競わせる | AFFA女子スーパーリーグは12チームを上位・下位の2グループへ分割し勝ち点をリセットする方式で試合の質を調整し、男子クラブの参加は義務でなく段階的協力で進める形を置く（アゼルバイジャン語資料、12巡目） |
 | [korea-pre-course-gate-and-seventy-points.md](korea-pre-course-gate-and-seventy-points.md) | 現場の前に、まず事前教育 | KFA規程（2026年改正）は全級に申込前の事前教育を義務化し、合格は評価合計70点以上・60点台だけ2年以内の再試験、進級はB→Aで2年・A→Pで36か月＋指導経歴、維持点数はP50／A40／B30／C20／D10（韓国語資料、11巡目深掘り） |
+| [korea-double-qualification-fixed-by-exemption.md](korea-double-qualification-fixed-by-exemption.md) | 「二重資格」の負担を、国家資格側の免除で解く | AFCライセンス保持者にも国内体育指導者資格を求める二重負担に対し、2026年の施行令改正で国際資格の級に応じた検定・研修の一部免除を開始。認定は公信力・厳格性・更新性・互換性の4基準＋長官告示（韓国語資料、20巡目） |
 | [korea-w-project-phased-obligation.md](korea-w-project-phased-obligation.md) | ユースチームの義務化は、年代をずらして課す | KWFFのW-ProjectはWKリーグ各クラブへU-12（2027年）・U-15（2030年）・U-18（2033年）の保有を段階的に義務づけ連盟の支援を対にし、地域リーグ6つの新設と月2回の地域活動も入れる形を置く（韓国語資料、12巡目） |
 | [china-instructor-ladder-twelve-months.md](china-instructor-ladder-twelve-months.md) | 教える側にも、12か月の梯子がある | CFA講師管理規定（2023年版）は講師を等級6段＋守門員・体能の専門線とし、現級12か月＋授課3回で上級の助理資格を自動取得、正講師への進級は異なる主講師の下での助理回数と優秀1回を含む評価が門、資格は12か月有効で継続教育32／40学時と年2〜3回の授課で延長する（中国語資料、11巡目深掘り） |
 | [china-staggered-cohorts-rolling-pool.md](china-staggered-cohorts-rolling-pool.md) | 梯隊は「一大会ごとに作って解散」しない | CFAはU-17大会の毎年化を受けて経験者を残し下の年代を混ぜる圧茬銜接で転がす人材プールを運営し、成果の直後でも「基礎固めの段階」と公言する形を置く（中国語資料、12巡目） |
