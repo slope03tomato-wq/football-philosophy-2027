@@ -237,6 +237,7 @@
 | [hungary-double-pass-audit.md](hungary-double-pass-audit.md) | ダブルパス監査と生産性（ハンガリー深掘り） | 1 |
 | [greece-anagennisi-programme.md](greece-anagennisi-programme.md) | アナゲニシ、子ども中心と年齢別の試合形式（ギリシャ深掘り） | 1 |
 | [greece-academy-operating-charter.md](greece-academy-operating-charter.md) | アカデミー運営の憲章（ギリシャ14巡目）。安定した安全な学習環境 | 1 |
+| [greece-equivalence-has-its-own-committee.md](greece-equivalence-has-its-own-committee.md) | 同等認定に専任の委員会があり、外国人の入口はプロに限られる | EPO同等委員会（技術・法務・指導者団体の混成）が格付けし、外国人の雇用はプロ限定で経験1シーズンと78歳上限つき（ギリシャ語資料、20巡目深掘り6） |
 | [turkey-altinordu-model.md](turkey-altinordu-model.md) | アルティノルドゥの自前資源システム（トルコ深掘り） | 1 |
 | [serbia-partizan-school.md](serbia-partizan-school.md) | パルチザンのユース・スクール（セルビア深掘り） | 1 |
 | [bosnia-sarajevo-academy.md](bosnia-sarajevo-academy.md) | FKサラエボ・アカデミー、閉じた練習と年齢別のコーチ役割（ボスニア深掘り） | 1 |
