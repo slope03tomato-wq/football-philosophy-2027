@@ -2982,3 +2982,4 @@
 | 16巡目015 | スウェーデン（スウェーデン語） | sweden-renewal-window-opens-late | 早く受けさせないことも、鮮度のための設計になる |
 | 16巡目016 | オーストリア（ドイツ語） | austria-cpd-counts-only-in-full | 厳しい数え方は、供給の冗長性とセットで初めて機能する |
 | 16巡目020 | 日本（日本語） | japan-half-the-points-come-from-coaching | 更新制度は、学んだ量と現場にいる量の合計を測れる |
+| 16巡目022 | カナダ（英語） | canada-renewal-becomes-an-upgrade | 維持と移行は別の仕事であり、待たされる側への手当てが制度変更の成否を分ける |
