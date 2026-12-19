@@ -2833,3 +2833,4 @@
 | 2026-12-19 | 031 スロバキア（14巡目） | 00-foundations/slovakia-coach-staffing-as-a-procedure.md | スロバキア語資料: 指導者の確保は手順として書く |
 | 2026-12-19 | 032 ハンガリー（14巡目） | 00-foundations/hungary-staying-is-the-programme.md | ハンガリー語で検索し、実質資料はUEFA公式の現地取材記事（英語）で確認: 本体は居続けること |
 | 2026-12-19 | 033 ギリシャ（14巡目） | 00-foundations/greece-academy-operating-charter.md | ギリシャ語資料: アカデミーの運営は憲章で決める |
+| 2026-12-19 | 034 トルコ（14巡目） | 00-foundations/turkey-technique-is-not-enough.md | トルコ語資料: 技術教育だけでは足りない |
