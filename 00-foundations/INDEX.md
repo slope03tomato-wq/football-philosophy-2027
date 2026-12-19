@@ -1184,7 +1184,6 @@
 | [kenya-one-cohort-to-2027.md](kenya-one-cohort-to-2027.md) | 一つの学年を、2027年まで育てる（ケニア14巡目） | 1 |
 | [nigeria-courses-at-your-doorstep.md](nigeria-courses-at-your-doorstep.md) | 課程は、玄関先まで来る（ナイジェリア14巡目） | 1 |
 | [ghana-dna-has-not-arrived.md](ghana-dna-has-not-arrived.md) | 哲学は、届かなければ棚の中にある（ガーナ14巡目） | 1 |
-| [cameroon-3000-coaches-by-2030.md](cameroon-3000-coaches-by-2030.md) | 2030年までに、指導者3,000人（カメルーン14巡目） | 1 |
 | [senegal-academies-do-the-national-teams-work.md](senegal-academies-do-the-national-teams-work.md) | 代表の仕事は、アカデミーが肩代わりする（セネガル14巡目） | 1 |
 | [rdc-200-academies-one-requirement.md](rdc-200-academies-one-requirement.md) | 200のアカデミーに、一つの要求水準を（コンゴ民主共和国14巡目） | 1 |
 | [angola-thirteen-years-one-method.md](angola-thirteen-years-one-method.md) | 13年、一つの方法（アンゴラ14巡目） | 1 |
@@ -1193,16 +1192,11 @@
 | [south-africa-57000-balls-and-a-lost-structure.md](south-africa-57000-balls-and-a-lost-structure.md) | 57,000個のボールと、失われた構造（南アフリカ現地言語圏14巡目） | 1 |
 | [madagascar-180-to-25-funnel.md](madagascar-180-to-25-funnel.md) | 180人から25人へ（マダガスカル14巡目） | 1 |
 | [zimbabwe-train-the-adults-too.md](zimbabwe-train-the-adults-too.md) | リーグの次は、大人を育てる（ジンバブエ14巡目） | 1 |
-| [mexico-school-cup-to-a-million.md](mexico-school-cup-to-a-million.md) | 学校大会を、100万人の入口にする（メキシコ14巡目） | 1 |
-| [costa-rica-renewal-by-hours-online.md](costa-rica-renewal-by-hours-online.md) | 更新は、時間でオンラインに（コスタリカ／中央アメリカ14巡目） | 1 |
 | [cuba-seventeen-instructors-first.md](cuba-seventeen-instructors-first.md) | まず、教える人を17人（キューバ／カリブ14巡目） | 1 |
 | [colombia-regularise-dont-exclude.md](colombia-regularise-dont-exclude.md) | 排除でなく、正規化する（コロンビア／アンデス北部14巡目） | 1 |
 | [peru-knowledge-as-a-seed.md](peru-knowledge-as-a-seed.md) | 知識を、種として植える（ペルー／ボリビア圏14巡目） | 1 |
 | [uruguay-night-school-at-the-complex.md](uruguay-night-school-at-the-complex.md) | 代表の施設で、夜に学ぶ（ウルグアイ／チリ圏14巡目） | 1 |
-| [paraguay-licence-day-1800-coaches.md](paraguay-licence-day-1800-coaches.md) | ライセンスは、1,800人の研修日に宿る（パラグアイ14巡目） | 1 |
 | [jamaica-every-primary-coach-licensed.md](jamaica-every-primary-coach-licensed.md) | 小学校の指導者は、全員ライセンスを（ジャマイカ／カリブ英語圏14巡目） | 1 |
-| [haiti-diploma-before-the-licence.md](haiti-diploma-before-the-licence.md) | ライセンスの前に、連盟ディプロマを（ハイチ14巡目） | 1 |
-| [greenland-borrow-a-ladder.md](greenland-borrow-a-ladder.md) | 制度の外で、梯子を借りる（グリーンランド14巡目） | 1 |
 | [spain-same-licence-different-price.md](spain-same-licence-different-price.md) | ライセンスは同じ、価格が違う（スペイン15巡目） | 1 |
 | [germany-junior-coach-at-school.md](germany-junior-coach-at-school.md) | 指導者は、15歳の生徒から（ドイツ15巡目） | 1 |
 | [netherlands-one-evening-and-a-dashboard.md](netherlands-one-evening-and-a-dashboard.md) | 入口は、一晩とダッシュボード（オランダ15巡目） | 1 |
