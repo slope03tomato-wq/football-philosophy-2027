@@ -1187,11 +1187,8 @@
 | [senegal-academies-do-the-national-teams-work.md](senegal-academies-do-the-national-teams-work.md) | 代表の仕事は、アカデミーが肩代わりする（セネガル14巡目） | 1 |
 | [rdc-200-academies-one-requirement.md](rdc-200-academies-one-requirement.md) | 200のアカデミーに、一つの要求水準を（コンゴ民主共和国14巡目） | 1 |
 | [angola-thirteen-years-one-method.md](angola-thirteen-years-one-method.md) | 13年、一つの方法（アンゴラ14巡目） | 1 |
-| [mozambique-academy-starts-with-the-girls.md](mozambique-academy-starts-with-the-girls.md) | アカデミーは、女子から始める（モザンビーク14巡目） | 1 |
 | [south-africa-five-instructors-per-region.md](south-africa-five-instructors-per-region.md) | 52の地域に、講師を最低5人（南アフリカ14巡目） | 1 |
 | [south-africa-57000-balls-and-a-lost-structure.md](south-africa-57000-balls-and-a-lost-structure.md) | 57,000個のボールと、失われた構造（南アフリカ現地言語圏14巡目） | 1 |
-| [madagascar-180-to-25-funnel.md](madagascar-180-to-25-funnel.md) | 180人から25人へ（マダガスカル14巡目） | 1 |
-| [zimbabwe-train-the-adults-too.md](zimbabwe-train-the-adults-too.md) | リーグの次は、大人を育てる（ジンバブエ14巡目） | 1 |
 | [cuba-seventeen-instructors-first.md](cuba-seventeen-instructors-first.md) | まず、教える人を17人（キューバ／カリブ14巡目） | 1 |
 | [colombia-regularise-dont-exclude.md](colombia-regularise-dont-exclude.md) | 排除でなく、正規化する（コロンビア／アンデス北部14巡目） | 1 |
 | [peru-knowledge-as-a-seed.md](peru-knowledge-as-a-seed.md) | 知識を、種として植える（ペルー／ボリビア圏14巡目） | 1 |
