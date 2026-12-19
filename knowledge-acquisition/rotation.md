@@ -2903,3 +2903,4 @@
 | 2026-12-19 | 002 ドイツ（15巡目） | 00-foundations/germany-junior-coach-at-school.md | ドイツ語資料: 指導者は、15歳の生徒から |
 | 2026-12-19 | 003 オランダ（15巡目） | 00-foundations/netherlands-one-evening-and-a-dashboard.md | オランダ語資料: 入口は、一晩とダッシュボード |
 | 15巡目004 | イングランド（英語） | england-funding-follows-affiliation | England Football Learningの助成構造: 加盟クラブ所属でUEFA Cが£150割引、助成は1季1つまで、County FA奨学金が少数派を別枠で支える |
+| 15巡目005 | イタリア（イタリア語） | italy-a-qualified-coach-per-category | FIGC SGSの配置義務: 技術責任者＋カテゴリーごとの有資格者、自己審判で判定も学びに含める |

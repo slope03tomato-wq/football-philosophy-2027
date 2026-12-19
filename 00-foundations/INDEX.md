@@ -177,6 +177,7 @@
 | [netherlands-rinus-kadercoach.md](netherlands-rinus-kadercoach.md) | すべての子どもに認定コーチを（オランダ深掘り）。Rinusと増幅器 | 1 |
 | [england-dna-level1.md](england-dna-level1.md) | イングランドDNAの運搬者（深掘り）。レベル1と4要素 | 1 |
 | [italy-cft-presupposti.md](italy-cft-presupposti.md) | 10の前提（イタリア深掘り）。検証の問いでセッションを測る | 1 |
+| [italy-a-qualified-coach-per-category.md](italy-a-qualified-coach-per-category.md) | 基礎カテゴリーごとに有資格者を置く義務 | FIGC SGS: 基礎活動の技術責任者＋カテゴリーごとにUEFA資格者最低1人の登録義務（2020/21〜）、Pulciniは自己審判方式（イタリア語資料、15巡目005） |
 | [france-label-jeunes.md](france-label-jeunes.md) | ラベル・ジューヌ（フランス深掘り）。クラブ全体の審査 | 1 |
 | [portugal-fpf-certification.md](portugal-fpf-certification.md) | 育成機関の認証（ポルトガル深掘り）。9基準100点と星 | 1 |
 | [brazil-clube-formador-certificate.md](brazil-clube-formador-certificate.md) | 育成クラブ証明書（ブラジル深掘り）。法律が育成を定義 | 1 |
