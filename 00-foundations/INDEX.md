@@ -107,6 +107,7 @@
 | [latvia-centralised-academy.md](latvia-centralised-academy.md) | 集中アカデミー（ラトビア）。平日アカデミー・週末クラブの二重所属 | 1 |
 | [latvia-seminar-comes-to-the-region.md](latvia-seminar-comes-to-the-region.md) | セミナーは地域へ連盟が出向く（ラトビア14巡目）。リエパーヤの2日間 | 1 |
 | [estonia-coaches-in-focus.md](estonia-coaches-in-focus.md) | コーチを焦点に（エストニア）。賃金・地位・教育学への投資 | 1 |
+| [estonia-youth-leaders-hold-fifteen-years.md](estonia-youth-leaders-hold-fifteen-years.md) | 次の15年はこの人たちの手の中（エストニア14巡目）。ユース責任者プログラム | 1 |
 | [finland-kaikki-pelaa.md](finland-kaikki-pelaa.md) | みんながプレーする（フィンランド）。半分出場保証とゲームガイド | 1 |
 | [finland-childhood-phase.md](finland-childhood-phase.md) | 幼児期フェーズのコーチングライン（フィンランド）。6人＋1コーチ、列を作らない | 1 |
 | [iceland-ten-tips.md](iceland-ten-tips.md) | 子どもコーチへの10の助言（アイスランド）。見せて、ほめて、笑え | 1 |

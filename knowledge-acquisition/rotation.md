@@ -2846,3 +2846,4 @@
 | 2026-12-19 | 044 ロシア（14巡目） | 00-foundations/russia-pay-follows-results.md | ロシア語資料（開発者インタビュー）: 指導者の給料が結果に連動する限り |
 | 2026-12-19 | 045 リトアニア（14巡目） | 00-foundations/lithuania-five-parts-one-system.md | リトアニア語資料: 5つの仕組みを1つの循環に結ぶ |
 | 2026-12-19 | 046 ラトビア（14巡目） | 00-foundations/latvia-seminar-comes-to-the-region.md | ラトビア語で検索し、実質資料は地域メディアの英語報道で確認: セミナーは地域へ連盟が出向く |
+| 2026-12-19 | 047 エストニア（14巡目） | 00-foundations/estonia-youth-leaders-hold-fifteen-years.md | エストニア語資料: 次の15年はユース責任者の手の中にある |
