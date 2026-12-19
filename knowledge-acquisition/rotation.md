@@ -2986,3 +2986,4 @@
 | 16巡目025 | スコットランド（英語） | scotland-climbing-also-maintains | 義務の重さは層の性質に合わせ、学びの形（横の更新か縦の進級か）は問わない |
 | 16巡目034 | トルコ（トルコ語） | turkey-seminar-becomes-a-programme | 制度の時間構造が学習習慣を形づくり、移行の緩衝措置が変更の成否を分ける |
 | 16巡目036 | ボスニア・ヘルツェゴビナ（ボスニア語） | bosnia-permit-follows-the-job | 資格と許可を分ける設計は、台帳の鮮度と引き換えに労使の力関係を内蔵する |
+| 16巡目045 | リトアニア（リトアニア語） | lithuania-renewal-needs-practice-and-proof | 実践は算入するか関門にするかで制度の性格が変わり、復活の重さは再試験で担保する |
