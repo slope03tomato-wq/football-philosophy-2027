@@ -739,6 +739,7 @@
 | [azerbaijan-sabah-future-talents.md](azerbaijan-sabah-future-talents.md) | 成功の賞金を、子どもの未来へ | CL成功の支援と拠出を1,000万マナトの育成資本に変え、連盟は全リーグ測定Aybolと指導者インストラクター増を進める（アゼルバイジャン語資料、7巡目深掘り） |
 | [korea-u12-integrated-future-team.md](korea-u12-integrated-future-team.md) | 12歳までは、分けない | U12は専門と生活を区別しない統合モデル、フューチャーチームと海外組トライアウト、天安の新拠点（韓国語資料、7巡目深掘り） |
 | [china-hongtu-blueprint.md](china-hongtu-blueprint.md) | 紅図計画――国が、技術の設計図を引く | 四つの優先と1-4-3-3の技術路線、五級青訓中心の網、自己推薦の窓と相対年齢への手当て（中国語資料、7巡目深掘り） |
+| [china-lifelong-file-not-one-screening.md](china-lifelong-file-not-one-screening.md) | 選抜は一生分の記録で（中国14巡目）。紅図計画の終身成長档案 | 1 |
 | [hongkong-own-home-girls-academy.md](hongkong-own-home-girls-academy.md) | 自分の家を持たなかった協会 | 馬会の2.21億香港ドルで訓練中心を得て、女子専用のFIFA精英学院と夏の全区普及が一つの資金源に束ねられる（繁体字資料、7巡目深掘り） |
 | [indonesia-price-tag-at-the-gate.md](indonesia-price-tag-at-the-gate.md) | 入口には、値札がある | SSBの月謝市場の実数、EPA選抜合格後の費用辞退と内訳公開の論争、公的ピラミッドとの並存（インドネシア語資料、7巡目深掘り） |
 | [malaysia-rebuild-in-local-hands.md](malaysia-rebuild-in-local-hands.md) | 建て直しの顔は、全員地元である | NFDP刷新で技術の全ポストを地元の元代表が担い、「コネ」批判と透明性の要求が国の議論になる（マレー語資料、7巡目深掘り） |
