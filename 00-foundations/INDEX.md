@@ -1165,6 +1165,7 @@
 | [argentina-atfa-three-year-career.md](argentina-atfa-three-year-career.md) | ライセンスは、3年間の学位課程の中に段ごとに埋め込む | ATFAの監督課程は3年間の中にC（120時間）／B（180時間）／A（240時間）／PRO（300時間）を段ごとに埋め込み、各段が中間修了証として独立し指導可能範囲が広がる形を置く（スペイン語資料、11巡目深掘り） |
 | [argentina-licence-lives-in-labour-law.md](argentina-licence-lives-in-labour-law.md) | 指導者資格の根拠は、連盟の規則でなく労働協約である | 強制力の源泉を労働法に置くと、資格は職業そのものを縛る（スペイン語資料、16巡目009） |
 | [argentina-numbered-official-schools.md](argentina-numbered-official-schools.md) | 指導者学校は「番号つき認定校」の網で届ける | ATFA課程の実施は登録番号つき公式学校（国立大学が238号）＋連盟直営バーチャルキャンパスの二重構造、在住者割引とUSD価格（スペイン語資料、15巡目009） |
+| [argentina-homologation-starts-where-you-studied.md](argentina-homologation-starts-where-you-studied.md) | 読み替えは「学んだ国の連盟」から始め、有料手続きゆえに登録の真正が命になる | CONMEBOLのホモロガシオンは学んだ国の連盟が入口で、資格の範囲と経験（主務1季／補佐2季）を検証し3年有効。2026年にはATFA代表者が実在しない読み替えを名目に詐欺告発された（スペイン語資料、20巡目） |
 | [argentina-inverted-pyramid-staggered.md](argentina-inverted-pyramid-staggered.md) | 土台がない国は、上から段階的に作る | AFAはプロ化から始め、年代別チーム設置とプロ契約数の義務を年次とディビジョンの時間差つきで降ろす「逆ピラミッド」を採り、最下層のU-12大会には全員の出場時間保証を埋め込む（スペイン語資料、12巡目） |
 | [argentina-u12-on-weekdays.md](argentina-u12-on-weekdays.md) | 公式のU-12を、平日に開く | AFAは女子U-12の公式定期選手権（11クラブ・11節）を新設し、試合は学校両立と週末のピッチ不足回避のため月曜・火曜のみ。教育省との協定で体育導入と学業修了も進める（スペイン語資料、13巡目） |
 | [belgium-initiator-uefa-c-at-clubs.md](belgium-initiator-uefa-c-at-clubs.md) | 最初の資格は、クラブのグラウンドで取る | Initiator/UEFA C（全60.5時間・13回夜間・4モジュール）は連盟施設でなく地元クラブを会場に開かれ、実習10時間は自分の選んだクラブでポートフォリオ評価とする形を置く（オランダ語資料、11巡目深掘り） |
