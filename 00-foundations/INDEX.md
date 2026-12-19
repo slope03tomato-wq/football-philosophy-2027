@@ -89,6 +89,7 @@
 | [hungary-staying-is-the-programme.md](hungary-staying-is-the-programme.md) | 立ち上がる集落FeTe（ハンガリー14巡目）。本体は居続けること | 1 |
 | [greece-play-enjoy-learn.md](greece-play-enjoy-learn.md) | 遊ぶ―楽しむ―学ぶ（ギリシャ）。EPOの子ども中心の再生計画 | 1 |
 | [turkey-development-project.md](turkey-development-project.md) | サッカー発展プロジェクト（トルコ）。学校サッカーと教師への無料研修 | 1 |
+| [turkey-seminar-becomes-a-programme.md](turkey-seminar-becomes-a-programme.md) | 更新は「一回の義務セミナー」から「3年に広げたクレジット」へ | 制度の時間構造が学習習慣を形づくり、移行の緩衝措置が変更の成否を分ける（トルコ語資料、16巡目034） |
 | [turkey-technique-is-not-enough.md](turkey-technique-is-not-enough.md) | 技術教育だけでは足りない（トルコ14巡目）。UFGAの全体観と家族 | 1 |
 | [serbia-regional-coordinators.md](serbia-regional-coordinators.md) | 地域コーディネーター網（セルビア）。協会と地域をつなぐ職 | 1 |
 | [serbia-winter-school.md](serbia-winter-school.md) | セルビアのサッカー学校。キャンプの二部構成と代表の形の統一 | 1 |

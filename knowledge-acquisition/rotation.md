@@ -2984,3 +2984,4 @@
 | 16巡目020 | 日本（日本語） | japan-half-the-points-come-from-coaching | 更新制度は、学んだ量と現場にいる量の合計を測れる |
 | 16巡目022 | カナダ（英語） | canada-renewal-becomes-an-upgrade | 維持と移行は別の仕事であり、待たされる側への手当てが制度変更の成否を分ける |
 | 16巡目025 | スコットランド（英語） | scotland-climbing-also-maintains | 義務の重さは層の性質に合わせ、学びの形（横の更新か縦の進級か）は問わない |
+| 16巡目034 | トルコ（トルコ語） | turkey-seminar-becomes-a-programme | 制度の時間構造が学習習慣を形づくり、移行の緩衝措置が変更の成否を分ける |
