@@ -1192,6 +1192,7 @@
 | [usa-a-funnel-of-five-thousand.md](usa-a-funnel-of-five-thousand.md) | 年に5,000人を見る漏斗 | U.S. SoccerのタレントIDは年5,000人→600人→350人の3層で、U-15監督がU-14の全キャンプに来てプールを先に知る（英語資料、14巡目） |
 | [canada-more-sinclairs-by-design.md](canada-more-sinclairs-by-design.md) | 「シンクレアをもっと、意図的に」 | Canada SoccerのEXCELは地域センター・国の6年サイクル・代表直前の補完・推奨校の4装置で代表へ供給し、4つの角と客観測定で育てる（英語資料、14巡目） |
 | [canada-fr-identification-by-recommendation.md](canada-fr-identification-by-recommendation.md) | 「識別は推薦で始まる」 | ケベックの地域識別PIRは13〜14歳を12クラブのテクニカルディレクターの推薦で識別し、学校内プログラムの階段とGK専門・財政支援を地域協会が束ねる（フランス語資料、14巡目） |
+| [australia-licence-as-a-journey.md](australia-licence-as-a-journey.md) | 「資格は点でなく旅である」 | 連盟の指導者教育は学習者中心で再設計され、Foundation of FootballがCディプロマの前提資格（門）になり、上級ライセンスは3年で更新する。時間数・費用の州表示の食い違いも併記（英語資料、14巡目） |
 | [finland-design-the-starting-phase.md](finland-design-the-starting-phase.md) | 始める段階を、特別な設計にする | SPLのスーパーヒーローの道は少女の開始段階専用の設計。並ばせない練習と成功体験、女性指導者の増加を試行の参加条件に。リーグ名は性別を特定しない全国リーグへ（フィンランド語資料、13巡目） |
 | [canada-fr-sport-etudes-thirty-places.md](canada-fr-sport-etudes-thirty-places.md) | 午前は学校、午後は訓練 | ケベックのPEFは最大30人のスポーツ・エチュード（午前学校・午後週5訓練、専門職つき）。2023年にCFモントリオールが技術運営を引き継ぎリーグとカップの2冠（フランス語資料、13巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
