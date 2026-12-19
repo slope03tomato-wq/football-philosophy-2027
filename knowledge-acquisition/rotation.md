@@ -2924,3 +2924,4 @@
 | 15巡目023 | カナダ（フランス語） | canada-fr-women-only-c-cohorts | 供給の偏りには、カリキュラムでなくコホートの構成を変えて対処する |
 | 15巡目024 | オーストラリア（英語） | australia-skills-passport-conversion | 制度移行の手続きは受講者でなくプラットフォーム側が肩代わりする |
 | 15巡目025 | スコットランド（英語） | scotland-award-arrives-automatically | 資格は申請して取るものから、条件の一致を検出して自動で付くものへ変わる |
+| 15巡目026 | ウェールズ（ウェールズ語／英語） | wales-price-rewards-the-connection | 価格表そのものが国策を担い、自国とのつながりと機会の不平等に値段で応える |

@@ -69,6 +69,7 @@
 | [scotland-performance-schools.md](scotland-performance-schools.md) | パフォーマンススクール（スコットランド）。学校時間割の中の毎日90分 | 1 |
 | [scotland-let-them-play.md](scotland-let-them-play.md) | プレーヤー・パスウェイ（スコットランド）。Let Them Playと楽しさの前提 | 1 |
 | [wales-welsh-way.md](wales-welsh-way.md) | ウェルシュ・ウェイ。全国シラバスと4段階 | 1 |
+| [wales-price-rewards-the-connection.md](wales-price-rewards-the-connection.md) | 受講料に「ウェールズつながり割引」がある | Cは£750／つながりあり£450の二重価格、銀行資金の全額枠は生い立ち指標で審査（ウェールズ語／英語資料、15巡目026） |
 | [wales-mini-football.md](wales-mini-football.md) | ミニフットボール（ウェールズ）。1997年から子どものリーグ戦なし | 1 |
 | [ireland-player-development-plan.md](ireland-player-development-plan.md) | 選手育成計画PDP（アイルランド）。U12まで順位表なし、全員50%出場 | 1 |
 | [ireland-coach-education-pathway.md](ireland-coach-education-pathway.md) | 指導者教育パスウェイ（アイルランド）。教える年代の課程から入る | 1 |
