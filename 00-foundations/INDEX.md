@@ -1328,6 +1328,7 @@
 | [slovakia-start-from-the-top.md](slovakia-start-from-the-top.md) | 女子サッカーの改革は、委員会の刷新から始める | SFZは女子サッカー委員会の全面刷新と元代表のコーディネーター任命を施策に先行させ、2部を地域の小規模チームへ開いた形を置く（スロバキア語資料、12巡目） |
 | [hungary-obligation-and-school-legacy.md](hungary-obligation-and-school-legacy.md) | 義務と、学校に残る資格 | 男子上位2部クラブへU-16・U-19女子チームを義務化。学校プログラムの成果は「1校に有資格教師2人」を残すこと。ピッチは10km以内に（ハンガリー語・英語資料、13巡目） |
 | [hungary-credits-without-exam.md](hungary-credits-without-exam.md) | 点数は残し、試験は捨てる | MLSZは更新のeラーニング試験を廃止しクレジットだけを門に残し（A／B 35点・PRO／Elite Youth A 45点）、クレジット制で増えた負担に配慮してカード料金を引き下げた形を置く。数値は理事会決定のクラブ転載に基づき現行規則は未確認と明記（ハンガリー語資料、11巡目深掘り） |
+| [hungary-credits-fall-on-the-less-qualified.md](hungary-credits-fall-on-the-less-qualified.md) | 国家の研修クレジットは「学歴が低いほど多く集める」設計 | METの競技横断クレジット制で中等資格は年60・高等資格は年40、未達は国家支援から除外（ハンガリー語資料、15巡目032） |
 | [hungary-obliged-junior-womens-teams.md](hungary-obliged-junior-womens-teams.md) | 女子チームは、男子クラブへの義務で作る | MLSZは男子1・2部クラブにU-16／U-19女子チームを義務づけ、学校プログラムでは各学校に有資格教師2人を残す形を置く（ハンガリー語資料、12巡目） |
 | [greece-renewal-schools-online-15-hours.md](greece-renewal-schools-online-15-hours.md) | 更新は、15時間のオンライン学校で回す | EPOの更新は活動の積み上げでなく連盟が開く15時間のオンライン更新学校の修了が単位で、登録は本人が連盟へ直接、新身分証は地域協会へ配送、対象は失効者とProから段階分けする形を置く（ギリシャ語資料、11巡目深掘り） |
 | [greece-first-u15-championship.md](greece-first-u15-championship.md) | 戦略の要石は、初のU-15全国選手権 | EPOはFIFAの支援で女子戦略を立ち上げ、要石として史上初のU-15女子全国選手権（FIFA Forward資金）を創設した形を置く（ギリシャ語資料、12巡目） |

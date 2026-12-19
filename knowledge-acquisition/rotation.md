@@ -2930,3 +2930,4 @@
 | 15巡目029 | ポーランド（ポーランド語） | poland-entry-course-has-real-exams | 入口の課程でも試験で落とす設計があり、合格ラインが数字で公開される |
 | 15巡目030 | チェコ（チェコ語） | czechia-film-your-own-session | 資格課程の一部を「自分の指導を映像で対象化する作業」に充てる国がある |
 | 15巡目031 | スロバキア（スロバキア語） | slovakia-admission-is-a-queue | 選考でなく順番で決める入学は、公平さと情報格差の両面を持つ |
+| 15巡目032 | ハンガリー（ハンガリー語） | hungary-credits-fall-on-the-less-qualified | 継続教育の義務量を学歴と逆比例させ、入口の格差を現役期間でならす国がある |
