@@ -86,6 +86,7 @@
 | [bosnia-coach-education-centre.md](bosnia-coach-education-centre.md) | 指導者教育センター（ボスニア）。ライセンス時間数と専門トラック | 1 |
 | [montenegro-football-school.md](montenegro-football-school.md) | フットボールスクール（モンテネグロ）。コーディネーター→メンターの二層監督 | 1 |
 | [montenegro-healthy-relationships.md](montenegro-healthy-relationships.md) | 健全な関係（モンテネグロ）。保護者調査から生まれた指導モジュール | 1 |
+| [montenegro-strategy-starts-with-a-festival.md](montenegro-strategy-starts-with-a-festival.md) | 戦略は祭りから始まる（モンテネグロ14巡目）。2,500人のフェスティバル | 1 |
 | [north-macedonia-ffm-academy.md](north-macedonia-ffm-academy.md) | FFMアカデミー（北マケドニア）。全寮制・2世代制の協会アカデミー | 1 |
 | [slovenia-uefa-youth-b.md](slovenia-uefa-youth-b.md) | UEFAユースB（スロベニア）。移行期に特化した専門資格 | 1 |
 | [albania-access-design.md](albania-access-design.md) | アクセスの設計（アルバニア）。教育は権利、用具と費用を協会が持つ | 1 |
