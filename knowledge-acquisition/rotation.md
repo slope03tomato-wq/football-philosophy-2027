@@ -2973,3 +2973,4 @@
 | 16巡目005 | イタリア（イタリア語） | italy-licence-goes-annual | 制度の暦を競技の暦に合わせると、摩擦は静かに減る |
 | 16巡目006 | フランス（フランス語） | france-renewal-by-commitment-first | 寛容な執行ほど、記録の精度を要求する |
 | 16巡目007 | ポルトガル（ポルトガル語） | portugal-one-course-two-credentials | 2つの物差しは、受ける側でなく供給する側で束ねる |
+| 16巡目008 | ブラジル（ポルトガル語） | brazil-renewal-is-a-reassessment | 更新を評価にすると、資格は過去の証明でなく現在の証明になる |
