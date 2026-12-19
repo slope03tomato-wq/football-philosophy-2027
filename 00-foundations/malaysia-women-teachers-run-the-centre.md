@@ -29,7 +29,7 @@ status: active
 
 ## 関連ノート
 
-- [学校が入口（マレーシア）](malaysia-schools-as-the-gateway.md): 学校を入口に置く設計の本体
+- [学校が、経路の入口になる（マレーシア）](malaysia-schools-as-the-gateway.md): 学校を入口に置く設計の本体
 - [アクセスの設計（アルバニア）](albania-access-design.md): 担い手の裾野を広げる点で近い
 - [若年指導者は、連盟とクラブで3年雇う（スロベニア）](slovenia-cofinanced-coaches-three-years.md): 担い手への投資という点で近い
 
