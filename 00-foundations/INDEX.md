@@ -74,6 +74,7 @@
 | [poland-school-certification.md](poland-school-certification.md) | 学校認証プログラム（ポーランド）。星レベルと監視コーチ | 1 |
 | [czechia-training-content-ratios.md](czechia-training-content-ratios.md) | トレーニング内容の配分比率（チェコ）。年齢別の割合表 | 1 |
 | [czechia-flying-coaches.md](czechia-flying-coaches.md) | フライングコーチ（チェコ）。GTM網と移動デモンストレーション | 1 |
+| [czechia-count-engagement-not-courses.md](czechia-count-engagement-not-courses.md) | グラスルーツの測り方（チェコ14巡目）。数えるのは受講者数ではない | 1 |
 | [slovakia-dajme-spolu-gol.md](slovakia-dajme-spolu-gol.md) | 一緒にゴールを決めよう（スロバキア）。幼稚園プロジェクトとグラスルーツリーダー | 1 |
 | [hungary-bozsik-programme.md](hungary-bozsik-programme.md) | ボジク・プログラム（ハンガリー）。大衆化→発掘→育成の階層 | 1 |
 | [greece-play-enjoy-learn.md](greece-play-enjoy-learn.md) | 遊ぶ―楽しむ―学ぶ（ギリシャ）。EPOの子ども中心の再生計画 | 1 |
