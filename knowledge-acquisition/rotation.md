@@ -2922,3 +2922,4 @@
 | 15巡目021 | アメリカ合衆国（英語） | usa-d-licence-by-combination | 入口の条件は単位の量でなく、対面とオンラインと形式の幅の組み合わせで定義される |
 | 15巡目022 | カナダ（英語） | canada-first-step-reimbursed-locally | 入口の費用は連盟でなく末端の地域組織が吸収し、登るほど受講者側へ移る |
 | 15巡目023 | カナダ（フランス語） | canada-fr-women-only-c-cohorts | 供給の偏りには、カリキュラムでなくコホートの構成を変えて対処する |
+| 15巡目024 | オーストラリア（英語） | australia-skills-passport-conversion | 制度移行の手続きは受講者でなくプラットフォーム側が肩代わりする |

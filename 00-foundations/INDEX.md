@@ -1271,6 +1271,7 @@
 | [canada-more-sinclairs-by-design.md](canada-more-sinclairs-by-design.md) | 「シンクレアをもっと、意図的に」 | Canada SoccerのEXCELは地域センター・国の6年サイクル・代表直前の補完・推奨校の4装置で代表へ供給し、4つの角と客観測定で育てる（英語資料、14巡目） |
 | [canada-fr-identification-by-recommendation.md](canada-fr-identification-by-recommendation.md) | 「識別は推薦で始まる」 | ケベックの地域識別PIRは13〜14歳を12クラブのテクニカルディレクターの推薦で識別し、学校内プログラムの階段とGK専門・財政支援を地域協会が束ねる（フランス語資料、14巡目） |
 | [australia-licence-as-a-journey.md](australia-licence-as-a-journey.md) | 「資格は点でなく旅である」 | 連盟の指導者教育は学習者中心で再設計され、Foundation of FootballがCディプロマの前提資格（門）になり、上級ライセンスは3年で更新する。時間数・費用の州表示の食い違いも併記（英語資料、14巡目） |
+| [australia-skills-passport-conversion.md](australia-skills-passport-conversion.md) | 旧資格は「スキルパスポート」へ自動変換される | 新学習基盤への移行で旧コミュニティ資格を自動変換、Foundation 3種は経路別で互換性なし（英語資料、15巡目024） |
 | [scotland-wellbeing-is-the-gate.md](scotland-wellbeing-is-the-gate.md) | 「門は技術でなく子どもの権利である」 | 全課程の前提に無料eラーニング2本（子どものウェルビーイングとメンタルヘルス）を置き、道は対象別（子ども／ユース・成人／GK）に分かれ各道にUEFA C版を持つ（英語資料、14巡目） |
 | [wales-a-decade-in-numbers.md](wales-a-decade-in-numbers.md) | 「10年を数字で書く」 | FAWの10年計画Llunio Cymruは登録160,000人と12〜17歳の離脱半減を対で置き、15分施設・指導者30%増・エリート4システムと保持95%まで数字で書く（英語資料、14巡目） |
 | [ireland-education-is-the-pathway.md](ireland-education-is-the-pathway.md) | 「サッカーのある所に教育がある」 | FAIの教育＆育成戦略2025-30は教員研修と学校カリキュラムへの接続、個別化された指導者育成、審判経路を3使命とし、Head of Football役職とClub Markで受ける（英語資料、14巡目） |
