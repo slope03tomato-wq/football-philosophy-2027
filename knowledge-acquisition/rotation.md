@@ -2997,3 +2997,4 @@
 | 18巡目 | 001 | スペイン（スペイン語） | 新規 | spain-recognition-for-coaches-going-abroad |
 | 18巡目 | 002 | ドイツ（ドイツ語） | 新規 | germany-recognition-is-a-letter-not-a-card |
 | 18巡目 | 003 | オランダ（オランダ語） | 追記 | netherlands-points-with-a-specialist-quota（2026年7月から専門枠8/15点へ引き上げ） |
+| 20巡目 | 深掘り | フランス（フランス語） | 新規 | france-equivalence-is-a-state-act |
