@@ -3002,3 +3002,4 @@
 | 20巡目 | 深掘り | ブラジル（ポルトガル語） | 新規 | brazil-recognition-adds-an-experience-gate |
 | 20巡目 | 深掘り | 韓国（韓国語） | 新規 | korea-double-qualification-fixed-by-exemption |
 | 20巡目 | 深掘り2 | 日本（日本語） | 新規 | japan-uefa-recognition-opens-at-the-top |
+| 20巡目 | 深掘り2 | イングランド（英語） | 新規 | england-outside-qualifications-downgraded |
