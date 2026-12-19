@@ -36,6 +36,7 @@
 | [national-curriculum-croatia.md](national-curriculum-croatia.md) | クロアチアの全国カリキュラム。学派の全国化（HNS） | 1 |
 | [dinamo-methodology.md](dinamo-methodology.md) | ディナモの方法論。現在の設計（クラブ公式） | 1 |
 | [denmark-childrens-football.md](denmark-childrens-football.md) | 子どものサッカー（デンマーク）。DBUの姿勢、25-50-25、選抜の先送り、全員が半分以上出場（HAK） | 1 |
+| [denmark-coach-advisor-fifty-hours.md](denmark-coach-advisor-fifty-hours.md) | 指導者教育は「50時間の伴走」でも買える | DBUのB&U指導者アドバイザーが50/100時間クラブに伴走、C課程はモジュール式でクラブ開催（デンマーク語資料、15巡目013） |
 | [coach-commandments-denmark.md](coach-commandments-denmark.md) | 指導者の10戒（デンマーク）。ステーショントレーニング、早期のポジション固定をしない | 1 |
 | [boldglaede-denmark.md](boldglaede-denmark.md) | ボールへの喜び（デンマーク）。結果と切り離した子どもサッカーと人格第一の育成 | 1 |
 | [coach-education-denmark.md](coach-education-denmark.md) | 指導者教育（デンマーク）。UEFA C1/C2の分割と子ども発達トレーナーという専門職 | 1 |
