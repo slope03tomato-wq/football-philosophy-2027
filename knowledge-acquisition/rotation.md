@@ -2856,3 +2856,4 @@
 | 2026-12-19 | 054 韓国（14巡目） | 00-foundations/korea-open-the-coaching-library.md | 韓国語資料（KFA公式誌ONSIDE）: 指導者だけの教材を全員に開く |
 | 2026-12-19 | 055 中国（14巡目） | 00-foundations/china-lifelong-file-not-one-screening.md | 中国語資料: 選抜は一度きりの審査でなく一生分の記録で |
 | 2026-12-19 | 056 台湾（14巡目） | 00-foundations/taiwan-handover-without-dropping-anyone.md | 繁体字中国語資料（CTFA公式公告）: 新しい計画は前の計画の人を捨てない |
+| 2026-12-19 | 057 インドネシア（14巡目） | 00-foundations/indonesia-a-rung-before-the-ladder.md | インドネシア語資料: 階段の前に、もう一段作る |
