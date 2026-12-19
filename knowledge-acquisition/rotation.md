@@ -2868,3 +2868,4 @@
 | 2026-12-19 | 066 イラン（14巡目） | 00-foundations/iran-youth-coaching-becomes-a-specialism.md | ペルシア語資料: 育成年代の指導は、専門職になる |
 | 2026-12-19 | 067 湾岸アラブ（14巡目） | 00-foundations/qatar-aspire-session-starts-with-mentoring.md | アラビア語で検索し、実質資料はAspetar誌の英語論文で確認: 練習は、メンタリングから始まる |
 | 2026-12-19 | 068 レバント・イラク（14巡目） | 00-foundations/jordan-three-stars-for-the-system.md | アラビア語資料（AFC公式）: 星は、制度全体につく |
+| 2026-12-19 | 069 ナイル圏（14巡目） | 00-foundations/egypt-five-centres-one-standard.md | アラビア語資料（青年スポーツ省公式）: センターは5つ、物差しは1つ |
