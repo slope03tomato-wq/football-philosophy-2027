@@ -3007,3 +3007,8 @@
 | 20巡目 | 深掘り2 | オーストラリア（英語） | 新規 | australia-uefa-recognition-with-conditions |
 | 20巡目 | 深掘り2 | アルゼンチン（スペイン語） | 新規 | argentina-homologation-starts-where-you-studied |
 | 20巡目 | 深掘り3 | ベルギー（オランダ語） | 追記 | belgium-renewal-happens-by-itself（外部課程の算入は事前審査＋事後証拠） |
+| 20巡目 | 深掘り3 | デンマーク（デンマーク語） | 資料到達不可 | DBU固有の承認・更新規定に到達できず |
+| 20巡目 | 深掘り3 | ノルウェー（ノルウェー語） | 重複回避 | norway-parts-never-expire（入学・接続の扱いは既存の範囲） |
+| 20巡目 | 深掘り3 | スウェーデン（スウェーデン語） | 資料到達不可 | SvFF固有の承認規定に到達できず |
+| 20巡目 | 深掘り3 | スコットランド（英語） | 重複回避 | 既存スコットランドノート群（UEFA C二経路と横移動） |
+| 20巡目 | 深掘り4 | オーストリア（ドイツ語） | 新規 | austria-recognition-ends-in-a-placement |

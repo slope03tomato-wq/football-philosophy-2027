@@ -54,6 +54,7 @@
 | [coach-education-austria.md](coach-education-austria.md) | 指導者教育（オーストリア）。量より質、ユース実践年の義務 | 1 |
 | [austria-diploma-is-not-the-licence.md](austria-diploma-is-not-the-licence.md) | ディプロマと「指導許可」は別物である | ÖFBは修了証と指導許可（トレーナーカード）を分離、入口は福祉専用犯罪証明など書類の鮮度で担保（ドイツ語資料、15巡目016） |
 | [austria-cpd-counts-only-in-full.md](austria-cpd-counts-only-in-full.md) | 更新研修は「全部出て初めて」数えられる | 全か無かの数え方は、供給の回数で相殺する（ドイツ語資料、16巡目016） |
+| [austria-recognition-ends-in-a-placement.md](austria-recognition-ends-in-a-placement.md) | 外国資格の承認は「格付け」で終わる | Trainerordnung第24条。条約外は連盟証明＋直近の所属先証明でDirektion Sportが国内階梯への編入と格付けを決め、個別には期限つき許可も（ドイツ語資料、20巡目深掘り4） |
 | [switzerland-childrens-football.md](switzerland-childrens-football.md) | 子どものサッカー（スイス）。3L＝笑う・学ぶ・成し遂げる | 1 |
 | [footeco-switzerland.md](footeco-switzerland.md) | Footeco（スイス）。FE-12/13/14、リードクラブと地元クラブの二重環境 | 1 |
 | [coach-education-switzerland.md](coach-education-switzerland.md) | 指導者教育（スイス）。SFVとユーゲント+スポーツの二重構造 | 1 |
