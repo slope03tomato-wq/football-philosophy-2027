@@ -2901,3 +2901,4 @@
 | 2026-12-19 | 098 グリーンランド（14巡目） | 00-foundations/greenland-borrow-a-ladder.md | デンマーク語資料: 制度の外で、梯子を借りる。14巡目完走 |
 | 2026-12-19 | 001 スペイン（15巡目） | 00-foundations/spain-same-licence-different-price.md | スペイン語資料: ライセンスは同じ、価格が違う |
 | 2026-12-19 | 002 ドイツ（15巡目） | 00-foundations/germany-junior-coach-at-school.md | ドイツ語資料: 指導者は、15歳の生徒から |
+| 2026-12-19 | 003 オランダ（15巡目） | 00-foundations/netherlands-one-evening-and-a-dashboard.md | オランダ語資料: 入口は、一晩とダッシュボード |
