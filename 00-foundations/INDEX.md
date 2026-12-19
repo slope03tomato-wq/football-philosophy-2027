@@ -123,6 +123,7 @@
 | [azerbaijan-five-star-academy.md](azerbaijan-five-star-academy.md) | 5つ星アカデミー発展モデル（アゼルバイジャン）。文書とピッチのずれを測る | 1 |
 | [azerbaijan-selection-by-numbers-too.md](azerbaijan-selection-by-numbers-too.md) | 選抜は目と数字の両方で（アゼルバイジャン14巡目）。Eyeballが全リーグを測る | 1 |
 | [korea-golden-age.md](korea-golden-age.md) | ゴールデンエイジ（韓国）。技術哲学を良い習慣として植え付ける集中訓練 | 1 |
+| [korea-open-the-coaching-library.md](korea-open-the-coaching-library.md) | 指導者だけの教材を全員に開く（韓国14巡目）。KFAアカデミーチャンネル | 1 |
 | [china-youth-training-outline.md](china-youth-training-outline.md) | 青少年訓練大綱（中国）。4段階の大綱を代表・研修・認定に効かせる | 1 |
 | [hongkong-grassroots-leader.md](hongkong-grassroots-leader.md) | 草の根リーダーと情意教育（香港）。教師とソーシャルワーカーを指導者に | 1 |
 | [indonesia-filanesia.md](indonesia-filanesia.md) | フィラネシア（インドネシア）。自国の長所から哲学を作りモジュールまで落とす | 1 |

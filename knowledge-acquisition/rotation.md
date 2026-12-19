@@ -2853,3 +2853,4 @@
 | 2026-12-19 | 051 ジョージア（14巡目） | 00-foundations/georgia-count-then-categorise.md | ジョージア語資料: まず全国を歩いて数え、それから分ける |
 | 2026-12-19 | 052 アルメニア（14巡目） | 00-foundations/armenia-small-fields-win-an-award.md | アルメニア語資料: 小さなピッチの数が賞になる |
 | 2026-12-19 | 053 アゼルバイジャン（14巡目） | 00-foundations/azerbaijan-selection-by-numbers-too.md | アゼルバイジャン語で検索し、実質資料は現地メディアの英語版で確認: 選抜は目と数字の両方で |
+| 2026-12-19 | 054 韓国（14巡目） | 00-foundations/korea-open-the-coaching-library.md | 韓国語資料（KFA公式誌ONSIDE）: 指導者だけの教材を全員に開く |
