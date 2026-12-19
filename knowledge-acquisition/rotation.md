@@ -2841,3 +2841,4 @@
 | 2026-12-19 | 039 スロベニア（14巡目） | 00-foundations/slovenia-cofinanced-coaches-three-years.md | スロベニア語資料: 若年指導者は連盟とクラブで3年雇う |
 | 2026-12-19 | 040 アルバニア（14巡目） | 00-foundations/albania-referees-are-developed-too.md | アルバニア語で検索し、実質資料は現地メディアの英語報道で確認: 審判も育成の対象である |
 | 2026-12-19 | 041 ルーマニア（14巡目） | 00-foundations/romania-vision-never-arrived.md | ルーマニア語資料（起草者本人の回顧記事）: ビジョンは届かなければ無いのと同じ |
+| 2026-12-19 | 042 ブルガリア（14巡目） | 00-foundations/bulgaria-explains-itself-abroad.md | ブルガリア語資料: 自国の仕組みを外の物差しの場で説明する |
