@@ -1190,6 +1190,7 @@
 | [angola-thirteen-years-one-method.md](angola-thirteen-years-one-method.md) | 13年、一つの方法（アンゴラ14巡目） | 1 |
 | [mozambique-academy-starts-with-the-girls.md](mozambique-academy-starts-with-the-girls.md) | アカデミーは、女子から始める（モザンビーク14巡目） | 1 |
 | [south-africa-five-instructors-per-region.md](south-africa-five-instructors-per-region.md) | 52の地域に、講師を最低5人（南アフリカ14巡目） | 1 |
+| [south-africa-57000-balls-and-a-lost-structure.md](south-africa-57000-balls-and-a-lost-structure.md) | 57,000個のボールと、失われた構造（南アフリカ現地言語圏14巡目） | 1 |
 | [madagascar-180-to-25-funnel.md](madagascar-180-to-25-funnel.md) | 180人から25人へ（マダガスカル14巡目） | 1 |
 | [zimbabwe-train-the-adults-too.md](zimbabwe-train-the-adults-too.md) | リーグの次は、大人を育てる（ジンバブエ14巡目） | 1 |
 | [singapore-role-models-in-every-layer.md](singapore-role-models-in-every-layer.md) | 手本は、女性の指導者で揃える | 女子だけのアカデミーは女性TDと女性指導者とメンターで全層を女性で支え、水準を2段階に分ける。代表の多くが育成年代を経ていない欠落も公言（英語資料、13巡目） |
