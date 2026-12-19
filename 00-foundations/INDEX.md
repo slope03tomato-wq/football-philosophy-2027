@@ -1065,6 +1065,7 @@
 | [gulf-sixty-eight-clubs-measured-thrice.md](gulf-sixty-eight-clubs-measured-thrice.md) | 68クラブを、3回測る | クラブ・アカデミー発展プロジェクト（68クラブをDouble Passと共に評価、領域は発見・発達・トップへの移行・環境・能力・デジタル分析・ガバナンスと投資、2030年まで3サイクル）と、Mahdの16支部とマドリード参戦を置く（アラビア語資料、10巡目深掘り） |
 | [levant-after-qualification-sustainability.md](levant-after-qualification-sustainability.md) | 出場の次に、何を建てるか | ヨルダンのワールドカップ初出場の後の持続可能性の議論（優先事項は指導者の資格・年代の機会・ピッチと大会・統合された仕組み、年代活動の継続性、印象でなくデータに基づく判断、明確な指標を持つ複数年計画）を置く（アラビア語資料、10巡目深掘り） |
 | [egypt-classified-by-size-licensed-by-rule.md](egypt-classified-by-size-licensed-by-rule.md) | 規模で分け、資格で縛る | アカデミーの新分類基準（登録選手数で分類A=350人超・B=150〜350人、分類ごとに施設と責任者・各年代指導者のライセンス下限と大会参加の年代数を連動）を置く（アラビア語資料、10巡目深掘り） |
+| [egypt-demand-by-registration-supply-by-quota.md](egypt-demand-by-registration-supply-by-quota.md) | 需要は登録の門で作り、供給は年間の課程数で計画する | 区分・役職別の必要級と課程数割当（C54課程）を対にする（アラビア語資料、15巡目069） |
 | [morocco-private-schools-get-a-yardstick.md](morocco-private-schools-get-a-yardstick.md) | 民間の学校にも、物差しが来た | 私立のサッカー学校とアカデミーへの連盟の指針（承認の段階とラベルA=基準95%・B=75%・C=50%＋改善計画、責任者CAF Aと年代別ライセンス下限、未成年者担当者・保険・料金掲示・保護者との書面合意、外国クラブ名の使用禁止）を置く（英語資料、10巡目深掘り） |
 | [morocco-objectives-contract.md](morocco-objectives-contract.md) | 目標は、契約にして署名する | FRMFは2020年に連盟・女子リーグ・地域リーグ・技術部門の4者で4年の目標契約を結び、助成を条項遵守と引き換えにし、選手90,000人・スタッフ1,000人の数値目標を置く（アラビア語資料、12巡目） |
 | [uzbekistan-selection-on-a-screen.md](uzbekistan-selection-on-a-screen.md) | 選抜を、画面の上で透明に | 大統領決議PQ-262による国民サッカー電子プラットフォーム（アカデミー・学校の段階的接続、練習のオンライン観察、医学的・身体的指標のモニタリング、透明な選抜、生体認証タブレット、才能早期特定のデジタル状況センター）を置く（ウズベク語資料、10巡目深掘り） |
