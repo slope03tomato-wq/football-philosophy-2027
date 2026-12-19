@@ -2849,3 +2849,4 @@
 | 2026-12-19 | 047 エストニア（14巡目） | 00-foundations/estonia-youth-leaders-hold-fifteen-years.md | エストニア語資料: 次の15年はユース責任者の手の中にある |
 | 2026-12-19 | 048 フィンランド（14巡目） | 00-foundations/finland-education-for-every-role.md | フィンランド語資料（連盟教育カタログ）: 教育の相手は指導者だけではない |
 | 2026-12-19 | 049 アイスランド（14巡目） | 00-foundations/iceland-awards-make-volunteers-visible.md | アイスランド語で検索し、実質資料はUEFA公式記事（英語）で確認: 良い実践は表彰して見える化する |
+| 2026-12-19 | 050 フェロー諸島（14巡目） | 00-foundations/faroe-football-after-sixty.md | デンマーク語で検索し、実質資料はUEFA公式の協会紹介（英語）で確認: 参加は60歳を超えても続く |

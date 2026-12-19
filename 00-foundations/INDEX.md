@@ -228,6 +228,7 @@
 | [finland-sha-monitoring.md](finland-sha-monitoring.md) | サミ・ヒーピア・アカデミー、発達モニタリング（フィンランド深掘り） | 1 |
 | [iceland-model-coaching-density.md](iceland-model-coaching-density.md) | アイスランド・モデル、コーチの密度と屋内ホール（アイスランド深掘り） | 1 |
 | [faroe-islands-participation-model.md](faroe-islands-participation-model.md) | 参加率の国、砂から人工芝へ（フェロー諸島深掘り） | 1 |
+| [faroe-football-after-sixty.md](faroe-football-after-sixty.md) | 参加は60歳を超えても続く（フェロー諸島14巡目）。60歳以上フィットネス | 1 |
 | [georgia-uefa-pilot-academy.md](georgia-uefa-pilot-academy.md) | UEFAパイロットと国のアカデミー（ジョージア深掘り） | 1 |
 | [armenia-ffa-academy-network.md](armenia-ffa-academy-network.md) | 連盟アカデミーの網とベンフィカ招聘（アルメニア深掘り） | 1 |
 | [azerbaijan-gabala-affa-model.md](azerbaijan-gabala-affa-model.md) | ガバラの例外とAFFAの5つ星モデル（アゼルバイジャン深掘り） | 1 |
