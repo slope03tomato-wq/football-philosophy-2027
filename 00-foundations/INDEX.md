@@ -106,6 +106,7 @@
 | [bulgaria-explains-itself-abroad.md](bulgaria-explains-itself-abroad.md) | 自国の仕組みを外の物差しで説明する（ブルガリア14巡目）。FIFA TDSセミナー | 1 |
 | [ukraine-development-centre.md](ukraine-development-centre.md) | 発展センターと地域セミナー（ウクライナ）。方法論の持ち帰りと普及 | 1 |
 | [ukraine-bring-it-back-and-teach.md](ukraine-bring-it-back-and-teach.md) | 海外研修は持ち帰って教えるまでが仕事（ウクライナ14巡目）。シティ研修と国内伝播 | 1 |
+| [ukraine-free-c-course-for-the-displaced.md](ukraine-free-c-course-for-the-displaced.md) | UEFA C課程が国内避難民への「無料の職業訓練」になった | UNHCR協力とUEFA助成で避難民・軍関係者へ無料開講、女性参加を促進（ウクライナ語／英語資料、15巡目043） |
 | [russia-football-in-school.md](russia-football-in-school.md) | 学校のサッカー（ロシア）。5要素モデルと教員の指導者化 | 1 |
 | [russia-pay-follows-results.md](russia-pay-follows-results.md) | 給料が結果に連動する限り（ロシア14巡目）。方法論と給与基準の二正面 | 1 |
 | [lithuania-certification-ecosystem.md](lithuania-certification-ecosystem.md) | 6方向1システム（リトアニア）。認証・モバイルアカデミー・指導者教育 | 1 |
