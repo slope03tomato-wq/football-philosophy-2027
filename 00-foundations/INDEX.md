@@ -1196,6 +1196,7 @@
 | [scotland-wellbeing-is-the-gate.md](scotland-wellbeing-is-the-gate.md) | 「門は技術でなく子どもの権利である」 | 全課程の前提に無料eラーニング2本（子どものウェルビーイングとメンタルヘルス）を置き、道は対象別（子ども／ユース・成人／GK）に分かれ各道にUEFA C版を持つ（英語資料、14巡目） |
 | [wales-a-decade-in-numbers.md](wales-a-decade-in-numbers.md) | 「10年を数字で書く」 | FAWの10年計画Llunio Cymruは登録160,000人と12〜17歳の離脱半減を対で置き、15分施設・指導者30%増・エリート4システムと保持95%まで数字で書く（英語資料、14巡目） |
 | [ireland-education-is-the-pathway.md](ireland-education-is-the-pathway.md) | 「サッカーのある所に教育がある」 | FAIの教育＆育成戦略2025-30は教員研修と学校カリキュラムへの接続、個別化された指導者育成、審判経路を3使命とし、Head of Football役職とClub Markで受ける（英語資料、14巡目） |
+| [northern-ireland-reform-with-a-scoreboard.md](northern-ireland-reform-with-a-scoreboard.md) | 「改革には成績表が付く」 | YFF導入2年の進捗を年齢適合形式63%→92%・チャンピオン118人・ワークショップ102回など実測で公表し、若い年代から段階導入する（英語資料、14巡目） |
 | [finland-design-the-starting-phase.md](finland-design-the-starting-phase.md) | 始める段階を、特別な設計にする | SPLのスーパーヒーローの道は少女の開始段階専用の設計。並ばせない練習と成功体験、女性指導者の増加を試行の参加条件に。リーグ名は性別を特定しない全国リーグへ（フィンランド語資料、13巡目） |
 | [canada-fr-sport-etudes-thirty-places.md](canada-fr-sport-etudes-thirty-places.md) | 午前は学校、午後は訓練 | ケベックのPEFは最大30人のスポーツ・エチュード（午前学校・午後週5訓練、専門職つき）。2023年にCFモントリオールが技術運営を引き継ぎリーグとカップの2冠（フランス語資料、13巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
