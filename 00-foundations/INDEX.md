@@ -186,6 +186,7 @@
 | [spain-dual-route-licensing.md](spain-dual-route-licensing.md) | 二つの道（スペイン深掘り）。連盟ルートと教育省ルート | 1 |
 | [germany-spielformen-reform.md](germany-spielformen-reform.md) | 子どもフットボール改革（ドイツ深掘り）。得点ごとの交代 | 1 |
 | [netherlands-rinus-kadercoach.md](netherlands-rinus-kadercoach.md) | すべての子どもに認定コーチを（オランダ深掘り）。Rinusと増幅器 | 1 |
+| [netherlands-points-with-a-specialist-quota.md](netherlands-points-with-a-specialist-quota.md) | 更新ポイントには「専門ラベル」の枠がある | 更新は量だけでなく中身と形式まで規定し、専門の鮮度を保つ（オランダ語資料、16巡目003） |
 | [england-dna-level1.md](england-dna-level1.md) | イングランドDNAの運搬者（深掘り）。レベル1と4要素 | 1 |
 | [italy-cft-presupposti.md](italy-cft-presupposti.md) | 10の前提（イタリア深掘り）。検証の問いでセッションを測る | 1 |
 | [italy-a-qualified-coach-per-category.md](italy-a-qualified-coach-per-category.md) | 基礎カテゴリーごとに有資格者を置く義務 | FIGC SGS: 基礎活動の技術責任者＋カテゴリーごとにUEFA資格者最低1人の登録義務（2020/21〜）、Pulciniは自己審判方式（イタリア語資料、15巡目005） |

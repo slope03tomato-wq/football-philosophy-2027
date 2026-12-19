@@ -2968,3 +2968,4 @@
 | 15巡目096 | パナマ（スペイン語） | panama-ladder-built-from-the-bottom | はしごは下から作ると、各級が次の級の市場になる |
 | 15巡目097 | ホンジュラス（スペイン語） | honduras-a-licence-ends-with-a-thesis | 認定の最後に学術の作法を持ち込むと、正統性は外の目に支えられる |
 | 16巡目002 | ドイツ（ドイツ語） | germany-renewal-anchored-to-old-expiry | 更新の数え方ひとつで、学習の時期の分布が変わる |
+| 16巡目003 | オランダ（オランダ語） | netherlands-points-with-a-specialist-quota | ポイント制度は量の物差しでなく、中身の配分表にもなる |
