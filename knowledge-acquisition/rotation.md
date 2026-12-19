@@ -2883,3 +2883,4 @@
 | 2026-12-19 | 081 カメルーン（14巡目） | 00-foundations/cameroon-3000-coaches-by-2030.md | フランス語資料（FECAFOOT公式）: 2030年までに、指導者3,000人 |
 | 2026-12-19 | 082 セネガル（14巡目） | 00-foundations/senegal-academies-do-the-national-teams-work.md | フランス語資料: 代表の仕事は、アカデミーが肩代わりする |
 | 2026-12-19 | 083 コンゴ民主共和国（14巡目） | 00-foundations/rdc-200-academies-one-requirement.md | フランス語資料: 200のアカデミーに、一つの要求水準を |
+| 2026-12-19 | 084 アンゴラ（14巡目） | 00-foundations/angola-thirteen-years-one-method.md | ポルトガル語で検索、実質資料はスペイン語（Diario Global、AFAの13年）: 13年、一つの方法 |
