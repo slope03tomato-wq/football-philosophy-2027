@@ -2935,3 +2935,4 @@
 | 15巡目034 | トルコ（トルコ語） | turkey-entry-needs-a-playing-record | 入口を選手歴で閉じる設計は、指導者層の均質性と多様性を引き換えにする |
 | 15巡目035 | セルビア（セルビア語） | serbia-renewal-becomes-points | 更新制度の移行案は、施行前に「提案である」と明記してストックする |
 | 15巡目036 | ボスニア・ヘルツェゴビナ（ボスニア語） | bosnia-education-follows-the-season | 教育の暦を競技の暦に合わせ、定員の全体像を公開する国がある |
+| 15巡目037 | モンテネグロ（モンテネグロ語） | montenegro-scope-written-role-by-role | 資格の適用範囲は、役職表として公開されて初めて現場の判断材料になる |

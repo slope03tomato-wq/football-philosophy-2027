@@ -1343,6 +1343,7 @@
 | [bosnia-two-windows-full-attendance.md](bosnia-two-windows-full-attendance.md) | 更新の窓は、年4回から2回へ絞る | NS/FS BiHの更新は15時間・2日間セミナーへの100%出席が条件で、応答が薄い時期を切って年2回へ集約し事前申込不要・当日受付とし、国内C→UEFA C適応では最低6か月の実務を条件にする形を置く（ボスニア語資料、11巡目深掘り） |
 | [bosnia-u11-league-legacy.md](bosnia-u11-league-legacy.md) | 一番下のリーグを作ることが、遺産の本体 | NSBiHは女子U-19ユーロの遺産をU-11リーグ創設と登録91人→200人に置き、登録クラブへ用具バウチャーとUEFA C指導機会を付ける形を置く（ボスニア語資料、12巡目） |
 | [montenegro-one-season-work-licence.md](montenegro-one-season-work-licence.md) | 労働ライセンスは、1シーズンだけの身分証 | FSCGはディプロマと労働許可を分け、許可は1シーズン有効のCOMETデータ入りIDカード、二重登録禁止、Pro入学はA試験8以上等の追加基準で落とす形を置く（モンテネグロ語資料、11巡目深掘り） |
+| [montenegro-scope-written-role-by-role.md](montenegro-scope-written-role-by-role.md) | Cライセンスで「監督になれるのは最年少年代だけ」と規則に書いてある | 役職単位の適用範囲表で、UEFA Cの監督は最年少2年代のみ・国内Cはアシスタント専用と明記（モンテネグロ語資料、15巡目037） |
 | [montenegro-development-league-rules.md](montenegro-development-league-rules.md) | 発達リーグのルールは、教育のために書き換える | FSCG開発リーグはオフサイドなし・GK配球の指定・失敗の再実施と説明・晩熟選手の例外を規則に埋め込み、6〜9歳には女子だけのリーグを置く形を置く（モンテネグロ語資料、12巡目） |
 | [north-macedonia-forum-split-by-licence-online-double.md](north-macedonia-forum-split-by-licence-online-double.md) | 更新フォーラムは、ライセンス別に日を分ける | FFMの継続教育フォーラムは段別に日を分け外国人講師を置き、国内者は対面義務・国外者は同時刻Zoom義務でオンライン参加費は対面より高い（Proは2倍）形を置く（マケドニア語資料、11巡目深掘り） |
 | [north-macedonia-ten-festivals.md](north-macedonia-ten-festivals.md) | 入口は、全国を回る10回のフェスティバル | FFMはFIFA支援で8〜12歳の少女フェスティバルを2年で全国10回巡回させ、地元クラブを同席させ、23クラブ全てへ用具を寄付する形を置く（マケドニア語資料、12巡目） |
