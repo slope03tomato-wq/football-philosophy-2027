@@ -1,6 +1,6 @@
 ---
 title: ブラジル — 「誰が指導者か」を法律が決着させる
-layer: 00-foundations
+layer: 3
 category: coach-education
 tags: [brazil, law, legitimacy, cbf-academy, physical-education]
 status: stocked

@@ -1,6 +1,6 @@
 ---
 title: アルゼンチン — 指導者学校は「番号つき認定校」の網で届ける
-layer: 00-foundations
+layer: 3
 category: coach-education
 tags: [argentina, atfa, franchised-schools, virtual-campus, conmebol]
 status: stocked

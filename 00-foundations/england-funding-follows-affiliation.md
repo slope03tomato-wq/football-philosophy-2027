@@ -1,6 +1,6 @@
 ---
 title: イングランド — 資格の値段を「所属」で下げる
-layer: 00-foundations
+layer: 3
 category: coach-education
 tags: [england, funding, uefa-c, grassroots, access]
 status: stocked

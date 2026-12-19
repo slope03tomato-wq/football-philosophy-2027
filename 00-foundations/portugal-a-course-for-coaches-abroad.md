@@ -1,6 +1,6 @@
 ---
 title: ポルトガル — 海外で働く自国指導者のために集中コースを開く
-layer: 00-foundations
+layer: 3
 category: coach-education
 tags: [portugal, fpf-academy, uefa-a, diaspora, ipdj]
 status: stocked

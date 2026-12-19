@@ -1,6 +1,6 @@
 ---
 title: イタリア — 基礎カテゴリーごとに有資格者を置く義務
-layer: 00-foundations
+layer: 3
 category: coach-education
 tags: [italy, figc, grassroots, mandate, self-refereeing]
 status: stocked

@@ -1,6 +1,6 @@
 ---
 title: フランス — 入門証明は「1か月の交互形式」で届ける
-layer: 00-foundations
+layer: 3
 category: coach-education
 tags: [france, cfi, delivery-format, volunteers, districts]
 status: stocked

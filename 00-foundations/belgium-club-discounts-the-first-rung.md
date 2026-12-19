@@ -1,6 +1,6 @@
 ---
 title: ベルギー — 入口の講座はクラブが割り引く
-layer: 00-foundations
+layer: 3
 category: coach-education
 tags: [belgium, voetbal-vlaanderen, start-2-coach, club-subsidy, recruitment]
 status: stocked
