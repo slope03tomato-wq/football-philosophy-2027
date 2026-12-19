@@ -1147,6 +1147,7 @@
 | [england-uefa-c-spaced-learning.md](england-uefa-c-spaced-learning.md) | 資格は、間隔をあけて現場で試す時間まで含めて設計する | UEFA C Diplomaは対面6日（3モジュール×2日）を16〜20週へ分散し、分散学習として自分のチームで試す時間を制度に含める形、受講前提は実際の指導現場の実在、定価650ポンドへの3種の助成を置く（英語資料、11巡目深掘り） |
 | [england-cpd-duty-starts-at-level-three.md](england-cpd-duty-starts-at-level-three.md) | 継続教育の義務は、ライセンスが「職業の門」になる級から始まる | 義務の線は担い手の経済に即して引き、安全線だけは全員に残す（英語資料、16巡目004） |
 | [england-outside-qualifications-downgraded.md](england-outside-qualifications-downgraded.md) | 圏外の資格は「1段下げて」記録し、失効した資格は受け付けない | FAの認定は出どころで3分岐: UEFA圏内は発行協会へ確認してそのまま、ホームネーションズ専門資格は読み替え表、圏外（USSF／AFC）は原則不可でプロ現場のみ1段下げ。失効分は発行国で更新してから（英語資料、20巡目） |
+| [england-union-delivers-the-licence.md](england-union-delivers-the-licence.md) | 選手キャリアへの配慮は連盟でなく選手会が届ける | FAの経路は元プロにも例外なし。代わりにPFAが会員専用B課程を補助価格（375ポンド）で運営し、合格まで伴走する支援型で移行を引き受ける（英語資料、20巡目深掘り9） |
 | [england-funding-follows-affiliation.md](england-funding-follows-affiliation.md) | 資格の値段は「所属」で下がる | UEFA C£650への加盟クラブ割引£150・部分助成プログラム・County FA奨学金（25歳未満／女性／少数派へ£100〜500）、助成は1季に1つまで、前提資格の更新費まで含めた総コストで見る（英語資料、15巡目004） |
 | [england-etc-alongside-club-free.md](england-etc-alongside-club-free.md) | 才能センターは、クラブを置き換えず、横に置く | ETCは所属クラブと並行する週1回の追加機会として設計され、参加無料（リーグ投資）・全国70か所・95%が1時間以内を目標に、発見の入口を紹介制度含め複数に開く（英語資料、12巡目） |
 | [italy-free-propedeutico-open-pathway.md](italy-free-propedeutico-open-pathway.md) | 入口は無料で全員に開き、選抜はテストで後から行う | FIGCの新経路は無料・オンライン38時間の準備課程（12モジュール）を全員に開き、適性テスト（60問・4ブロック各9問以上）合格で24か月以内のUEFA C（110時間）受講権を与え、居住地制限を撤廃する形を置く（イタリア語資料、11巡目深掘り） |
