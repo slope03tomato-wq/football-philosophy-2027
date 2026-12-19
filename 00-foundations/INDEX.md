@@ -1191,7 +1191,6 @@
 | [cuba-seventeen-instructors-first.md](cuba-seventeen-instructors-first.md) | まず、教える人を17人（キューバ／カリブ14巡目） | 1 |
 | [colombia-regularise-dont-exclude.md](colombia-regularise-dont-exclude.md) | 排除でなく、正規化する（コロンビア／アンデス北部14巡目） | 1 |
 | [uruguay-night-school-at-the-complex.md](uruguay-night-school-at-the-complex.md) | 代表の施設で、夜に学ぶ（ウルグアイ／チリ圏14巡目） | 1 |
-| [jamaica-every-primary-coach-licensed.md](jamaica-every-primary-coach-licensed.md) | 小学校の指導者は、全員ライセンスを（ジャマイカ／カリブ英語圏14巡目） | 1 |
 | [spain-same-licence-different-price.md](spain-same-licence-different-price.md) | ライセンスは同じ、価格が違う（スペイン15巡目） | 1 |
 | [germany-junior-coach-at-school.md](germany-junior-coach-at-school.md) | 指導者は、15歳の生徒から（ドイツ15巡目） | 1 |
 | [netherlands-one-evening-and-a-dashboard.md](netherlands-one-evening-and-a-dashboard.md) | 入口は、一晩とダッシュボード（オランダ15巡目） | 1 |

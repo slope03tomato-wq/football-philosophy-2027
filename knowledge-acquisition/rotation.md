@@ -2896,7 +2896,7 @@
 | 2026-12-19 | 093 ペルー／ボリビア（14巡目） | 00-foundations/peru-diploma-is-not-license.md（既存ノートへ統合・講師の自国民化を追記） | スペイン語資料（ペルー中心）: 知識を、種として植える |
 | 2026-12-19 | 094 チリ／ウルグアイ（14巡目） | 00-foundations/uruguay-night-school-at-the-complex.md | スペイン語資料（ウルグアイ中心）: 代表の施設で、夜に学ぶ |
 | 2026-12-19 | 095 パラグアイ（14巡目） | 00-foundations/paraguay-season-enablement-day.md（既存ノートへ統合・最新回の規模を追記） | スペイン語資料（グアラニー語資料は未確認）: ライセンスは、1,800人の研修日に宿る |
-| 2026-12-19 | 096 ジャマイカ／カリブ英語圏（14巡目） | 00-foundations/jamaica-every-primary-coach-licensed.md | 英語資料: 小学校の指導者は、全員ライセンスを |
+| 2026-12-19 | 096 ジャマイカ／カリブ英語圏（14巡目） | 00-foundations/jamaica-licence-becomes-mandatory.md（既存ノートへ統合） | 英語資料: 小学校の指導者は、全員ライセンスを |
 | 2026-12-19 | 097 ハイチ（14巡目） | 00-foundations/haiti-c-licence-gate-and-federal-diploma.md（既存ノートへ統合） | フランス語資料: ライセンスの前に、連盟ディプロマを |
 | 2026-12-19 | 098 グリーンランド（14巡目） | 00-foundations/greenland-through-denmarks-ladder.md ほか（既存ノートへ統合） | デンマーク語資料: 制度の外で、梯子を借りる。14巡目完走 |
 | 2026-12-19 | 001 スペイン（15巡目） | 00-foundations/spain-same-licence-different-price.md | スペイン語資料: ライセンスは同じ、価格が違う |
