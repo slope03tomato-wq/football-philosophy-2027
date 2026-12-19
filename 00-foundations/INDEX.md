@@ -1157,6 +1157,7 @@
 | [portugal-centres-report-monthly.md](portugal-centres-report-monthly.md) | 地域センターは、月次報告で学ぶ | 12〜17歳の地域センター20か所はクラブ訓練への週1回追加型で、各センターの月次技術報告が学びを持ち越す。競争の無い地域にはU-15選手権を新設（ポルトガル語資料、13巡目） |
 | [brazil-cbf-licence-ladder-scope.md](brazil-cbf-licence-ladder-scope.md) | ライセンスは、指導できる舞台の範囲で階段を切る | CBFアカデミーの4段（C210時間＝U-11まで／B260時間＝U-12〜U-17／A330時間＝U-20と州・セリエC/D、A/Bではアシスタント／PRO450時間）は指導可能範囲と結びつき、全段が半対面＋修了課題で構成される形を置く（ポルトガル語資料、11巡目深掘り） |
 | [brazil-renewal-is-a-reassessment.md](brazil-renewal-is-a-reassessment.md) | 更新は「時間集め」でなく、実技つきの再評価である | 更新で現在の能力を測り直すと、保持者の水準は周期ごとに圧縮される（ポルトガル語資料、16巡目008） |
+| [brazil-recognition-adds-an-experience-gate.md](brazil-recognition-adds-an-experience-gate.md) | 外国ライセンスの認定には「3年の現場経験」の門が上乗せされる | UEFA–CONMEBOL相互承認では最高級ライセンス＋雇用オファー＋1部／代表でのヘッドコーチ経験36か月が認定の3点セット。ゼードルフ事件（2026年）で経験不足により不認定、CBFの暫定ライセンスで接続（ポルトガル語資料、20巡目） |
 | [brazil-who-may-coach-in-law.md](brazil-who-may-coach-in-law.md) | 「誰が指導者か」を法律が決着させる | スポーツ一般法（14.597号）第75条: プロ組織の指導職は体育学位かCBFコース修了者に限定、ライセンスは法が認める2ルートの1つ（ポルトガル語資料、15巡目008） |
 | [brazil-licensing-rises-gradually.md](brazil-licensing-rises-gradually.md) | ライセンスは、毎年少しずつ上がる規則の冊子である | パウリスタ女子のライセンシングは推奨→要求の格上げを年度ごとに進め、専門職配置や全試合VARを階段の上に置き、参加数を絞っても外れたクラブへの支援は続けると明言する（ポルトガル語資料、12巡目） |
 | [brazil-federation-funds-state-tournaments.md](brazil-federation-funds-state-tournaments.md) | 連盟が買うのは、州大会である | CBFは27州連盟の女子育成大会（U-15・U-17、U-20追加）に資金を出し優勝に全国枠を結びつけ、混合サッカーと年齢特例を規則化。試合数は5年で398→712（ポルトガル語資料、13巡目） |

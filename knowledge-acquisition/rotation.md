@@ -2999,3 +2999,4 @@
 | 18巡目 | 003 | オランダ（オランダ語） | 追記 | netherlands-points-with-a-specialist-quota（2026年7月から専門枠8/15点へ引き上げ） |
 | 20巡目 | 深掘り | フランス（フランス語） | 新規 | france-equivalence-is-a-state-act |
 | 20巡目 | 深掘り | ポルトガル（ポルトガル語） | 新規 | portugal-recognition-two-tracks-by-origin |
+| 20巡目 | 深掘り | ブラジル（ポルトガル語） | 新規 | brazil-recognition-adds-an-experience-gate |
