@@ -1141,6 +1141,7 @@
 | [switzerland-align-girls-structure-with-boys.md](switzerland-align-girls-structure-with-boys.md) | 女子の育成を、男子の構造に揃える | SFVの2026-2030戦略は7分野に測れる目標（登録425,000人・両代表の準決勝）。女子育成は構造的に男子へ揃え、自国EUROの遺産計画と登録倍増目標で受ける（ドイツ語資料、13巡目） |
 | [switzerland-fr-regional-layer-before-centre.md](switzerland-fr-regional-layer-before-centre.md) | 国の中心の手前に、地域の選抜を置く | ベルン／ジュラでは5地域センター→地域選抜RA-13（約110人から2チーム）がビールの国立センターへの事前選抜の土台。年4回の地域対抗大会で接続（フランス語資料、13巡目） |
 | [switzerland-it-footeco-coeducation.md](switzerland-it-footeco-coeducation.md) | できる限り長く、男子と一緒に育てる | FooTeCo（U-12〜U-14）は才能ある少女を男子と共学で育て、身体で付いていけなくなれば1つ下の年代でもう1年続けられる。ビールの中心は連邦スポーツ局の医療支援を受ける（13巡目） |
+| [switzerland-it-conversion-table-losers.md](switzerland-it-conversion-table-losers.md) | 資格の読み替え表には「落ちる人」がいる | 2027年改革の自動読み替えは活動実績が条件の境界事例を持ち、Allround単独ではディプロマが付かない（イタリア語資料、15巡目019） |
 | [japan-cliff-at-junior-high.md](japan-cliff-at-junior-high.md) | 崖は、中学生年代にある | JFAはU-15の登録減少を受け皿の問題として扱い、全県コーディネーター、HER TEAM、つぼみプロジェクト（2年間の運営支援）でチーム創設を支援。国体部門と選手権代表制も崖対策（日本語資料、13巡目） |
 | [usa-every-talent-gets-scouted.md](usa-every-talent-gets-scouted.md) | すべての才能に、見られる機会を | 米国のタレントIDは目標を「すべての才能にスカウトされる機会」と置き、無料・1日・招待制のIDセンターを全国約320か所へ拡大。発達の非線形を哲学に明記（英語資料、13巡目） |
 | [canada-excel-more-sinclairs-by-design.md](canada-excel-more-sinclairs-by-design.md) | シンクレアを、設計で、もっと多く | 女子EXCELは4つの角と国際基準（コンピテンシー＋測定）で育成を標準化。地域センター→NDCがLeague1へ参戦し、核は新プロクラブへ移管（英語資料、13巡目） |

@@ -2917,3 +2917,4 @@
 | 15巡目016 | オーストリア（ドイツ語） | austria-diploma-is-not-the-licence | 資格は修了証と指導許可に分かれ、入口の適性審査は書類の鮮度管理として実装される |
 | 15巡目017 | スイス（ドイツ語） | switzerland-diploma-carries-its-scope | 資格は能力の証明でなく、率いてよいチームの管轄として定義される |
 | 15巡目018 | スイス（フランス語） | switzerland-fr-cantonal-price-list | 全国制度でも実施と価格の顔は州連盟が持ち、申込はクラブ内の仲介者を通る |
+| 15巡目019 | スイス（イタリア語） | switzerland-it-conversion-table-losers | 制度移行の読み替えは自動でも無条件ではなく、認定の継続は現場にいた実績で決まる部分がある |
