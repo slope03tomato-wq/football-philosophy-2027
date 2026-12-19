@@ -2994,3 +2994,4 @@
 | 16巡目094 | チリ／ウルグアイ（スペイン語） | chile-renewal-twenty-hours | 更新条件が「時間の証拠」に一本化されると、実績の多寡は更新の可否に入らない |
 | 17巡目012 | クロアチア（クロアチア語） | croatia-micro-qualification-bridges-the-old-titles（追記） | 同じ許可でも「年度ごと」と「3年＋20時間」で出典が割れるため、決着させず併記する |
 | 17巡目 | 045 | ベラルーシ（ロシア語） | 新規 | belarus-renewal-inside-the-conference |
+| 18巡目 | 001 | スペイン（スペイン語） | 新規 | spain-recognition-for-coaches-going-abroad |

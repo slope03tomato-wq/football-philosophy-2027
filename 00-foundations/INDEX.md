@@ -1251,6 +1251,7 @@
 | [colombia-regularise-dont-exclude.md](colombia-regularise-dont-exclude.md) | 排除でなく、正規化する（コロンビア／アンデス北部14巡目） | 1 |
 | [uruguay-night-school-at-the-complex.md](uruguay-night-school-at-the-complex.md) | 代表の施設で、夜に学ぶ（ウルグアイ／チリ圏14巡目） | 1 |
 | [spain-same-licence-different-price.md](spain-same-licence-different-price.md) | ライセンスは同じ、価格が違う（スペイン15巡目） | 1 |
+| [spain-recognition-for-coaches-going-abroad.md](spain-recognition-for-coaches-going-abroad.md) | 国外へ出る指導者には、資格でなく「能力の認定証」を別に発行する | RFEFのRoC（通達57号）は教育省ルートの資格者が国外で働く際にポートフォリオ＋面接で能力を認定しUEFA ROC認定証を出す。対象はB・A・Pro・フットサルB、認定証は3年有効で再評価に15時間（スペイン語資料、18巡目） |
 | [germany-junior-coach-at-school.md](germany-junior-coach-at-school.md) | 指導者は、15歳の生徒から（ドイツ15巡目） | 1 |
 | [germany-renewal-anchored-to-old-expiry.md](germany-renewal-anchored-to-old-expiry.md) | 更新は旧い有効期限から数え直す。早く学ぶほど長く効く | 期限アンカー型の延長と繰り越し上限で、学習を時間に分散させる（ドイツ語資料、16巡目002） |
 | [netherlands-one-evening-and-a-dashboard.md](netherlands-one-evening-and-a-dashboard.md) | 入口は、一晩とダッシュボード（オランダ15巡目） | 1 |
