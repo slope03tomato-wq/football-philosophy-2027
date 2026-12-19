@@ -2894,3 +2894,4 @@
 | 2026-12-19 | 091 カリブ（14巡目） | 00-foundations/cuba-seventeen-instructors-first.md | スペイン語資料（キューバ中心）: まず、教える人を17人 |
 | 2026-12-19 | 092 アンデス北部（14巡目） | 00-foundations/colombia-regularise-dont-exclude.md | スペイン語資料（コロンビア中心）: 排除でなく、正規化する |
 | 2026-12-19 | 093 ペルー／ボリビア（14巡目） | 00-foundations/peru-knowledge-as-a-seed.md | スペイン語資料（ペルー中心）: 知識を、種として植える |
+| 2026-12-19 | 094 チリ／ウルグアイ（14巡目） | 00-foundations/uruguay-night-school-at-the-complex.md | スペイン語資料（ウルグアイ中心）: 代表の施設で、夜に学ぶ |
