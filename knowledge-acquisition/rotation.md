@@ -2867,3 +2867,4 @@
 | 2026-12-19 | 065 バングラデシュ（14巡目） | 00-foundations/bangladesh-285-academies-on-the-register.md | ベンガル語で検索し、実質資料は現地メディアの英語報道で確認: 登録簿には、285のアカデミーが載る |
 | 2026-12-19 | 066 イラン（14巡目） | 00-foundations/iran-youth-coaching-becomes-a-specialism.md | ペルシア語資料: 育成年代の指導は、専門職になる |
 | 2026-12-19 | 067 湾岸アラブ（14巡目） | 00-foundations/qatar-aspire-session-starts-with-mentoring.md | アラビア語で検索し、実質資料はAspetar誌の英語論文で確認: 練習は、メンタリングから始まる |
+| 2026-12-19 | 068 レバント・イラク（14巡目） | 00-foundations/jordan-three-stars-for-the-system.md | アラビア語資料（AFC公式）: 星は、制度全体につく |
