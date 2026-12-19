@@ -2826,3 +2826,4 @@
 | 2026-12-19 | 024 オーストラリア（14巡目） | 00-foundations/australia-licence-as-a-journey.md | 英語資料: 資格は点でなく旅である |
 | 2026-12-19 | 025 スコットランド（14巡目） | 00-foundations/scotland-wellbeing-is-the-gate.md | 英語資料: 門は技術でなく子どもの権利である |
 | 2026-12-19 | 026 ウェールズ（14巡目） | 00-foundations/wales-a-decade-in-numbers.md | 英語資料（計画名はウェールズ語）: 10年を数字で書く |
+| 2026-12-19 | 027 アイルランド（14巡目） | 00-foundations/ireland-education-is-the-pathway.md | 英語資料: サッカーのある所に教育がある |
