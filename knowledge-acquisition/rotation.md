@@ -3026,3 +3026,4 @@
 | 20巡目 | 深掘り7 | スコットランド（英語） | 新規 | scotland-seven-years-buys-the-b-door |
 | 20巡目 | 深掘り7 | ウェールズ（英語） | 重複回避 | 代表キャップは受講料割引の条件に留まり能力認定の設計なし |
 | 20巡目 | 深掘り7 | ドイツ（ドイツ語） | 新規 | germany-players-pathway-merges-c-and-b |
+| 20巡目 | 深掘り7 | オランダ（オランダ語） | 新規 | netherlands-playing-career-priced-in-three-tiers |
