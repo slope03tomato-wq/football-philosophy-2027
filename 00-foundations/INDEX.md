@@ -1119,6 +1119,7 @@
 | [argentina-inverted-pyramid-staggered.md](argentina-inverted-pyramid-staggered.md) | 土台がない国は、上から段階的に作る | AFAはプロ化から始め、年代別チーム設置とプロ契約数の義務を年次とディビジョンの時間差つきで降ろす「逆ピラミッド」を採り、最下層のU-12大会には全員の出場時間保証を埋め込む（スペイン語資料、12巡目） |
 | [argentina-u12-on-weekdays.md](argentina-u12-on-weekdays.md) | 公式のU-12を、平日に開く | AFAは女子U-12の公式定期選手権（11クラブ・11節）を新設し、試合は学校両立と週末のピッチ不足回避のため月曜・火曜のみ。教育省との協定で体育導入と学業修了も進める（スペイン語資料、13巡目） |
 | [belgium-initiator-uefa-c-at-clubs.md](belgium-initiator-uefa-c-at-clubs.md) | 最初の資格は、クラブのグラウンドで取る | Initiator/UEFA C（全60.5時間・13回夜間・4モジュール）は連盟施設でなく地元クラブを会場に開かれ、実習10時間は自分の選んだクラブでポートフォリオ評価とする形を置く（オランダ語資料、11巡目深掘り） |
+| [belgium-club-discounts-the-first-rung.md](belgium-club-discounts-the-first-rung.md) | 入口の講座はクラブが割り引く | Start 2 Coachは定価€75をクラブ会員€15へ割引、募集は自クラブ選手へ、UEFA C開講は12人集約が条件（オランダ語資料、15巡目010） |
 | [belgium-francophone-poles-perfectionnement.md](belgium-francophone-poles-perfectionnement.md) | 連盟は、クラブの外にもう一つの練習場を持つ | FFAのPôles PerfectionnementはU10・U11の700人超へ6県分散の追加練習層を連盟直営で置き、GK専用プログラムとフェーズ制登録を併設する形を置く（フランス語資料、11巡目深掘り） |
 | [belgium-believe-achieve-joint-strategy.md](belgium-believe-achieve-joint-strategy.md) | 女子戦略は、言語圏の連盟が連名で持つ | RBFA・Pro League・両言語圏連盟の4者が連名で持つ「Believe and Achieve」は年10%増の階段と順位目標を数値で置き、クラブ伴走者・アンバサダーとhigh potentialの個別追跡を備える（英語・フランス語資料、12巡目） |
 | [belgium-ambassadors-ask-why-they-quit.md](belgium-ambassadors-ask-why-they-quit.md) | 大使は、辞める理由を聞きに行く | フランデレンのフットバリスタ大使（30〜40人）は少女の歩みに伴走し、離脱の理由を調査して仕組みの修正に使う。入口は学校の物語仕立ての入門、対象は選手・指導者・審判の3役（オランダ語資料、13巡目） |
