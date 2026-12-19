@@ -1273,6 +1273,7 @@
 | [australia-licence-as-a-journey.md](australia-licence-as-a-journey.md) | 「資格は点でなく旅である」 | 連盟の指導者教育は学習者中心で再設計され、Foundation of FootballがCディプロマの前提資格（門）になり、上級ライセンスは3年で更新する。時間数・費用の州表示の食い違いも併記（英語資料、14巡目） |
 | [australia-skills-passport-conversion.md](australia-skills-passport-conversion.md) | 旧資格は「スキルパスポート」へ自動変換される | 新学習基盤への移行で旧コミュニティ資格を自動変換、Foundation 3種は経路別で互換性なし（英語資料、15巡目024） |
 | [scotland-wellbeing-is-the-gate.md](scotland-wellbeing-is-the-gate.md) | 「門は技術でなく子どもの権利である」 | 全課程の前提に無料eラーニング2本（子どものウェルビーイングとメンタルヘルス）を置き、道は対象別（子ども／ユース・成人／GK）に分かれ各道にUEFA C版を持つ（英語資料、14巡目） |
+| [scotland-award-arrives-automatically.md](scotland-award-arrives-automatically.md) | 賞は「申請」でなく条件が揃うと自動で付く | UEFAグラスルーツ・リーダー賞は1.3保持＋応急手当eラーニングで自動付与、PVGは活動の絶対条件（英語資料、15巡目025） |
 | [wales-a-decade-in-numbers.md](wales-a-decade-in-numbers.md) | 「10年を数字で書く」 | FAWの10年計画Llunio Cymruは登録160,000人と12〜17歳の離脱半減を対で置き、15分施設・指導者30%増・エリート4システムと保持95%まで数字で書く（英語資料、14巡目） |
 | [ireland-education-is-the-pathway.md](ireland-education-is-the-pathway.md) | 「サッカーのある所に教育がある」 | FAIの教育＆育成戦略2025-30は教員研修と学校カリキュラムへの接続、個別化された指導者育成、審判経路を3使命とし、Head of Football役職とClub Markで受ける（英語資料、14巡目） |
 | [northern-ireland-reform-with-a-scoreboard.md](northern-ireland-reform-with-a-scoreboard.md) | 「改革には成績表が付く」 | YFF導入2年の進捗を年齢適合形式63%→92%・チャンピオン118人・ワークショップ102回など実測で公表し、若い年代から段階導入する（英語資料、14巡目） |

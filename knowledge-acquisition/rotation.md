@@ -2923,3 +2923,4 @@
 | 15巡目022 | カナダ（英語） | canada-first-step-reimbursed-locally | 入口の費用は連盟でなく末端の地域組織が吸収し、登るほど受講者側へ移る |
 | 15巡目023 | カナダ（フランス語） | canada-fr-women-only-c-cohorts | 供給の偏りには、カリキュラムでなくコホートの構成を変えて対処する |
 | 15巡目024 | オーストラリア（英語） | australia-skills-passport-conversion | 制度移行の手続きは受講者でなくプラットフォーム側が肩代わりする |
+| 15巡目025 | スコットランド（英語） | scotland-award-arrives-automatically | 資格は申請して取るものから、条件の一致を検出して自動で付くものへ変わる |
