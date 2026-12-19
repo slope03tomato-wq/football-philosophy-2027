@@ -1370,6 +1370,7 @@
 | [australia-uefa-recognition-with-conditions.md](australia-uefa-recognition-with-conditions.md) | 欧州への門は「A級相当」の扱いから、条件つき相互承認まで開いた | UEFAは長くFA／AFC ProをA級相当と扱い個別の能力認定が要ったが、2025年9月のUEFA–AFC協定でPro・A・GK Aが正式承認の対象に。条件は雇用オファー＋レベル経験3年（英語資料、20巡目） |
 | [australia-future-matildas-fill-the-void.md](australia-future-matildas-fill-the-void.md) | 経路の空白は、年齢でなく季節と卒業で開く | Future MatildasはNTC卒業（17歳）とリーグのオフシーズンで開く日常環境の空白へ、全日制の継ぎ目プログラムを差し込む形を置く（英語資料、12巡目） |
 | [scotland-two-gears-ccd-cpd.md](scotland-two-gears-ccd-cpd.md) | 有効性は2つの歯車で回る | スコットランドFAは資格の有効性を層で分けて管理し、レベル1層はCCD（3年ごとに認定イベント1回か進級）、ライセンス層はCPD（3年ごとに15時間・繰り越し不可・外部は1件最大5時間）、全資格は修了から3暦年で12月31日まで有効とする形を置く（英語資料、11巡目深掘り） |
+| [scotland-seven-years-buys-the-b-door.md](scotland-seven-years-buys-the-b-door.md) | トップリーグ7年の選手キャリアがUEFA Bの入口になる | 長期プロ選手（トップディビジョン7年）は履歴書でBへ直接入学でき、現役専用コホートPro Playersも用意。飛ばせるのは階段だけで安全前提は不変（英語資料、20巡目深掘り7） |
 | [scotland-nextgen-environment-by-audit.md](scotland-nextgen-environment-by-audit.md) | 育成環境は、連盟が定義しクラブが運営する | Scottish FAのNextGenは育成環境の定義と監査を連盟が持ちクラブが運営し、カテゴリー制リーグと空白地域への才能センターを組み合わせる形を置く（英語資料、12巡目） |
 | [wales-credits-and-mandatory-conference.md](wales-credits-and-mandatory-conference.md) | クレジットに重みがあり、会議への出席が必須になる | FAWの再検証は重み付きクレジット制（eラーニング1／クリニック1／全国会議6）で、資格ごとに6／12／15クレジット、レベル2は全国会議への3シーズン中1回の参加が別途必須、失効は不活性化で積み上げれば復帰する形を置く（英語資料、11巡目深掘り） |
 | [wales-her-game-halve-the-dropout.md](wales-her-game-halve-the-dropout.md) | 戦略の主目標は、増やすことより辞めさせないこと | FAWの10年戦略Her Game, Ei Dyfodolは12〜17歳の離脱半減を主目標に据え、「来週またプレーできる場所」を入口設計の評価軸にする形を置く（英語資料、12巡目） |
