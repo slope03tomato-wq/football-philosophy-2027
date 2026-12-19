@@ -98,6 +98,7 @@
 | [bulgaria-development-concept.md](bulgaria-development-concept.md) | 若年選手育成コンセプト（ブルガリア）。ピッチで学ぶ、間違う権利 | 1 |
 | [bulgaria-explains-itself-abroad.md](bulgaria-explains-itself-abroad.md) | 自国の仕組みを外の物差しで説明する（ブルガリア14巡目）。FIFA TDSセミナー | 1 |
 | [ukraine-development-centre.md](ukraine-development-centre.md) | 発展センターと地域セミナー（ウクライナ）。方法論の持ち帰りと普及 | 1 |
+| [ukraine-bring-it-back-and-teach.md](ukraine-bring-it-back-and-teach.md) | 海外研修は持ち帰って教えるまでが仕事（ウクライナ14巡目）。シティ研修と国内伝播 | 1 |
 | [russia-football-in-school.md](russia-football-in-school.md) | 学校のサッカー（ロシア）。5要素モデルと教員の指導者化 | 1 |
 | [lithuania-certification-ecosystem.md](lithuania-certification-ecosystem.md) | 6方向1システム（リトアニア）。認証・モバイルアカデミー・指導者教育 | 1 |
 | [lithuania-auri-dohm.md](lithuania-auri-dohm.md) | Auri-Dohm方法論（リトアニア）。デンマーク生まれの方法論の大学導入 | 1 |
