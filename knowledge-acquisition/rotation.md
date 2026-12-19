@@ -2927,3 +2927,4 @@
 | 15巡目026 | ウェールズ（ウェールズ語／英語） | wales-price-rewards-the-connection | 価格表そのものが国策を担い、自国とのつながりと機会の不平等に値段で応える |
 | 15巡目027 | アイルランド（英語） | ireland-transition-year-makes-coaches | 指導者の供給源はクラブでなく学校のカリキュラム時間にも置ける |
 | 15巡目028 | 北アイルランド（英語） | northern-ireland-two-doors-same-diploma | 同じ資格でも、内側の安い扉と外側の高い扉を分け、価格差の理由を公開する |
+| 15巡目029 | ポーランド（ポーランド語） | poland-entry-course-has-real-exams | 入口の課程でも試験で落とす設計があり、合格ラインが数字で公開される |
