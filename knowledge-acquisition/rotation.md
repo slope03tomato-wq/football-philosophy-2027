@@ -2884,3 +2884,4 @@
 | 2026-12-19 | 082 セネガル（14巡目） | 00-foundations/senegal-academies-do-the-national-teams-work.md | フランス語資料: 代表の仕事は、アカデミーが肩代わりする |
 | 2026-12-19 | 083 コンゴ民主共和国（14巡目） | 00-foundations/rdc-200-academies-one-requirement.md | フランス語資料: 200のアカデミーに、一つの要求水準を |
 | 2026-12-19 | 084 アンゴラ（14巡目） | 00-foundations/angola-thirteen-years-one-method.md | ポルトガル語で検索、実質資料はスペイン語（Diario Global、AFAの13年）: 13年、一つの方法 |
+| 2026-12-19 | 085 モザンビーク（14巡目） | 00-foundations/mozambique-academy-starts-with-the-girls.md | ポルトガル語資料: アカデミーは、女子から始める（批判の併記あり） |
