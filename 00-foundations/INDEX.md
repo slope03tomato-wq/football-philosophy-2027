@@ -554,6 +554,7 @@
 | [china-campus-scale-coach-ceiling.md](china-campus-scale-coach-ceiling.md) | 特色学校3万校と、指導者の天井（中国5巡目深掘り） | 1 |
 | [china-campus-c-adds-school-scenes.md](china-campus-c-adds-school-scenes.md) | 校园足球専用のC級は「学校の場面」を足して作る | 基準は通常C級と統一したまま、体育授業・大課間・安全・体教融合のモジュールを特設する（中国語資料、15巡目055） |
 | [hong-kong-funding-with-audit.md](hong-kong-funding-with-audit.md) | 助成は、監査とセットで渡される（香港5巡目深掘り） | 1 |
+| [hong-kong-c-certificate-comes-after-practice.md](hong-kong-c-certificate-comes-after-practice.md) | C級は試験合格のあと24か月で証書になる | 合格後に60時間の実習と教案提出を終えて初めて証書が授与される（中国語資料、15巡目057） |
 | [indonesia-filanesia-philosophy-league.md](indonesia-filanesia-philosophy-league.md) | 哲学に名前をつけ、リーグで試す（インドネシア5巡目深掘り） | 1 |
 | [malaysia-nfdp-not-instant.md](malaysia-nfdp-not-instant.md) | インスタント麺プロジェクト、とは呼ばせない（マレーシア5巡目深掘り） | 1 |
 | [singapore-roar-from-schools.md](singapore-roar-from-schools.md) | 咆哮は、学校から放たれる（シンガポール5巡目深掘り） | 1 |
