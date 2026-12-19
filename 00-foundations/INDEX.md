@@ -304,6 +304,7 @@
 | [netherlands-az-cognition-model.md](netherlands-az-cognition-model.md) | AZの認知モデル（オランダ3巡目深掘り） | 1 |
 | [england-bio-banding.md](england-bio-banding.md) | バイオバンディング（イングランド3巡目深掘り） | 1 |
 | [italy-coverciano-school.md](italy-coverciano-school.md) | コヴェルチャーノ（イタリア3巡目深掘り） | 1 |
+| [italy-licence-goes-annual.md](italy-licence-goes-annual.md) | ライセンスを3年制から年次制へ。更新は毎年5時間、期限はシーズンの終わり | 総量は同じでも、学びのリズムと期限の置き場所で制度の効き方は変わる（イタリア語資料、16巡目005） |
 | [france-nantes-style.md](france-nantes-style.md) | ナントの流儀（フランス3巡目深掘り） | 1 |
 | [portugal-alcochete-one-v-one.md](portugal-alcochete-one-v-one.md) | アルコシェテ（ポルトガル3巡目深掘り） | 1 |
 | [brazil-ct-do-caju.md](brazil-ct-do-caju.md) | CT・ド・カジュー（ブラジル3巡目深掘り） | 1 |
