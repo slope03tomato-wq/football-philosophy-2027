@@ -1462,6 +1462,7 @@
 | [dr-congo-monthly-calendar-under-rebuilding.md](dr-congo-monthly-calendar-under-rebuilding.md) | 再建の途中で、月次カレンダーを回す | FECOFAのDTNは再建計画FECOFA 2030の下で月次研修カレンダーを設計。CAF BはモジュールごとのCAF認可で開催（ルブンバシ25人、後に20時間実習）、連盟C・Dは地方へ出張（エクアトゥール45人）、女子Dは農村で30人（フランス語資料・FECOFA公式、11巡目深掘り） |
 | [congo-no-sponsor-no-excuse.md](congo-no-sponsor-no-excuse.md) | スポンサーがいないことは、言い訳にしない | FECOFA会長は女子選手権の再開を宣言し、専用スポンサーの不在を「理由でも口実でもない」として自己資金の動員を約束、不平等の蓄積を自認しつつ日程は未定と残す（フランス語資料、12巡目） |
 | [mozambique-a-course-three-countries.md](mozambique-a-course-three-countries.md) | A課程に、3か国が集まる | モザンビークのCAF Aは約6か月・6モジュール＋実習で、受講者はモザンビーク・アンゴラ・カーボベルデの3か国25人。修了者は州初のA保持者となりFIFA教育者認定（国内5人）へ接続し、地方へ波及する（ポルトガル語資料、11巡目深掘り） |
+| [mozambique-courses-mapped-across-the-country.md](mozambique-courses-mapped-across-the-country.md) | 課程の開催地を年次計画で国土に配る | 級ごとに開催都市を割り当て、移動費用という実質の門を計画で消す（ポルトガル語資料、15巡目085） |
 | [mozambique-mandate-with-cost-sharing.md](mozambique-mandate-with-cost-sharing.md) | 義務化には、費用の分担を添える | FMFは男子トップリーグ全クラブへ女子チーム設立を義務づけると同時に会場費・交通費を連盟負担とし（クラブは宿泊・食事のみ）、3地域ゾーン制と天然芝の条件、女子から始める学校アカデミーを置く（ポルトガル語資料、12巡目） |
 | [south-africa-mandate-after-return.md](south-africa-mandate-after-return.md) | 条約へ戻ってから、義務化する | 南アフリカは2015〜2024年にCAF条約の外でA・B課程を開けず、2024年の復帰と課程再開（課程数+40〜45%、教育者105人の棚卸し）を経て2024/25から全ディビジョンへベンチ基準を実装（プロはA／B、下位はC）。Proは2027年の自国開催を準備中（英語資料、11巡目深掘り） |
 | [south-africa-ladder-days-and-waits.md](south-africa-ladder-days-and-waits.md) | 階段は、日数と待ち時間でできている | 南アフリカの階段はD5日・C10日・B20日・A30日・Pro70日、CはD取得後8か月の保持と活動報告書が条件、D／Cは若年層向けでB以降は19歳以上、最高リーグ5年以上の元プロは入門免除。現地言語の一次資料は本巡未達で英語資料により作成（11巡目深掘り） |
