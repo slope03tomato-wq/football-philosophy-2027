@@ -2913,3 +2913,4 @@
 | 15巡目012 | クロアチア（クロアチア語） | croatia-grade-gates-and-parallel-diplomas | 進級は修了でなく成績で選抜され、大学学位が連盟ライセンスと等価の就労ルートになる |
 | 15巡目013 | デンマーク（デンマーク語） | denmark-coach-advisor-fifty-hours | 講座へ送るのでなく、専門家の伴走時間をクラブが買う届け方がある |
 | 15巡目014 | ノルウェー（ノルウェー語） | norway-elearning-on-shared-sports-platform | デジタル基盤を競技ごとに作らず、国のスポーツ全体で共有する |
+| 15巡目015 | スウェーデン（スウェーデン語） | sweden-district-makes-it-mandatory | 資格の推奨を義務に変えるのは全国連盟でなく地区の議決で、執行は登録システムに載る |

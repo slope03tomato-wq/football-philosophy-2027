@@ -46,6 +46,7 @@
 | [sweden-player-development-plan.md](sweden-player-development-plan.md) | 選手育成計画SUP（スウェーデン）。4レベルと特異性の原則 | 1 |
 | [sweden-game-formats.md](sweden-game-formats.md) | 全国試合形式（スウェーデン）。3対3から11対11への段階とセッション数 | 1 |
 | [coach-education-sweden.md](coach-education-sweden.md) | 指導者教育（スウェーデン）。試合形式に連動した資格とフットボール開発者 | 1 |
+| [sweden-district-makes-it-mandatory.md](sweden-district-makes-it-mandatory.md) | 「推奨」が地区の「義務」に変わる | セーデルマンランド地区が2027年から形式別の最低資格を義務化、執行はFOGIS登録と大会参加の門（スウェーデン語資料、15巡目015） |
 | [austria-development-concept.md](austria-development-concept.md) | 育成コンセプト（オーストリア）。10〜14歳の4プロファイルブロックとLAZ | 1 |
 | [austria-way.md](austria-way.md) | オーストリアの道。子ども→LAZ→アカデミーの一本道とProject12 | 1 |
 | [coach-education-austria.md](coach-education-austria.md) | 指導者教育（オーストリア）。量より質、ユース実践年の義務 | 1 |
