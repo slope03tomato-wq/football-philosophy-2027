@@ -2872,3 +2872,4 @@
 | 2026-12-19 | 070 マグリブ（14巡目） | 00-foundations/morocco-success-is-continuity.md | アラビア語資料: 成功は、契約でなく継続で測る |
 | 2026-12-19 | 071 イスラエル（14巡目） | 00-foundations/israel-centres-to-every-corner.md | ヘブライ語資料（IFA公式）: センターは、国の隅々まで置く |
 | 2026-12-19 | 072 ウズベキスタン（14巡目） | 00-foundations/uzbekistan-selection-goes-digital.md | ウズベク語資料（大統領令PQ-262原文）: 選抜は、デジタルで透明にする |
+| 2026-12-19 | 073 カザフスタン（14巡目） | 00-foundations/kazakhstan-league-counts-its-graduates.md | カザフ語で検索し、実質資料はリーグ公式の英語版総括で確認: リーグは、卒業生の出場を数える |
