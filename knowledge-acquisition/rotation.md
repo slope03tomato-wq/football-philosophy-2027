@@ -2962,3 +2962,4 @@
 | 15巡目081 | コートジボワール（フランス語） | ivory-coast-bottom-out-top-back | 詰まった階段は、底と頂点の両端から開ける |
 | 15巡目084 | アンゴラ（ポルトガル語） | angola-gate-first-supply-follows | 強制は需要を作り、地方の声が供給の空白を教える |
 | 15巡目085 | モザンビーク（ポルトガル語） | mozambique-courses-mapped-across-the-country | 開催地の配分は、年次計画の段階で設計する |
+| 15巡目088 | ジンバブエ（英語） | zimbabwe-count-the-women-then-fill-the-layer | 介入は、数を数えて薄い層を特定してから設計する |
