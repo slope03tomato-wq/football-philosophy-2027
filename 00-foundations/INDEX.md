@@ -769,6 +769,7 @@
 | [china-lifelong-file-not-one-screening.md](china-lifelong-file-not-one-screening.md) | 選抜は一生分の記録で（中国14巡目）。紅図計画の終身成長档案 | 1 |
 | [hongkong-own-home-girls-academy.md](hongkong-own-home-girls-academy.md) | 自分の家を持たなかった協会 | 馬会の2.21億香港ドルで訓練中心を得て、女子専用のFIFA精英学院と夏の全区普及が一つの資金源に束ねられる（繁体字資料、7巡目深掘り） |
 | [indonesia-price-tag-at-the-gate.md](indonesia-price-tag-at-the-gate.md) | 入口には、値札がある | SSBの月謝市場の実数、EPA選抜合格後の費用辞退と内訳公開の論争、公的ピラミッドとの並存（インドネシア語資料、7巡目深掘り） |
+| [indonesia-validation-rides-on-the-conference.md](indonesia-validation-rides-on-the-conference.md) | 更新は会議に乗せて行う | PSSIは3年ごとのライセンス検証を全国指導者会議の年次行事に統合し、検証の場そのものを研修にする。有資格者15,656人の級別内訳（インドネシア語資料、16巡目） |
 | [malaysia-rebuild-in-local-hands.md](malaysia-rebuild-in-local-hands.md) | 建て直しの顔は、全員地元である | NFDP刷新で技術の全ポストを地元の元代表が担い、「コネ」批判と透明性の要求が国の議論になる（マレー語資料、7巡目深掘り） |
 | [singapore-scholarship-export-matures.md](singapore-scholarship-export-matures.md) | 才能は、奨学金で輸出する | UTR海外奨学金は28名に達し、女子代表への還流が先に見え、指導者の海外派遣が両輪で回る（英語資料、7巡目深掘り） |
 | [thailand-pitchside-classroom.md](thailand-pitchside-classroom.md) | ピッチサイドは、教室である | 登録した学校・アカデミーへ代表戦の無料招待を繰り返し、憧れの供給が登録制度への誘因になる（タイ語資料、7巡目深掘り） |
