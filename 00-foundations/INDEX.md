@@ -1161,6 +1161,7 @@
 | [taiwan-write-the-weakness-down.md](taiwan-write-the-weakness-down.md) | 弱みは、計画書に自分で書く | CTFAの育成計画はSWOTで選手数減少と中学年代5チーム約100人という分母を明記。日本との交流を制度化し、WU-17とWU-20を一貫理念で育成（中国語・繁体字資料、13巡目） |
 | [indonesia-from-detection-to-system.md](indonesia-from-detection-to-system.md) | 協力は、才能探しから仕組みづくりへ | PSSIとFFFのNext Goalは選手400人・指導者60人・運営25人の3層能力構築へ拡張。Dライセンス奨学金はC進級まで監視（インドネシア語資料、13巡目） |
 | [malaysia-schools-as-the-gateway.md](malaysia-schools-as-the-gateway.md) | 学校が、経路の入口になる | FAMは教育省と組み学校プログラムSUGARを全16州へ展開し才能特定の場と接続。女性の管理者とリーダーの増加を生態系の鍵と名指し（マレー語資料、13巡目） |
+| [malaysia-women-teachers-run-the-centre.md](malaysia-women-teachers-run-the-centre.md) | 教えるのは女性の先生たち（マレーシア14巡目）。プトラジャヤ女子センター | 1 |
 | [singapore-role-models-in-every-layer.md](singapore-role-models-in-every-layer.md) | 手本は、女性の指導者で揃える | 女子だけのアカデミーは女性TDと女性指導者とメンターで全層を女性で支え、水準を2段階に分ける。代表の多くが育成年代を経ていない欠落も公言（英語資料、13巡目） |
 | [thailand-scouts-tour-the-country.md](thailand-scouts-tour-the-country.md) | スカウトが全国を回る | 連盟のスカウトが全国を巡回して才能を特定しデータベース化。TDSの原則を国内事業Grow Togetherの土台にし、体育教師を伝達者にする（タイ語資料、13巡目） |
 | [vietnam-targets-in-numbers.md](vietnam-targets-in-numbers.md) | 目標は、数字で書く | VFF戦略2024-2027はリーグ10チーム・基準適合3クラブ・審判W杯1人・プロ指導者4人と到達点を数字で明記。若手育成は「代表の成功の継承」と名づけた（ベトナム語資料、13巡目） |

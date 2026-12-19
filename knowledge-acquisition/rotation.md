@@ -2857,3 +2857,4 @@
 | 2026-12-19 | 055 中国（14巡目） | 00-foundations/china-lifelong-file-not-one-screening.md | 中国語資料: 選抜は一度きりの審査でなく一生分の記録で |
 | 2026-12-19 | 056 台湾（14巡目） | 00-foundations/taiwan-handover-without-dropping-anyone.md | 繁体字中国語資料（CTFA公式公告）: 新しい計画は前の計画の人を捨てない |
 | 2026-12-19 | 057 インドネシア（14巡目） | 00-foundations/indonesia-a-rung-before-the-ladder.md | インドネシア語資料: 階段の前に、もう一段作る |
+| 2026-12-19 | 058 マレーシア（14巡目） | 00-foundations/malaysia-women-teachers-run-the-centre.md | マレー語資料: 教えるのは、女性の先生たち |
