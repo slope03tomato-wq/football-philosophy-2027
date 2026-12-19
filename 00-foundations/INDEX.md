@@ -96,6 +96,7 @@
 | [north-macedonia-ffm-academy.md](north-macedonia-ffm-academy.md) | FFMアカデミー（北マケドニア）。全寮制・2世代制の協会アカデミー | 1 |
 | [north-macedonia-sroi-counts-the-return.md](north-macedonia-sroi-counts-the-return.md) | 価値を投資への見返りで示す（北マケドニア14巡目）。SROIモデル | 1 |
 | [slovenia-uefa-youth-b.md](slovenia-uefa-youth-b.md) | UEFAユースB（スロベニア）。移行期に特化した専門資格 | 1 |
+| [slovenia-fee-returns-on-completion.md](slovenia-fee-returns-on-completion.md) | 受講料はUEFAが持ち、申込金は「修了したら返ってくる」 | 女性向けC課程は全額助成で申込金120ユーロは修了時に返金、代わりに1年間の指導活動を署名で保証（スロベニア語資料、15巡目039） |
 | [albania-access-design.md](albania-access-design.md) | アクセスの設計（アルバニア）。教育は権利、用具と費用を協会が持つ | 1 |
 | [albania-referees-are-developed-too.md](albania-referees-are-developed-too.md) | 審判も育成の対象である（アルバニア14巡目）。レフェリーアカデミー第6期 | 1 |
 | [romania-development-vision.md](romania-development-vision.md) | 育成ビジョン（ルーマニア）。最も重要な材料はコーチのメンタリティ | 1 |
