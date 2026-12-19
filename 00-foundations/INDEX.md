@@ -109,6 +109,7 @@
 | [estonia-coaches-in-focus.md](estonia-coaches-in-focus.md) | コーチを焦点に（エストニア）。賃金・地位・教育学への投資 | 1 |
 | [estonia-youth-leaders-hold-fifteen-years.md](estonia-youth-leaders-hold-fifteen-years.md) | 次の15年はこの人たちの手の中（エストニア14巡目）。ユース責任者プログラム | 1 |
 | [finland-kaikki-pelaa.md](finland-kaikki-pelaa.md) | みんながプレーする（フィンランド）。半分出場保証とゲームガイド | 1 |
+| [finland-education-for-every-role.md](finland-education-for-every-role.md) | 教育の相手は指導者だけではない（フィンランド14巡目）。カタログの5つの受け手 | 1 |
 | [finland-childhood-phase.md](finland-childhood-phase.md) | 幼児期フェーズのコーチングライン（フィンランド）。6人＋1コーチ、列を作らない | 1 |
 | [iceland-ten-tips.md](iceland-ten-tips.md) | 子どもコーチへの10の助言（アイスランド）。見せて、ほめて、笑え | 1 |
 | [iceland-technical-school.md](iceland-technical-school.md) | テクニカルスクール（アイスランド）。全選手への教材配布と反転学習のC課程 | 1 |
