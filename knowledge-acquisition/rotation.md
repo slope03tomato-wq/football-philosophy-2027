@@ -2933,3 +2933,4 @@
 | 15巡目032 | ハンガリー（ハンガリー語） | hungary-credits-fall-on-the-less-qualified | 継続教育の義務量を学歴と逆比例させ、入口の格差を現役期間でならす国がある |
 | 15巡目033 | ギリシャ（ギリシャ語） | greece-three-doctors-and-a-regrade | 健康確認の深さと判定への不服手続きは、制度の信頼を決める部品である |
 | 15巡目034 | トルコ（トルコ語） | turkey-entry-needs-a-playing-record | 入口を選手歴で閉じる設計は、指導者層の均質性と多様性を引き換えにする |
+| 15巡目035 | セルビア（セルビア語） | serbia-renewal-becomes-points | 更新制度の移行案は、施行前に「提案である」と明記してストックする |

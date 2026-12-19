@@ -1337,6 +1337,7 @@
 | [turkey-entry-needs-a-playing-record.md](turkey-entry-needs-a-playing-record.md) | UEFA Cの入口は「選手登録の履歴」が門になっている | アマチュア3季／プロ1季の選手登録が入学条件で、旧TFF Cの読み替えは進級時のみ必須（トルコ語資料、15巡目034） |
 | [turkey-committee-before-strategy.md](turkey-committee-before-strategy.md) | 戦略の前に、委員会とディレクター職を初めて作る | TFFは史上初の女子委員会とディレクター職・女性理事を戦略に先行させ、学校プロジェクトは省庁協定で16県50万人へ届ける形を置く（トルコ語資料、12巡目） |
 | [serbia-renewal-seminar-or-no-permit.md](serbia-renewal-seminar-or-no-permit.md) | 更新セミナーに出なければ、来季の労働許可は出ない | FSSの更新は地域センターの2日間セミナーへの出席が条件で、未更新では翌シーズンの労働許可が出ず、費用は段別（A30,000／B15,000／C10,000ディナール）、アマチュア水準は地域センターへ委譲する形を置く（セルビア語資料、11巡目深掘り） |
+| [serbia-renewal-becomes-points.md](serbia-renewal-becomes-points.md) | 更新は「2日間のセミナー」から「ポイントを集める制度」へ（2027年提案） | セミナー・クラブ内研修・視察でポイントを集めCEFT基盤に記録する移行案を教育センター長が発表（セルビア語資料、15巡目035） |
 | [serbia-development-on-and-off-pitch.md](serbia-development-on-and-off-pitch.md) | 育成は、ピッチの外の教育まで含めて1つ | ヴォイヴォディナ州連盟の教育的アプローチは栄養・睡眠・回復の教育と指導者・保護者の教育を合同練習と束ね、FSS戦略は芝と更衣室の最低条件を定める形を置く（セルビア語資料、12巡目） |
 | [bosnia-two-windows-full-attendance.md](bosnia-two-windows-full-attendance.md) | 更新の窓は、年4回から2回へ絞る | NS/FS BiHの更新は15時間・2日間セミナーへの100%出席が条件で、応答が薄い時期を切って年2回へ集約し事前申込不要・当日受付とし、国内C→UEFA C適応では最低6か月の実務を条件にする形を置く（ボスニア語資料、11巡目深掘り） |
 | [bosnia-u11-league-legacy.md](bosnia-u11-league-legacy.md) | 一番下のリーグを作ることが、遺産の本体 | NSBiHは女子U-19ユーロの遺産をU-11リーグ創設と登録91人→200人に置き、登録クラブへ用具バウチャーとUEFA C指導機会を付ける形を置く（ボスニア語資料、12巡目） |
