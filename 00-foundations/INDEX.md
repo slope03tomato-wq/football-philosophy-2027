@@ -378,6 +378,7 @@
 | [ghana-wafa-side-by-side.md](ghana-wafa-side-by-side.md) | 勝利と育成は並んで進む（ガーナ3巡目深掘り） | 1 |
 | [cameroon-efbc-eleven-chosen.md](cameroon-efbc-eleven-chosen.md) | 選ばれし11人（カメルーン3巡目深掘り） | 1 |
 | [ivory-coast-guillou-barefoot-degrees.md](ivory-coast-guillou-barefoot-degrees.md) | 裸足と技術の学位（コートジボワール3巡目深掘り） | 1 |
+| [ivory-coast-bottom-out-top-back.md](ivory-coast-bottom-out-top-back.md) | 底は地域へ分け、頂点は10年ぶりに戻す | D級の地域分散とA級再開・Pro開催目標で階段の両端を開ける（フランス語資料、15巡目081） |
 | [dr-congo-ujana-thousand-a-month.md](dr-congo-ujana-thousand-a-month.md) | 月に1,000人の登録（コンゴ民主共和国3巡目深掘り） | 1 |
 | [mozambique-black-bulls-dragon-force.md](mozambique-black-bulls-dragon-force.md) | ドラゴン・フォースの再来（モザンビーク3巡目深掘り） | 1 |
 | [south-africa-stellenbosch-ten-keys.md](south-africa-stellenbosch-ten-keys.md) | 10の鍵（南アフリカ英語圏3巡目深掘り） | 1 |
