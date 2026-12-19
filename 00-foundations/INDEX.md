@@ -180,6 +180,7 @@
 | [uruguay-onfi-baby-futbol.md](uruguay-onfi-baby-futbol.md) | ベビーフットボール（ウルグアイ）。13歳までを連盟から独立 | 1 |
 | [paraguay-cardif.md](paraguay-cardif.md) | CARDIF（パラグアイ）。全クラブの育成が連盟の屋根の下で | 1 |
 | [trinidad-ttfa-regional-hub.md](trinidad-ttfa-regional-hub.md) | 地域のハブ（トリニダード・トバゴ）。カリブ海初のプロライセンス | 1 |
+| [trinidad-cb-combined-for-long-serving-pros.md](trinidad-cb-combined-for-long-serving-pros.md) | 元プロには C と B を1本に束ねて渡す | 経験の換算を免除でなく圧縮で行い、基礎の抜けを作らない（英語資料、15巡目094） |
 | [haiti-camp-nou-safeguarding.md](haiti-camp-nou-safeguarding.md) | キャンプ・ヌー（ハイチ）。寄宿制アカデミーの光と影と再建 | 1 |
 | [greenland-kak-year-round.md](greenland-kak-year-round.md) | 一年中、全国で（グリーンランド）。通年化が最初の育成投資 | 1 |
 | [spain-dual-route-licensing.md](spain-dual-route-licensing.md) | 二つの道（スペイン深掘り）。連盟ルートと教育省ルート | 1 |

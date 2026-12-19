@@ -2964,3 +2964,4 @@
 | 15巡目085 | モザンビーク（ポルトガル語） | mozambique-courses-mapped-across-the-country | 開催地の配分は、年次計画の段階で設計する |
 | 15巡目088 | ジンバブエ（英語） | zimbabwe-count-the-women-then-fill-the-layer | 介入は、数を数えて薄い層を特定してから設計する |
 | 15巡目092 | エクアドル（スペイン語） | ecuador-licence-is-not-the-degree | 経験の換算は許可までに留め、学術の到達は課程の修了で担保する |
+| 15巡目094 | トリニダード・トバゴ（英語） | trinidad-cb-combined-for-long-serving-pros | 速達は内容を減らさず、束ねて圧縮する |
