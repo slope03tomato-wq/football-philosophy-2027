@@ -2822,3 +2822,4 @@
 | 2026-12-19 | 021 アメリカ合衆国（14巡目） | 00-foundations/usa-a-funnel-of-five-thousand.md | 英語資料: 漏斗の設計 |
 
 | 2026-12-19 | 022 カナダ（14巡目） | 00-foundations/canada-more-sinclairs-by-design.md | 英語資料: 4つの供給装置 |
+| 2026-12-19 | 023 カナダ／フランス語（14巡目） | 00-foundations/canada-fr-identification-by-recommendation.md | フランス語資料: 識別は推薦で始まる（PIR） |

@@ -1191,6 +1191,7 @@
 | [japan-bring-it-back-to-your-team.md](japan-bring-it-back-to-your-team.md) | 得たものは、自チームへ還元する | JFAのナショナルトレセンU-15は還元を役割に明記し、地域枠を登録人数に比例させ、52人から26人へ段階的に絞る（日本語資料、14巡目） |
 | [usa-a-funnel-of-five-thousand.md](usa-a-funnel-of-five-thousand.md) | 年に5,000人を見る漏斗 | U.S. SoccerのタレントIDは年5,000人→600人→350人の3層で、U-15監督がU-14の全キャンプに来てプールを先に知る（英語資料、14巡目） |
 | [canada-more-sinclairs-by-design.md](canada-more-sinclairs-by-design.md) | 「シンクレアをもっと、意図的に」 | Canada SoccerのEXCELは地域センター・国の6年サイクル・代表直前の補完・推奨校の4装置で代表へ供給し、4つの角と客観測定で育てる（英語資料、14巡目） |
+| [canada-fr-identification-by-recommendation.md](canada-fr-identification-by-recommendation.md) | 「識別は推薦で始まる」 | ケベックの地域識別PIRは13〜14歳を12クラブのテクニカルディレクターの推薦で識別し、学校内プログラムの階段とGK専門・財政支援を地域協会が束ねる（フランス語資料、14巡目） |
 | [finland-design-the-starting-phase.md](finland-design-the-starting-phase.md) | 始める段階を、特別な設計にする | SPLのスーパーヒーローの道は少女の開始段階専用の設計。並ばせない練習と成功体験、女性指導者の増加を試行の参加条件に。リーグ名は性別を特定しない全国リーグへ（フィンランド語資料、13巡目） |
 | [canada-fr-sport-etudes-thirty-places.md](canada-fr-sport-etudes-thirty-places.md) | 午前は学校、午後は訓練 | ケベックのPEFは最大30人のスポーツ・エチュード（午前学校・午後週5訓練、専門職つき）。2023年にCFモントリオールが技術運営を引き継ぎリーグとカップの2冠（フランス語資料、13巡目） |
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
