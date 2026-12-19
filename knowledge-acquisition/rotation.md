@@ -2896,3 +2896,4 @@
 | 2026-12-19 | 093 ペルー／ボリビア（14巡目） | 00-foundations/peru-knowledge-as-a-seed.md | スペイン語資料（ペルー中心）: 知識を、種として植える |
 | 2026-12-19 | 094 チリ／ウルグアイ（14巡目） | 00-foundations/uruguay-night-school-at-the-complex.md | スペイン語資料（ウルグアイ中心）: 代表の施設で、夜に学ぶ |
 | 2026-12-19 | 095 パラグアイ（14巡目） | 00-foundations/paraguay-licence-day-1800-coaches.md | スペイン語資料（グアラニー語資料は未確認）: ライセンスは、1,800人の研修日に宿る |
+| 2026-12-19 | 096 ジャマイカ／カリブ英語圏（14巡目） | 00-foundations/jamaica-every-primary-coach-licensed.md | 英語資料: 小学校の指導者は、全員ライセンスを |
