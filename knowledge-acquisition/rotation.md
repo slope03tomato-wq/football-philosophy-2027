@@ -2905,3 +2905,4 @@
 | 15巡目004 | イングランド（英語） | england-funding-follows-affiliation | England Football Learningの助成構造: 加盟クラブ所属でUEFA Cが£150割引、助成は1季1つまで、County FA奨学金が少数派を別枠で支える |
 | 15巡目005 | イタリア（イタリア語） | italy-a-qualified-coach-per-category | FIGC SGSの配置義務: 技術責任者＋カテゴリーごとの有資格者、自己審判で判定も学びに含める |
 | 15巡目006 | フランス（フランス語） | france-cfi-one-month-alternation | CFIの届け方: 対面12h＋実地8h＋遠隔4hの1か月交互形式、地区連盟が実施し開幕会議が顔合わせの入口 |
+| 15巡目007 | ポルトガル（ポルトガル語） | portugal-a-course-for-coaches-abroad | UEFA Aの5回実施に海外在住者専用の集中回を含め、資格の梯子をディアスポラにも届ける |

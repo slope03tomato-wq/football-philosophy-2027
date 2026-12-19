@@ -1107,6 +1107,7 @@
 | [france-toutes-en-jeu-funding-share.md](france-toutes-en-jeu-funding-share.md) | 女子の計画は、資金の配分率まで先に決める | FFF「Toutes en Jeu」は50万ライセンス等の野心と同時にFAFAの25%（2026-2028年1,680万ユーロ）を女子へ先に配分し、Pass'Footの無料体験と女性が担う場合の雇用ボーナスを置く（フランス語資料、12巡目） |
 | [france-age-band-moves-down.md](france-age-band-moves-down.md) | 年齢の帯を、下へずらす | ポール・エスポワールは16〜18歳から13〜15歳へ移行し上の帯はクラブ育成へ。INF女子の漏斗は地区160人→約60人→18〜20人で、最終選抜は学業と離家適性も見る（フランス語資料、13巡目） |
 | [portugal-uefa-c-raizes-three-phases.md](portugal-uefa-c-raizes-three-phases.md) | 最初の資格は、一般・専門・実習の3つの独立した部品で作る | UEFA C「Raízes」（Grau I）は一般7時間・専門100時間・実習最低6か月の3部品で構成し、平日夜と土曜の労働後時間割、部品ごとの費用と出席管理、実施は地区協会が担う形を置く（ポルトガル語資料、11巡目深掘り） |
+| [portugal-a-course-for-coaches-abroad.md](portugal-a-course-for-coaches-abroad.md) | 海外で働く自国指導者のために集中コースを開く | UEFA A/Grau III 2026/27は5回実施（離島マデイラ含む）＋海外在住ポルトガル人指導者専用の連盟直営集中回、正本カリキュラムはFPF執筆・IPDJ公刊（ポルトガル語資料、15巡目007） |
 | [portugal-certification-alternative-thresholds.md](portugal-certification-alternative-thresholds.md) | 認定の最低要件は、「チーム数か、選手数か」を選べる | FPF育成機関認定の女子等級は、チーム数と登録選手数を代替条件として並べ、小規模クラブでも到達できる道を残し、継続性は5年窓の参加実績で測る（ポルトガル語資料、12巡目） |
 | [portugal-centres-report-monthly.md](portugal-centres-report-monthly.md) | 地域センターは、月次報告で学ぶ | 12〜17歳の地域センター20か所はクラブ訓練への週1回追加型で、各センターの月次技術報告が学びを持ち越す。競争の無い地域にはU-15選手権を新設（ポルトガル語資料、13巡目） |
 | [brazil-cbf-licence-ladder-scope.md](brazil-cbf-licence-ladder-scope.md) | ライセンスは、指導できる舞台の範囲で階段を切る | CBFアカデミーの4段（C210時間＝U-11まで／B260時間＝U-12〜U-17／A330時間＝U-20と州・セリエC/D、A/Bではアシスタント／PRO450時間）は指導可能範囲と結びつき、全段が半対面＋修了課題で構成される形を置く（ポルトガル語資料、11巡目深掘り） |
