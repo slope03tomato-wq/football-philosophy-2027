@@ -1315,6 +1315,7 @@
 | [ireland-research-first-women-only-courses.md](ireland-research-first-women-only-courses.md) | まず障壁を調べ、女性だけの課程を作る | FAI（アイルランド共和国）は2016年の障壁調査（アクセス・費用・場所・時間帯・機会・ロールモデル不在）から出発し、各層に女性だけの課程を置いてUEFAライセンス女性を10人から330人へ増やした設計と、上位ポスト接続は未完という批判を併記する形を置く（英語資料、11巡目深掘り） |
 | [ireland-woman-on-every-committee.md](ireland-woman-on-every-committee.md) | 経路の目標は、全クラブの委員会に女性を1人 | FAIの女子アクションプラン（2025-27）は経路の柱に全草の根クラブの委員会への女性参画を置き、LOI女子アカデミーはWU16新設で+400人の枠を広げる形を置く（英語資料、12巡目） |
 | [northern-ireland-ten-plus-five-and-no-expiry-level1.md](northern-ireland-ten-plus-five-and-no-expiry-level1.md) | 15時間のうち10時間は自協会で | IFA（北アイルランド）は再検証CPD15時間の内訳を指定し（自協会最低10時間・外部最大5時間で審査制）、入口のレベル1は有効期限を廃止する一方で進級の窓を6年とする形を置く（英語資料、11巡目深掘り） |
+| [northern-ireland-two-doors-same-diploma.md](northern-ireland-two-doors-same-diploma.md) | 同じUEFA Cに「地域の扉」と「国際の扉」がある | 地域コースは在住者専用・選考制で安く、国際コースはホテル会場で高い。内容同一・価格差は施設費と明示（英語資料、15巡目028） |
 | [northern-ireland-academy-stay-with-club.md](northern-ireland-academy-stay-with-club.md) | アカデミーに入っても、地元のクラブを離れない | IFAの女子経路はNPP（11〜14歳・4地域・200人超）からElite Girls' Youth Academyへつなぎ、選手は地元クラブの登録を保ったまま参加する二重所属の形を置く（英語資料、12巡目） |
 | [poland-two-commissions-renewal-price.md](poland-two-commissions-renewal-price.md) | 遅れた更新は、高い委員会で買う | PZPNの更新は通常委員会（A無料・B300・C150ズウォティ）と特別委員会（Pro5000・A2000・B900・C450ズウォティ）の二本立てで、どちらの窓でも研修15時間（オンライン上限5時間）と身分確認書類は免除されない形を置く（ポーランド語資料、11巡目深掘り） |
 | [poland-time-for-us-first-strategy.md](poland-time-for-us-first-strategy.md) | 初の女子専用戦略は、調査から作り地域へ助成する | PZPN初の女子専用戦略Time for us!（2022-26）は調査から4つの優先領域を決め、受け皿の地図と地域連盟への助成を道具として備える形を置く（ポーランド語資料、12巡目） |

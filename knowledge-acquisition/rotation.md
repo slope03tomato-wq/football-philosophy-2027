@@ -2926,3 +2926,4 @@
 | 15巡目025 | スコットランド（英語） | scotland-award-arrives-automatically | 資格は申請して取るものから、条件の一致を検出して自動で付くものへ変わる |
 | 15巡目026 | ウェールズ（ウェールズ語／英語） | wales-price-rewards-the-connection | 価格表そのものが国策を担い、自国とのつながりと機会の不平等に値段で応える |
 | 15巡目027 | アイルランド（英語） | ireland-transition-year-makes-coaches | 指導者の供給源はクラブでなく学校のカリキュラム時間にも置ける |
+| 15巡目028 | 北アイルランド（英語） | northern-ireland-two-doors-same-diploma | 同じ資格でも、内側の安い扉と外側の高い扉を分け、価格差の理由を公開する |
