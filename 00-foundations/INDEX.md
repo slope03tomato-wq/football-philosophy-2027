@@ -1351,6 +1351,7 @@
 | [japan-uefa-recognition-opens-at-the-top.md](japan-uefa-recognition-opens-at-the-top.md) | UEFAとの互換は長く無く、相互承認は最上位だけ・経験条件つきで開いた | AFC圏内は申請で同等認定できる一方UEFAとは互換が無かったが、2026年5月から12か国の最上位とUEFA Proの相互承認が実現。JFA Pro保持者の欧州指導には代表かトップリーグ3年の監督経験が条件。外国ライセンス保持者のJFA登録は年5,000円＋40P／4年（日本語資料、20巡目） |
 | [japan-her-team-create-the-team.md](japan-her-team-create-the-team.md) | 13歳の崖は、教え方でなく「チームが無い」ことで起きる | JFA・アディダスのHER TEAMは女子チーム2.8%・13歳で5人に1人が辞める診断から、選手でなくチームの新規創設そのものを支援し5回で88チームを設立した形を置く（日本語資料、12巡目） |
 | [usa-diploma-forever-licence-three-years.md](usa-diploma-forever-licence-three-years.md) | ディプロマは永久、ライセンスは3年で切れる | U.S. Soccerは2023年にディプロマ（失効なし）とライセンス（3年有効・CEUで更新、複数保持は最上位のみ、不活性では次課程へ進めない）を分離し、2027年改革案では資格の3種への分け直しと年齢別サーティフィケートが提示される形を置く（英語資料、11巡目深掘り） |
+| [usa-foreign-licence-is-an-entry-ticket.md](usa-foreign-licence-is-an-entry-ticket.md) | 外国ライセンスは「換算」されず、課程への入口としてだけ効く | U.S. Soccerは外国資格を自国ライセンスへ換算せず、C／B課程への直接入学の根拠にだけ使う。州協会の登録要件には使えても、それはライセンスを与えず課程の前提も満たさない（英語資料、20巡目） |
 | [usa-u14-tid-female-lens.md](usa-u14-tid-female-lens.md) | 発掘は、まず広く、そして女性の目で見る | U.S. SoccerのU-14女子タレントIDは地域80人×3のミニキャンプから全国60人へ集める二段構えで、スタッフ全員女性と女性スカウト養成を同じ設計に置く（英語資料、12巡目） |
 | [canada-concacaf-c-diploma-seventy-five-hours.md](canada-concacaf-c-diploma-seventy-five-hours.md) | 入口の資格が、75時間の課程になった | 旧ナショナルCライセンスがCONCACAF Cディプロマへ置き換わり、75時間超のハイブリッド課程（対面3回＋発達期間2回、コーチデベロッパー伴走）となり、登録前に安全・倫理6項目を求め、上位は保持12か月＋現役が門になる形を置く（英語資料、11巡目深掘り） |
 | [canada-renewal-becomes-an-upgrade.md](canada-renewal-becomes-an-upgrade.md) | 基準が動いたとき、更新は「移行」になる | 維持と移行は別の仕事であり、待たされる側への手当てが制度変更の成否を分ける（英語資料、16巡目022） |
