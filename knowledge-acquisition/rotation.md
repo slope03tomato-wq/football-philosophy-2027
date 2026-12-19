@@ -2835,3 +2835,4 @@
 | 2026-12-19 | 033 ギリシャ（14巡目） | 00-foundations/greece-academy-operating-charter.md | ギリシャ語資料: アカデミーの運営は憲章で決める |
 | 2026-12-19 | 034 トルコ（14巡目） | 00-foundations/turkey-technique-is-not-enough.md | トルコ語資料: 技術教育だけでは足りない |
 | 2026-12-19 | 035 セルビア（14巡目） | 00-foundations/serbia-quality-needs-trust.md | セルビア語資料: 質は信頼の条件から出る |
+| 2026-12-19 | 036 ボスニア・ヘルツェゴビナ（14巡目） | 00-foundations/bosnia-everyone-mixes-at-the-centre.md | ボスニア語で検索し、実質資料はUEFA公式記事（英語）で確認: 国の中心で全員が混ざる |

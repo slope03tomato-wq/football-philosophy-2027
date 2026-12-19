@@ -604,6 +604,7 @@
 | [ukraine-two-hundred-reviewed.md](ukraine-two-hundred-reviewed.md) | 200人を見た冬 | U-14を加えた3年齢同時の選抜合宿、身体で劣る選手を追い続ける方針、哲学と研修で作る統一システム（ウクライナ語資料、6巡目深掘り） |
 | [israel-eyes-to-the-periphery.md](israel-eyes-to-the-periphery.md) | 国の端まで、目を行き届かせる | 選抜は人脈から報告3本の手続きへ、スカウト網は周辺地域とアラブ社会へ、短期と寄宿の二段の育成（ヘブライ語資料、6巡目深掘り） |
 | [bosnia-licence-staircase.md](bosnia-licence-staircase.md) | 資格の階段を、毎年上げる | 指導者資格を予告つきで年度ごとに引き上げ、国外育ちの代表が国内への鏡になる（ボスニア語資料、6巡目深掘り） |
+| [bosnia-everyone-mixes-at-the-centre.md](bosnia-everyone-mixes-at-the-centre.md) | 国の中心で全員が混ざる（ボスニア14巡目）。ゼニツァのグラスルーツ週間 | 1 |
 | [montenegro-president-saw-the-ruin.md](montenegro-president-saw-the-ruin.md) | 会長自ら視察した、壊滅の現場 | 道具すらない現場を会長が公言し、連盟の学校で世代を育て、メンターの重なりで管理を届ける（モンテネグロ語資料、6巡目深掘り） |
 | [north-macedonia-playing-up-a-year.md](north-macedonia-playing-up-a-year.md) | 1学年上と、戦わせる | アカデミーの改革は継続の長さ、両アカデミーは1学年上と対戦し、国のアカデミーは学校制度の中に9つ（マケドニア語資料、6巡目深掘り） |
 | [slovenia-results-belong-to-clubs.md](slovenia-results-belong-to-clubs.md) | 結果は、クラブに任せる | サッカークラスは個人の発達だけに集中し、チームの結果はクラブの仕事、目的は人としての全体性（スロベニア語資料、6巡目深掘り） |
