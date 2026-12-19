@@ -1417,6 +1417,7 @@
 | [north-macedonia-ten-festivals.md](north-macedonia-ten-festivals.md) | 入口は、全国を回る10回のフェスティバル | FFMはFIFA支援で8〜12歳の少女フェスティバルを2年で全国10回巡回させ、地元クラブを同席させ、23クラブ全てへ用具を寄付する形を置く（マケドニア語資料、12巡目） |
 | [bulgaria-licence-is-a-scope-table.md](bulgaria-licence-is-a-scope-table.md) | 資格は「就けるポストの表」でできている | BFS規程2025は段ごとに指導可能範囲を条文で切り（Bはエリートユース育成を除外、Aは2部監督まで）、国内BFS CとUEFA Cが併存し、プロは三者ライセンス契約（ブルガリア語資料、11巡目深掘り） |
 | [bulgaria-licensing-embeds-development.md](bulgaria-licensing-embeds-development.md) | 参加の条件に、育成を埋め込む | BFU女子ライセンス規則は少女チーム・発展プログラム・少女チーム指導者・子どもの保護を参加条件に埋め込み、連盟は約30人の指導者で年齢別の少女チームを支える形を置く（ブルガリア語資料、12巡目） |
+| [bulgaria-entry-sorted-by-education.md](bulgaria-entry-sorted-by-education.md) | 入口は学歴で振り分けられ、Cの下に「インストラクター」がいる | BFSは中等教育→連盟学校／高等教育→国立スポーツアカデミーの二路に振り分け、Cの下に6〜7歳専用のインストラクター証明を置き、学位とライセンス試験を分ける（ブルガリア語資料、15巡目042） |
 | [ukraine-diploma-is-not-licence.md](ukraine-diploma-is-not-licence.md) | ディプロマとライセンスは別物 | 条約2025ウクライナ語訳は修了証（能力）と期限付き就業許可を定義から分け、UPL規程2026/27は監督にPro（または受講開始）、空席30日はA代行可とする（ウクライナ語資料、11巡目深掘り） |
 | [ukraine-one-vertical-youth-teams.md](ukraine-one-vertical-youth-teams.md) | 年代別代表の指導者を、一つの縦に束ねる | UAF女子委員会はWU-15/17/19の指導者の仕事を統合して移行の縦を作り、リーグでは審判費と放送を連盟が持つ形を置く（ウクライナ語資料、12巡目） |
 | [russia-b-uefa-portfolio-nine-cities.md](russia-b-uefa-portfolio-nine-cities.md) | Bはポートフォリオで仕上げる | RFSアカデミーB-UEFAは160時間（戦術66／身体心理60／試合33）、モジュール70点超・最終75点超＋ポートフォリオ防御、2027年募集は9都市同一日程・98,500ルーブル（ロシア語資料、11巡目深掘り） |
@@ -1443,6 +1444,7 @@
 | [romania-renewal-at-the-county.md](romania-renewal-at-the-county.md) | Cライセンスの更新は県協会で「平日夕方の5時間×3回」 | 更新15時間を県協会が夕方5時間×3回で実施、150レイ、失効カード原本と交換（ルーマニア語資料、15巡目041） |
 | [romania-prize-fund-rewards-development.md](romania-prize-fund-rewards-development.md) | 賞金は、結果だけでなく育成にも配る | FRFの女子スーパーリーグ賞金基金30万ユーロは成績・観客・技術・アカデミーへ配分基準を分け、賞金をクラブへの指示書として設計する形を置く（ルーマニア語資料、12巡目） |
 | [albania-renewal-windows-by-level.md](albania-renewal-windows-by-level.md) | 更新はレベル別の暦で回す | FSHFの更新はレベル別に12月の窓を分け（C・B 2日／A 3日／Pro 3日）、A課程は7セッション半年制で門はBの使用実績1年、Cは地域開催（アルバニア語資料、11巡目深掘り） |
+| [albania-c-gate-is-age-and-documents.md](albania-c-gate-is-age-and-documents.md) | UEFA Cの門は「20歳と書類」でできている | FSHFのC入口は適性試験も選手歴もなく、20歳以上・高校卒業・医療レポートの書類が門で、実施は地域連盟経由の地域開催・3フェーズ分割（アルバニア語資料、15巡目040） |
 | [albania-rising-stars-honest-fifty.md](albania-rising-stars-honest-fifty.md) | 目標の未達は、50%と正直に公表する | FSHFの女子戦略Rising Starsは全10エリートクラブへの女子チーム設置を目標化し、次期戦略の発表で女子目標の達成50%を公に認めて重点配分の根拠にした形を置く（アルバニア語資料、12巡目） |
 | [slovenia-sixty-points-licence-plus-improvement.md](slovenia-sixty-points-licence-plus-improvement.md) | ライセンスは、60点で買う | ZNTSの通常ライセンスは60点（ライセンス・セミナー50点＋向上セミナー最低10点）で、向上点だけ2年以内の持ち越し可、昇格時は1段下で最低6か月の猶予がある形を置く（スロベニア語資料、11巡目深掘り） |
 | [slovenia-cofinance-youth-leader.md](slovenia-cofinance-youth-leader.md) | 助成は、ユース責任者の雇用に結びつける | NZSの共同出資は3選抜以上（U17・U15必須）を持つクラブのユース責任者へ7,200ユーロ、他クラブには選抜ごとに1,000ユーロを基準つきで出す形を置く（スロベニア語資料、12巡目） |
