@@ -2945,3 +2945,4 @@
 | 15巡目047 | エストニア（エストニア語） | estonia-first-fitness-b-at-home | 専門課程の初開催は、移動の便でなく国内への知識の残し方で設計する |
 | 15巡目048 | フィンランド（フィンランド語） | finland-experience-card-in-every-rung | 評価を最終試験に寄せず、現場実践の記録と伴走に分散させる |
 | 15巡目051 | ジョージア（ジョージア語） | georgia-ba-combined-for-internationals | 飛び級は免除でなく圧縮であり、欠ける基礎を中に埋め込む設計が成否を決める |
+| 15巡目053 | アゼルバイジャン（アゼルバイジャン語） | azerbaijan-c-needs-a-real-team-logbook | 入口を開く代わりに出口で厳しくする設計は、実習と記録を修了条件に埋め込む |
