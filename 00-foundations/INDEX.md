@@ -1358,6 +1358,7 @@
 | [usa-u14-tid-female-lens.md](usa-u14-tid-female-lens.md) | 発掘は、まず広く、そして女性の目で見る | U.S. SoccerのU-14女子タレントIDは地域80人×3のミニキャンプから全国60人へ集める二段構えで、スタッフ全員女性と女性スカウト養成を同じ設計に置く（英語資料、12巡目） |
 | [canada-concacaf-c-diploma-seventy-five-hours.md](canada-concacaf-c-diploma-seventy-five-hours.md) | 入口の資格が、75時間の課程になった | 旧ナショナルCライセンスがCONCACAF Cディプロマへ置き換わり、75時間超のハイブリッド課程（対面3回＋発達期間2回、コーチデベロッパー伴走）となり、登録前に安全・倫理6項目を求め、上位は保持12か月＋現役が門になる形を置く（英語資料、11巡目深掘り） |
 | [canada-renewal-becomes-an-upgrade.md](canada-renewal-becomes-an-upgrade.md) | 基準が動いたとき、更新は「移行」になる | 維持と移行は別の仕事であり、待たされる側への手当てが制度変更の成否を分ける（英語資料、16巡目022） |
+| [canada-recognition-expires-by-design.md](canada-recognition-expires-by-design.md) | 外国資格の認定は「切れること」が前提である | 同等ライセンスは発行せず、認定は最長3年・更新不可の移行猶予。条約内は次の級へ直接接続、経験者はPLARで上限Concacaf Aまで（英語資料、20巡目深掘り4） |
 | [canada-ndc-handover-to-pro-clubs.md](canada-ndc-handover-to-pro-clubs.md) | 連盟が作った育成拠点は、プロクラブへ引き継ぐ | Canada SoccerのNDC／EXCEL拠点が、女子プロリーグ創設に合わせてCalgary Wild FC等の運営移管と改称でプロクラブへ引き継がれる形を置く（英語資料、12巡目） |
 | [canada-fr-cep-provincial-certificate-roles.md](canada-fr-cep-provincial-certificate-roles.md) | 州の証明書は、役割に結ばれる | Soccer Québecの新証明書CEP（U11〜U14対象、25時間ハイブリッド、映像評価で認定）がCDCと競技構造の役割要件に結ばれ、あわせてCディプロマ前提条件の見直しで1人340ドルの費用引き下げが行われる形を置く（フランス語資料、11巡目深掘り） |
 | [canada-fr-women-only-c-cohorts.md](canada-fr-women-only-c-cohorts.md) | 女性だけのコホートでCディプロマを開く | AccELLEérerで4州協会が女性限定のCONCACAF Cを実施、課程でなく集団の構成を変える供給策（フランス語資料、15巡目023） |

@@ -3013,3 +3013,4 @@
 | 20巡目 | 深掘り3 | スコットランド（英語） | 重複回避 | 既存スコットランドノート群（UEFA C二経路と横移動） |
 | 20巡目 | 深掘り4 | オーストリア（ドイツ語） | 新規 | austria-recognition-ends-in-a-placement |
 | 20巡目 | 深掘り4 | スイス（ドイツ語） | 新規 | switzerland-equivalence-is-priced-by-distance |
+| 20巡目 | 深掘り4 | カナダ（英語） | 新規 | canada-recognition-expires-by-design |
