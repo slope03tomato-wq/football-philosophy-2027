@@ -124,6 +124,7 @@
 | [iceland-awards-make-volunteers-visible.md](iceland-awards-make-volunteers-visible.md) | 良い実践は表彰して見える化する（アイスランド14巡目）。KSÍグラスルーツ賞 | 1 |
 | [faroe-participation-legacy.md](faroe-participation-legacy.md) | 参加率で世界一を目指す（フェロー諸島）。大会レガシーと個人発達計画 | 1 |
 | [georgia-category-d.md](georgia-category-d.md) | Dカテゴリー（ジョージア）。入口資格は6〜9歳専用、教育学と安全な環境 | 1 |
+| [georgia-ba-combined-for-internationals.md](georgia-ba-combined-for-internationals.md) | 代表歴の長い選手にはB+A合体課程がある | 代表10試合・7年・30歳を条件にCを経ずUEFA Aへ届く圧縮課程（ジョージア語／英語資料、15巡目051） |
 | [georgia-count-then-categorise.md](georgia-count-then-categorise.md) | まず全国を歩いて数え、それから分ける（ジョージア14巡目）。スクール分類と資金 | 1 |
 | [georgia-regional-academies.md](georgia-regional-academies.md) | 地域アカデミー（ジョージア）。才能ある子が地域を離れなくてよいように | 1 |
 | [armenia-football-in-schools.md](armenia-football-in-schools.md) | 学校のサッカー（アルメニア）。2009年から全国で「3回目の体育はサッカー」 | 1 |
