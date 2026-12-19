@@ -1363,6 +1363,7 @@
 | [latvia-state-certification-before-federation.md](latvia-state-certification-before-federation.md) | 資格の前に国の認定がある | 課程修了（C証明・5か月）だけでは独立就業できず、公認連盟の意見＋スポーツ連盟評議会の対面コンピュータ試験を通る国の認定が門になる（ラトビア語資料、11巡目深掘り） |
 | [latvia-overtake-basketball.md](latvia-overtake-basketball.md) | 目標は「女子参加スポーツの1位を奪うこと」と名指しする | LFFはバスケットボールを抜く目標を掲げ、資金をトップリーグ強化・移行支援・担い手育成の段階別に配る形を置く（ラトビア語資料、12巡目） |
 | [estonia-pro-course-half-foreign.md](estonia-pro-course-half-foreign.md) | Pro課程の半分は外国人 | EJLのUEFA Proは国際課程で受講者18人中9人が国外、4日ブロック5回＋視察2回＋メンタリングで2027年12月修了（エストニア語資料、11巡目深掘り） |
+| [estonia-first-fitness-b-at-home.md](estonia-first-fitness-b-at-home.md) | UEFAフィットネスBを初めて自国開催する | 専門課程の自国初開催は、知識を国内に残すための講師構成で設計する（エストニア語資料、15巡目047） |
 | [estonia-imports-norway-course.md](estonia-imports-norway-course.md) | 実績ある課程は、作らずに輸入する | EJLはNFFが20年以上実施してきた女性専用グラスルーツ指導者課程を輸入し、覚書で長期協力の第一歩に位置づける形を置く（エストニア語資料、12巡目） |
 | [finland-age-phase-before-uefa-c.md](finland-age-phase-before-uefa-c.md) | UEFA Cの前に年代フェーズがある | Palloliittoは入口とCの間に年代フェーズ教育を置き、養成をライセンス教育と継続学習の2本立てとし、玄関はカタログとe-Akatemiaへ一本化、Cは最大600ユーロ・クラブ主催は通常無料（フィンランド語資料、11巡目深掘り） |
 | [finland-supersankaripolku-starting-phase.md](finland-supersankaripolku-starting-phase.md) | 始める段階そのものを設計する | PalloliittoのSupersankaripolkuは少女の開始段階を開始の質・継続率・練習モニタリングで設計し、パイロットクラブに女性指導者の増加を約束させる形を置く（フィンランド語資料、12巡目） |
