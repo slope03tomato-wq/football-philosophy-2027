@@ -2938,3 +2938,4 @@
 | 15巡目037 | モンテネグロ（モンテネグロ語） | montenegro-scope-written-role-by-role | 資格の適用範囲は、役職表として公開されて初めて現場の判断材料になる |
 | 15巡目038 | 北マケドニア（マケドニア語） | north-macedonia-documents-after-acceptance | 手続きの負担を合格後に寄せると、入口の障壁は下がる |
 | 15巡目039 | スロベニア（スロベニア語） | slovenia-fee-returns-on-completion | 助成は「取る」まででなく「使い続ける」ところまで契約に含められる |
+| 15巡目041 | ルーマニア（ルーマニア語） | romania-renewal-at-the-county | 更新の摩擦は、実施場所を県へ降ろし時間を夕方へ寄せることで下げられる |

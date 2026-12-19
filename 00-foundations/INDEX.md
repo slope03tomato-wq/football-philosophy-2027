@@ -1370,6 +1370,7 @@
 | [georgia-d-graduates-public-registry.md](georgia-d-graduates-public-registry.md) | 修了者は、公の登録簿に載る | ジョージアのD修了者は大学の資格者登録簿に個人プロフィール（職歴・資格・ライセンス状態）が公開され、課程はトビリシとクタイシの2都市で継続受付、授与は連盟幹部が並ぶ式典（ジョージア語資料、11巡目深掘り） |
 | [georgia-league-before-strategy.md](georgia-league-before-strategy.md) | ゼロから始める順序は、まず定期リーグ | GFFは国内リーグ不在・選手120人の状態から定期選手権を先に作って1,600人超へ増やし、その土台にUEFA専門家の参加で戦略を置く順序を置く（ジョージア語資料、12巡目） |
 | [romania-a-course-needs-a-live-contract.md](romania-a-course-needs-a-live-contract.md) | A課程の門は「契約が続いていること」 | FRFのUEFA Aは課程全期間の有効な契約が条件（メンタリングのため）、入学は筆記試験（最低6点）と定員25人、Cは60時間を理論30・実技20・職務経験10に分割（ルーマニア語資料、11巡目深掘り） |
+| [romania-renewal-at-the-county.md](romania-renewal-at-the-county.md) | Cライセンスの更新は県協会で「平日夕方の5時間×3回」 | 更新15時間を県協会が夕方5時間×3回で実施、150レイ、失効カード原本と交換（ルーマニア語資料、15巡目041） |
 | [romania-prize-fund-rewards-development.md](romania-prize-fund-rewards-development.md) | 賞金は、結果だけでなく育成にも配る | FRFの女子スーパーリーグ賞金基金30万ユーロは成績・観客・技術・アカデミーへ配分基準を分け、賞金をクラブへの指示書として設計する形を置く（ルーマニア語資料、12巡目） |
 | [albania-renewal-windows-by-level.md](albania-renewal-windows-by-level.md) | 更新はレベル別の暦で回す | FSHFの更新はレベル別に12月の窓を分け（C・B 2日／A 3日／Pro 3日）、A課程は7セッション半年制で門はBの使用実績1年、Cは地域開催（アルバニア語資料、11巡目深掘り） |
 | [albania-rising-stars-honest-fifty.md](albania-rising-stars-honest-fifty.md) | 目標の未達は、50%と正直に公表する | FSHFの女子戦略Rising Starsは全10エリートクラブへの女子チーム設置を目標化し、次期戦略の発表で女子目標の達成50%を公に認めて重点配分の根拠にした形を置く（アルバニア語資料、12巡目） |
