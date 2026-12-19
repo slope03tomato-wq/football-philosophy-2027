@@ -2889,3 +2889,4 @@
 | 2026-12-19 | 087 マダガスカル（14巡目） | 00-foundations/madagascar-180-to-25-funnel.md | フランス語資料: 180人から25人へ |
 | 2026-12-19 | 088 ジンバブエ（14巡目） | 00-foundations/zimbabwe-train-the-adults-too.md | 英語資料: リーグの次は、大人を育てる |
 | 2026-12-19 | 086 南アフリカ現地言語（14巡目） | 00-foundations/south-africa-57000-balls-and-a-lost-structure.md | ズールー語で検索、実質資料は英語（SAFA公式・国内論評）: 57,000個のボールと、失われた構造（競合する見解つき） |
+| 2026-12-19 | 089 メキシコ（14巡目） | 00-foundations/mexico-school-cup-to-a-million.md | スペイン語資料: 学校大会を、100万人の入口にする |
