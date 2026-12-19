@@ -2950,3 +2950,4 @@
 | 15巡目057 | 香港（中国語） | hong-kong-c-certificate-comes-after-practice | 「合格」と「認定」の間に実践の期間を挟むと、証書の意味が現場の実績に変わる |
 | 15巡目060 | シンガポール（英語） | singapore-c-needs-a-mentor-signoff | 進級の門を課程の試験でなく申込前の現場とメンターの証明に置く |
 | 15巡目062 | フィリピン（フィリピノ語） | philippines-c-carries-four-values | 資格課程に自国の言葉の価値を埋め込むと、現場の裁量の共通言語になる |
+| 15巡目063 | インド（ヒンディー語） | india-referees-in-the-coaching-classroom | 共通の土台の範囲だけ役割の壁を開き、専門分化の地点で閉じる |
