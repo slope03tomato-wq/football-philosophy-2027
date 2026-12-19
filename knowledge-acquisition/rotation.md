@@ -2875,3 +2875,4 @@
 | 2026-12-19 | 073 カザフスタン（14巡目） | 00-foundations/kazakhstan-league-counts-its-graduates.md | カザフ語で検索し、実質資料はリーグ公式の英語版総括で確認: リーグは、卒業生の出場を数える |
 | 2026-12-19 | 074 キルギス／タジキスタン（14巡目） | 00-foundations/kyrgyzstan-academies-play-each-other.md | ロシア語で検索し、実質資料はFIFA公式の英語記事で確認: アカデミー同士で、大会をやる |
 | 2026-12-19 | 075 モンゴル（14巡目） | 00-foundations/mongolia-teachers-from-all-21-provinces.md | モンゴル語で検索し、実質資料はAFC公式の英語記事で確認: 教師は、全21県から集まる |
+| 2026-12-19 | 076 ニュージーランド（14巡目） | 00-foundations/new-zealand-3800-more-touches.md | 英語資料（NZF公式）: 触球は、3,800回増える |
