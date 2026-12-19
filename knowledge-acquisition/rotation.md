@@ -2958,3 +2958,4 @@
 | 15巡目069 | ナイル圏・エジプト（アラビア語） | egypt-demand-by-registration-supply-by-quota | 需要は登録の門で、供給は課程数の計画で、対にして作る |
 | 15巡目070 | マグリブ・モロッコ（アラビア語） | morocco-two-years-of-practice-between-licences | 進級の門は時間でなく、時間と実践の証明の両方で作る |
 | 15巡目071 | イスラエル（ヘブライ語） | israel-college-teaches-federation-examines | 実施の委任で供給を、試験の保持で質を、それぞれ別の手で持つ |
+| 15巡目079 | ナイジェリア（英語） | nigeria-state-institute-above-the-licence | 裾野の資格は裾野の制度が担い、強制は供給の後に置く |
