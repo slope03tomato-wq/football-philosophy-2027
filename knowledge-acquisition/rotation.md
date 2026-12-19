@@ -2960,3 +2960,4 @@
 | 15巡目071 | イスラエル（ヘブライ語） | israel-college-teaches-federation-examines | 実施の委任で供給を、試験の保持で質を、それぞれ別の手で持つ |
 | 15巡目079 | ナイジェリア（英語） | nigeria-state-institute-above-the-licence | 裾野の資格は裾野の制度が担い、強制は供給の後に置く |
 | 15巡目081 | コートジボワール（フランス語） | ivory-coast-bottom-out-top-back | 詰まった階段は、底と頂点の両端から開ける |
+| 15巡目084 | アンゴラ（ポルトガル語） | angola-gate-first-supply-follows | 強制は需要を作り、地方の声が供給の空白を教える |

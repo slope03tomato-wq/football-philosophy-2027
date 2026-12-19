@@ -282,6 +282,7 @@
 | [west-africa-academy-archipelago.md](west-africa-academy-archipelago.md) | 西アフリカのアカデミー群島（仏語圏深掘り） | 1 |
 | [dr-congo-diaspora-pipeline.md](dr-congo-diaspora-pipeline.md) | ディアスポラを経路にする（コンゴ民主共和国深掘り） | 1 |
 | [angola-afa-formation-school.md](angola-afa-formation-school.md) | AFA、シニアを持たない育成学校（アンゴラ深掘り） | 1 |
+| [angola-gate-first-supply-follows.md](angola-gate-first-supply-follows.md) | 門を先に閉め、地方が供給を求めて声を上げる | CAF C必須化と地方の供給要求の時間差を、制度の回路として読む（ポルトガル語資料、15巡目084） |
 | [south-africa-school-of-excellence.md](south-africa-school-of-excellence.md) | スクール・オブ・エクセレンス（南アフリカ深掘り） | 1 |
 | [south-africa-diski-debate.md](south-africa-diski-debate.md) | ディスキ論争、目的ある技術と見せびらかし（南アフリカ現地諸語深掘り） | 1 |
 | [zambia-golden-generation-pathway.md](zambia-golden-generation-pathway.md) | ザンビアの黄金世代の経路（南部アフリカ深掘り） | 1 |
