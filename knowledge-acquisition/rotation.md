@@ -2895,3 +2895,4 @@
 | 2026-12-19 | 092 アンデス北部（14巡目） | 00-foundations/colombia-regularise-dont-exclude.md | スペイン語資料（コロンビア中心）: 排除でなく、正規化する |
 | 2026-12-19 | 093 ペルー／ボリビア（14巡目） | 00-foundations/peru-knowledge-as-a-seed.md | スペイン語資料（ペルー中心）: 知識を、種として植える |
 | 2026-12-19 | 094 チリ／ウルグアイ（14巡目） | 00-foundations/uruguay-night-school-at-the-complex.md | スペイン語資料（ウルグアイ中心）: 代表の施設で、夜に学ぶ |
+| 2026-12-19 | 095 パラグアイ（14巡目） | 00-foundations/paraguay-licence-day-1800-coaches.md | スペイン語資料（グアラニー語資料は未確認）: ライセンスは、1,800人の研修日に宿る |
