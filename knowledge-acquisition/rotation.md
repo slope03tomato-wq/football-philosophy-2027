@@ -2910,3 +2910,4 @@
 | 15巡目009 | アルゼンチン（スペイン語） | argentina-numbered-official-schools | 資格実施を番号つき認定校の網と仮想キャンパスに委ね、国土の広さを届け方で処理する |
 | 15巡目010 | ベルギー（オランダ語） | belgium-club-discounts-the-first-rung | 入口講座の受講料をクラブが割り引き、自クラブ選手を次の指導者として採用する |
 | 15巡目011 | ベルギー（フランス語） | belgium-fr-state-diploma-first | 資格の土台は連盟でなく行政が認定する国家免状で、UEFAライセンスはその上に載る |
+| 15巡目012 | クロアチア（クロアチア語） | croatia-grade-gates-and-parallel-diplomas | 進級は修了でなく成績で選抜され、大学学位が連盟ライセンスと等価の就労ルートになる |

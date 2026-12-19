@@ -896,6 +896,7 @@
 | [belgium-schools-as-second-academy.md](belgium-schools-as-second-academy.md) | 学校が、もう一つの育成機関 | 年齢別の形式の階段（2対2→11対11）の上に、エリートスポーツ校5校への二つの門（クラブのラベル／公開の才能の日の25%基準）と、開かれたエデュフット校（年132時間、審判・指導者教育つき）を置く（オランダ語資料、9巡目深掘り） |
 | [belgium-fr-detection-by-post.md](belgium-fr-detection-by-post.md) | 全員に郵便で届く発掘 | 女子タレントセンターの第一段は、2013〜2017年生まれの登録全員への郵便招待による州の発掘であり、クラブへの上乗せとして代表とエリート学習へつなぐ設計を置く（フランス語資料、9巡目深掘り） |
 | [croatia-academy-and-open-school.md](croatia-academy-and-open-school.md) | アカデミーの隣に、開かれた学校を | 中規模クラブが国外の方法論者を迎えて全年代をトップと共通のモデルに束ね、同時に選考のないサッカー学校を同じ方法論で開く二つの門の構造を置く（クロアチア語資料、9巡目深掘り） |
+| [croatia-grade-gates-and-parallel-diplomas.md](croatia-grade-gates-and-parallel-diplomas.md) | 上位ライセンスには「成績の門」がある | UEFA AはBの平均優良以上・可なしが条件、就労許可はUEFA／HNS／運動学部（KIF）のdiplomaを並列に認める（クロアチア語資料、15巡目012） |
 | [denmark-not-a-national-team.md](denmark-not-a-national-team.md) | 代表ではない、と名乗る制度 | U-13〜U-15の層を代表と呼ばず3年の観察の窓（流動的グループ、14日前の招集、ライセンス外からも参加可）とし、同じ学年に最大約5年の生物学的発達差があることを公表してフューチャーを内蔵する設計を置く（デンマーク語資料、9巡目深掘り） |
 | [norway-classification-reclassifies-itself.md](norway-classification-reclassifies-itself.md) | 分類が、自分を分類し直す | アカデミー分類2025（30クラブ中5つ星は5、首位はバイキング）の報告書が「指導者育成こそ推進力」と結論し、同時に制度責任者自身がモデルを官僚的と批判して2028年の新基準を予告する自己更新を置く（ノルウェー語資料、9巡目深掘り） |
 | [sweden-plan-lives-through-people.md](sweden-plan-lives-through-people.md) | 計画はPDFでは生きない | 国の育成計画は採用か調整かをクラブが選ぶ雛形として出され（形式ごとの比率つき）、計画を現場で生かす役職「フットボール開発者＝指導者の指導者」に専用教育（2023年創設）が用意される構造を置く（スウェーデン語資料、9巡目深掘り） |
