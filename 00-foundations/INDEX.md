@@ -1193,6 +1193,7 @@
 | [thailand-licence-paid-by-the-sponsor.md](thailand-licence-paid-by-the-sponsor.md) | ライセンスの学費は、スポンサーが払う（タイ14巡目） | 1 |
 | [vietnam-licence-expires-in-three-years.md](vietnam-licence-expires-in-three-years.md) | ライセンスには、3年の賞味期限がある（ベトナム14巡目） | 1 |
 | [philippines-count-the-grassroots.md](philippines-count-the-grassroots.md) | 草の根は、数えて報告する（フィリピン14巡目） | 1 |
+| [philippines-c-carries-four-values.md](philippines-c-carries-four-values.md) | C級の課程には4つの国民的価値が埋め込まれている | puso／bayanihan／disiplina／respeto を指導者が選手へ伝える設計にする（フィリピノ語／英語資料、15巡目062） |
 | [india-accreditation-starts-with-nine-points.md](india-accreditation-starts-with-nine-points.md) | 認定は、9点の入口から始める（インド14巡目） | 1 |
 | [india-bengal-ten-years-not-a-visit.md](india-bengal-ten-years-not-a-visit.md) | 10年居る、と約束してから始める（インド／ベンガル14巡目） | 1 |
 | [bangladesh-285-academies-on-the-register.md](bangladesh-285-academies-on-the-register.md) | 登録簿には、285のアカデミーが載る（バングラデシュ14巡目） | 1 |

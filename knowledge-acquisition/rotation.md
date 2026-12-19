@@ -2949,3 +2949,4 @@
 | 15巡目055 | 中国（中国語） | china-campus-c-adds-school-scenes | 水準は下げず場面を足すことが、資格の通用性と現場適合を両立させる |
 | 15巡目057 | 香港（中国語） | hong-kong-c-certificate-comes-after-practice | 「合格」と「認定」の間に実践の期間を挟むと、証書の意味が現場の実績に変わる |
 | 15巡目060 | シンガポール（英語） | singapore-c-needs-a-mentor-signoff | 進級の門を課程の試験でなく申込前の現場とメンターの証明に置く |
+| 15巡目062 | フィリピン（フィリピノ語） | philippines-c-carries-four-values | 資格課程に自国の言葉の価値を埋め込むと、現場の裁量の共通言語になる |
