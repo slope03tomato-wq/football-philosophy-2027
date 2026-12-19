@@ -2830,3 +2830,4 @@
 | 2026-12-19 | 028 北アイルランド（14巡目） | 00-foundations/northern-ireland-reform-with-a-scoreboard.md | 英語資料: 改革には成績表が付く |
 | 2026-12-19 | 029 ポーランド（14巡目） | 00-foundations/poland-a-model-as-a-fishing-rod.md | ポーランド語資料: 国家モデルは釣り竿である |
 | 2026-12-19 | 030 チェコ（14巡目） | 00-foundations/czechia-count-engagement-not-courses.md | チェコ語資料: 数えるのは受講者数ではない |
+| 2026-12-19 | 031 スロバキア（14巡目） | 00-foundations/slovakia-coach-staffing-as-a-procedure.md | スロバキア語資料: 指導者の確保は手順として書く |
