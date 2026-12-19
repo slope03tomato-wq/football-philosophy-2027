@@ -2863,3 +2863,4 @@
 | 2026-12-19 | 061 ベトナム（14巡目） | 00-foundations/vietnam-licence-expires-in-three-years.md | ベトナム語資料: ライセンスには、3年の賞味期限がある |
 | 2026-12-19 | 062 フィリピン（14巡目） | 00-foundations/philippines-count-the-grassroots.md | 英語資料: 草の根は、数えて報告する |
 | 2026-12-19 | 063 インド（14巡目） | 00-foundations/india-accreditation-starts-with-nine-points.md | 英語資料: 認定は、9点の入口から始める |
+| 2026-12-19 | 064 インド／ベンガル語（14巡目） | 00-foundations/india-bengal-ten-years-not-a-visit.md | ベンガル語で検索し、実質資料は現地紙の英語報道で確認: 10年居る、と約束してから始める |
