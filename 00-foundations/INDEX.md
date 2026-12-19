@@ -1344,6 +1344,7 @@
 | [switzerland-dual-track-js-bridges.md](switzerland-dual-track-js-bridges.md) | 梯子は連盟と国のスポーツ制度の二重で回り、橋で横へ渡れる | SFVとJ+Sの二重運営で入口は4時間・理論のみの入門課程を全員必須とし、5〜10歳のDと10〜20歳のC-Basicへ年齢で分け、両間は2日間の橋渡しで渡れる形を置く（ドイツ語資料、11巡目深掘り） |
 | [switzerland-legacy-double-every-role.md](switzerland-legacy-double-every-role.md) | 大会の遺産は、全ての役職を倍にする計画にする | SFVのレガシー「Here to stay」は選手・指導者と審判・役職・観客の4層に2027年までの倍増目標を置き、Kickstart-Toolbox等の道具とセットで実施する（ドイツ語資料、12巡目） |
 | [switzerland-diploma-suspended-not-revoked.md](switzerland-diploma-suspended-not-revoked.md) | 資格は取り消されず、止まるだけである | ASFではディプロマの有効性が本人の継続学習（主要資格は2年ごと）に連動し、未履行では失効状態に止まるが研修1回で回復し、各資格に指導できるリーグ範囲が対応する形を置く（フランス語資料、11巡目深掘り） |
+| [switzerland-equivalence-is-priced-by-distance.md](switzerland-equivalence-is-priced-by-distance.md) | 同等認定の値段は「距離」で決まる | SFVの同等認定は養成外の能力・経験を書類審査し、料金は出自の距離で3段階（国内300〜600／UEFA圏400〜800／圏外600〜1,200フラン）、期限の規律つき（ドイツ語資料、20巡目深掘り4） |
 | [switzerland-2027-reform-merges-groups.md](switzerland-2027-reform-merges-groups.md) | 2027年改革は、子どもとユースを1つの群に束ね直す | ASFの2027年改革はG+Sの2群（5〜10歳／10〜20歳）を1群へ統合し、導入課程を廃して基礎課程へ直接入学、旧DをC Basic Kidsへ改称し、C Kids 6日間・B Kids 13日間をモジュール制で新設、更新はG+S認定とASFディプロマで分離する形を置く（イタリア語資料、11巡目深掘り） |
 | [switzerland-fr-honeyball-three-phases.md](switzerland-fr-honeyball-three-phases.md) | 遺産の実施は、州の委員会が3段階で運ぶ | ヴォー州ACVFのHoneyballは先行クラブへの還元→波の獲得→受け止めの伴走の3段階で、5地域に担当者を置き女子専用Sport-Étudesまで開く形を置く（フランス語資料、12巡目） |
 | [switzerland-fr-cantonal-price-list.md](switzerland-fr-cantonal-price-list.md) | 資格は州連盟の「価格表」で届く | 仏語圏の実施は州連盟が価格表つきで担い、申込はクラブのJ+Sコーチ経由、移行期の延長の罠も明記（フランス語資料、15巡目018） |

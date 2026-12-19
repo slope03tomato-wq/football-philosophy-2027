@@ -3012,3 +3012,4 @@
 | 20巡目 | 深掘り3 | スウェーデン（スウェーデン語） | 資料到達不可 | SvFF固有の承認規定に到達できず |
 | 20巡目 | 深掘り3 | スコットランド（英語） | 重複回避 | 既存スコットランドノート群（UEFA C二経路と横移動） |
 | 20巡目 | 深掘り4 | オーストリア（ドイツ語） | 新規 | austria-recognition-ends-in-a-placement |
+| 20巡目 | 深掘り4 | スイス（ドイツ語） | 新規 | switzerland-equivalence-is-priced-by-distance |
