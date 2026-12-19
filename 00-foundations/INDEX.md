@@ -105,6 +105,7 @@
 | [lithuania-five-parts-one-system.md](lithuania-five-parts-one-system.md) | 5つの仕組みを1つの循環に結ぶ（リトアニア14巡目）。LFF戦略2027–2030 | 1 |
 | [lithuania-auri-dohm.md](lithuania-auri-dohm.md) | Auri-Dohm方法論（リトアニア）。デンマーク生まれの方法論の大学導入 | 1 |
 | [latvia-centralised-academy.md](latvia-centralised-academy.md) | 集中アカデミー（ラトビア）。平日アカデミー・週末クラブの二重所属 | 1 |
+| [latvia-seminar-comes-to-the-region.md](latvia-seminar-comes-to-the-region.md) | セミナーは地域へ連盟が出向く（ラトビア14巡目）。リエパーヤの2日間 | 1 |
 | [estonia-coaches-in-focus.md](estonia-coaches-in-focus.md) | コーチを焦点に（エストニア）。賃金・地位・教育学への投資 | 1 |
 | [finland-kaikki-pelaa.md](finland-kaikki-pelaa.md) | みんながプレーする（フィンランド）。半分出場保証とゲームガイド | 1 |
 | [finland-childhood-phase.md](finland-childhood-phase.md) | 幼児期フェーズのコーチングライン（フィンランド）。6人＋1コーチ、列を作らない | 1 |
