@@ -2887,3 +2887,4 @@
 | 2026-12-19 | 085 モザンビーク（14巡目） | 00-foundations/mozambique-academy-starts-with-the-girls.md | ポルトガル語資料: アカデミーは、女子から始める（批判の併記あり） |
 | 2026-12-19 | 086 南アフリカ（14巡目） | 00-foundations/south-africa-five-instructors-per-region.md | 英語資料: 52の地域に、講師を最低5人 |
 | 2026-12-19 | 087 マダガスカル（14巡目） | 00-foundations/madagascar-180-to-25-funnel.md | フランス語資料: 180人から25人へ |
+| 2026-12-19 | 088 ジンバブエ（14巡目） | 00-foundations/zimbabwe-train-the-adults-too.md | 英語資料: リーグの次は、大人を育てる |
