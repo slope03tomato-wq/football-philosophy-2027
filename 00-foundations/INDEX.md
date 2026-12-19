@@ -909,6 +909,7 @@
 | [switzerland-flexible-admission-by-design.md](switzerland-flexible-admission-by-design.md) | 入口の条件を、意図的に曲げる | 指導者教育の入学条件に、女性指導者への2028年までの期限つき柔軟化（レガシー事業）と、現役トップ選手への円滑化された道（ただしA級の手前では12か月の主指導歴が必須に戻る）が例外として明記される設計を置く（フランス語資料、9巡目深掘り） |
 | [switzerland-ticino-centre-comes-to-the-district.md](switzerland-ticino-centre-comes-to-the-district.md) | 地域に残したまま、頂点へ近づける | 州パートナーシップの第2層として、エリートクラブが地区クラブの中に衛星センターを置き（季節26回・各回約20人、エリート側の方法論）、選手を地域に残したまま段階的に近づけ、地元指導者の教育も目的に併記する形を置く（イタリア語資料、9巡目深掘り） |
 | [japan-lower-the-coachs-door.md](japan-lower-the-coachs-door.md) | 監督の入口を一段下げる | J3監督の資格がProからAジェネラル以上へ下がり、昇格の結果を出した者はJ2で指揮しながらProを取りに行ける、結果と並走する資格の設計を置く（日本語資料、9巡目深掘り） |
+| [japan-ladder-starts-at-fifteen.md](japan-ladder-starts-at-fifteen.md) | ライセンスの梯子は15歳から登れる | C・D・キッズリーダーは15歳から、18歳未満は登録料無料と教材免除、夜間コースとJSPO等級への対応づけ（日本語資料、15巡目020） |
 | [usa-certificates-are-not-licences.md](usa-certificates-are-not-licences.md) | 証明書とライセンスを分け直す | 連盟の指導者教育の見直し案（承認待ち）が、資格を証明書・ディプロマ・ライセンスに三分し、入口を試合形式別から年齢別へ移し、上位ライセンスに3年更新制と継続教育単位を結びつける設計を置く（英語資料、9巡目深掘り） |
 | [canada-grassroots-without-certification.md](canada-grassroots-without-certification.md) | 草の根には認定がない | 草の根の指導者教育は発達段階別の4講習（男女で年齢がずれる）で公式評価を持たず「認定指導者」と記されず、認定と3年ライセンスはCディプロマから始まる二層の設計を置く（英語資料、9巡目深掘り） |
 | [canada-fr-state-recognised-school-programme.md](canada-fr-state-recognised-school-programme.md) | 州政府が認める学校育成 | ケベックのスポール・エチュードは州政府と教育省が認める唯一の学校育成で、週の形（月曜理論・火〜木実技・金曜身体づくり）、毎回の練習にGK指導者とセラピストという基準、価格の明示までが公開される形を置く（フランス語資料、9巡目深掘り） |
