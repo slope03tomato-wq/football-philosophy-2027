@@ -3028,3 +3028,4 @@
 | 20巡目 | 深掘り7 | ドイツ（ドイツ語） | 新規 | germany-players-pathway-merges-c-and-b |
 | 20巡目 | 深掘り7 | オランダ（オランダ語） | 新規 | netherlands-playing-career-priced-in-three-tiers |
 | 20巡目 | 深掘り8 | フランス（フランス語） | 新規 | france-playing-career-counted-in-matches |
+| 20巡目 | 深掘り8 | スペイン（スペイン語） | 新規 | spain-veterans-merge-b-and-a |

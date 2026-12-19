@@ -1263,6 +1263,7 @@
 | [uruguay-night-school-at-the-complex.md](uruguay-night-school-at-the-complex.md) | 代表の施設で、夜に学ぶ（ウルグアイ／チリ圏14巡目） | 1 |
 | [spain-same-licence-different-price.md](spain-same-licence-different-price.md) | ライセンスは同じ、価格が違う（スペイン15巡目） | 1 |
 | [spain-recognition-for-coaches-going-abroad.md](spain-recognition-for-coaches-going-abroad.md) | 国外へ出る指導者には、資格でなく「能力の認定証」を別に発行する | RFEFのRoC（通達57号）は教育省ルートの資格者が国外で働く際にポートフォリオ＋面接で能力を認定しUEFA ROC認定証を出す。対象はB・A・Pro・フットサルB、認定証は3年有効で再評価に15時間（スペイン語資料、18巡目） |
+| [spain-veterans-merge-b-and-a.md](spain-veterans-merge-b-and-a.md) | ベテラン選手の道はBとAを1年に束ねる | RFEF国立学校のUEFA B&A。トップディビジョン7年の元プロは条約第29条でCと経験が免除され1シーズンでAへ。アンドラ連盟が同じ設計を借りて供給側に回る例も（スペイン語資料、20巡目深掘り8） |
 | [germany-junior-coach-at-school.md](germany-junior-coach-at-school.md) | 指導者は、15歳の生徒から（ドイツ15巡目） | 1 |
 | [germany-renewal-anchored-to-old-expiry.md](germany-renewal-anchored-to-old-expiry.md) | 更新は旧い有効期限から数え直す。早く学ぶほど長く効く | 期限アンカー型の延長と繰り越し上限で、学習を時間に分散させる（ドイツ語資料、16巡目002） |
 | [germany-recognition-is-a-letter-not-a-card.md](germany-recognition-is-a-letter-not-a-card.md) | 外国ライセンスの承認は「書状だけ」で、更新権は元の連盟に残す | DFBの承認ではドイツのカードを発行せず承認書状のみ。更新は発行連盟でのみ可。他連盟はUEFA–CONMEBOL／UEFA–AFC相互承認協定のある国だけが対象で、雇用オファーと3年経験が要件（ドイツ語資料、18巡目） |
