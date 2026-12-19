@@ -1096,6 +1096,7 @@
 | [netherlands-rinus-platform-scale-2026.md](netherlands-rinus-platform-scale-2026.md) | 助っ人は、配る側でなく使われる側で測る | KNVB「Rinus」の2026年実績（訪問179,000人、ログイン39,000人超、現場の新規作成は練習16,500件超・トレーニング26,500件超）で成否を利用と生成で測り、歓迎プログラム（Aftrapmodule）で入口の学びと作業台を接続する形を置く（オランダ語資料、11巡目深掘り） |
 | [netherlands-otm-regional-route-potential.md](netherlands-otm-regional-route-potential.md) | 女子の育成路は、地域から始め、潜在能力で選ぶ | KNVBのOTMは居住地が機会を決めないよう地域編成にし、選抜は現在の完成度でなく発達の潜在能力で行い、U11の出会いからU14の全国活動まで段階ごとに狙いを変えてアマ・プロ・代表をつなぐ（オランダ語資料、12巡目） |
 | [england-uefa-c-spaced-learning.md](england-uefa-c-spaced-learning.md) | 資格は、間隔をあけて現場で試す時間まで含めて設計する | UEFA C Diplomaは対面6日（3モジュール×2日）を16〜20週へ分散し、分散学習として自分のチームで試す時間を制度に含める形、受講前提は実際の指導現場の実在、定価650ポンドへの3種の助成を置く（英語資料、11巡目深掘り） |
+| [england-funding-follows-affiliation.md](england-funding-follows-affiliation.md) | 資格の値段は「所属」で下がる | UEFA C£650への加盟クラブ割引£150・部分助成プログラム・County FA奨学金（25歳未満／女性／少数派へ£100〜500）、助成は1季に1つまで、前提資格の更新費まで含めた総コストで見る（英語資料、15巡目004） |
 | [england-etc-alongside-club-free.md](england-etc-alongside-club-free.md) | 才能センターは、クラブを置き換えず、横に置く | ETCは所属クラブと並行する週1回の追加機会として設計され、参加無料（リーグ投資）・全国70か所・95%が1時間以内を目標に、発見の入口を紹介制度含め複数に開く（英語資料、12巡目） |
 | [italy-free-propedeutico-open-pathway.md](italy-free-propedeutico-open-pathway.md) | 入口は無料で全員に開き、選抜はテストで後から行う | FIGCの新経路は無料・オンライン38時間の準備課程（12モジュール）を全員に開き、適性テスト（60問・4ブロック各9問以上）合格で24か月以内のUEFA C（110時間）受講権を与え、居住地制限を撤廃する形を置く（イタリア語資料、11巡目深掘り） |
 | [italy-u17-three-entry-routes.md](italy-u17-three-entry-routes.md) | 女子U-17全国選手権は、入口を3つに分ける | プロ直行・男子リーグ経由・地域からの合流という複線の入口と地域間フェーズでの合流、思春期の継続を急所と名指しする計画の置き方を記録する（イタリア語資料、12巡目） |
