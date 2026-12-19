@@ -1347,6 +1347,7 @@
 | [switzerland-it-lugano-lighthouse-club.md](switzerland-it-lugano-lighthouse-club.md) | 小さな言語圏には、灯台クラブを1つ置く | ASF認定の灯台クラブFCルガーノとTeam Ticino Femminileの協働（3シーズン更新・共同技術委員会）と、クラブ自身が開く女子専用スクールの形を置く（イタリア語資料、12巡目） |
 | [japan-refresh-points-keep-licence-alive.md](japan-refresh-points-keep-licence-alive.md) | ライセンスは、取り続けるポイントで生き続ける | JFAはC以上に40ポイントの獲得義務（Proは2年・他は4年、Dとキッズリーダーは対象外）を課し、C・D・キッズリーダーは15歳以上でCは直接受講可、登録者は2025年度101,764人という形を置く（日本語資料、11巡目深掘り） |
 | [japan-half-the-points-come-from-coaching.md](japan-half-the-points-come-from-coaching.md) | 更新ポイントの半分は、「実際に指導していること」で手に入る | ポイントの配点は、学びの重心を設計する価格づけである（日本語資料、16巡目020） |
+| [japan-uefa-recognition-opens-at-the-top.md](japan-uefa-recognition-opens-at-the-top.md) | UEFAとの互換は長く無く、相互承認は最上位だけ・経験条件つきで開いた | AFC圏内は申請で同等認定できる一方UEFAとは互換が無かったが、2026年5月から12か国の最上位とUEFA Proの相互承認が実現。JFA Pro保持者の欧州指導には代表かトップリーグ3年の監督経験が条件。外国ライセンス保持者のJFA登録は年5,000円＋40P／4年（日本語資料、20巡目） |
 | [japan-her-team-create-the-team.md](japan-her-team-create-the-team.md) | 13歳の崖は、教え方でなく「チームが無い」ことで起きる | JFA・アディダスのHER TEAMは女子チーム2.8%・13歳で5人に1人が辞める診断から、選手でなくチームの新規創設そのものを支援し5回で88チームを設立した形を置く（日本語資料、12巡目） |
 | [usa-diploma-forever-licence-three-years.md](usa-diploma-forever-licence-three-years.md) | ディプロマは永久、ライセンスは3年で切れる | U.S. Soccerは2023年にディプロマ（失効なし）とライセンス（3年有効・CEUで更新、複数保持は最上位のみ、不活性では次課程へ進めない）を分離し、2027年改革案では資格の3種への分け直しと年齢別サーティフィケートが提示される形を置く（英語資料、11巡目深掘り） |
 | [usa-u14-tid-female-lens.md](usa-u14-tid-female-lens.md) | 発掘は、まず広く、そして女性の目で見る | U.S. SoccerのU-14女子タレントIDは地域80人×3のミニキャンプから全国60人へ集める二段構えで、スタッフ全員女性と女性スカウト養成を同じ設計に置く（英語資料、12巡目） |
