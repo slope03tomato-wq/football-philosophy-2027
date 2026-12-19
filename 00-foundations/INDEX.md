@@ -1334,6 +1334,7 @@
 | [greece-three-doctors-and-a-regrade.md](greece-three-doctors-and-a-regrade.md) | 入学には精神科を含む3科の診断書、試験には有料の再採点請求がある | 内科・心臓科・精神科の2か月以内の証明と、100ユーロで請求できる3人委員会の再採点（ギリシャ語資料、15巡目033） |
 | [greece-first-u15-championship.md](greece-first-u15-championship.md) | 戦略の要石は、初のU-15全国選手権 | EPOはFIFAの支援で女子戦略を立ち上げ、要石として史上初のU-15女子全国選手権（FIFA Forward資金）を創設した形を置く（ギリシャ語資料、12巡目） |
 | [turkey-reality-based-candidate-centred.md](turkey-reality-based-candidate-centred.md) | 現実基盤・流れるゲーム・候補者中心 | TFFの2020年刷新が全プログラムの原則を現実基盤・流れるゲーム・候補者中心の3語に置き、評価を過程評価へ移し、UEFA課程の段階間に最低1か月のクラブ実習を全員に義務化した形を置く（トルコ語資料、11巡目深掘り） |
+| [turkey-entry-needs-a-playing-record.md](turkey-entry-needs-a-playing-record.md) | UEFA Cの入口は「選手登録の履歴」が門になっている | アマチュア3季／プロ1季の選手登録が入学条件で、旧TFF Cの読み替えは進級時のみ必須（トルコ語資料、15巡目034） |
 | [turkey-committee-before-strategy.md](turkey-committee-before-strategy.md) | 戦略の前に、委員会とディレクター職を初めて作る | TFFは史上初の女子委員会とディレクター職・女性理事を戦略に先行させ、学校プロジェクトは省庁協定で16県50万人へ届ける形を置く（トルコ語資料、12巡目） |
 | [serbia-renewal-seminar-or-no-permit.md](serbia-renewal-seminar-or-no-permit.md) | 更新セミナーに出なければ、来季の労働許可は出ない | FSSの更新は地域センターの2日間セミナーへの出席が条件で、未更新では翌シーズンの労働許可が出ず、費用は段別（A30,000／B15,000／C10,000ディナール）、アマチュア水準は地域センターへ委譲する形を置く（セルビア語資料、11巡目深掘り） |
 | [serbia-development-on-and-off-pitch.md](serbia-development-on-and-off-pitch.md) | 育成は、ピッチの外の教育まで含めて1つ | ヴォイヴォディナ州連盟の教育的アプローチは栄養・睡眠・回復の教育と指導者・保護者の教育を合同練習と束ね、FSS戦略は芝と更衣室の最低条件を定める形を置く（セルビア語資料、12巡目） |
