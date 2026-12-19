@@ -998,6 +998,7 @@
 | [madagascar-school-intelligence-feeds-game.md](madagascar-school-intelligence-feeds-game.md) | 学校の知性が、ゲームの知性を養う | カリオンのTDSにおける教育の doctrine（学業のまじめさが選考基準、退所後の追跡の約束、約200セッション・37試合の量を理解の手段とする考え方）を置く（フランス語資料、9巡目深掘り） |
 | [mexico-legacy-not-in-stadiums.md](mexico-legacy-not-in-stadiums.md) | 遺産は、スタジアムに残らない | W杯2026の遺産を育成の網と定義して大統領の前で正式化した全国計画（1本の育成の道の公表、プロ構造の実数＝290の下部クラブ・育成選手15,900人超・723アカデミー、経済的離脱への奨学金）を置く（スペイン語資料、9巡目深掘り） |
 | [honduras-many-doors-tailored-goals.md](honduras-many-doors-tailored-goals.md) | 入口は、ひとつにしない | ホンジュラスのTDSの設計＝発掘の入口の複数化（発掘会・親善試合への招待・クラブ訪問・テスト招待）、11センターごとのオーダーメイド目標、U-13/U-11への年齢拡大と近隣TDSとの三角大会を置く（スペイン語資料、9巡目深掘り） |
+| [honduras-a-licence-ends-with-a-thesis.md](honduras-a-licence-ends-with-a-thesis.md) | A級の最後の関門は、論文を書いて公開で弁論すること | ライセンスを修了証から知識を生む能力の証明へ格上げする（スペイン語資料、15巡目097） |
 | [dominican-republic-776-to-288.md](dominican-republic-776-to-288.md) | 776人から、288人へ | 地域才能センター（CRT-RD）の漏斗の実数（全国8回の発掘会で776人を観察し288人を選抜、第2のフィルターと継続観察へ）と「競争でなく発達」の宣言、透明性への公開の要求を置く（スペイン語資料、9巡目深掘り） |
 | [venezuela-minutes-are-the-metric.md](venezuela-minutes-are-the-metric.md) | 377万分を、数える | 連盟のジュニアリーグ（27クラブ・6カテゴリU-15〜U-21、2,200試合超）が出場時間（グループ段階で約377万7千分、5,243人）を育成の物差しとして公表し、頂点に大陸選手権の切符を置く設計を置く（スペイン語資料、9巡目深掘り） |
 | [peru-route-ends-international.md](peru-route-ends-international.md) | 終点は、国際大会である | 地域スカウティングの道（内陸部3,000人超）が国際スーパー杯U-14を終点に持つ設計と、「捕らえて、濾して、クラブに晒す」という発掘の動詞、隣国ボリビアのアカデミーの参加を置く（スペイン語資料、9巡目深掘り） |
