@@ -1115,6 +1115,7 @@
 | [brazil-licensing-rises-gradually.md](brazil-licensing-rises-gradually.md) | ライセンスは、毎年少しずつ上がる規則の冊子である | パウリスタ女子のライセンシングは推奨→要求の格上げを年度ごとに進め、専門職配置や全試合VARを階段の上に置き、参加数を絞っても外れたクラブへの支援は続けると明言する（ポルトガル語資料、12巡目） |
 | [brazil-federation-funds-state-tournaments.md](brazil-federation-funds-state-tournaments.md) | 連盟が買うのは、州大会である | CBFは27州連盟の女子育成大会（U-15・U-17、U-20追加）に資金を出し優勝に全国枠を結びつけ、混合サッカーと年齢特例を規則化。試合数は5年で398→712（ポルトガル語資料、13巡目） |
 | [argentina-atfa-three-year-career.md](argentina-atfa-three-year-career.md) | ライセンスは、3年間の学位課程の中に段ごとに埋め込む | ATFAの監督課程は3年間の中にC（120時間）／B（180時間）／A（240時間）／PRO（300時間）を段ごとに埋め込み、各段が中間修了証として独立し指導可能範囲が広がる形を置く（スペイン語資料、11巡目深掘り） |
+| [argentina-numbered-official-schools.md](argentina-numbered-official-schools.md) | 指導者学校は「番号つき認定校」の網で届ける | ATFA課程の実施は登録番号つき公式学校（国立大学が238号）＋連盟直営バーチャルキャンパスの二重構造、在住者割引とUSD価格（スペイン語資料、15巡目009） |
 | [argentina-inverted-pyramid-staggered.md](argentina-inverted-pyramid-staggered.md) | 土台がない国は、上から段階的に作る | AFAはプロ化から始め、年代別チーム設置とプロ契約数の義務を年次とディビジョンの時間差つきで降ろす「逆ピラミッド」を採り、最下層のU-12大会には全員の出場時間保証を埋め込む（スペイン語資料、12巡目） |
 | [argentina-u12-on-weekdays.md](argentina-u12-on-weekdays.md) | 公式のU-12を、平日に開く | AFAは女子U-12の公式定期選手権（11クラブ・11節）を新設し、試合は学校両立と週末のピッチ不足回避のため月曜・火曜のみ。教育省との協定で体育導入と学業修了も進める（スペイン語資料、13巡目） |
 | [belgium-initiator-uefa-c-at-clubs.md](belgium-initiator-uefa-c-at-clubs.md) | 最初の資格は、クラブのグラウンドで取る | Initiator/UEFA C（全60.5時間・13回夜間・4モジュール）は連盟施設でなく地元クラブを会場に開かれ、実習10時間は自分の選んだクラブでポートフォリオ評価とする形を置く（オランダ語資料、11巡目深掘り） |
