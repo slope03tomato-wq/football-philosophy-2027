@@ -3014,3 +3014,4 @@
 | 20巡目 | 深掘り4 | オーストリア（ドイツ語） | 新規 | austria-recognition-ends-in-a-placement |
 | 20巡目 | 深掘り4 | スイス（ドイツ語） | 新規 | switzerland-equivalence-is-priced-by-distance |
 | 20巡目 | 深掘り4 | カナダ（英語） | 新規 | canada-recognition-expires-by-design |
+| 20巡目 | 深掘り4 | クロアチア（クロアチア語） | 新規 | croatia-recognition-belongs-to-the-state |
