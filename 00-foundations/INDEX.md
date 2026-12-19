@@ -1331,6 +1331,7 @@
 | [hungary-credits-fall-on-the-less-qualified.md](hungary-credits-fall-on-the-less-qualified.md) | 国家の研修クレジットは「学歴が低いほど多く集める」設計 | METの競技横断クレジット制で中等資格は年60・高等資格は年40、未達は国家支援から除外（ハンガリー語資料、15巡目032） |
 | [hungary-obliged-junior-womens-teams.md](hungary-obliged-junior-womens-teams.md) | 女子チームは、男子クラブへの義務で作る | MLSZは男子1・2部クラブにU-16／U-19女子チームを義務づけ、学校プログラムでは各学校に有資格教師2人を残す形を置く（ハンガリー語資料、12巡目） |
 | [greece-renewal-schools-online-15-hours.md](greece-renewal-schools-online-15-hours.md) | 更新は、15時間のオンライン学校で回す | EPOの更新は活動の積み上げでなく連盟が開く15時間のオンライン更新学校の修了が単位で、登録は本人が連盟へ直接、新身分証は地域協会へ配送、対象は失効者とProから段階分けする形を置く（ギリシャ語資料、11巡目深掘り） |
+| [greece-three-doctors-and-a-regrade.md](greece-three-doctors-and-a-regrade.md) | 入学には精神科を含む3科の診断書、試験には有料の再採点請求がある | 内科・心臓科・精神科の2か月以内の証明と、100ユーロで請求できる3人委員会の再採点（ギリシャ語資料、15巡目033） |
 | [greece-first-u15-championship.md](greece-first-u15-championship.md) | 戦略の要石は、初のU-15全国選手権 | EPOはFIFAの支援で女子戦略を立ち上げ、要石として史上初のU-15女子全国選手権（FIFA Forward資金）を創設した形を置く（ギリシャ語資料、12巡目） |
 | [turkey-reality-based-candidate-centred.md](turkey-reality-based-candidate-centred.md) | 現実基盤・流れるゲーム・候補者中心 | TFFの2020年刷新が全プログラムの原則を現実基盤・流れるゲーム・候補者中心の3語に置き、評価を過程評価へ移し、UEFA課程の段階間に最低1か月のクラブ実習を全員に義務化した形を置く（トルコ語資料、11巡目深掘り） |
 | [turkey-committee-before-strategy.md](turkey-committee-before-strategy.md) | 戦略の前に、委員会とディレクター職を初めて作る | TFFは史上初の女子委員会とディレクター職・女性理事を戦略に先行させ、学校プロジェクトは省庁協定で16県50万人へ届ける形を置く（トルコ語資料、12巡目） |
