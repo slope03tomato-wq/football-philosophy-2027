@@ -2860,3 +2860,4 @@
 | 2026-12-19 | 058 マレーシア（14巡目） | 00-foundations/malaysia-women-teachers-run-the-centre.md | マレー語資料: 教えるのは、女性の先生たち |
 | 2026-12-19 | 059 シンガポール（14巡目） | 00-foundations/singapore-coaches-go-for-a-season.md | 英語資料: 指導者は、1シーズン送り出す |
 | 2026-12-19 | 060 タイ（14巡目） | 00-foundations/thailand-licence-paid-by-the-sponsor.md | タイ語資料: ライセンスの学費は、スポンサーが払う |
+| 2026-12-19 | 061 ベトナム（14巡目） | 00-foundations/vietnam-licence-expires-in-three-years.md | ベトナム語資料: ライセンスには、3年の賞味期限がある |
