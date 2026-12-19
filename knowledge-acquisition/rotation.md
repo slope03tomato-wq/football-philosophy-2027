@@ -2898,3 +2898,4 @@
 | 2026-12-19 | 095 パラグアイ（14巡目） | 00-foundations/paraguay-licence-day-1800-coaches.md | スペイン語資料（グアラニー語資料は未確認）: ライセンスは、1,800人の研修日に宿る |
 | 2026-12-19 | 096 ジャマイカ／カリブ英語圏（14巡目） | 00-foundations/jamaica-every-primary-coach-licensed.md | 英語資料: 小学校の指導者は、全員ライセンスを |
 | 2026-12-19 | 097 ハイチ（14巡目） | 00-foundations/haiti-diploma-before-the-licence.md | フランス語資料: ライセンスの前に、連盟ディプロマを |
+| 2026-12-19 | 098 グリーンランド（14巡目） | 00-foundations/greenland-borrow-a-ladder.md | デンマーク語資料: 制度の外で、梯子を借りる。14巡目完走 |
