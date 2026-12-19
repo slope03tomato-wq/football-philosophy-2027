@@ -50,6 +50,7 @@
 | [austria-development-concept.md](austria-development-concept.md) | 育成コンセプト（オーストリア）。10〜14歳の4プロファイルブロックとLAZ | 1 |
 | [austria-way.md](austria-way.md) | オーストリアの道。子ども→LAZ→アカデミーの一本道とProject12 | 1 |
 | [coach-education-austria.md](coach-education-austria.md) | 指導者教育（オーストリア）。量より質、ユース実践年の義務 | 1 |
+| [austria-diploma-is-not-the-licence.md](austria-diploma-is-not-the-licence.md) | ディプロマと「指導許可」は別物である | ÖFBは修了証と指導許可（トレーナーカード）を分離、入口は福祉専用犯罪証明など書類の鮮度で担保（ドイツ語資料、15巡目016） |
 | [switzerland-childrens-football.md](switzerland-childrens-football.md) | 子どものサッカー（スイス）。3L＝笑う・学ぶ・成し遂げる | 1 |
 | [footeco-switzerland.md](footeco-switzerland.md) | Footeco（スイス）。FE-12/13/14、リードクラブと地元クラブの二重環境 | 1 |
 | [coach-education-switzerland.md](coach-education-switzerland.md) | 指導者教育（スイス）。SFVとユーゲント+スポーツの二重構造 | 1 |
