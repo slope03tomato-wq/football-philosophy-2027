@@ -1366,6 +1366,7 @@
 | [estonia-first-fitness-b-at-home.md](estonia-first-fitness-b-at-home.md) | UEFAフィットネスBを初めて自国開催する | 専門課程の自国初開催は、知識を国内に残すための講師構成で設計する（エストニア語資料、15巡目047） |
 | [estonia-imports-norway-course.md](estonia-imports-norway-course.md) | 実績ある課程は、作らずに輸入する | EJLはNFFが20年以上実施してきた女性専用グラスルーツ指導者課程を輸入し、覚書で長期協力の第一歩に位置づける形を置く（エストニア語資料、12巡目） |
 | [finland-age-phase-before-uefa-c.md](finland-age-phase-before-uefa-c.md) | UEFA Cの前に年代フェーズがある | Palloliittoは入口とCの間に年代フェーズ教育を置き、養成をライセンス教育と継続学習の2本立てとし、玄関はカタログとe-Akatemiaへ一本化、Cは最大600ユーロ・クラブ主催は通常無料（フィンランド語資料、11巡目深掘り） |
+| [finland-experience-card-in-every-rung.md](finland-experience-card-in-every-rung.md) | 入口課程には「経験カード」が埋め込まれている | 自クラブでの実践15〜20時間の記録とチューター伴走が課程の一部になる（フィンランド語資料、15巡目048） |
 | [finland-supersankaripolku-starting-phase.md](finland-supersankaripolku-starting-phase.md) | 始める段階そのものを設計する | PalloliittoのSupersankaripolkuは少女の開始段階を開始の質・継続率・練習モニタリングで設計し、パイロットクラブに女性指導者の増加を約束させる形を置く（フィンランド語資料、12巡目） |
 | [iceland-c-in-two-weekends-flipped.md](iceland-c-in-two-weekends-flipped.md) | Cは2つの週末で取る | KSÍ C（UEFA C）はC1とC2の2週末に分割しC1は誰でも参加可、講義は1週間前に配信して対面は議論と実技に使い100%出席が必須、英語実施回も定期的に置く（アイスランド語資料、11巡目深掘り） |
 | [iceland-equality-as-standard.md](iceland-equality-as-standard.md) | 平等は、練習回数の差が新聞の見出しになる状態 | KSÍは女子戦略の現状報告で非選手役割の女性を優先事項に置き、練習回数の平等を運用の標準とする形を置く（アイスランド語資料、12巡目） |
