@@ -3004,3 +3004,4 @@
 | 20巡目 | 深掘り2 | 日本（日本語） | 新規 | japan-uefa-recognition-opens-at-the-top |
 | 20巡目 | 深掘り2 | イングランド（英語） | 新規 | england-outside-qualifications-downgraded |
 | 20巡目 | 深掘り2 | アメリカ（英語） | 新規 | usa-foreign-licence-is-an-entry-ticket |
+| 20巡目 | 深掘り2 | オーストラリア（英語） | 新規 | australia-uefa-recognition-with-conditions |
