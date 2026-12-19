@@ -100,6 +100,7 @@
 | [ukraine-development-centre.md](ukraine-development-centre.md) | 発展センターと地域セミナー（ウクライナ）。方法論の持ち帰りと普及 | 1 |
 | [ukraine-bring-it-back-and-teach.md](ukraine-bring-it-back-and-teach.md) | 海外研修は持ち帰って教えるまでが仕事（ウクライナ14巡目）。シティ研修と国内伝播 | 1 |
 | [russia-football-in-school.md](russia-football-in-school.md) | 学校のサッカー（ロシア）。5要素モデルと教員の指導者化 | 1 |
+| [russia-pay-follows-results.md](russia-pay-follows-results.md) | 給料が結果に連動する限り（ロシア14巡目）。方法論と給与基準の二正面 | 1 |
 | [lithuania-certification-ecosystem.md](lithuania-certification-ecosystem.md) | 6方向1システム（リトアニア）。認証・モバイルアカデミー・指導者教育 | 1 |
 | [lithuania-auri-dohm.md](lithuania-auri-dohm.md) | Auri-Dohm方法論（リトアニア）。デンマーク生まれの方法論の大学導入 | 1 |
 | [latvia-centralised-academy.md](latvia-centralised-academy.md) | 集中アカデミー（ラトビア）。平日アカデミー・週末クラブの二重所属 | 1 |
