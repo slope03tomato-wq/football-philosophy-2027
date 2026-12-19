@@ -2936,3 +2936,4 @@
 | 15巡目035 | セルビア（セルビア語） | serbia-renewal-becomes-points | 更新制度の移行案は、施行前に「提案である」と明記してストックする |
 | 15巡目036 | ボスニア・ヘルツェゴビナ（ボスニア語） | bosnia-education-follows-the-season | 教育の暦を競技の暦に合わせ、定員の全体像を公開する国がある |
 | 15巡目037 | モンテネグロ（モンテネグロ語） | montenegro-scope-written-role-by-role | 資格の適用範囲は、役職表として公開されて初めて現場の判断材料になる |
+| 15巡目038 | 北マケドニア（マケドニア語） | north-macedonia-documents-after-acceptance | 手続きの負担を合格後に寄せると、入口の障壁は下がる |

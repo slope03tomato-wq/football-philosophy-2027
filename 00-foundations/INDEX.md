@@ -1346,6 +1346,7 @@
 | [montenegro-scope-written-role-by-role.md](montenegro-scope-written-role-by-role.md) | Cライセンスで「監督になれるのは最年少年代だけ」と規則に書いてある | 役職単位の適用範囲表で、UEFA Cの監督は最年少2年代のみ・国内Cはアシスタント専用と明記（モンテネグロ語資料、15巡目037） |
 | [montenegro-development-league-rules.md](montenegro-development-league-rules.md) | 発達リーグのルールは、教育のために書き換える | FSCG開発リーグはオフサイドなし・GK配球の指定・失敗の再実施と説明・晩熟選手の例外を規則に埋め込み、6〜9歳には女子だけのリーグを置く形を置く（モンテネグロ語資料、12巡目） |
 | [north-macedonia-forum-split-by-licence-online-double.md](north-macedonia-forum-split-by-licence-online-double.md) | 更新フォーラムは、ライセンス別に日を分ける | FFMの継続教育フォーラムは段別に日を分け外国人講師を置き、国内者は対面義務・国外者は同時刻Zoom義務でオンライン参加費は対面より高い（Proは2倍）形を置く（マケドニア語資料、11巡目深掘り） |
+| [north-macedonia-documents-after-acceptance.md](north-macedonia-documents-after-acceptance.md) | 申込は2段階で、書類とお金は「合格してから」 | オンライン申込→合格後に書類と支払い。年齢門はC19歳／B21歳／A25歳、選手歴は全段必須（マケドニア語資料、15巡目038） |
 | [north-macedonia-ten-festivals.md](north-macedonia-ten-festivals.md) | 入口は、全国を回る10回のフェスティバル | FFMはFIFA支援で8〜12歳の少女フェスティバルを2年で全国10回巡回させ、地元クラブを同席させ、23クラブ全てへ用具を寄付する形を置く（マケドニア語資料、12巡目） |
 | [bulgaria-licence-is-a-scope-table.md](bulgaria-licence-is-a-scope-table.md) | 資格は「就けるポストの表」でできている | BFS規程2025は段ごとに指導可能範囲を条文で切り（Bはエリートユース育成を除外、Aは2部監督まで）、国内BFS CとUEFA Cが併存し、プロは三者ライセンス契約（ブルガリア語資料、11巡目深掘り） |
 | [bulgaria-licensing-embeds-development.md](bulgaria-licensing-embeds-development.md) | 参加の条件に、育成を埋め込む | BFU女子ライセンス規則は少女チーム・発展プログラム・少女チーム指導者・子どもの保護を参加条件に埋め込み、連盟は約30人の指導者で年齢別の少女チームを支える形を置く（ブルガリア語資料、12巡目） |
