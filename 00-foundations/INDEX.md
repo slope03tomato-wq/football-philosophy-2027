@@ -1185,13 +1185,11 @@
 | [nigeria-courses-at-your-doorstep.md](nigeria-courses-at-your-doorstep.md) | 課程は、玄関先まで来る（ナイジェリア14巡目） | 1 |
 | [ghana-dna-has-not-arrived.md](ghana-dna-has-not-arrived.md) | 哲学は、届かなければ棚の中にある（ガーナ14巡目） | 1 |
 | [senegal-academies-do-the-national-teams-work.md](senegal-academies-do-the-national-teams-work.md) | 代表の仕事は、アカデミーが肩代わりする（セネガル14巡目） | 1 |
-| [rdc-200-academies-one-requirement.md](rdc-200-academies-one-requirement.md) | 200のアカデミーに、一つの要求水準を（コンゴ民主共和国14巡目） | 1 |
 | [angola-thirteen-years-one-method.md](angola-thirteen-years-one-method.md) | 13年、一つの方法（アンゴラ14巡目） | 1 |
 | [south-africa-five-instructors-per-region.md](south-africa-five-instructors-per-region.md) | 52の地域に、講師を最低5人（南アフリカ14巡目） | 1 |
 | [south-africa-57000-balls-and-a-lost-structure.md](south-africa-57000-balls-and-a-lost-structure.md) | 57,000個のボールと、失われた構造（南アフリカ現地言語圏14巡目） | 1 |
 | [cuba-seventeen-instructors-first.md](cuba-seventeen-instructors-first.md) | まず、教える人を17人（キューバ／カリブ14巡目） | 1 |
 | [colombia-regularise-dont-exclude.md](colombia-regularise-dont-exclude.md) | 排除でなく、正規化する（コロンビア／アンデス北部14巡目） | 1 |
-| [peru-knowledge-as-a-seed.md](peru-knowledge-as-a-seed.md) | 知識を、種として植える（ペルー／ボリビア圏14巡目） | 1 |
 | [uruguay-night-school-at-the-complex.md](uruguay-night-school-at-the-complex.md) | 代表の施設で、夜に学ぶ（ウルグアイ／チリ圏14巡目） | 1 |
 | [jamaica-every-primary-coach-licensed.md](jamaica-every-primary-coach-licensed.md) | 小学校の指導者は、全員ライセンスを（ジャマイカ／カリブ英語圏14巡目） | 1 |
 | [spain-same-licence-different-price.md](spain-same-licence-different-price.md) | ライセンスは同じ、価格が違う（スペイン15巡目） | 1 |

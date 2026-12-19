@@ -2882,7 +2882,7 @@
 | 2026-12-19 | 080 ガーナ（14巡目） | 00-foundations/ghana-dna-has-not-arrived.md | 英語資料: 哲学は、届かなければ棚の中にある（競合する見解を併記） |
 | 2026-12-19 | 081 カメルーン（14巡目） | 00-foundations/cameroon-three-thousand-by-2030.md（既存ノートへ統合） | フランス語資料（FECAFOOT公式）: 2030年までに、指導者3,000人 |
 | 2026-12-19 | 082 セネガル（14巡目） | 00-foundations/senegal-academies-do-the-national-teams-work.md | フランス語資料: 代表の仕事は、アカデミーが肩代わりする |
-| 2026-12-19 | 083 コンゴ民主共和国（14巡目） | 00-foundations/rdc-200-academies-one-requirement.md | フランス語資料: 200のアカデミーに、一つの要求水準を |
+| 2026-12-19 | 083 コンゴ民主共和国（14巡目） | 00-foundations/drc-monaco-method-and-first-qualification.md（既存ノートへ統合・アカデミー200超の実数を追記） | フランス語資料: 200のアカデミーに、一つの要求水準を |
 | 2026-12-19 | 084 アンゴラ（14巡目） | 00-foundations/angola-thirteen-years-one-method.md | ポルトガル語で検索、実質資料はスペイン語（Diario Global、AFAの13年）: 13年、一つの方法 |
 | 2026-12-19 | 085 モザンビーク（14巡目） | 00-foundations/mozambique-girls-go-first.md（既存ノートへ統合・批判の併記を追記） | ポルトガル語資料: アカデミーは、女子から始める（批判の併記あり） |
 | 2026-12-19 | 086 南アフリカ（14巡目） | 00-foundations/south-africa-five-instructors-per-region.md | 英語資料: 52の地域に、講師を最低5人 |
@@ -2893,7 +2893,7 @@
 | 2026-12-19 | 090 中央アメリカ（14巡目） | 00-foundations/costa-rica-renewal-hours-online.md（既存ノートへ統合・専門化課程を追記） | スペイン語資料（コスタリカ中心）: 更新は、時間でオンラインに |
 | 2026-12-19 | 091 カリブ（14巡目） | 00-foundations/cuba-seventeen-instructors-first.md | スペイン語資料（キューバ中心）: まず、教える人を17人 |
 | 2026-12-19 | 092 アンデス北部（14巡目） | 00-foundations/colombia-regularise-dont-exclude.md | スペイン語資料（コロンビア中心）: 排除でなく、正規化する |
-| 2026-12-19 | 093 ペルー／ボリビア（14巡目） | 00-foundations/peru-knowledge-as-a-seed.md | スペイン語資料（ペルー中心）: 知識を、種として植える |
+| 2026-12-19 | 093 ペルー／ボリビア（14巡目） | 00-foundations/peru-diploma-is-not-license.md（既存ノートへ統合・講師の自国民化を追記） | スペイン語資料（ペルー中心）: 知識を、種として植える |
 | 2026-12-19 | 094 チリ／ウルグアイ（14巡目） | 00-foundations/uruguay-night-school-at-the-complex.md | スペイン語資料（ウルグアイ中心）: 代表の施設で、夜に学ぶ |
 | 2026-12-19 | 095 パラグアイ（14巡目） | 00-foundations/paraguay-season-enablement-day.md（既存ノートへ統合・最新回の規模を追記） | スペイン語資料（グアラニー語資料は未確認）: ライセンスは、1,800人の研修日に宿る |
 | 2026-12-19 | 096 ジャマイカ／カリブ英語圏（14巡目） | 00-foundations/jamaica-every-primary-coach-licensed.md | 英語資料: 小学校の指導者は、全員ライセンスを |
