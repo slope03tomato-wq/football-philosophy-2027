@@ -2891,3 +2891,4 @@
 | 2026-12-19 | 086 南アフリカ現地言語（14巡目） | 00-foundations/south-africa-57000-balls-and-a-lost-structure.md | ズールー語で検索、実質資料は英語（SAFA公式・国内論評）: 57,000個のボールと、失われた構造（競合する見解つき） |
 | 2026-12-19 | 089 メキシコ（14巡目） | 00-foundations/mexico-school-cup-to-a-million.md | スペイン語資料: 学校大会を、100万人の入口にする |
 | 2026-12-19 | 090 中央アメリカ（14巡目） | 00-foundations/costa-rica-renewal-by-hours-online.md | スペイン語資料（コスタリカ中心）: 更新は、時間でオンラインに |
+| 2026-12-19 | 091 カリブ（14巡目） | 00-foundations/cuba-seventeen-instructors-first.md | スペイン語資料（キューバ中心）: まず、教える人を17人 |
