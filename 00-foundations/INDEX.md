@@ -1236,6 +1236,7 @@
 | [iran-no-rungs-below.md](iran-no-rungs-below.md) | 土台がない、と監督が言う | U-17監督が下の年代と受け皿の不在を公言。連盟は州ごとの発掘拠点と100人のリストで応じ、13人がリーグへ進んだ（ペルシャ語資料、13巡目） |
 | [saudi-centres-in-two-layers.md](saudi-centres-in-two-layers.md) | 地域センターの上に、エリートセンターを重ねる | SAFFの地域センターは5季目で400人超を受け入れ年代別リーグを始動、その上に3都市のエリートセンターを重ねる2層構造（アラビア語資料、13巡目） |
 | [jordan-relaunch-the-centres-wider.md](jordan-relaunch-the-centres-wider.md) | センター網は、止めてから広げて再開する | アリ王子センターは三者協定で65拠点（女子専用8）へ再始動しAFC3つ星を取得。EmpowerHerで女子拠点を12へ拡大計画（アラビア語資料、13巡目） |
+| [jordan-women-coaches-in-phases.md](jordan-women-coaches-in-phases.md) | 女子センターの増設に合わせて女子指導者を段階で作る | Empower Herの段階制で拠点拡大と指導者供給のペースを合わせる（アラビア語資料、15巡目068） |
 | [egypt-one-cohort-one-team.md](egypt-one-cohort-one-team.md) | 代表は、一つの学年から作る | EFAは2011年生まれ単一学年の選抜を県トライアルから閉鎖合宿の3段で進め、女性指導者24人の育成を並行させる（アラビア語資料、13巡目） |
 | [morocco-professional-by-contract.md](morocco-professional-by-contract.md) | 目標契約で、プロ化を買う | FRMFは2020年の目標契約で2部のプロリーグと条件付きクラブ支援金を導入し、競技人口9万人と女性幹部1万人を掲げた（アラビア語資料、13巡目） |
 | [israel-girls-inside-the-boys-centres.md](israel-girls-inside-the-boys-centres.md) | 少女は、1学年下の男子と混ぜる | IFAは女子専用の並行構造を作らず、少女を男子の育成センターへ1学年下で統合し、全員を追跡リストに記録する（ヘブライ語資料、13巡目） |

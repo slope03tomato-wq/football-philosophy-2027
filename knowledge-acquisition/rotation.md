@@ -2954,3 +2954,4 @@
 | 15巡目064 | インド・ベンガル（ベンガル語） | india-bengal-coaches-have-a-federation | 公式制度の手前に指導者同士の組織を置くと、開催数と裾野が広がる |
 | 15巡目065 | バングラデシュ（ベンガル語） | bangladesh-instructors-start-on-probation | 教える人の質は課程でなく、現場の担当実績とフィードバックで担保する |
 | 15巡目067 | 湾岸アラブ（アラビア語） | saudi-c-in-twelve-cities-at-once | 標準化は中央の質でなく、同時展開の同一性と評価の較正で作る |
+| 15巡目068 | レバント・イラク（アラビア語） | jordan-women-coaches-in-phases | 拠点の増設ペースと指導者養成のペースを、段階制で合わせる |
