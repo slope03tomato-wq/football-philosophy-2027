@@ -1273,6 +1273,7 @@
 | [denmark-legende-fodboldtraening-playful-grips.md](denmark-legende-fodboldtraening-playful-grips.md) | 練習は、遊びの工夫で作る | DBUのLegende Fodboldtræningは通常練習へミッション・時間制限・得点条件・指導者の参加という小さな工夫を足し、Build, Test & Learnでクラブ実地試験から一般化する形を置く（デンマーク語資料、11巡目深掘り） |
 | [denmark-good-environment-six-advice.md](denmark-good-environment-six-advice.md) | 良い環境は、日常の配分で作る | DBUの4クラブ調査に基づく6つの助言は、心理的安全性を目標化し、練習時間・指導者・施設の配分で女子の優先を見える形にし、選手に実際の影響力を持たせることを環境の質の単位とする（デンマーク語資料、12巡目） |
 | [norway-grasrottreneren-four-age-parts.md](norway-grasrottreneren-four-age-parts.md) | 最初の資格は、担当する年代ごとに4つに割る | Grasrottrenerenは年代別4部分課程（15時間＋各20時間）に割り、単独では無期限・更新不要、4部完了でUEFA C（3年・更新16時間）、実技12時間は自チームで受講者3人以上と認定指導員と行う形を置く（ノルウェー語資料、11巡目深掘り） |
+| [norway-elearning-on-shared-sports-platform.md](norway-elearning-on-shared-sports-platform.md) | eラーニングは全競技共通の基盤に載る | NFF課程のeラーニングはNIF共通プラットフォーム＋スポーツ共通ID、クラブ内開催は非公開・クラブ後請求（ノルウェー語資料、15巡目014） |
 | [norway-bespoke-girls-model-quotas.md](norway-bespoke-girls-model-quotas.md) | 女子の育成モデルは、男子の写しにしない | NFFのKampplan 2026-2030は女子専用の育成モデルを新設し、思春期の継続を別枠の責任に置き、採用モデルでは指導者・役職の女性比率に期限つき数値目標を課す（ノルウェー語資料、12巡目） |
 | [sweden-uefa-c-homework-microgroups.md](sweden-uefa-c-homework-microgroups.md) | 試験はない。自分のチームの宿題と相互訪問で通す | SvFFのUEFA Cは課程日と自チームでの宿題の往復＋ミクログループ相互訪問で構成し終了試験はなく、SUPは推奨資格を試合形式に対応付ける形を置く（スウェーデン語資料、11巡目深掘り） |
 | [sweden-omtag-shared-video-evidence.md](sweden-omtag-shared-video-evidence.md) | 強豪国は、映像の共通証拠から作り直す | SvFFのomtagはパイロット4クラブの全試合撮影と連盟アナリストの集約で共通の証拠を作り、中央MFの前方性という位置別の課題を名指ししてから関係者の議論を始める（スウェーデン語資料、12巡目） |
