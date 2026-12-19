@@ -1720,3 +1720,4 @@
 | [training-wide-patterns-newcastle-u15-fifa.md](training-wide-patterns-newcastle-u15-fifa.md) | オーバーラップは内側へのドライブが作る | 保持者が内側へ鋭く運んで守備者を固定し、外側のオーバーラップのスペースを作る。2対1・3対2の波で人数差の局面を高頻度で経験させる（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-fullbacks-finish-france-fifa.md](training-fullbacks-finish-france-fifa.md) | SBからSBへのゴールを3点にする | 深い位置では我慢して相手を片側へ寄せ、反対側のフリーなSBへ走路へのパスで展開する。SB経由のゴールを3点とし、カウンタースイッチも混ぜる（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [training-buildup-options-mexico-u15-fifa.md](training-buildup-options-mexico-u15-fifa.md) | 動きの選択肢を先に渡す | 4-3-3のパスシークエンスで複数の動きのバリエーションを選択肢として渡し、圧力下で試してから11対11へ進む。構築の鍵は8番と10番に置く（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
+| [zimbabwe-licence-expires-unless-refreshed.md](zimbabwe-licence-expires-unless-refreshed.md) | ライセンスは発行の年の3年後まで、更新はリフレッシャー講習が条件 | CAF条約第32条の3年有効＋リフレッシャー修了で3年更新、講習が開かれなければ一斉失効になる（英語資料、16巡目087） |
