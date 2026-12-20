@@ -2970,6 +2970,7 @@
 | 15巡目069 | ナイル圏・エジプト（アラビア語） | egypt-demand-by-registration-supply-by-quota | 需要は登録の門で、供給は課程数の計画で、対にして作る |
 | 15巡目070 | マグリブ・モロッコ（アラビア語） | morocco-two-years-of-practice-between-licences | 進級の門は時間でなく、時間と実践の証明の両方で作る |
 | 15巡目071 | イスラエル（ヘブライ語） | israel-college-teaches-federation-examines | 実施の委任で供給を、試験の保持で質を、それぞれ別の手で持つ |
+| 15巡目072 | ウズベキスタン（ウズベク語） | 資料到達不可 | UFAのAFC C課程の入口条件（申込条件・必要書類）について、ウズベク語・ロシア語で検索したが連盟の一次資料に到達できず（国の資格審査＝11巡目ノート uzbekistan-attestation-every-five-years で扱い済みの範囲とは別の、C課程固有の門。到達できなかった記録であり、無いことの証明ではない） |
 | 15巡目079 | ナイジェリア（英語） | nigeria-state-institute-above-the-licence | 裾野の資格は裾野の制度が担い、強制は供給の後に置く |
 | 15巡目081 | コートジボワール（フランス語） | ivory-coast-bottom-out-top-back | 詰まった階段は、底と頂点の両端から開ける |
 | 15巡目084 | アンゴラ（ポルトガル語） | angola-gate-first-supply-follows | 強制は需要を作り、地方の声が供給の空白を教える |
