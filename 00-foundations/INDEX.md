@@ -1450,6 +1450,7 @@
 | [slovenia-cofinance-youth-leader.md](slovenia-cofinance-youth-leader.md) | 助成は、ユース責任者の雇用に結びつける | NZSの共同出資は3選抜以上（U17・U15必須）を持つクラブのユース責任者へ7,200ユーロ、他クラブには選抜ごとに1,000ユーロを基準つきで出す形を置く（スロベニア語資料、12巡目） |
 | [slovenia-cofinanced-coaches-three-years.md](slovenia-cofinanced-coaches-three-years.md) | 若年指導者を3年共同出資で雇う（スロベニア14巡目）。STMKと代表の55% | 1 |
 | [armenia-a-seven-modules-microgroups.md](armenia-a-seven-modules-microgroups.md) | Aは7モジュールとマイクログループで仕上げる | FFAのUEFA Aは7モジュール＋最終試験で、モジュール間に自分のチームでの中間実務をマイクログループで行い継続評価し、入学は有効なB＋B後11対11で最低1年の実務と実務課題を行えるチームの確保、受講料100万ドラム（アルメニア語資料、11巡目深掘り） |
+| [armenia-c-admission-is-an-exam.md](armenia-c-admission-is-an-exam.md) | UEFA Cの入口は選抜試験 | FFAのC課程は定員32人を理論・実技試験の上位で選抜し、同点時は職務経験・サッカー歴・専門教育で順位をつける（アルメニア語で検索・英語版公式発表で確認、15巡目052） |
 | [armenia-strategy-names-acceptance.md](armenia-strategy-names-acceptance.md) | 目標に「社会に受け入れられること」を入れる | FFA女子戦略2026-2030は発展・競争力と並んで社会的受容と平等な機会を主目標に明記し、大衆サッカーの発展を柱に置く形を置く（アルメニア語資料、12巡目） |
 | [azerbaijan-b-222-hours-sixteen-places.md](azerbaijan-b-222-hours-sixteen-places.md) | Bは222時間で、席は16だけ | AFFAのUEFA Bは4か月222時間（理論34%・実技66%、実技は自環境でも実施）、入学はC＋C後最低1年、選考テスト等の総合評価で上位16人のみ、受講料1,000 AZN（アゼルバイジャン語資料、11巡目深掘り） |
 | [azerbaijan-c-needs-a-real-team-logbook.md](azerbaijan-c-needs-a-real-team-logbook.md) | UEFA Cの修了には実チームのログブックが要る | 45日・モジュール間実習でU13までの実チームを指導し詳細記録を作成する（アゼルバイジャン語資料、15巡目053） |
