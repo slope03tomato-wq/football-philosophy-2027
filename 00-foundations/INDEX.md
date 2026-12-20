@@ -943,7 +943,7 @@
 | [switzerland-ticino-centre-comes-to-the-district.md](switzerland-ticino-centre-comes-to-the-district.md) | 地域に残したまま、頂点へ近づける | 州パートナーシップの第2層として、エリートクラブが地区クラブの中に衛星センターを置き（季節26回・各回約20人、エリート側の方法論）、選手を地域に残したまま段階的に近づけ、地元指導者の教育も目的に併記する形を置く（イタリア語資料、9巡目深掘り） |
 | [japan-lower-the-coachs-door.md](japan-lower-the-coachs-door.md) | 監督の入口を一段下げる | J3監督の資格がProからAジェネラル以上へ下がり、昇格の結果を出した者はJ2で指揮しながらProを取りに行ける、結果と並走する資格の設計を置く（日本語資料、9巡目深掘り） |
 | [japan-ladder-starts-at-fifteen.md](japan-ladder-starts-at-fifteen.md) | ライセンスの梯子は15歳から登れる | C・D・キッズリーダーは15歳から、18歳未満は登録料無料と教材免除、夜間コースとJSPO等級への対応づけ（日本語資料、15巡目020） |
-| [usa-certificates-are-not-licences.md](usa-certificates-are-not-licences.md) | 証明書とライセンスを分け直す | 連盟の指導者教育の見直し案（承認待ち）が、資格を証明書・ディプロマ・ライセンスに三分し、入口を試合形式別から年齢別へ移し、上位ライセンスに3年更新制と継続教育単位を結びつける設計を置く（英語資料、9巡目深掘り） |
+| [usa-certificates-are-not-licences.md](usa-certificates-are-not-licences.md) | 証明書とライセンスを分け直す | 連盟の指導者教育の見直しが、資格を証明書・ディプロマ・ライセンスに三分し、入口を試合形式別から年齢別へ移し、上位ライセンスに3年更新制と継続教育単位を結びつける設計を置く（英語資料、9巡目深掘り。16巡目021で追記: 入口とDの扱いは2027年1月開始の確定発表となり、更新が付くのはライセンスだけに残った。CPDクレジット数は確定発表に無く提示値のまま） |
 | [usa-d-licence-by-combination.md](usa-d-licence-by-combination.md) | Dライセンスの入口は「組み合わせ」で決まる | Grassrootsは形式別アラカルトだが、Dの前提は対面2（11v11必須）＋オンライン1の配分とチームへのアクセス（英語資料、15巡目021） |
 | [canada-grassroots-without-certification.md](canada-grassroots-without-certification.md) | 草の根には認定がない | 草の根の指導者教育は発達段階別の4講習（男女で年齢がずれる）で公式評価を持たず「認定指導者」と記されず、認定と3年ライセンスはCディプロマから始まる二層の設計を置く（英語資料、9巡目深掘り） |
 | [canada-first-step-reimbursed-locally.md](canada-first-step-reimbursed-locally.md) | 最初の一歩の費用は地域が払い戻す | 草の根講習は21〜31.5ドルをコミュニティ／地区が払い戻し、実習は地元協会が無料開催（英語資料、15巡目022） |

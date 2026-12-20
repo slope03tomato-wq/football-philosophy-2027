@@ -30,6 +30,14 @@ status: active
 - この国のユースサッカーの構造問題（前巡目までに記録した、支払い能力が入口を決める経済と、経路の分裂）から見れば、指導者教育の再設計は全体の一部にすぎないという見方がある。資格の体系を整えても、ライセンスの所持が義務でない環境では、到達はクラブとリーグの採用次第である
 - 形式別から年齢別への転換には、試合形式の知識（小さな形式の設計そのもの）が入口教育から薄れることへの懸念もありうる。年齢と発達段階を主軸にすることの利点と、形式の技術の継承は、両立の設計が問われる
 
+## 追記（16巡目、2026-12-20）: 提案から確定発表へ ― 更新が要る資格の範囲は入口から外れた
+
+2026年11〜12月に、U.S. Soccerは2027年1月1日開始の新経路を「提案」ではなく実施事項として発表した（州協会Ohio Soccer Associationの発表は2026年12月16日公開、連盟公式ヘルプのFAQも同じ内容で公開済み）。確定した範囲と、まだ確定していない範囲は分けて扱う。
+
+- **確定した範囲（入口とDの扱い）**: Grassrootsは年齢別のPlayer Development Courses（U6/U8、U10/U12、U14/U16、オンライン約1時間＋対面約3時間）へ置き換わり、修了で得るのはライセンスでなくPlayer Development Certificateである。再設計されたD課程（約1か月・40時間超、対面2週末）は、修了でライセンスでなく**ディプロマ**を与える。つまり更新・維持の義務が付く「ライセンス」は上位（C以降の枠組み）だけに残り、入口とDは更新の対象から外れた。更新制度の設計は、単位の量だけでなく「どの資格に期限を付けるか」の範囲決めでもあることが、確定版で明確になった
+- **移行の確定条件**: 2027年1月1日時点で旧D課程の受講資格を満たしていた者は2031年12月31日まで新D課程へ入れる（5年の移行期間）。旧資格ごとの追加要件（対面Grassroots保持者はオンライン3モジュール追加、オンラインのみ・F保持者は対面1回も追加、E保持者はオンライン3モジュール追加）も表で確定した。既存のDライセンスと新しいDディプロマは、移行期間後もC課程への入口として認められる。在籍中のGrassrootsは2026年12月31日までに修了する必要がある
+- **まだ確定していない範囲（更新の量）**: 確定発表（Ohio、Missouri、連盟FAQ）は、3年周期のCPDクレジット数（C/B 15、A 20、Pro 25）には触れていない。この数値は2026年10月の協議提示値のままであり、本ノート本文の数値は引き続き「改革案の提示値」として扱う。確定したのは更新の「範囲」で、更新の「量」は未確定のままである
+
 ## 関連ノート
 
 - [usa-ninety-percent-families-pay.md](usa-ninety-percent-families-pay.md)
@@ -41,4 +49,6 @@ status: active
 
 - アメリカ／英語。Cal North「U.S. Soccer Explores Potential Changes to Coaching Education」（2026年10月12日: 連盟の指導者教育部の会合で示された見直し案。年齢別の選手育成証明書への転換、D級の証明書化、証明書・ディプロマ・ライセンスの区別、3年の更新サイクル、2031年末までの移行措置、理事会承認待ちで確定ではない旨の明記）: https://www.calnorth.org/news/u.s.-soccer-explores-potential-changes-to-coaching-education 、取得日 2026-12-16。出典の別: 実践解説
 - アメリカ／英語。Oregon Youth Soccer「U.S. Soccer Coaching Education: What to Expect Beginning in 2027」（新しい資格枠組みの詳細: 各証明書の構成、D証明書の時間数、C級以上の継続教育単位＝C/B 15、A 20、プロ25）: https://www.oregonyouthsoccer.org/wp-content/uploads/sites/279/2026/10/2027-U.S.-Soccer-Coaching-Education.pdf 、取得日 2026-12-16。出典の別: 公式資料
-- ローテーション台帳 021 アメリカ（9巡目深掘り）
+- アメリカ／英語。Ohio Soccer Association「U.S. Soccer Announces Changes to Coaching Education Pathway for 2027」（2026年12月16日公開・同18日更新: 2027年1月1日開始の確定発表。年齢別Player Development CoursesはCertificateを授与、再設計D課程はライセンスでなくディプロマを授与、5年の移行期間と旧資格ごとの追加要件表、既存Dライセンスと新DディプロマのC入口としての継続認定、Grassroots修了期限2026年12月31日）: https://ohio-soccer.org/news/u-s-soccer-announces-changes-to-coaching-education-pathway-for-2027/ 、取得日 2026-12-20。出典の別: 公式資料（州協会による連盟発表）
+- アメリカ／英語。U.S. Soccer公式ヘルプ「Player Development and D Course」FAQ（2027年1月1日施行、年齢別3課程の構成、旧資格保持者ごとの移行条件、2031年12月31日までの旧受講資格の認定）: https://help.ussoccer.com/s/article/Player-Development-and-D-Course 、取得日 2026-12-20。出典の別: 公式資料（連盟）
+- ローテーション台帳 021 アメリカ（9巡目深掘り、16巡目で追記）
