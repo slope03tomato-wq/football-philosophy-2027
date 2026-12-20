@@ -1488,6 +1488,7 @@
 | [bangladesh-pool-system-security-deposit.md](bangladesh-pool-system-security-deposit.md) | 競争を保つために、選手を分けて配る | BFF女子リーグは選手をA・B・Cの3区分で分散させるプール方式と、新規クラブの200万タカ保証金（未払い時の立て替え原資）を置き、委員長は方式への留保を公言する形を置く（ベンガル語資料、12巡目） |
 | [iran-dual-ladder-points-gate.md](iran-dual-ladder-points-gate.md) | 階段は二重で、門は点数表 | 国内学位（D・国内C 85時間・国内B）とアジア学位（B 21日・A 28日・プロ段階制）が並走し、実施は州協会、選別は州教育委員会のポイント評価、AFC Aの門には英語必須と連盟のポイント評価、推薦状は待ち年数を2年→1年へ縮める（ペルシア語資料、11巡目深掘り） |
 | [iran-big-clubs-womens-derby.md](iran-big-clubs-womens-derby.md) | 大きなクラブを女子リーグへ連れてくる | FFIRI理事会がプレミアリーグクラブの女子・ユース保有を決議し、エステグラルとペルセポリスを女子リーグへ入れて女子ダービーを狙う形、女子担当副会長の4年戦略を置く（ペルシア語資料、12巡目） |
+| [iran-gate-is-a-playing-record-or-a-degree.md](iran-gate-is-a-playing-record-or-a-degree.md) | プロへの入口の門は「選手歴か、体育の学位か」 | 入口の段の申込にはプロのスポーツ歴か体育の学位のどちらかが必要で、アジアBでも州レベル以上のサッカー歴が条件に残る。案内間でCの門の説明が違う点は競合として併記（ペルシア語資料、15巡目066） | 1 |
 | [gulf-saudi-staff-licence-one-season.md](gulf-saudi-staff-licence-one-season.md) | ライセンスは1シーズンの就業許可 | 2026-27からの新枠組みはポスト別最低資格（ヘッドPro／アシスタントA／GK B／アナリスト専門資格）、有効期間1シーズン、MySAFF認定、サウジ人アシスタント必須と下位リーグの自国ヘッド義務でスタッフ編成を規程にし、供給はC課程12都市316人とPro課程24人の実地・課題制で回す（アラビア語資料、11巡目深掘り） |
 | [saudi-club-support-like-licensing.md](saudi-club-support-like-licensing.md) | クラブ支援を、ライセンスのように設計する | SAFFはライセンス式のクラブ支援プログラム（発展に応じて資金、56%のクラブがユースチーム設立）と6〜15歳対象の地域訓練センター6か所（1,800人登録）、給与・施設の平等の枠組みを置く（英語資料、12巡目） |
 | [jordan-from-student-to-issuer.md](jordan-from-student-to-issuer.md) | 受ける側から、出す側へ | AFCからA課程の開催・最終評価・証明書発行のライセンスを受け、講師陣は未取得国で教える大陸認定を取得。登録は電子プラットフォームへ寄せ、2026年12月には講師2人がFIFA Coach Educator Diplomaを取得（アラビア語資料、11巡目深掘り） |
