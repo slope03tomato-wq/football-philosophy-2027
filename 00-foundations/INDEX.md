@@ -169,6 +169,7 @@
 | [kenya-fkf-acakoro.md](kenya-fkf-acakoro.md) | 寄宿型ハイパフォーマンス（ケニア）。協会と民間アカデミーの覚書 | 1 |
 | [nigeria-coach-education-decentralisation.md](nigeria-coach-education-decentralisation.md) | コーチ教育の地方分散（ナイジェリア）。課程は玄関先に来る | 1 |
 | [nigeria-state-institute-above-the-licence.md](nigeria-state-institute-above-the-licence.md) | 連盟のライセンスの上に、国の研究所の承認が乗る | NISの基礎資格と課程承認で裾野と統制を担う二層構造（英語資料、15巡目079） |
+| [ghana-women-c-gate-is-a-scholarship.md](ghana-women-c-gate-is-a-scholarship.md) | C級の門は、奨学金で開ける | FIFA/GFAの女性専用CAF C（30人）はD保持の女性を対象に受講料を助成し、適格は「現に関わっていること」と「伝える意思」で書かれる（英語資料、15巡目080） |
 | [ghana-football-dna.md](ghana-football-dna.md) | ガーナ・フットボールDNA。哲学を地区のコーチ経由でU-13に埋め込む | 1 |
 | [cameroon-dtn.md](cameroon-dtn.md) | 国家技術局DTN（カメルーン）。規範と管理、3層の技術センター | 1 |
 | [senegal-diambars.md](senegal-diambars.md) | ディアンバール（セネガル）。サッカーと学校教育の完全な統合 | 1 |
