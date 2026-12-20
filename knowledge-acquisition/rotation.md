@@ -2954,6 +2954,7 @@
 | 15巡目053 | アゼルバイジャン（アゼルバイジャン語） | azerbaijan-c-needs-a-real-team-logbook | 入口を開く代わりに出口で厳しくする設計は、実習と記録を修了条件に埋め込む |
 | 15巡目054 | 韓国（韓国語） | korea-gk-c-starts-without-a-licence-gate | 専門線の入口は開け、上段で一般線と合流させる: GK Cには下位資格の門がなく（規程第12条は期間と評価のみ）、GK BでGK C＋AFC C＋経過1年＋指導経歴6か月が一括で課される。一般C級の入口（D取得6か月等）は既存ノートで扱い済みのため、専門線の入口を新規に扱った |
 | 15巡目055 | 中国（中国語） | china-campus-c-adds-school-scenes | 水準は下げず場面を足すことが、資格の通用性と現場適合を両立させる |
+| 15巡目056 | 台湾／香港（中国語） | taiwan-entry-starts-at-twenty | 台湾側の入口は20歳・高校卒業・専門訓練の3点ででき、外国籍は定員の1/10まで。香港側の入口（草根領袖: 18歳以上の香港居民・先着・100%出席・実習12時間＋登録で証書）は既存ノート hongkong-grassroots-leader と hong-kong-c-certificate-comes-after-practice で扱い済みの範囲と重なるため、新規は台湾側の入口を中心に作成し香港側は対照として併記した |
 | 15巡目057 | 香港（中国語） | hong-kong-c-certificate-comes-after-practice | 「合格」と「認定」の間に実践の期間を挟むと、証書の意味が現場の実績に変わる |
 | 15巡目060 | シンガポール（英語） | singapore-c-needs-a-mentor-signoff | 進級の門を課程の試験でなく申込前の現場とメンターの証明に置く |
 | 15巡目062 | フィリピン（フィリピノ語） | philippines-c-carries-four-values | 資格課程に自国の言葉の価値を埋め込むと、現場の裁量の共通言語になる |
