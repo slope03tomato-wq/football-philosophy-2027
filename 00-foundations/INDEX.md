@@ -189,6 +189,7 @@
 | [paraguay-cardif.md](paraguay-cardif.md) | CARDIF（パラグアイ）。全クラブの育成が連盟の屋根の下で | 1 |
 | [trinidad-ttfa-regional-hub.md](trinidad-ttfa-regional-hub.md) | 地域のハブ（トリニダード・トバゴ）。カリブ海初のプロライセンス | 1 |
 | [trinidad-cb-combined-for-long-serving-pros.md](trinidad-cb-combined-for-long-serving-pros.md) | 元プロには C と B を1本に束ねて渡す | 経験の換算を免除でなく圧縮で行い、基礎の抜けを作らない（英語資料、15巡目094） |
+| [paraguay-c-gate-is-age-and-safeguarding.md](paraguay-c-gate-is-age-and-safeguarding.md) | C級の門は学歴でなく、年齢と素行とセーフガーディングでできている | CONMEBOL条約2026年版第15条: Cは18歳・犯罪歴証明・セーフガーディング宣誓が門で、学歴（大学入学前教育）の門はB級で初めて現れる。APF固有の申込要項は未到達のため条約の門を記録（スペイン語資料、15巡目095・番号の国対応は推定） | 1 |
 | [haiti-camp-nou-safeguarding.md](haiti-camp-nou-safeguarding.md) | キャンプ・ヌー（ハイチ）。寄宿制アカデミーの光と影と再建 | 1 |
 | [greenland-kak-year-round.md](greenland-kak-year-round.md) | 一年中、全国で（グリーンランド）。通年化が最初の育成投資 | 1 |
 | [spain-dual-route-licensing.md](spain-dual-route-licensing.md) | 二つの道（スペイン深掘り）。連盟ルートと教育省ルート | 1 |
