@@ -2956,6 +2956,7 @@
 | 15巡目055 | 中国（中国語） | china-campus-c-adds-school-scenes | 水準は下げず場面を足すことが、資格の通用性と現場適合を両立させる |
 | 15巡目056 | 台湾／香港（中国語） | taiwan-entry-starts-at-twenty | 台湾側の入口は20歳・高校卒業・専門訓練の3点ででき、外国籍は定員の1/10まで。香港側の入口（草根領袖: 18歳以上の香港居民・先着・100%出席・実習12時間＋登録で証書）は既存ノート hongkong-grassroots-leader と hong-kong-c-certificate-comes-after-practice で扱い済みの範囲と重なるため、新規は台湾側の入口を中心に作成し香港側は対照として併記した |
 | 15巡目057 | 香港（中国語） | hong-kong-c-certificate-comes-after-practice | 「合格」と「認定」の間に実践の期間を挟むと、証書の意味が現場の実績に変わる |
+| 15巡目058 | マレーシア（マレー語） | malaysia-c-gate-is-also-the-body | Cの門は経歴だけでなく身体にも置かれる: FAセランゴールの申込条件はD修了に加え健康・フィットネス活動可・重い怪我なしを並べ、全セッション出席が合格評点に影響する |
 | 15巡目060 | シンガポール（英語） | singapore-c-needs-a-mentor-signoff | 進級の門を課程の試験でなく申込前の現場とメンターの証明に置く |
 | 15巡目062 | フィリピン（フィリピノ語） | philippines-c-carries-four-values | 資格課程に自国の言葉の価値を埋め込むと、現場の裁量の共通言語になる |
 | 15巡目063 | インド（ヒンディー語） | india-referees-in-the-coaching-classroom | 共通の土台の範囲だけ役割の壁を開き、専門分化の地点で閉じる |
