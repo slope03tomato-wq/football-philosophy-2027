@@ -1271,6 +1271,7 @@
 | [colombia-regularise-dont-exclude.md](colombia-regularise-dont-exclude.md) | 排除でなく、正規化する（コロンビア／アンデス北部14巡目） | 1 |
 | [uruguay-night-school-at-the-complex.md](uruguay-night-school-at-the-complex.md) | 代表の施設で、夜に学ぶ（ウルグアイ／チリ圏14巡目） | 1 |
 | [spain-same-licence-different-price.md](spain-same-licence-different-price.md) | ライセンスは同じ、価格が違う（スペイン15巡目） | 1 |
+| [spain-renewal-split-by-specialty.md](spain-renewal-split-by-specialty.md) | 更新の15時間は、専門ごとに割れる。研修は無料で、払うのは証明書だけ | 専門別の時間配分（サッカー10＋専門5か専門15）と無料研修＋発行25ユーロの設計。専門割合は出典で割れるため併記（スペイン語資料、16巡目001） |
 | [spain-recognition-for-coaches-going-abroad.md](spain-recognition-for-coaches-going-abroad.md) | 国外へ出る指導者には、資格でなく「能力の認定証」を別に発行する | RFEFのRoC（通達57号）は教育省ルートの資格者が国外で働く際にポートフォリオ＋面接で能力を認定しUEFA ROC認定証を出す。対象はB・A・Pro・フットサルB、認定証は3年有効で再評価に15時間（スペイン語資料、18巡目） |
 | [spain-veterans-merge-b-and-a.md](spain-veterans-merge-b-and-a.md) | ベテラン選手の道はBとAを1年に束ねる | RFEF国立学校のUEFA B&A。トップディビジョン7年の元プロは条約第29条でCと経験が免除され1シーズンでAへ。アンドラ連盟が同じ設計を借りて供給側に回る例も（スペイン語資料、20巡目深掘り8） |
 | [germany-junior-coach-at-school.md](germany-junior-coach-at-school.md) | 指導者は、15歳の生徒から（ドイツ15巡目） | 1 |
