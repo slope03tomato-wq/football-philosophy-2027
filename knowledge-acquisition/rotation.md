@@ -3013,6 +3013,7 @@
 | 16巡目014 | ノルウェー（ノルウェー語） | norway-parts-never-expire | 細切れに提供する学びは、細切れのまま保存できて初めて届く |
 | 16巡目015 | スウェーデン（スウェーデン語） | sweden-renewal-window-opens-late | 早く受けさせないことも、鮮度のための設計になる |
 | 16巡目016 | オーストリア（ドイツ語） | austria-cpd-counts-only-in-full | 厳しい数え方は、供給の冗長性とセットで初めて機能する |
+| 16巡目017 | スイス（ドイツ語） | 重複回避 | 更新の設計（主要ディプロマは2年ごとの研修、専門資格は3年ごと、未履行では状態が「weggefallen（失効）」に止まり研修1回で回復、2年超では試験・取得・更新の停止）は、同一の全国規程（Trainerreglement実施規定2026年版）のフランス語版で作成した11巡目深掘りノート switzerland-diploma-suspended-not-revoked で扱い済みのため、新規ノートは作らない（ドイツ語で検索し、SFV公式のドイツ語版「Ausführungsvorschriften zum Trainerreglement, Ausgabe 2026」で同一内容を確認した。全国一律の規程であり、ドイツ語圏固有の実施差は得られなかった） |
 | 16巡目020 | 日本（日本語） | japan-half-the-points-come-from-coaching | 更新制度は、学んだ量と現場にいる量の合計を測れる |
 | 16巡目022 | カナダ（英語） | canada-renewal-becomes-an-upgrade | 維持と移行は別の仕事であり、待たされる側への手当てが制度変更の成否を分ける |
 | 16巡目025 | スコットランド（英語） | scotland-climbing-also-maintains | 義務の重さは層の性質に合わせ、学びの形（横の更新か縦の進級か）は問わない |
