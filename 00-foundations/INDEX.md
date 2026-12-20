@@ -174,6 +174,7 @@
 | [cameroon-dtn.md](cameroon-dtn.md) | 国家技術局DTN（カメルーン）。規範と管理、3層の技術センター | 1 |
 | [senegal-diambars.md](senegal-diambars.md) | ディアンバール（セネガル）。サッカーと学校教育の完全な統合 | 1 |
 | [dr-congo-katumbi-academy.md](dr-congo-katumbi-academy.md) | カトゥンビ・アカデミー（コンゴ民主共和国）。技術テストまで裸足 | 1 |
+| [dr-congo-c-gate-is-a-dossier.md](dr-congo-c-gate-is-a-dossier.md) | C級の門は、手書きの申請書と200ドルでできている | FECOFA DTNの情報通知: 門は連盟ライセンス保持・国籍・200ドル（モジュール100ドル×2）で、書類7点と定員30人・年3期3都市。モジュール数は通知（2）と実施発表（3・120時間）で食い違い競合併記（フランス語資料、15巡目083） |
 | [mozambique-fmf-academies.md](mozambique-fmf-academies.md) | プロとして生きることを学ぶ（モザンビーク）。アカデミー認定と世代づくり | 1 |
 | [south-africa-vision-2022.md](south-africa-vision-2022.md) | ビジョン2022（南アフリカ）。コーチ対選手比とウブントゥの哲学 | 1 |
 | [south-africa-hpl-criteria.md](south-africa-hpl-criteria.md) | 発展が主導するリーグ（南アフリカ）。加盟基準と遅咲きへの機会 | 1 |
