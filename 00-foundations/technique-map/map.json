@@ -565,7 +565,9 @@
    "relations": [
     "control.body_orientation"
    ],
-   "sources": []
+   "sources": [
+    "Bilibili - 中国足协D级教练员培训笔记（2） https://www.bilibili.com/opus/733973816165793817"
+   ]
   },
   {
    "aliases": [],
@@ -2323,7 +2325,9 @@
    "relations": [
     "身体:スプリント"
    ],
-   "sources": []
+   "sources": [
+    "Hobbit Academy - Sesión de conducción para U5 a U10: Correr con el balón (Semana 2) https://hobbit.football/academy/es/sow-week-02-dribbling-running-with-ball"
+   ]
   },
   {
    "aliases": [],
@@ -2436,7 +2440,9 @@
    "relations": [
     "control.touch_mechanics.weight"
    ],
-   "sources": []
+   "sources": [
+    "Hobbit Academy - Sesión de conducción para U5 a U10: Correr con el balón (Semana 2) https://hobbit.football/academy/es/sow-week-02-dribbling-running-with-ball"
+   ]
   },
   {
    "aliases": [],
@@ -2741,7 +2747,9 @@
    "relations": [
     "control.surfaces.footedness.weak_foot"
    ],
-   "sources": []
+   "sources": [
+    "Comunidad de Madrid Educa2 Deportes con Balón（スペイン語指導教材: control/conducción/cobertura/finta/regate） https://www.educa2.madrid.org/web/maria.alonsocoello/home/-/book/deportes-con-balon"
+   ]
   },
   {
    "aliases": [
@@ -2782,14 +2790,16 @@
    "id": "control.shielding.post_up",
    "level": 3,
    "name_en": "Posting up",
-   "name_es": null,
+   "name_es": "cobertura de espaldas",
    "name_ja": "背負って収める",
    "parent": "control.shielding",
    "relations": [
     "control.body_orientation.closed.back_to_goal",
     "攻撃:ポストプレー"
    ],
-   "sources": []
+   "sources": [
+    "Comunidad de Madrid Educa2 Deportes con Balón（スペイン語指導教材: control/conducción/cobertura/finta/regate） https://www.educa2.madrid.org/web/maria.alonsocoello/home/-/book/deportes-con-balon"
+   ]
   },
   {
    "aliases": [],
@@ -2973,7 +2983,9 @@
    "relations": [
     "control.dribbling.feint.shot_fake"
    ],
-   "sources": []
+   "sources": [
+    "Bilibili - 中国足协D级教练员培训笔记（2） https://www.bilibili.com/opus/733973816165793817"
+   ]
   },
   {
    "aliases": [],
@@ -3044,7 +3056,9 @@
    "relations": [
     "control.surfaces.foot.sole.drag_back"
    ],
-   "sources": []
+   "sources": [
+    "Bilibili - 中国足协D级教练员培训笔记（2） https://www.bilibili.com/opus/733973816165793817"
+   ]
   },
   {
    "aliases": [
@@ -8154,7 +8168,9 @@
     "認知:肩越しの確認",
     "control.turning.receive_turn"
    ],
-   "sources": []
+   "sources": [
+    "FIFA Training Centre - Jonas Urias: Opening space on the counter-attack https://www.fifatrainingcentre.com/en/practice/elite-sessions/transition-to-attacking/opening-space-on-the-counter-attack.php"
+   ]
   },
   {
    "aliases": [],
@@ -8593,7 +8609,9 @@
    "relations": [
     "control.receiving.oriented.let_run"
    ],
-   "sources": []
+   "sources": [
+    "Comunidad de Madrid Educa2 Deportes con Balón（スペイン語指導教材: control/conducción/cobertura/finta/regate） https://www.educa2.madrid.org/web/maria.alonsocoello/home/-/book/deportes-con-balon"
+   ]
   },
   {
    "aliases": [
@@ -9013,7 +9031,9 @@
    "relations": [
     "攻撃:前進"
    ],
-   "sources": []
+   "sources": [
+    "FIFA Training Centre - Jonas Urias: Opening space on the counter-attack https://www.fifatrainingcentre.com/en/practice/elite-sessions/transition-to-attacking/opening-space-on-the-counter-attack.php"
+   ]
   },
   {
    "aliases": [],
@@ -9141,13 +9161,15 @@
    "id": "control.surfaces.body.shoulder",
    "level": 4,
    "name_en": "Shoulder and trunk control",
-   "name_es": null,
+   "name_es": "hombro",
    "name_ja": "肩・上体での処理",
    "parent": "control.surfaces.body",
    "relations": [
     "競技規則:ハンドとの境界"
    ],
-   "sources": []
+   "sources": [
+    "Comunidad de Madrid Educa2 Deportes con Balón（スペイン語指導教材: control/conducción/cobertura/finta/regate） https://www.educa2.madrid.org/web/maria.alonsocoello/home/-/book/deportes-con-balon"
+   ]
   },
   {
    "aliases": [],
@@ -9173,13 +9195,15 @@
    "id": "control.surfaces.foot.heel",
    "level": 4,
    "name_en": "Heel",
-   "name_es": null,
+   "name_es": "talón",
    "name_ja": "かかと",
    "parent": "control.surfaces.foot",
    "relations": [
     "control.dribbling.feint"
    ],
-   "sources": []
+   "sources": [
+    "Comunidad de Madrid Educa2 Deportes con Balón（スペイン語指導教材: control/conducción/cobertura/finta/regate） https://www.educa2.madrid.org/web/maria.alonsocoello/home/-/book/deportes-con-balon"
+   ]
   },
   {
    "aliases": [],
@@ -9258,13 +9282,15 @@
    "id": "control.surfaces.foot.toe",
    "level": 4,
    "name_en": "Toe",
-   "name_es": null,
+   "name_es": "puntera",
    "name_ja": "つま先",
    "parent": "control.surfaces.foot",
    "relations": [
     "control.dribbling.beat.knock_past"
    ],
-   "sources": []
+   "sources": [
+    "Comunidad de Madrid Educa2 Deportes con Balón（スペイン語指導教材: control/conducción/cobertura/finta/regate） https://www.educa2.madrid.org/web/maria.alonsocoello/home/-/book/deportes-con-balon"
+   ]
   },
   {
    "aliases": [],
