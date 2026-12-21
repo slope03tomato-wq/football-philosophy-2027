@@ -4,6 +4,9 @@ layer: 3
 category: principles
 tags: [passing, direction, positional-play]
 status: draft
+country: Spain
+language: es
+source_type: 指導者教育
 ---
 
 # ノートのタイトル
@@ -44,6 +47,6 @@ status: draft
 
 ## 参照
 
-情報源を、記事名・章名まで書く。収集で作ったノートは、国・言語・ページ名・URL・取得日と、出典の信頼度の別（公式資料／指導者教育／理論メディア／実践者記録／学術論文）も添える。出典が無い部分は「仮説」や「考察」と明示する。
+情報源を、記事名・章名まで書く。収集で作ったノートは、国・言語・ページ名・URL・取得日と、出典の信頼度の別（公式資料／指導者教育／理論メディア／実践者記録／学術論文）も添える。出典が無い部分は「仮説」や「考察」と明示する。国・言語・出典の信頼度の3つは、front matter の文脈キー（country／language／source_type）にも同じ値を転記する。
 
 - （例: スペイン／スペイン語、ページ名、URL、取得日）

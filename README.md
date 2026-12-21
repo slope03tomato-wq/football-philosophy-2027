@@ -43,7 +43,7 @@ AIへの参照手順と判断ルールは `AGENTS.md` にまとめています�
 ## ノートの書き方
 
 - 各ノートは **「原則 → 判断基準 → 実際のプレー例」** の3点セットで書く（雛形は `templates/note-template.md`）
-- 各ノートの先頭に YAML front matter（title／layer／category／tags／status）を付ける
+- 各ノートの先頭に YAML front matter（必須: title／layer／category／tags／status。任意の文脈キー: country／language／source_type）を付ける
 - 定義は一意に書き、出典を明記し、事実と解釈を分ける（詳しい決まりは `AGENTS.md`）
 
 ## 構造の決まり
