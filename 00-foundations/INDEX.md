@@ -1381,6 +1381,7 @@
 | [canada-fr-cep-provincial-certificate-roles.md](canada-fr-cep-provincial-certificate-roles.md) | 州の証明書は、役割に結ばれる | Soccer Québecの新証明書CEP（U11〜U14対象、25時間ハイブリッド、映像評価で認定）がCDCと競技構造の役割要件に結ばれ、あわせてCディプロマ前提条件の見直しで1人340ドルの費用引き下げが行われる形を置く（フランス語資料、11巡目深掘り） |
 | [canada-fr-women-only-c-cohorts.md](canada-fr-women-only-c-cohorts.md) | 女性だけのコホートでCディプロマを開く | AccELLEérerで4州協会が女性限定のCONCACAF Cを実施、課程でなく集団の構成を変える供給策（フランス語資料、15巡目023） |
 | [canada-fr-montreal-takes-over-pef.md](canada-fr-montreal-takes-over-pef.md) | 州の拠点は、男子プロクラブのアカデミーへ技術移管する | CFモントリオールがSoccer QuébecのPEF（15〜18歳）の技術部門を引き継ぎ、スポール・エチュードと可視化の3本柱で運ぶ形を置く（フランス語資料、12巡目） |
+| [canada-fr-annual-stage-validates-the-year.md](canada-fr-annual-stage-validates-the-year.md) | 更新は、年1回のステージで終える | Soccer Québecの維持は複数年のポイント銀行でなく年次ステージ制で、検証はウェビナー2＋実技1、2024年からは特定の他活動が実技として認定され選択肢が広がる（フランス語資料、16巡目023） |
 | [australia-coaching-no-longer-counts-cpd.md](australia-coaching-no-longer-counts-cpd.md) | 指導すること自体は、もう数えない | Football Australiaの2026年12月CPD改革で2027年から指導経験へのCPD付与が0時間となり、維持は承認活動のみ、連盟製オンライン最低5時間が段階的に義務化され、現場側の批判も併記される形を置く（英語資料、11巡目深掘り） |
 | [australia-uefa-recognition-with-conditions.md](australia-uefa-recognition-with-conditions.md) | 欧州への門は「A級相当」の扱いから、条件つき相互承認まで開いた | UEFAは長くFA／AFC ProをA級相当と扱い個別の能力認定が要ったが、2025年9月のUEFA–AFC協定でPro・A・GK Aが正式承認の対象に。条件は雇用オファー＋レベル経験3年（英語資料、20巡目） |
 | [australia-future-matildas-fill-the-void.md](australia-future-matildas-fill-the-void.md) | 経路の空白は、年齢でなく季節と卒業で開く | Future MatildasはNTC卒業（17歳）とリーグのオフシーズンで開く日常環境の空白へ、全日制の継ぎ目プログラムを差し込む形を置く（英語資料、12巡目） |
