@@ -3035,6 +3035,7 @@
 | 16巡目028 | 北アイルランド（英語） | 重複回避 | 再検証CPD15時間の内訳指定（15時間中10時間は自協会・外部5時間は証拠審査、通常の指導は算入外、入門級は無期限だが進級窓は6年）は既存ノート northern-ireland-ten-plus-five-and-no-expiry-level1 で扱い済みのため、新規ノートは作らない（英語で検索しIFA資料を確認した） |
 | 16巡目029 | ポーランド（ポーランド語） | 重複回避 | 通常委員会と臨時委員会で価格が変わる二重の更新路は既存ノート poland-two-commissions-renewal-price で扱い済みのため、新規ノートは作らない（ポーランド語で検索しMZPN／PZPN資料を確認した） |
 | 16巡目030 | チェコ（チェコ語） | 重複回避 | 上位級だけがクレジット制で更新する設計は既存ノート czechia-credit-licences-main-seminar-gate で扱い済みのため、新規ノートは作らない（チェコ語で検索しFAČR新規則を確認した） |
+| 16巡目031 | スロバキア（スロバキア語） | 重複回避 | 先延ばしが+5時間ずつ高くなる更新の設計は既存ノート slovakia-delay-costs-five-hours で扱い済みのため、新規ノートは作らない（スロバキア語で検索しSFZ資料を確認した） |
 | 17巡目012 | クロアチア（クロアチア語） | croatia-micro-qualification-bridges-the-old-titles（追記） | 同じ許可でも「年度ごと」と「3年＋20時間」で出典が割れるため、決着させず併記する |
 | 17巡目 | 045 | ベラルーシ（ロシア語） | 新規 | belarus-renewal-inside-the-conference |
 | 18巡目 | 001 | スペイン（スペイン語） | 新規 | spain-recognition-for-coaches-going-abroad |
