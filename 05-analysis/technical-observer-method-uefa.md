@@ -29,6 +29,7 @@ status: draft
 
 - [goal-kick-final-third-entry-uefa.md](goal-kick-final-third-entry-uefa.md)（この方式が生んだ物差しの1つ）
 - [counter-press-measurement.md](counter-press-measurement.md)（定義の幅を明示して測る別の例）
+- [プレスの上を越える](../01-phases/playing-over-the-press-uefa.md)（この方式によるテクニカルレポートが生んだ傾向分析の具体例。本文でも例として挙げる）
 
 ## 参照
 

@@ -31,6 +31,7 @@ status: draft
 
 - [守備への切り替わり](../../01-phases/transition-defence.md): 奪われた直後の守備の原則
 - [スライディングの損得](sliding-tackle.md): ゴール近くで止める手段ごとの代償
+- [レストディフェンスの構造](rest-defence-structure.md): ファウルで止めた間に戻る守備の人数と配置の組み立て
 
 ## 参照
 

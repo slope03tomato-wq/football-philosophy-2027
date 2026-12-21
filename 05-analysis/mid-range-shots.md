@@ -37,6 +37,8 @@ status: draft
 
 - [エリア内で打つかパスかの境界](shoot-or-pass-boundary.md): エリア内での打つ／パスの判断
 - [ダイレクトシュートとブロック](direct-shots-and-blocks.md): エリア外のシュートが当たる理由
+- [パスの方向](../02-principles/passing/direction.md): 本ノートの比べる相手である横パスの、目的を添える原則
+- [ファイナルサード](../01-phases/final-third.md): エリア内のシュートが生まれる局面と供給の表し方（比較対象の置き場）
 
 ## 参照
 

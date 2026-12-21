@@ -31,6 +31,7 @@ status: draft
 
 - [コーナーキックの守備](corner-defending.md): 受ける側のゾーンとマークの併用
 - [ショートコーナー](short-corners.md): 短く出す選択の損得
+- [マークの方式](../02-principles/defending/marking.md): コーナーを受ける側のゾーン／マンツーマンの方式の定義（GKが触るか、誰が合わせるかの土台）
 
 ## 参照
 

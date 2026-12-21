@@ -33,6 +33,8 @@ status: draft
 - [marking.md](marking.md)（マークの方式）
 - [pressing-heights.md](pressing-heights.md)（プレシングの高さ）
 - [compactness.md](compactness.md)（コンパクトネス）
+- [偽9番](../../04-roles/false-nine.md): 人についてくる守備の前で効く受け手の動き。本文の歴史例（ヒデクチの引き出し）の現代版
+- [プレス](../../01-phases/pressing.md): 人への寄せを強める局面の定義。出典記事もセリエAのプレスを扱う
 
 ## 参照
 

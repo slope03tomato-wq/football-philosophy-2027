@@ -37,6 +37,7 @@ status: draft
 
 - [エリア内で打つかパスかの境界](shoot-or-pass-boundary.md): 見える角度が判断を分ける話
 - [xG（ゴール期待値）](xg.md): シュートの質を確率で表す指標
+- [PKのGK](penalty-kick-goalkeeper.md): かわして得るPKの先にあるGKとの勝負（立つ位置と飛ぶ方向）
 
 ## 参照
 
