@@ -3093,6 +3093,7 @@
 | 16巡目092 | アンデス北部（スペイン語） | 重複回避 | ベネズエラFVFの3年再検証と年次更新サイクルは既存ノート venezuela-manual-boxes-and-one-centre で扱い済みのため、新規ノートは作らない |
 | 16巡目095 | パラグアイ（スペイン語／グアラニー語） | 重複回避 | シーズン単位のライセンス有効化と指導者の日の研修は既存ノート paraguay-licence-renews-at-a-festival と paraguay-season-enablement-day で扱い済みのため、新規ノートは作らない |
 | 16巡目096 | カリブ英語圏（英語） | 重複回避 | ジャマイカJFFの3年有効・CPD15時間・上位取得で免除は既存ノート jamaica-deadline-2030-runs-backwards と jamaica-licence-becomes-mandatory で扱い済みのため、新規ノートは作らない |
+| 16巡目097 | ハイチ（フランス語） | 資料到達不可 | 更新規定について、フランス語で検索したがFHFのCライセンス義務化の報道のみで到達できなかった（到達できなかった記録であり、無いことの証明ではない） |
 | 17巡目012 | クロアチア（クロアチア語） | croatia-micro-qualification-bridges-the-old-titles（追記） | 同じ許可でも「年度ごと」と「3年＋20時間」で出典が割れるため、決着させず併記する |
 | 17巡目 | 045 | ベラルーシ（ロシア語） | 新規 | belarus-renewal-inside-the-conference |
 | 18巡目 | 001 | スペイン（スペイン語） | 新規 | spain-recognition-for-coaches-going-abroad |
