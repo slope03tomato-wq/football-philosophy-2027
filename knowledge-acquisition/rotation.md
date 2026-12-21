@@ -3089,6 +3089,7 @@
 | 16巡目088 | マダガスカル（フランス語） | 資料到達不可 | FMFの更新規定について、フランス語で検索したが返らずCAF一般資料のみだった（到達できなかった記録であり、無いことの証明ではない） |
 | 16巡目089 | メキシコ（スペイン語） | 重複回避 | FMF新モデルの全ライセンス3年有効・更新時継続学習義務は既存ノート mexico-common-trunk-and-field-practice と mexico-practice-hours-and-team-in-hand で扱い済みのため、新規ノートは作らない |
 | 16巡目090 | 中央アメリカ（スペイン語） | 重複回避 | コスタリカFCRFのオンライン更新（段別時間・3か月で修了）は既存ノート costa-rica-renewal-hours-online で扱い済みのため、新規ノートは作らない |
+| 16巡目091 | カリブ（スペイン語） | 資料到達不可 | 更新規定の具体について、ドミニカ共和国FDFのConcacaf条約加盟と課程実施の資料は得たが返らなかった（到達できなかった記録であり、無いことの証明ではない） |
 | 17巡目012 | クロアチア（クロアチア語） | croatia-micro-qualification-bridges-the-old-titles（追記） | 同じ許可でも「年度ごと」と「3年＋20時間」で出典が割れるため、決着させず併記する |
 | 17巡目 | 045 | ベラルーシ（ロシア語） | 新規 | belarus-renewal-inside-the-conference |
 | 18巡目 | 001 | スペイン（スペイン語） | 新規 | spain-recognition-for-coaches-going-abroad |
