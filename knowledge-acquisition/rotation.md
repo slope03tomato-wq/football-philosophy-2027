@@ -3080,6 +3080,7 @@
 | 16巡目078 | 東アフリカ（スワヒリ語／英語） | 重複回避 | FKFのCAF Aリフレッシャー更新（5日間・条約32.1条・施行の猶予）は既存ノート kenya-a-course-twenty-five-seats で扱い済みのため、新規ノートは作らない |
 | 16巡目079 | ナイジェリア（英語） | 重複回避 | NFFのBリフレッシャー（更新＋A課程への接続）は既存ノート nigeria-courses-come-to-your-state 等で扱い済みのため、新規ノートは作らない |
 | 16巡目080 | ガーナ（英語） | 重複回避 | GFAの更新規則（条約2.0で3年有効＋15時間リフレッシャー）は既存ノート ghana-internship-after-every-module 等で扱い済みのため、新規ノートは作らない |
+| 16巡目081 | カメルーン（フランス語／英語） | 重複回避 | FECAFOOTの2027年からのリサイクラージュ義務化は既存ノート cameroon-three-thousand-by-2030 が同一公式資料で扱い済みのため、新規ノートは作らない |
 | 17巡目012 | クロアチア（クロアチア語） | croatia-micro-qualification-bridges-the-old-titles（追記） | 同じ許可でも「年度ごと」と「3年＋20時間」で出典が割れるため、決着させず併記する |
 | 17巡目 | 045 | ベラルーシ（ロシア語） | 新規 | belarus-renewal-inside-the-conference |
 | 18巡目 | 001 | スペイン（スペイン語） | 新規 | spain-recognition-for-coaches-going-abroad |
