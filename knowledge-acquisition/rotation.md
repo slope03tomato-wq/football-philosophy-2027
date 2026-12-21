@@ -3040,6 +3040,7 @@
 | 16巡目033 | ギリシャ（ギリシャ語） | 重複回避 | 期間制の更新学校（15時間・オンライン）方式は既存ノート greece-renewal-schools-online-15-hours で扱い済みのため、新規ノートは作らない（ギリシャ語で検索しEPO資料を確認した） |
 | 16巡目035 | セルビア（セルビア語） | 重複回避 | 義務更新セミナーと2027年ポイント制移行案は既存ノート serbia-renewal-seminar-or-no-permit ／ serbia-renewal-becomes-points で扱い済みのため、新規ノートは作らない（セルビア語で検索しFSS／FSV資料を確認した） |
 | 16巡目037 | モンテネグロ（モンテネグロ語） | 資料到達不可 | FSCG固有の更新制度資料について、モンテネグロ語（セルビア語）で検索したが代表監督の契約報道とUEFA一般資料のみで到達できなかった（到達できなかった記録であり、無いことの証明ではない） |
+| 16巡目038 | 北マケドニア（マケドニア語） | 重複回避 | 級別に日を分けた義務フォーラム方式は既存ノート north-macedonia-forum-split-by-licence-online-double で扱い済みのため、新規ノートは作らない（マケドニア語で検索しFFM資料を確認した） |
 | 17巡目012 | クロアチア（クロアチア語） | croatia-micro-qualification-bridges-the-old-titles（追記） | 同じ許可でも「年度ごと」と「3年＋20時間」で出典が割れるため、決着させず併記する |
 | 17巡目 | 045 | ベラルーシ（ロシア語） | 新規 | belarus-renewal-inside-the-conference |
 | 18巡目 | 001 | スペイン（スペイン語） | 新規 | spain-recognition-for-coaches-going-abroad |
