@@ -34,5 +34,5 @@ status: active
 
 ## 参照
 
-- モンテネグロ／モンテネグロ語、FSCG公式官報「CG FUDBAL Broj 26」育成女子リーグ規程（2026/2027）、https://fscg.me/files/documents/7323/CG FUDBAL 26-26.pdf 、2026-12-19取得（公式。7人制、GKのパント禁止、罰しない再開、生物学的成熟の例外、医療配置と健康診断の義務）
+- モンテネグロ／モンテネグロ語、FSCG公式官報「CG FUDBAL Broj 26」育成女子リーグ規程（2026/2027）、https://fscg.me/files/documents/7323/CG%20FUDBAL%2026-26.pdf 、2026-12-19取得（公式。7人制、GKのパント禁止、罰しない再開、生物学的成熟の例外、医療配置と健康診断の義務）
 - モンテネグロ／英語、UEFA公式「A game taking shape: Women's football in Montenegro」、https://www.UEFA.com/womenseuropeanqualifiers/news/02a2-20008bf7ba26-da06213db787-1000--a-game-taking-shape-women-s-football-in-montenegro/ 、2026-12-19取得（公式。登録540人・18歳未満383人、U-14とU-16のリーグ、Inspire Girls、コーディネーター）

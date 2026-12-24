@@ -35,4 +35,4 @@ status: active
 ## 参照
 
 - スロベニア／スロベニア語、NZS公式通達「Okrožnica 39/25: Sofinanciranje klubov v ženskih tekmovanjih v TL 2025/2026」、https://www.nzs.si/Doc/Info/2025/39-25_Sofinanciranje klubov v ženskih tekmovanjih v TL 2025_26.pdf 、2026-12-19取得（公式。基準連動の共同出資、育成責任者への7,200ユーロ、選抜ごとの1,000ユーロ）
-- スロベニア／スロベニア語、NZS公式「MODEL IGRE MLAJŠIH ŽENSKIH REPREZENTANC SLOVENIJE」、https://www.nzs.si/Doc/Info/MODEL IGRE MLAJŠIH ŽENSKIH REPREZENTANC SLOVENIJE.pdf 、2026-12-19取得（公式。若い女子代表のプレーモデル、主と補助のポジション、サッカーの知性による選定）
+- スロベニア／スロベニア語、NZS公式「MODEL IGRE MLAJŠIH ŽENSKIH REPREZENTANC SLOVENIJE」、https://www.nzs.si/Doc/Info/MODEL%20IGRE%20MLAJ%C5%A0IH%20%C5%BDENSKIH%20REPREZENTANC%20SLOVENIJE.pdf 、2026-12-19取得（公式。若い女子代表のプレーモデル、主と補助のポジション、サッカーの知性による選定）

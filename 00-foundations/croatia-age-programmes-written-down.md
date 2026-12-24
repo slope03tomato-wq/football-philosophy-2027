@@ -38,6 +38,6 @@ status: active
 
 ## 参照
 
-- Programi nogometne obuke za kategoriju mlađih pionira U-13,12（クロアチア語。HNSアカデミーの年齢別プログラム: 年齢特性、反復、普遍的な戦術技術）: https://hns.family/files/documents/18901/Programi razvoja TA TE U-13.pdf
+- Programi nogometne obuke za kategoriju mlađih pionira U-13,12（クロアチア語。HNSアカデミーの年齢別プログラム: 年齢特性、反復、普遍的な戦術技術）: https://hns.family/files/documents/18901/Programi%20razvoja%20TA%20TE%20U-13.pdf
 - タレント王国クロアチア：小国はいかにして世界を圧倒するのか（日本語。ディナモの練習例、教育目標の順序、方法の全国化）: https://www.coach-os.com/ja/wiki/talentschmiede-kroatien-dinamo-zagreb
 - ローテーション台帳 012 クロアチア（6巡目深掘り）

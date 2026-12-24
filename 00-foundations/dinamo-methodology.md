@@ -32,4 +32,4 @@ status: draft
 
 ## 参照
 
-- クロアチア／英語（クラブ公式）、GNK Dinamo Zagreb「Capellas presented the plan and programme of work of the Dinamo football school」（哲学、4-3-3、2030年50%目標、合言葉）、https://gnkdinamo.hr/en/news/article/capellas-presented-the-plan-and-programme-of-work-of-the-dinamo-football-school 、取得日 2026-12-16、公式資料
+- クロアチア／英語（クラブ公式）、GNK Dinamo Zagreb「Director Capellas presents plan and development programme for the Academy and first team to the press」（哲学、4-3-3、2030年50%目標、合言葉）、https://gnkdinamo.hr/en/news/direktor-capellas-predstavio-novinarima-plan-i-program-razvoja-akademije-i-prve-momcadi 、取得日 2026-12-16、公式資料 ※旧URLの404に伴い、2026-12-24に同一記事の移転先URLへ差し替え・タイトルを現行ページのものへ更新

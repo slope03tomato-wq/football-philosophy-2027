@@ -38,6 +38,6 @@ status: active
 
 ## 参照
 
-- Resposta à Pergunta n.º 186/XV（ポルトガル語。国会質問への政府回答: FPFのみがIII・IVグレードを開講可能、認定申請311件、既習認定16件）: https://app.parlamento.pt/webutils/docs/doc.pdf?Inline=true&fich=cce5f46f-e47a-4e6a-b643-fb8bf5092c44.pdf&path=6148523063484d364c793968636d356c6443397a6158526c63793959566b786c5a79394562324e31625756756447397a554756795a3356756447467a556d5678645756796157316c626e5276637938795530777659324e6c4e5759304e444d745a6d4934596d59314d446b79597a51304c6e426b5a673d3d
+- Resposta à Pergunta n.º 186/XV（ポルトガル語。国会質問への政府回答: FPFのみがIII・IVグレードを開講可能、認定申請311件、既習認定16件）: https://app.parlamento.pt/webutils/docs/doc.pdf?Inline=true&fich=cce5f46f-e47a-4e6a-b643-fb8bf5092c44.pdf&path=6148523063484d364c793968636d356c6443397a6158526c63793959566b786c5a79394562324e31625756756447397a554756795a3356756447467a556d5678645756796157316c626e5276637938795530777659324e6c4e5759304e444d745a6d4934596d59314d446b79597a51304c6e426b5a673d3d ※リンク切れ（2026-12-24確認・代替未発見）
 - Certificação FPF 2026/2027: guia completo para clubes（ポルトガル語。育成機関認定の文脈）: https://www.adjunto.pt/pt/blog/certificacao-entidade-formadora-fpf-guia-completo
 - ローテーション台帳 007 ポルトガル（6巡目深掘り）

@@ -35,4 +35,4 @@ status: active
 ## 参照
 
 - モンテネグロ／英語、UEFA公式「A game taking shape: Women's football in Montenegro」（2026年2月）、https://www.UEFA.com/womenseuropeanqualifiers/news/02a2-20008bf7ba26-da06213db787-1000--a-game-taking-shape-women-s-football-in-montenegro/ 、2026-12-18取得（公式資料。登録540人・18歳未満383人、開発リーグU-14とU-16、Inspire Girls リーグ、コーディネーターの配置）
-- モンテネグロ／モンテネグロ語、FSCG公式「CG FUDBAL 26-26」（2026/27開発リーグ競技規則）、https://fscg.me/files/documents/7323/CG FUDBAL 26-26.pdf 、2026-12-18取得（連盟公式規則。7人制、オフサイドなし、GKの配球指定、失敗の再実施と説明、フライング交代、晩熟選手の例外）
+- モンテネグロ／モンテネグロ語、FSCG公式「CG FUDBAL 26-26」（2026/27開発リーグ競技規則）、https://fscg.me/files/documents/7323/CG%20FUDBAL%2026-26.pdf 、2026-12-18取得（連盟公式規則。7人制、オフサイドなし、GKの配球指定、失敗の再実施と説明、フライング交代、晩熟選手の例外）
