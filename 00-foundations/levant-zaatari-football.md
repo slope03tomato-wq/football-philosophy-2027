@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, jordan, levant, afdp, zaatari, refugees, coach-training, girls, social-development]
 status: active
+country: Jordan
+language: en
+source_type: 公式資料
 ---
 
 # ザアタリのサッカー（レバント深掘り）― 難民自身をコーチに育てる、社会インフラとしての訓練

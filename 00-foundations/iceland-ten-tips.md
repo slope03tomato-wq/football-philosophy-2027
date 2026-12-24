@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, iceland, ksi, childrens-coaching, coaching-points]
 status: active
+country: Iceland
+language: is
+source_type: 公式資料
 ---
 
 # 子どもコーチへの10の助言（アイスランド）― 「見せて、ほめて、笑え」

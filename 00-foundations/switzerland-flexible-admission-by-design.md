@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [スイス, 指導者教育, 女性指導者, 現役選手, フランス語資料]
 status: active
+country: Switzerland
+language: fr
+source_type: 公式資料
 ---
 
 # 入口の条件を、意図的に曲げる

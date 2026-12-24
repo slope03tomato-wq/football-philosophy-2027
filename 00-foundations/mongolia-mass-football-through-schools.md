@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [モンゴル, 大衆サッカー, 学校大会, 地方, モンゴル語資料]
 status: active
+country: Mongolia
+language: mn
+source_type: 公式資料
 ---
 
 # 大衆のサッカーは、学校の大会から

@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, australia, football-australia, skill-acquisition, core-skills, gig]
 status: active
+country: Australia
+language: en
+source_type: 公式資料
 ---
 
 # スキル獲得フェーズ（オーストラリア深掘り）― 4つのコアスキルが保持の95%を覆う

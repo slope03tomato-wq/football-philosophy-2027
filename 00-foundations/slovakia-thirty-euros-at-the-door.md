@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [スロバキア, ライセンス, 継続教育, 草の根, スロバキア語資料]
 status: active
+country: Slovakia
+language: sk
+source_type: 公式資料
 ---
 
 # 入口は30ユーロ、更新の遅れは割増し

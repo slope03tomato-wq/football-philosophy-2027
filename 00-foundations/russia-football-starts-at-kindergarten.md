@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [ロシア, 幼稚園, 大衆化, 学校サッカー, ロシア語資料]
 status: active
+country: Russia
+language: ru
+source_type: 公式資料
 ---
 
 # 入口は、幼稚園に降りた

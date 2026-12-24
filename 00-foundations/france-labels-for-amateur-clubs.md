@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [フランス, アマチュア, クラブ・ラベル, 地区, フランス語資料]
 status: active
+country: France
+language: fr
+source_type: 公式資料
 ---
 
 # 966クラブの、品質の物差し

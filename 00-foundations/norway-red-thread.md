@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, norway, nff, philosophy, development]
 status: active
+country: Norway
+language: no
+source_type: 公式資料
 ---
 
 # 赤い糸（ノルウェー）― 結果でなくパフォーマンスを評価する共通基盤

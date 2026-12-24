@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, slovakia, sfz, grassroots, coach-education, club-management]
 status: active
+country: Slovakia
+language: sk
+source_type: 公式資料
 ---
 
 # 指導者の確保は、手順として書く（スロバキア）― クラブ側の採用・定着の二分岐と「まず試して、免許は後」

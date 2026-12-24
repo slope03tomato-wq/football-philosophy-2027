@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [フィリピン, 指導者教育, 学習者中心, 英語資料]
 status: active
+country: Philippines
+language: en
+source_type: 公式資料
 ---
 
 # 講師は、講義をしない

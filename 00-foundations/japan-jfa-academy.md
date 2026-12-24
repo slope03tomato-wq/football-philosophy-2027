@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, japan, jfa, academy, lodging, individual-development]
 status: active
+country: Japan
+language: ja
+source_type: 公式資料
 ---
 
 # JFAアカデミー（日本深掘り）― 「個の育成」と2つの寄宿モデル

@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, scotland, sfa, player-pathway, grassroots]
 status: active
+country: Scotland
+language: en
+source_type: 公式資料
 ---
 
 # Let Them Play（スコットランド）― プレーヤーパスウェイの中心は「楽しさ」と自由な判断

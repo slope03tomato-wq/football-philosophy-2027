@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [ラトビア, 戦略2030, 認定制度, デジタル記録, ラトビア語資料]
 status: active
+country: Latvia
+language: lv
+source_type: 公式資料
 ---
 
 # 12歳以下を、認定する

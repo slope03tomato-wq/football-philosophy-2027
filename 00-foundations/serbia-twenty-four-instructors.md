@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [セルビア, インストラクター, 才能発掘, 大会の密度, セルビア語資料]
 status: active
+country: Serbia
+language: sr
+source_type: 公式資料
 ---
 
 # 24人のインストラクターが国を見る

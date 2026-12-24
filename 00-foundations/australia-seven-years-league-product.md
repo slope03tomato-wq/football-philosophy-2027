@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [オーストラリア, Aリーグ, U-17, 才能識別, 英語資料]
 status: active
+country: Australia
+language: en
+source_type: 公式資料
 ---
 
 # 7年ぶりの切符は、リーグの製品である

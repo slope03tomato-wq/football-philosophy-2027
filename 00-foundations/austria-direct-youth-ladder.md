@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [オーストリア, 指導者教育, ユース専門, ライセンス, ドイツ語資料]
 status: active
+country: Austria
+language: de
+source_type: 公式資料
 ---
 
 # 育成の梯子は、直行になった

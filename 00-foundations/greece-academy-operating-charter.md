@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, greece, epo, grassroots, academy-management]
 status: active
+country: Greece
+language: el
+source_type: 公式資料
 ---
 
 # アカデミーの運営は、憲章で決める（ギリシャ）― 育成年齢の運営基本原則2026と「安定した安全な学習環境」

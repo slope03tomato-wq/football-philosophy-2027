@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, uzbekistan, ufa, afc-elite-youth-scheme, regional-academies, unified-approach, player-profiles]
 status: active
+country: Uzbekistan
+language: en
+source_type: 公式資料
 ---
 
 # 14地域の統一（ウズベキスタン深掘り）― AFC3つ星の認証と、個人プロファイルの網

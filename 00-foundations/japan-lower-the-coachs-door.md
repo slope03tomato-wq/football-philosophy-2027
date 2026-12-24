@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [日本, Jリーグ, 指導者ライセンス, 若手監督, 日本語資料]
 status: active
+country: Japan
+language: ja
+source_type: 公式資料
 ---
 
 # 監督の入口を一段下げる

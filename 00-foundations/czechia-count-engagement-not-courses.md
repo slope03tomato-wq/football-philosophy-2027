@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, czechia, facr, grassroots, coach-education, measurement]
 status: active
+country: Czechia
+language: cs
+source_type: 公式資料
 ---
 
 # 数えるのは受講者数ではない（チェコ）― グラスルーツ戦略の測り方と最低資格グラスルーツリーダー

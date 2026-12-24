@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, south-africa, safa, philosophy, coach-ratios]
 status: active
+country: South Africa
+language: en
+source_type: 公式資料
 ---
 
 # ビジョン2022（南アフリカ）― コーチ対選手比1:300を1:20へ、哲学はウブントゥ

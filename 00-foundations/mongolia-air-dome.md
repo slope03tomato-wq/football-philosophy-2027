@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, mongolia, mff, air-dome, climate, fifa-forward, year-round-training, futsal]
 status: active
+country: Mongolia
+language: en
+source_type: 公式資料
 ---
 
 # エアドーム（モンゴル深掘り）― 氷点下30度と6か月の冬を、建築で解く

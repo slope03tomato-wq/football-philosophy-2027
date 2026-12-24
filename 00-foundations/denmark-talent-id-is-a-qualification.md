@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [デンマーク, スカウティング, 才能特定, 指導者教育, デンマーク語資料]
 status: active
+country: Denmark
+language: da
+source_type: 公式資料
 ---
 
 # 見つける仕事にも、資格がある

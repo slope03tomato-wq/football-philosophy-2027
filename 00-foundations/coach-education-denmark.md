@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [coach-education, denmark, dbu, training]
 status: active
+country: Denmark
+language: da
+source_type: 公式資料
 ---
 
 # 指導者教育（デンマーク）― 子ども発達トレーナーという専門職

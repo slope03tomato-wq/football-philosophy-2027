@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, south-africa, ubuntu-football, cape-town, dual-dream, six-year-commitment, developing-not-discovering, character-curriculum, own-school, township-funnel]
 status: active
+country: South Africa
+language: en
+source_type: 公式資料
 ---
 
 # 二重の夢（南アフリカ現地語圏3巡目深掘り）― ウブントゥ、才能を発見でなく発達させる6年

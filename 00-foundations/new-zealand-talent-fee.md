@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [ニュージーランド, TDP, 参加費, クラブ育成, 英語資料]
 status: active
+country: New Zealand
+language: en
+source_type: 公式資料
 ---
 
 # 才能の値段は、575ドル

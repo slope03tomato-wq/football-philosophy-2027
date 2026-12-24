@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [ジョージア, GFFアカデミー, 外部キュレーター, メンタル, 品質保証, ジョージア語資料]
 status: active
+country: Georgia
+language: ka
+source_type: 公式資料
 ---
 
 # 足りないのは、技術でなく心だと言われた

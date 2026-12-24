@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [ノルウェー, 戦略, 私立アカデミー, 品質クラブ, ノルウェー語資料]
 status: active
+country: Norway
+language: no
+source_type: 公式資料
 ---
 
 # 私立を、不要にする

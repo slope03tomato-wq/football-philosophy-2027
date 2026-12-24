@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, japan, jfa, childrens-football, coach-education]
 status: active
+country: Japan
+language: ja
+source_type: 公式資料
 ---
 
 # キッズプログラムと2歳刻みの指導指針（日本）― 巡回指導でサッカーが子どもの側へ行く

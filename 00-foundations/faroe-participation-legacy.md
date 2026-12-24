@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, faroe-islands, fsf, participation, legacy]
 status: active
+country: Faroe Islands
+language: en
+source_type: 公式資料
 ---
 
 # 参加率で世界一を目指す（フェロー諸島）― 大会レガシーと個人発達計画

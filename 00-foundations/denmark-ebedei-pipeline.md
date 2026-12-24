@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, denmark, midtjylland, ebedei, nigeria, partnership, integration, scouting-access]
 status: active
+country: Denmark
+language: da
+source_type: 公式資料
 ---
 
 # エベデイのパイプライン（デンマーク3巡目深掘り）― 「FCMの基準をナイジェリアに置く」

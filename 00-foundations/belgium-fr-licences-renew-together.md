@@ -4,6 +4,9 @@ layer: 3
 category: coach-education
 tags: [belgium, ffa, acff, renewal, multiple-licences]
 status: stocked
+country: Belgium
+language: fr
+source_type: 公式資料
 ---
 
 # ベルギー仏語圏 — ライセンスは、全部まとめて更新される。ただし専門ごとの研修は免れない

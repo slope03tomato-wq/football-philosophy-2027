@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, azerbaijan, qarabag, aghdam-trials, anti-uprooting, loan-back, family-first, research-centre, udinese-partnership]
 status: active
+country: Azerbaijan
+language: en
+source_type: 公式資料
 ---
 
 # 全ての石の下を見る（アゼルバイジャン3巡目深掘り）― カラバフのアグダム・トライアルと、引き抜かない選抜

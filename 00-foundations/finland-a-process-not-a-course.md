@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [フィンランド, 指導者開発, メンタリング, クラブ内学習, フィンランド語資料]
 status: active
+country: Finland
+language: fi
+source_type: 公式資料
 ---
 
 # 資格でなく、過程を渡す

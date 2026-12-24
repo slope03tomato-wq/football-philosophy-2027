@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, northern-ireland, belfast-met, education-through-football, btec, pathways, scholarships]
 status: active
+country: Northern Ireland
+language: en
+source_type: 公式資料
 ---
 
 # サッカーを通じた教育（北アイルランド3巡目深掘り）― ベルファスト・メットの「フック」と3つの進路

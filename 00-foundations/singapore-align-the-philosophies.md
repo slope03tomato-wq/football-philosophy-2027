@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [シンガポール, 指導者研修, 哲学の統一, FIFA TDS, 英語資料]
 status: active
+country: Singapore
+language: en
+source_type: 公式資料
 ---
 
 # 哲学を、揃えに来る

@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [フィンランド, クラブ支援モデル, 成果基準, 訓練量, フィンランド語資料]
 status: active
+country: Finland
+language: fi
+source_type: 公式資料
 ---
 
 # 週20時間、年3,000分

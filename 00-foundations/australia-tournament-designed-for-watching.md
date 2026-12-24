@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [オーストラリア, 発掘大会, 出場時間の配分, 技術研究班, 英語資料]
 status: active
+country: Australia
+language: en
+source_type: 公式資料
 ---
 
 # 全員を見せるための大会設計

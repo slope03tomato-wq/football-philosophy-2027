@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [スイス, 指導者教育, 元選手, 入学条件, ドイツ語資料]
 status: active
+country: Switzerland
+language: de
+source_type: 公式資料
 ---
 
 # 名選手にも、実践は免れない

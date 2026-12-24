@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, scotland, sfa, project-brave, club-academy-scotland, mpo]
 status: active
+country: Scotland
+language: en
+source_type: 公式資料
 ---
 
 # プロジェクト・ブレイブ（スコットランド深掘り）― アカデミーを減らし、成果で測る

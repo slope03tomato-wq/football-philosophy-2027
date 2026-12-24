@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, qatar, aspire-academy, qatar-football-model, centralisation, asian-cup, football-dreams]
 status: active
+country: Qatar
+language: en
+source_type: 公式資料
 ---
 
 # カタール・フットボール・モデル（湾岸深掘り）― 集中の設計と、アジアカップの証明、そしてフットボール・ドリームズの影

@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [タジキスタン, 若手先発ルール, 同年齢交代, ライセンス更新, タジク語資料]
 status: active
+country: Tajikistan
+language: tg
+source_type: 公式資料
 ---
 
 # 先発に、若者を1人

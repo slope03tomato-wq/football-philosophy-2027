@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [ハンガリー, 草の根, ボジク・プログラム, 申請書類, ハンガリー語資料]
 status: active
+country: Hungary
+language: hu
+source_type: 公式資料
 ---
 
 # 村のクラブの仕事は、上へ送ること

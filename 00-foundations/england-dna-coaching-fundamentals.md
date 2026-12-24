@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, england, fa, england-dna, ball-rolling-time, plan-do-review]
 status: active
+country: England
+language: en
+source_type: 公式資料
 ---
 
 # イングランドDNAのコーチング基礎（イングランド深掘り）― ボールが転がる時間70%とPlan-Do-Review

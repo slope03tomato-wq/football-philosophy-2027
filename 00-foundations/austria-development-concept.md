@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, austria, oefb, session-design, youth-development]
 status: active
+country: Austria
+language: de
+source_type: 公式資料
 ---
 
 # 育成コンセプト10〜14歳（オーストリア）― プロフィールの4ブロックと2時間セッション

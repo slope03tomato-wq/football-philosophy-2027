@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, faroe-islands, fsf, participation, health, lifelong]
 status: active
+country: Faroe Islands
+language: en
+source_type: 公式資料
 ---
 
 # 参加は、60歳を超えても続く（フェロー諸島）― 60歳以上のフィットネス・プロジェクト

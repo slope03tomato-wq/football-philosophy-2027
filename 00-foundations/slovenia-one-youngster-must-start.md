@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [スロベニア, 起用義務, ホームグロウン, 奨励金, スロベニア語資料]
 status: active
+country: Slovenia
+language: sl
+source_type: 公式資料
 ---
 
 # 先発に、若者を一人

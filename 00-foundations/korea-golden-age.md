@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, south-korea, kfa, golden-age, technical-philosophy]
 status: active
+country: South Korea
+language: ko
+source_type: 公式資料
 ---
 
 # ゴールデンエイジ（韓国）― 技術哲学を「良い習慣」として植え付ける集中訓練

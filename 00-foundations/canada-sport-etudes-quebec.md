@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, canada, quebec, sport-etudes, school, ministry-recognition]
 status: active
+country: Canada
+language: fr
+source_type: 公式資料
 ---
 
 # スポール・エチュード（カナダ仏語圏深掘り）― 省が認める「勉強とスポーツ」の時間割

@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, scotland, sfa, performance-schools, talent-development]
 status: active
+country: Scotland
+language: en
+source_type: 公式資料
 ---
 
 # パフォーマンススクール（スコットランド）― 学校の時間割の中に毎日の練習を埋め込む

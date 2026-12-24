@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [リトアニア, 指導者, 年次報告, 認証, リトアニア語資料]
 status: active
+country: Lithuania
+language: lt
+source_type: 公式資料
 ---
 
 # 684人の、UEFAライセンス

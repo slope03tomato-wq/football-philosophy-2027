@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, small-sided-games, dfb, development]
 status: active
+country: Germany
+language: de
+source_type: 公式資料
 ---
 
 # トレーニングの質（楽しさ・強度・反復と小人数制ゲーム）

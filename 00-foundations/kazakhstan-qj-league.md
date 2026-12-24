@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, kazakhstan, qj-league, youth-league, analytics]
 status: active
+country: Kazakhstan
+language: en
+source_type: 公式資料
 ---
 
 # QJリーグ（カザフスタン）― 若年リーグを100%プロ水準で運営する

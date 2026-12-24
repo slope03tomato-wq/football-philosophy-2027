@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [coach-education, romania, frf, bio-banding, relative-age-effect]
 status: active
+country: Romania
+language: ro
+source_type: 公式資料
 ---
 
 # UEFA Bジュニアとバイオバンディング（ルーマニア）― 相対年齢効果を課程に入れる

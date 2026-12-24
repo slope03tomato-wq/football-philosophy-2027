@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [フランス, 連邦パフォーマンス計画, ポール・エスポワール, 経路, フランス語資料]
 status: active
+country: France
+language: fr
+source_type: 公式資料
 ---
 
 # 発見し、導き、伴走する

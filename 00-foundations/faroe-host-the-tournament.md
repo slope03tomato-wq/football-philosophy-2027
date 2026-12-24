@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [フェロー諸島, 大会開催, 育成大会, フェロー語資料]
 status: active
+country: Faroe Islands
+language: fo
+source_type: 公式資料
 ---
 
 # 大会を、家に呼ぶ

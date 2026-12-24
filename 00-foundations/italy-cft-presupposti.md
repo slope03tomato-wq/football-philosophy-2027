@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, italy, figc, cft, methodology, presupposti]
 status: active
+country: Italy
+language: it
+source_type: 公式資料
 ---
 
 # 10の前提（イタリア深掘り）― セッションの質を「検証の問い」で測る

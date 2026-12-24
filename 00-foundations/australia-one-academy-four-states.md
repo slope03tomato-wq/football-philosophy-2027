@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [オーストラリア, アカデミー, 連盟, 州, 英語資料]
 status: active
+country: Australia
+language: en
+source_type: 公式資料
 ---
 
 # 国と州が、同じアカデミーを試す

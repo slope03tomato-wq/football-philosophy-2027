@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, belgium, ffa, acff, youth-development, perfectionnement]
 status: active
+country: Belgium
+language: fr
+source_type: 公式資料
 ---
 
 # 連盟は、クラブの外にもう一つの練習場を持つ（ベルギー・フランス語圏）― Pôles Perfectionnement

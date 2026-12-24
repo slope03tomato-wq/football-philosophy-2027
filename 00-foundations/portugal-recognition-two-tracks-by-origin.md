@@ -4,6 +4,9 @@ layer: 3
 category: 00-foundations
 tags: [指導者教育, 資格認定, ポルトガル, IPDJ, 国際移動]
 status: published
+country: Portugal
+language: pt
+source_type: 公式資料
 ---
 
 # ポルトガル: 職業資格は国の機関が出し、外国資格の認定は「EU圏内」と「第三国」で道を分ける

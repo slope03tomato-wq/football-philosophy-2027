@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, russia, rfs, schools, grassroots]
 status: active
+country: Russia
+language: ru
+source_type: 公式資料
 ---
 
 # 学校のサッカー（ロシア）― 体育の授業に入り、教員を指導者に変える5要素モデル

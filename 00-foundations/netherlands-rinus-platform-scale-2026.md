@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, netherlands, knvb, rinus, coach-education, platform]
 status: active
+country: Netherlands
+language: nl
+source_type: 公式資料
 ---
 
 # 助っ人は、配る側でなく使われる側で測る（オランダ）― KNVB「Rinus」の2026年利用実績と歓迎プログラム

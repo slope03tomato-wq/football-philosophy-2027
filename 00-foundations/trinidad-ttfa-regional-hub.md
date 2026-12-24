@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, trinidad-tobago, ttfa, coach-education, regional-hub, concacaf]
 status: active
+country: Trinidad and Tobago
+language: en
+source_type: 公式資料
 ---
 
 # 地域のハブ（トリニダード・トバゴ）― カリブ海で最初のプロライセンス

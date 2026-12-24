@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [クロアチア, リーグ制度, 育成義務, 拠出金, クロアチア語資料]
 status: active
+country: Croatia
+language: hr
+source_type: 公式資料
 ---
 
 # 降格したら、育成に払う

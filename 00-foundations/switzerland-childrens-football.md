@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, switzerland, sfv, childrens-football, philosophy]
 status: active
+country: Switzerland
+language: de
+source_type: 公式資料
 ---
 
 # 子どもサッカーの3L（スイス）― 笑う・学ぶ・成し遂げる

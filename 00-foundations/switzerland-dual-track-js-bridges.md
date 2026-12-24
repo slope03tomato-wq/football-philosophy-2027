@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, switzerland, sfv, coach-education, jugend-sport]
 status: active
+country: Switzerland
+language: de
+source_type: 公式資料
 ---
 
 # 梯子は連盟と国のスポーツ制度の二重で回り、橋で横へ渡れる（スイス／ドイツ語）― SFVとJ+S

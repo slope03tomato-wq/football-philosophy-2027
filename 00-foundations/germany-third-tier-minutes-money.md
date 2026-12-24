@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [ドイツ, 3部リーグ, 助成金, 出場分, ドイツ語資料]
 status: active
+country: Germany
+language: de
+source_type: 公式資料
 ---
 
 # 3部への、育てて使った分だけ

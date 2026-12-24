@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [coach-education, ireland, fai, reality-based-learning]
 status: active
+country: Ireland
+language: en
+source_type: 公式資料
 ---
 
 # 指導者教育パスウェイ（アイルランド）― 「自分が指導するレベルから入る」現実基盤学習

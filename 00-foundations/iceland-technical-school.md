@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, iceland, ksi, self-practice, coach-education]
 status: active
+country: Iceland
+language: en
+source_type: 公式資料
 ---
 
 # テクニカルスクール（アイスランド）― 全選手への教材配布と、反転学習のC課程

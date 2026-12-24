@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, youth-development, denmark, dbu, grouping]
 status: active
+country: Denmark
+language: da
+source_type: 公式資料
 ---
 
 # 子どもサッカーの環境設計（デンマーク）― 柔軟なレベル分けと選抜の先送り

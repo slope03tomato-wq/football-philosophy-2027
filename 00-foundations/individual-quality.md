@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [individual-quality, spielintelligenz, dfb, development]
 status: active
+country: Germany
+language: de
+source_type: 公式資料
 ---
 
 # 個人の質と育成の原則（目標像と6つの原則）

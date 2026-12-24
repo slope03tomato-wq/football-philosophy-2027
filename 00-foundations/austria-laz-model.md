@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, austria, oefb, laz, dual, school-cooperation]
 status: active
+country: Austria
+language: de
+source_type: 公式資料
 ---
 
 # LAZモデル（オーストリア深掘り）― 平日はセンターで練習し、週末は地元のクラブで試合をする

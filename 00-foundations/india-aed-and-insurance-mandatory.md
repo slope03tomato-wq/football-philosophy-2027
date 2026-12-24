@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [インド, 選手の福利, アカデミー認定, 英語資料]
 status: active
+country: India
+language: en
+source_type: 公式資料
 ---
 
 # AEDと保険が、必須になった

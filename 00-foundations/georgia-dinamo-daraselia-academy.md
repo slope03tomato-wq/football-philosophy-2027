@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, georgia, dinamo-tbilisi, daraselia-academy, social-project, owner-investment, digomi-base]
 status: active
+country: Georgia
+language: ka
+source_type: 公式資料
 ---
 
 # 「未来はここから始まる」（ジョージア3巡目深掘り）― ダラセリアの名を冠する、社会プロジェクトとしてのアカデミー

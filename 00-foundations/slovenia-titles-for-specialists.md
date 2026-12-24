@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [スロベニア, 指導者教育, 専門化, UEFA条約, スロベニア語資料]
 status: active
+country: Slovenia
+language: sl
+source_type: 公式資料
 ---
 
 # 肩書きが、専門ごとに分かれた

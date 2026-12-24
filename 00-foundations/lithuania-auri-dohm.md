@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, lithuania, denmark, methodology, university]
 status: active
+country: Lithuania
+language: lt
+source_type: 公式資料
 ---
 
 # Auri-Dohm方法論（リトアニア）― デンマークで生まれた方法論を大学教育に持ち込む

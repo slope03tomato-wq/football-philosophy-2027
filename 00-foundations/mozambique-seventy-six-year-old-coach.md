@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [モザンビーク, U-17ワールドカップ, 発掘, 指導者像, ポルトガル語資料]
 status: active
+country: Mozambique
+language: pt
+source_type: 公式資料
 ---
 
 # 76歳の指導者、国中を回る

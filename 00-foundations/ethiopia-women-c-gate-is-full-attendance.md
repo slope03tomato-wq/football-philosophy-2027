@@ -4,6 +4,9 @@ layer: 3
 category: coach-education
 tags: [ethiopia, eff, coach-education, entry-gate, caf-c, women-coaches, amharic]
 status: stocked
+country: Ethiopia
+language: am
+source_type: 公式資料
 ---
 
 # エチオピア — 女性向けCの門は、Dと「休まない出席」でできている

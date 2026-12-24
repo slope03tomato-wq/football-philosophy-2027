@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, france, fff, coach-education, uefa-c, volunteers]
 status: active
+country: France
+language: fr
+source_type: 公式資料
 ---
 
 # ボランティアの道を、役割ごとの連盟ディプロマで組み直す（フランス）― AF／CFI／DFの3層

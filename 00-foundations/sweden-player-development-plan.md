@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, sweden, svff, youth-development, curriculum]
 status: active
+country: Sweden
+language: sv
+source_type: 公式資料
 ---
 
 # 選手育成計画（スウェーデン）― 4つのレベルと「何を」と「どう」の分担

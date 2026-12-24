@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, portugal, fpf, coach-education, uefa-c, internship]
 status: active
+country: Portugal
+language: pt
+source_type: 公式資料
 ---
 
 # 最初の資格は、一般・専門・実習の3つの独立した部品で作る（ポルトガル）― UEFA C「Raízes」

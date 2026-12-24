@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [カメルーン, 指導者教育, ライセンス, DTN, フランス語資料]
 status: active
+country: Cameroon
+language: fr
+source_type: 公式資料
 ---
 
 # 1,967人の指導者、3年ごとの更新

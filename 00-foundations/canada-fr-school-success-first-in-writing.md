@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [カナダ, ケベック, スポール・エチュード, 仕様書, フランス語資料]
 status: active
+country: Canada
+language: fr
+source_type: 公式資料
 ---
 
 # 学業の優位が、仕様書に書かれている

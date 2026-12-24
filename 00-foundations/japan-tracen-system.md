@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, japan, jfa, talent-development, selection]
 status: active
+country: Japan
+language: ja
+source_type: 公式資料
 ---
 
 # トレセン制度（日本）― ピラミッド型選抜と「将来性」で選ぶ認定基準

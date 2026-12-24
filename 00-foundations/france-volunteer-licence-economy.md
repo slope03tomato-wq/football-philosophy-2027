@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [フランス, 草の根, ボランティア, 地区, フランス語資料]
 status: active
+country: France
+language: fr
+source_type: 公式資料
 ---
 
 # ボランティアには、ライセンスがある

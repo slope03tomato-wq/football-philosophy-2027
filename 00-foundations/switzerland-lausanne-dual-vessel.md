@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, switzerland, lausanne-sport, footeco, acvf, centre-de-performance, specialist-coaches, talent-manager, trajectory]
 status: active
+country: Switzerland
+language: fr
+source_type: 公式資料
 ---
 
 # クラブと州協会の二重の器（スイス仏語圏4巡目深掘り）― ローザンヌ、Footecoを共に持つ

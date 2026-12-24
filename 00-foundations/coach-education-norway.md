@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [coach-education, norway, nff, training, game-centred]
 status: active
+country: Norway
+language: no
+source_type: 公式資料
 ---
 
 # 指導者教育（ノルウェー）― ゲーム中心と「指導者ガイド」役

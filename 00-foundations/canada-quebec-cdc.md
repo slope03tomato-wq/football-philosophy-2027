@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, canada, quebec, french, grassroots, open-groups]
 status: active
+country: Canada
+language: fr
+source_type: 公式資料
 ---
 
 # クラブ育成センター CDC（カナダ／ケベック）― 「閉じたチーム」をやめ、オープングループにする

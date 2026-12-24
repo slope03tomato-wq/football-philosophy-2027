@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [フィンランド, クラブ支援, 成果連動, 人口減少, フィンランド語資料]
 status: active
+country: Finland
+language: fi
+source_type: 公式資料
 ---
 
 # 補助金は、給料ではなく結果に払う

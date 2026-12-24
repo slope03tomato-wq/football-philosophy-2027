@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, switzerland, asf, coach-education, validity, renouvellement]
 status: active
+country: Switzerland
+language: fr
+source_type: 公式資料
 ---
 
 # 資格は取り消されず、止まるだけである（スイス／フランス語）― 継続学習と有効性

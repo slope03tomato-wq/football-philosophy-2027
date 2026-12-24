@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [エストニア, 指導者の待遇, 労働助成, 教育学, エストニア語資料]
 status: active
+country: Estonia
+language: et
+source_type: 公式資料
 ---
 
 # 指導者の給与を、30%上げる

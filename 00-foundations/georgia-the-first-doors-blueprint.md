@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [ジョージア, 指導者教育, 入口設計, ジョージア語資料]
 status: active
+country: Georgia
+language: ka
+source_type: 公式資料
 ---
 
 # 最初のドアの設計図

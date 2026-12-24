@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, armenia, ffa, schools, pe-teachers]
 status: active
+country: Armenia
+language: hy
+source_type: 公式資料
 ---
 
 # 学校のサッカー（アルメニア）― 2009年から全国の学校で「3回目の体育はサッカー」

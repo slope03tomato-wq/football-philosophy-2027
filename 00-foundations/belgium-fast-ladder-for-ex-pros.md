@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [ベルギー, フランデレン, 指導者教育, 女子サッカー, オランダ語資料]
 status: active
+country: Belgium
+language: nl
+source_type: 公式資料
 ---
 
 # 元プロの女性に、速い梯子を

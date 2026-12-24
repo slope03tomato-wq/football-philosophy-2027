@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, cuba, eide, state-pyramid, boarding-schools, continuous-selection, free-system, somatotype, integral-formation]
 status: active
+country: Cuba
+language: es
+source_type: 公式資料
 ---
 
 # 選抜は継続である（キューバ3巡目深掘り）― EIDE、国家のピラミッドと激しい更新の規則

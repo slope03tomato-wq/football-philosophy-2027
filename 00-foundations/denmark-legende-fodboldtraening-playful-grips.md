@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, denmark, dbu, children, play, coach-education]
 status: active
+country: Denmark
+language: da
+source_type: 公式資料
 ---
 
 # 練習は、遊びの工夫で作る（デンマーク）― Legende Fodboldtræningの実地試験

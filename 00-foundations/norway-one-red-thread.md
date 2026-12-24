@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [ノルウェー, 計画体系, ランズラグススクール, 実装, ノルウェー語資料]
 status: active
+country: Norway
+language: no
+source_type: 公式資料
 ---
 
 # 計画は、6歳から代表まで一本の糸で

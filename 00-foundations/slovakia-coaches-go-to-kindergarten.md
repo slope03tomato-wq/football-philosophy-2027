@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [スロバキア, 草の根, 幼稚園, 会員基盤, スロバキア語資料]
 status: active
+country: Slovakia
+language: sk
+source_type: 公式資料
 ---
 
 # 幼稚園へ、クラブの指導者が出向く

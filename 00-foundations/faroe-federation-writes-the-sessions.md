@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [フェロー諸島, 練習メニュー, 連盟の教材, ボランティア指導者, 黄金期, フェロー語資料]
 status: active
+country: Faroe Islands
+language: fo
+source_type: 公式資料
 ---
 
 # 練習メニューは、連盟が書く

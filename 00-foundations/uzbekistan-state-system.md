@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, uzbekistan, ufa, academies, selection]
 status: active
+country: Uzbekistan
+language: uz
+source_type: 公式資料
 ---
 
 # 国家設計の育成システム（ウズベキスタン）― 地域アカデミー網、統一アプローチ、デジタル選抜

@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, wales, faw, national-syllabus, coaching-methodology]
 status: active
+country: Wales
+language: en
+source_type: 公式資料
 ---
 
 # ウェルシュ・ウェイ（ウェールズ）― 1本の糸でグラスルーツから代表までをつなぐ

@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [トルコ, 学校, 教師教育, 三者協定, トルコ語資料]
 status: active
+country: Turkey
+language: tr
+source_type: 公式資料
 ---
 
 # 教師6,000人を、指導者にする

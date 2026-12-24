@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [カザフスタン, 連盟戦略, 数値目標, カザフ語資料]
 status: active
+country: Kazakhstan
+language: kk
+source_type: 公式資料
 ---
 
 # 次の6年は、数字で約束する

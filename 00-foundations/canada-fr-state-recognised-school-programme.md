@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [カナダ, ケベック, スポール・エチュード, 州政府認定, フランス語資料]
 status: active
+country: Canada
+language: fr
+source_type: 公式資料
 ---
 
 # 州政府が認める学校育成

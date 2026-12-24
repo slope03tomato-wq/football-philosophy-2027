@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, argentina, atfa, coach-education, conmebol, licence]
 status: active
+country: Argentina
+language: es
+source_type: 公式資料
 ---
 
 # ライセンスは、3年間の学位課程の中に段ごとに埋め込む（アルゼンチン）― ATFAの監督課程

@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [ウズベキスタン, 大統領令草案, 選抜, 選手輸出, ウズベク語資料]
 status: active
+country: Uzbekistan
+language: uz
+source_type: 公式資料
 ---
 
 # 次の大統領令は、草案で読める

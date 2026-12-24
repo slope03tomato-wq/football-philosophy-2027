@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, czechia, facr, coach-education, grassroots]
 status: active
+country: Czechia
+language: cs
+source_type: 公式資料
 ---
 
 # フライングコーチとGTM網（チェコ）― 示範練習がクラブと学校へ出向く

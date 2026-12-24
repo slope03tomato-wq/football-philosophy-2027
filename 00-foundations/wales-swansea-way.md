@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, wales, swansea, rodgers, philosophy-document, possession, player-ownership, bravery]
 status: active
+country: Wales
+language: en
+source_type: 公式資料
 ---
 
 # スウォンジー・ウェイ（ウェールズ3巡目深掘り）― 施設より哲学が先に来るクラブ

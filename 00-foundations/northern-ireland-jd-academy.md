@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, northern-ireland, irish-fa, academy, uefa, residential]
 status: active
+country: Northern Ireland
+language: en
+source_type: 公式資料
 ---
 
 # JDアカデミー（北アイルランド深掘り）― 小国の答えは、連盟直営の全日制アカデミー

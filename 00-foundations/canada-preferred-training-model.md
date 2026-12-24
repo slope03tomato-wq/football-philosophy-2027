@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, canada, session-design, grassroots, coaching-styles]
 status: active
+country: Canada
+language: en
+source_type: 公式資料
 ---
 
 # プリファード・トレーニング・モデル（カナダ）― 4つの柱のステーション方式

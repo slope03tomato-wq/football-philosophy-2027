@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [アンゴラ, スカウティング, 資格要件, 地方, ポルトガル語資料]
 status: active
+country: Angola
+language: pt
+source_type: 公式資料
 ---
 
 # スカウトに、学位が要る

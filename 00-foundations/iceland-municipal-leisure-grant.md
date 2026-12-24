@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [アイスランド, 余暇助成, 自治体, 参加の経済学, 地域クラブ, アイスランド語資料]
 status: active
+country: Iceland
+language: is
+source_type: 公式資料
 ---
 
 # 入口のお金は、自治体が出す

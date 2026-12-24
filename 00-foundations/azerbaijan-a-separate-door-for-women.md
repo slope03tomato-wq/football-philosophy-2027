@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [アゼルバイジャン, 女性指導者, UEFA支援, アゼルバイジャン語資料]
 status: active
+country: Azerbaijan
+language: az
+source_type: 公式資料
 ---
 
 # 女性指導者のための、別の入口

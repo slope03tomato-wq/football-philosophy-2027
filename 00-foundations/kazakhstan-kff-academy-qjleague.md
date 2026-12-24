@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, kazakhstan, kff-academy, qj-league, kairat, uefa-youth-league, scouting-department]
 status: active
+country: Kazakhstan
+language: en
+source_type: 公式資料
 ---
 
 # KFFアカデミーとQJリーグ（カザフスタン深掘り）― 連盟アカデミーの哲学更新と、欧州への露出の階段

@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, lithuania, lff, certification, quality]
 status: active
+country: Lithuania
+language: lt
+source_type: 公式資料
 ---
 
 # 6方向1システム（リトアニア）― 認証・モバイルアカデミー・指導者教育を1つの生態系にする

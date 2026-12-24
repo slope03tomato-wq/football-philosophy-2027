@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, northern-ireland, irish-fa, youth-framework, coach-education]
 status: active
+country: Northern Ireland
+language: en
+source_type: 公式資料
 ---
 
 # ユースフットボール・フレームワーク（北アイルランド）― 4つの柱と全指導者の原則統一

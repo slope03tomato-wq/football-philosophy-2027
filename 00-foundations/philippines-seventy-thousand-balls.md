@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [フィリピン, ボール配布, 才能発掘網, 地域協会, 英語資料]
 status: active
+country: Philippines
+language: en
+source_type: 公式資料
 ---
 
 # 7万個のボールと、2,043人の記録

@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, usa, us-soccer, game-formats, coach-education]
 status: active
+country: United States
+language: en
+source_type: 公式資料
 ---
 
 # 少人数制スタンダードとビルドアウトライン（アメリカ）― ルールで育成環境を作る

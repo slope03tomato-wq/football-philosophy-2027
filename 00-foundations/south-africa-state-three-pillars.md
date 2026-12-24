@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [南アフリカ, スポーツ省, 学校スポーツ, 州アカデミー, アフリカーンス語検索・英語資料]
 status: active
+country: South Africa
+language: af
+source_type: 公式資料
 ---
 
 # 国家は、3つの柱で支える

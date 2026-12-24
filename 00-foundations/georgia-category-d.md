@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, georgia, gff, coach-education, childrens-football]
 status: active
+country: Georgia
+language: ka
+source_type: 公式資料
 ---
 
 # Dカテゴリー（ジョージア）― 入口資格は「6〜9歳専用」、教育学と安全な環境が中身

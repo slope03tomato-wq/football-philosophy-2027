@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [チェコ, インフラ, 助成, クラブ, チェコ語資料]
 status: active
+country: Czechia
+language: cs
+source_type: 公式資料
 ---
 
 # ピッチに、1億4,000万コルナ

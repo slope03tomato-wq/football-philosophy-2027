@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, canada, ltpd, grassroots, game-formats]
 status: active
+country: Canada
+language: en
+source_type: 公式資料
 ---
 
 # グラスルーツ・スタンダード（カナダ）― 選抜を可能な限り遅らせる全国基準

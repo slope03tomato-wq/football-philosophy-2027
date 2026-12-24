@@ -4,6 +4,9 @@ layer: 3
 category: 00-foundations
 tags: [指導者教育, ライセンス承認, ドイツ, DFB, 国際移動]
 status: published
+country: Germany
+language: de
+source_type: 公式資料
 ---
 
 # ドイツ: 外国ライセンスの承認は「書状だけ」で、更新権は元の連盟に残す

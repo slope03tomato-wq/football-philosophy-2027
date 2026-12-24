@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, wales, faw, national-academy, geography, licensing]
 status: active
+country: Wales
+language: en
+source_type: 公式資料
 ---
 
 # FAWナショナル・アカデミー（ウェールズ深掘り）― イングランドより1年早く始め、地理を機会の壁にしない

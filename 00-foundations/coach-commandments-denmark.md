@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, session-design, denmark, dbu, coaching]
 status: active
+country: Denmark
+language: da
+source_type: 公式資料
 ---
 
 # 子どもトレーニングの10の戒律（デンマーク）― セッション設計の点検表

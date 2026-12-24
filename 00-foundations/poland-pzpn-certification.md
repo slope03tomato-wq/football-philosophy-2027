@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, poland, pzpn, certification, grassroots, group-size]
 status: active
+country: Poland
+language: pl
+source_type: 公式資料
 ---
 
 # PZPN認証プログラム（ポーランド深掘り）― 星とグループ人数の上限で草の根を統一する

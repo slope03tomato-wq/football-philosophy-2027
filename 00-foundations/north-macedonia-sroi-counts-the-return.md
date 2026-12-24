@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, north-macedonia, ffm, grassroots, measurement, social-value]
 status: active
+country: North Macedonia
+language: en
+source_type: 公式資料
 ---
 
 # サッカーの価値を、投資への見返りとして示す（北マケドニア）― FFMのSROIモデルと3つの戦略目標

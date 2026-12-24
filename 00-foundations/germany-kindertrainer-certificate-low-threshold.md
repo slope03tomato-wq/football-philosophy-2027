@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, germany, dfb, coach-education, children, certificate]
 status: active
+country: Germany
+language: de
+source_type: 公式資料
 ---
 
 # 梯子の一番下に、ライセンスでない証明書を置く（ドイツ）― DFB子ども指導者証明書の低い入口

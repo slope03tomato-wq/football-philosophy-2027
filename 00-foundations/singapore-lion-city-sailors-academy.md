@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, singapore, lion-city-sailors, elite-development-programme, scholarship, sji-international, national-service, feyenoord, private-league]
 status: active
+country: Singapore
+language: en
+source_type: 公式資料
 ---
 
 # ライオン・シティ・セーラーズのアカデミー（シンガポール3巡目深掘り）― 100万ドルの奨学金と、兵役を設計に入れる

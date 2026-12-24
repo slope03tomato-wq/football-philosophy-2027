@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [北アイルランド, 寄宿アカデミー, ネーションズリーグ, 英語資料]
 status: active
+country: Northern Ireland
+language: en
+source_type: 公式資料
 ---
 
 # 先発の平均年齢は、23歳以下である

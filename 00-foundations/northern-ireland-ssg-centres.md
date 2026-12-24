@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, northern-ireland, irish-fa, small-sided-games, sideline-behaviour]
 status: active
+country: Northern Ireland
+language: en
+source_type: 公式資料
 ---
 
 # 少人数ゲーム開発センターとサイレント・サイドライン（北アイルランド）― 試合中に聞こえるべきは子どもの声だけ

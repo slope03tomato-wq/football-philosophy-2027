@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, england, the-fa, coach-education, uefa-c, spaced-learning]
 status: active
+country: England
+language: en
+source_type: 公式資料
 ---
 
 # 資格は、間隔をあけて現場で試す時間まで含めて設計する（イングランド）― UEFA Cディプロマの分散学習

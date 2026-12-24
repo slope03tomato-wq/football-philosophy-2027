@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, croatia, hns, diaspora, camps, scouting, identity, tracking-system]
 status: active
+country: Croatia
+language: hr
+source_type: 公式資料
 ---
 
 # ディアスポラの網（クロアチア3巡目深掘り）― 世界中の「クロアチアの根」を体系的に追跡する

@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [ジョージア, 指導者教育, 大学, 登録制度, ジョージア語資料]
 status: active
+country: Georgia
+language: ka
+source_type: 公式資料
 ---
 
 # 最初のライセンスは、大学が出す

@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, ireland, fai, player-development-plan, game-formats]
 status: active
+country: Ireland
+language: en
+source_type: 公式資料
 ---
 
 # 選手育成計画 PDP（アイルランド）― 「ゲームを子どもに合わせる。子どもをゲームに合わせない」

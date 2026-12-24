@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [アゼルバイジャン, アカデミー運営, リーダーシップ教育, CPD, アゼルバイジャン語資料]
 status: active
+country: Azerbaijan
+language: az
+source_type: 公式資料
 ---
 
 # アカデミーの校長を、育てる

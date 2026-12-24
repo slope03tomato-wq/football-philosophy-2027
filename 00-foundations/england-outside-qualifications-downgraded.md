@@ -4,6 +4,9 @@ layer: 3
 category: 00-foundations
 tags: [指導者教育, ライセンス承認, イングランド, FA]
 status: published
+country: England
+language: en
+source_type: 公式資料
 ---
 
 # イングランド: 圏外の資格は「1段下げて」記録し、失効した資格は受け付けない

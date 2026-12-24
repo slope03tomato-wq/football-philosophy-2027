@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [カナダ, 指導者教育, 草の根, 長期選手育成, 英語資料]
 status: active
+country: Canada
+language: en
+source_type: 公式資料
 ---
 
 # 草の根には認定がない

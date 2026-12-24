@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, france, fff, pole-espoirs, preformation, triple-projet]
 status: active
+country: France
+language: fr
+source_type: 公式資料
 ---
 
 # ポール・エスポワール（フランス深掘り）― 週末は家族と地元クラブに戻る「前・育成」

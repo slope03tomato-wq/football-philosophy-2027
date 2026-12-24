@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, italy, coverciano, figc, coach-education, uefa-pro, thesis]
 status: active
+country: Italy
+language: it
+source_type: 公式資料
 ---
 
 # コヴェルチャーノ（イタリア3巡目深掘り）― 論文を書かせる指導者学校と、禁止された2つの言葉

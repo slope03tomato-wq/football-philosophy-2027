@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, france, fff, label-jeunes, club-certification, pef]
 status: active
+country: France
+language: fr
+source_type: 公式資料
 ---
 
 # ラベル・ジューヌ（フランス深掘り）― クラブ全体を審査し、セッションを実地で評価する

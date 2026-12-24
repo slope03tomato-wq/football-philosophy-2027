@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [リトアニア, 公立フットボール学校, 戦略計画, 奨学契約, リトアニア語資料]
 status: active
+country: Lithuania
+language: lt
+source_type: 公式資料
 ---
 
 # 千人の学校の3年計画

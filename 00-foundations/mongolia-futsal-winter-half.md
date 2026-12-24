@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, mongolia, futsal, winter-season, football-for-schools, dream-goal, teacher-training, grassroots-charter]
 status: active
+country: Mongolia
+language: en
+source_type: 公式資料
 ---
 
 # 冬の半分はフットサル（モンゴル3巡目深掘り）― 7か月の冬を、シーズンの中に入れる

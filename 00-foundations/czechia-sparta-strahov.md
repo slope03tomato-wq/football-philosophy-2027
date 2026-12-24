@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, czechia, sparta-prague, strahov, phases, partner-clubs, academy-camp]
 status: active
+country: Czechia
+language: en
+source_type: 公式資料
 ---
 
 # ストラホフ（チェコ3巡目深掘り）― 「もう1人のロシツキーを」という投資の理由

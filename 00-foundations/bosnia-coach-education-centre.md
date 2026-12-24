@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [coach-education, bosnia, nfsbih, uefa-convention]
 status: active
+country: Bosnia and Herzegovina
+language: bs
+source_type: 公式資料
 ---
 
 # コーチ教育センター（ボスニア・ヘルツェゴビナ）― 時間数で設計する資格と、学校現場の実践

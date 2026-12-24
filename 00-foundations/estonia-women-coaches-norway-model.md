@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [エストニア, 女性指導者, ノルウェーモデル, 少女の参加, EEA助成, エストニア語資料]
 status: active
+country: Estonia
+language: et
+source_type: 公式資料
 ---
 
 # 女子の指導者は、隣国のモデルで育てる

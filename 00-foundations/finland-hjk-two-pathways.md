@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, finland, hjk, coach-pathway, age-phase-specialists, neighbourhood-teams, challenge-teams, data-feedback, youth-league]
 status: active
+country: Finland
+language: fi
+source_type: 公式資料
 ---
 
 # HJKの2つの道（フィンランド3巡目深掘り）― 選手の道とコーチの道を、両方とも文書にする

@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [北アイルランド, 女子, 経路設計, データ基盤, 英語資料]
 status: active
+country: Northern Ireland
+language: en
+source_type: 公式資料
 ---
 
 # 女子の経路を、設計し直す

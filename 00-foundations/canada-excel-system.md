@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, canada, canada-soccer, excel, rex, women, national-curriculum]
 status: active
+country: Canada
+language: en
+source_type: 公式資料
 ---
 
 # EXCELシステム（カナダ深掘り）― 「シンクレアを、もっと多く、もっと頻繁に、設計によって」

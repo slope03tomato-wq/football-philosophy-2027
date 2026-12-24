@@ -4,6 +4,9 @@ layer: 3
 category: phases
 tags: [build-up, structures, salida-de-balon, coaches-voice]
 status: active
+country: Spain
+language: es
+source_type: 指導者教育
 ---
 
 # ビルドアップの構造（自陣から出る5つの型）

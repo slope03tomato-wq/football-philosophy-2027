@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, norway, nff, talent-development, session-design]
 status: active
+country: Norway
+language: no
+source_type: 公式資料
 ---
 
 # 地区モデルと代表チーム学校（ノルウェー）― クラブ中立の追加環境

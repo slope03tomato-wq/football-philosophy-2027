@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [イラン, 移行, 学術研究, システム設計]
 status: active
+country: Iran
+language: en
+source_type: 公式資料
 ---
 
 # 才能は、足りている。移行が、壊れている

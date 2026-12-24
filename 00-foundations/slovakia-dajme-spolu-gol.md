@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, slovakia, sfz, grassroots, kindergarten, coach-education]
 status: active
+country: Slovakia
+language: sk
+source_type: 公式資料
 ---
 
 # 「一緒にゴールを決めよう」とグラスルーツリーダー（スロバキア）― 幼稚園への出前と、誰でも取れるオンライン資格

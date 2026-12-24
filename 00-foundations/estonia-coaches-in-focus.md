@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, estonia, ejl, coach-profession, pedagogy]
 status: active
+country: Estonia
+language: et
+source_type: 公式資料
 ---
 
 # コーチを焦点に（エストニア）― 低賃金と低地位こそが最大の課題だという診断

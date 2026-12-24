@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, england, fa, england-dna, level-1, plan-do-review]
 status: active
+country: England
+language: en
+source_type: 公式資料
 ---
 
 # イングランドDNAの運搬者（イングランド深掘り）― レベル1が全員に同じ4要素を教える

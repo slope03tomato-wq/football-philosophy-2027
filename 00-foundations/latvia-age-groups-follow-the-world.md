@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [ラトビア, 大会制度, 年代区分, 分類, ラトビア語資料]
 status: active
+country: Latvia
+language: lv
+source_type: 公式資料
 ---
 
 # 年代の区切りを、国際周期に合わせる

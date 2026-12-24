@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [チェコ, ライセンス, 指導者教育, 分類, チェコ語資料]
 status: active
+country: Czechia
+language: cs
+source_type: 公式資料
 ---
 
 # ライセンスは、毎年取り直す

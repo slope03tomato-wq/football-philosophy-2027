@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, estonia, tammeka, tartu, five-factors, coach-quality-first, common-curriculum, training-server, elite-groups, selection-honesty]
 status: active
+country: Estonia
+language: et
+source_type: 公式資料
 ---
 
 # タンメカの5要因（エストニア3巡目深掘り）― コーチの質から始め、全訓練をサーバーに上げる

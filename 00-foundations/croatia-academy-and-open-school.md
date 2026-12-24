@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [クロアチア, オシエク, アカデミー, サッカー学校, クロアチア語資料]
 status: active
+country: Croatia
+language: hr
+source_type: 公式資料
 ---
 
 # アカデミーの隣に、開かれた学校を

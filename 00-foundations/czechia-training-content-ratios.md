@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, czechia, facr, session-design, content-ratios]
 status: active
+country: Czechia
+language: cs
+source_type: 公式資料
 ---
 
 # 練習内容の配分比率（チェコ）― 年代ごとに「何を何%やるか」を数値で示す

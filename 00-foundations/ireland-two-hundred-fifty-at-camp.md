@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [アイルランド, 合宿, 選手プール, 才能特定, 英語資料]
 status: active
+country: Ireland
+language: en
+source_type: 公式資料
 ---
 
 # 250人を、夏に集める

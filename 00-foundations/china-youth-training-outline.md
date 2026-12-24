@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, china, cfa, curriculum, coach-education]
 status: active
+country: China
+language: zh
+source_type: 公式資料
 ---
 
 # 青少年訓練大綱（中国）― 4段階の大綱を、代表・研修・認定に効かせる

@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, lithuania, zalgiris, pyramid-two-teams, personality-mission, integration-process, quantified-tasks]
 status: active
+country: Lithuania
+language: lt
+source_type: 公式資料
 ---
 
 # ジャルギリスのピラミッド（リトアニア3巡目深掘り）― 「ボールへの全てのタッチに思考を」という10年プログラム

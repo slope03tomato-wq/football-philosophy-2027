@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [スイス, パフォーマンスセンター, 育成ラベル, 常勤, フランス語資料]
 status: active
+country: Switzerland
+language: fr
+source_type: 公式資料
 ---
 
 # プロが、未来のプロを育てる

@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, poland, pzpn, certification, quality-standards]
 status: active
+country: Poland
+language: pl
+source_type: 公式資料
 ---
 
 # スクール認定制度（ポーランド）― 星の色で質を保証し、モニタリングコーチが回る

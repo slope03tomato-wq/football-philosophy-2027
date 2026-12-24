@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, germany, dfb, game-formats, reform, festivals]
 status: active
+country: Germany
+language: de
+source_type: 公式資料
 ---
 
 # 子どもフットボール改革（ドイツ深掘り）― 得点のたびに両チームが交代する

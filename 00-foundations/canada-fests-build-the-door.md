@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [カナダ, 草の根, フェスト, 年代別代表, 英語資料]
 status: active
+country: Canada
+language: en
+source_type: 公式資料
 ---
 
 # フェストが、入口を作る

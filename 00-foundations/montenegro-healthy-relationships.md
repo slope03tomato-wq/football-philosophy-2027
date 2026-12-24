@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, montenegro, fscg, grassroots, parents, wellbeing]
 status: active
+country: Montenegro
+language: en
+source_type: 公式資料
 ---
 
 # サッカーにおける健全な関係（モンテネグロ）― 保護者の声からコーチ教育を作る

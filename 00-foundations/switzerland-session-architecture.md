@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, switzerland, sfv, session-design, french]
 status: active
+country: Switzerland
+language: fr
+source_type: 公式資料
 ---
 
 # セッションのブロック設計（スイス）― J+Sの分単位テンプレートと「3×3」

@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, spain, rfef, coach-education, abr, dual-training]
 status: active
+country: Spain
+language: es
+source_type: 公式資料
 ---
 
 # 上級課程は、クラブの日常そのものを教室にする（スペイン）― RFEF「ナショナル・エキスパート」の現実基盤学習（ABR）

@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [イラン, 年代別代表, 指導者教育, 専門化, ペルシア語資料]
 status: active
+country: Iran
+language: fa
+source_type: 公式資料
 ---
 
 # 一番下の代表が、戻ってきた

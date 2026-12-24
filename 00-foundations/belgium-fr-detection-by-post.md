@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [ベルギー, ワロン, 女子, 発掘, 招待制, フランス語資料]
 status: active
+country: Belgium
+language: fr
+source_type: 公式資料
 ---
 
 # 全員に郵便で届く発掘

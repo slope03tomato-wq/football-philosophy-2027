@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [ベネズエラ, ジュニアリーグ, 出場時間, スペイン語資料]
 status: active
+country: Venezuela
+language: es
+source_type: 公式資料
 ---
 
 # 377万分を、数える

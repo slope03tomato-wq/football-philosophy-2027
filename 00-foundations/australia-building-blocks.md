@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, australia, national-curriculum, skill-acquisition]
 status: active
+country: Australia
+language: en
+source_type: 公式資料
 ---
 
 # ビルディングブロック（オーストラリア）― 「技術の土台はこの年代でしか作れない」

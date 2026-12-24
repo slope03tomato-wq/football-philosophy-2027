@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, georgia, gff, uefa-pilot, national-academy, football-in-schools]
 status: active
+country: Georgia
+language: en
+source_type: 公式資料
 ---
 
 # UEFAパイロットと国のアカデミー（ジョージア深掘り）― 全額を連盟が持つ100人の育成

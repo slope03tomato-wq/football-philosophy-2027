@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, iceland, ksi, grassroots, volunteers, inclusion, recognition]
 status: active
+country: Iceland
+language: en
+source_type: 公式資料
 ---
 
 # 良い実践は、表彰して見える化する（アイスランド）― KSÍのグラスルーツ賞

@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [北マケドニア, 学校, 国立アカデミー, 公募, マケドニア語資料]
 status: active
+country: North Macedonia
+language: mk
+source_type: 公式資料
 ---
 
 # 9つのアカデミーは、学校の中に

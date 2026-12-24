@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, serbia, fss, youth-development, league-design]
 status: active
+country: Serbia
+language: sr
+source_type: 公式資料
 ---
 
 # 質は、信頼の条件から出る（セルビア）― ユースリーグ改革の第一歩は審判の旅費と全試合の撮影だった

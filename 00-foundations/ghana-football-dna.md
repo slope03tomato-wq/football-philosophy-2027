@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, ghana, gfa, philosophy, colts]
 status: active
+country: Ghana
+language: en
+source_type: 公式資料
 ---
 
 # ガーナ・フットボールDNA（ガーナ）― 哲学を地区のコーチ経由でU-13に埋め込む

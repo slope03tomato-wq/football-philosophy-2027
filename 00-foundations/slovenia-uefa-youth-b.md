@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [coach-education, slovenia, nzs, youth-b, puberty]
 status: active
+country: Slovenia
+language: sl
+source_type: 公式資料
 ---
 
 # UEFAユースBの設計（スロベニア）― 「グラスルーツからユースへ渡る時期」を専門にする資格

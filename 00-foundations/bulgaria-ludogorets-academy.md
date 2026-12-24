@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, bulgaria, ludogorets, academy, casting, selection, boarding]
 status: active
+country: Bulgaria
+language: en
+source_type: 公式資料
 ---
 
 # ルドゴレツ・アカデミー（ブルガリア深掘り）― 「キャスティング」という選抜と、ホテル水準の寮

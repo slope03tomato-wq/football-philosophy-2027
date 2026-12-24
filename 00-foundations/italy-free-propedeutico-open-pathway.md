@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, italy, figc, coach-education, uefa-c, open-access]
 status: active
+country: Italy
+language: it
+source_type: 公式資料
 ---
 
 # 入口は無料で全員に開き、選抜はテストで後から行う（イタリア）― FIGCの新しい指導者への道

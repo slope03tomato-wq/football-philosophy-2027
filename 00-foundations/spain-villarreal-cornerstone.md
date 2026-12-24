@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, spain, villarreal, cantera-grogueta, cornerstone, residence, two-sports-cities, 160-technicians, psychomotricity, methodology-export]
 status: active
+country: Spain
+language: es
+source_type: 公式資料
 ---
 
 # プロジェクトの礎石（スペイン4巡目深掘り）― ビジャレアル、人口5万の町の650人

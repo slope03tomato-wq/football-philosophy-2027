@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, cameroon, fecafoot, dtn, governance]
 status: active
+country: Cameroon
+language: fr
+source_type: 公式資料
 ---
 
 # 国家技術局DTN（カメルーン）― 規範と管理、3層の技術センター

@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, hong-kong, hkfa, grassroots, values-education]
 status: active
+country: Hong Kong
+language: zh
+source_type: 公式資料
 ---
 
 # 草の根リーダーと情意教育（香港）― 教師とソーシャルワーカーを指導者に、人格教育を指針に

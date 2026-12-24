@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, ghana, gfa, licence, caf]
 status: active
+country: Ghana
+language: en
+source_type: 公式資料
 ---
 
 # 入口は無料で広げ、上は実習で重くする（ガーナ）― 無料ライセンスDの3年目とCAF条約2.0の実習増量

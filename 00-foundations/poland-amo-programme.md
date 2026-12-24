@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, poland, pzpn, session-design, childrens-football]
 status: active
+country: Poland
+language: pl
+source_type: 公式資料
 ---
 
 # 育成プログラムと若鷲アカデミー（ポーランド）― 柱は「創造性・強度・個別化」

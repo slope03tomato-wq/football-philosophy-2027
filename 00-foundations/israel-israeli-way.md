@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, israel, ifa, childrens-football, play]
 status: active
+country: Israel
+language: he
+source_type: 公式資料
 ---
 
 # イスラエルの道（イスラエル）― 試合は子どものもの、コーチは指示を減らす

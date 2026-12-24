@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [パナマ, 中央アメリカ, 高性能センター, ミクロシクロ, スペイン語資料]
 status: active
+country: Panama
+language: es
+source_type: 公式資料
 ---
 
 # 欠けた段は、家と周期で埋める

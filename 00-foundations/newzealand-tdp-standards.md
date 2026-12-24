@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, new-zealand, nzf, talent-development-programme, club-licence, standards, federation-talent-centres]
 status: active
+country: New Zealand
+language: en
+source_type: 公式資料
 ---
 
 # TDPの基準（ニュージーランド深掘り）― 22人、65%自前、12対1という数字で書かれたライセンス

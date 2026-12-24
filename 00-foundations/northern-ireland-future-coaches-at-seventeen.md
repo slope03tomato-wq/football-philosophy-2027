@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [北アイルランド, 指導者教育, 女子サッカー, 若手指導者, 英語資料]
 status: active
+country: Northern Ireland
+language: en
+source_type: 公式資料
 ---
 
 # 代表の少女が、指導者を始める

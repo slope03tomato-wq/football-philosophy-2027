@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [ウクライナ, 育成補償, 指導者, 制度, ウクライナ語資料]
 status: active
+country: Ukraine
+language: uk
+source_type: 公式資料
 ---
 
 # 最初の指導者に、25%を

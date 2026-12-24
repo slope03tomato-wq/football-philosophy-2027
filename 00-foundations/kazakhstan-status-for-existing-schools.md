@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [カザフスタン, 地域センター, 認定, 民間アカデミー, カザフ語検索・連盟公式資料]
 status: active
+country: Kazakhstan
+language: kk
+source_type: 公式資料
 ---
 
 # 認定は、既存の学校に与えられる

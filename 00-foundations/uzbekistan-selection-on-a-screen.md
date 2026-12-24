@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [ウズベキスタン, デジタル基盤, 透明な選抜, ウズベク語資料]
 status: active
+country: Uzbekistan
+language: uz
+source_type: 公式資料
 ---
 
 # 選抜を、画面の上で透明に

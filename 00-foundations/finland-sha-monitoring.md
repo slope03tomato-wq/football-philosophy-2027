@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, finland, sha, eerikkila, monitoring, feedback, testing, holistic]
 status: active
+country: Finland
+language: fi
+source_type: 公式資料
 ---
 
 # サミ・ヒーピア・アカデミー（フィンランド深掘り）― 選手を集めず、発達を測って返す

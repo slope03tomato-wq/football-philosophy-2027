@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, slovakia, sfz, licensing, utm, youth-development-programme]
 status: active
+country: Slovakia
+language: sk
+source_type: 公式資料
 ---
 
 # SFZユースライセンス（スロバキア深掘り）― 育成プログラムを「憲法」として書面化し、罰金で守る

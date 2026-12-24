@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, turkey, tff, youth-development, methodology]
 status: active
+country: Turkey
+language: tr
+source_type: 公式資料
 ---
 
 # 技術教育だけでは足りない（トルコ）― 国家育成アカデミーUFGAの全体観と、補完者としての家族

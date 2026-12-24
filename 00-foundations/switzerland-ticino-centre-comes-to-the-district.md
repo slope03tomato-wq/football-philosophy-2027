@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [スイス, ティチーノ, パートナーシップ, 衛星センター, イタリア語資料]
 status: active
+country: Switzerland
+language: it
+source_type: 公式資料
 ---
 
 # 地域に残したまま、頂点へ近づける

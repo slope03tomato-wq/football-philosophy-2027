@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, austria, oefb, coach-education, uefa-c, documentation]
 status: active
+country: Austria
+language: de
+source_type: 公式資料
 ---
 
 # 資格は、半年間の現場と記録で仕上げる（オーストリア）― UEFA Cの実務と文書化

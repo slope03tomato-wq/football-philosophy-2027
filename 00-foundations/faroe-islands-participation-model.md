@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, faroe-islands, fsf, participation, artificial-pitches, volunteers, grassroots]
 status: active
+country: Faroe Islands
+language: en
+source_type: 公式資料
 ---
 
 # 参加率の国（フェロー諸島深掘り）― 砂のピッチから人工芝へ、人口の1割がプレーする

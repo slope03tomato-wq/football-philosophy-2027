@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, japan, jfa, coach-education, refresh-points]
 status: active
+country: Japan
+language: ja
+source_type: 公式資料
 ---
 
 # ライセンスは、取り続けるポイントで生き続ける（日本）― JFAリフレッシュポイントと直接入学

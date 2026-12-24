@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [ウェールズ, ライセンス, 国家アカデミー, 基準, 英語資料]
 status: active
+country: Wales
+language: en
+source_type: 公式資料
 ---
 
 # 基準は、クラブと一緒に作る

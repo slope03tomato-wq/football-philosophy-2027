@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, south-africa, safa, academy, licensing, fifa-tds]
 status: active
+country: South Africa
+language: en
+source_type: 公式資料
 ---
 
 # アカデミーに国の物差しを通す（南アフリカ）― 全国ライセンスと才能の経路を1つの事業にする

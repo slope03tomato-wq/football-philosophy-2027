@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [ドイツ, 州協会, バイエルン, 第二の層, ドイツ語資料]
 status: active
+country: Germany
+language: de
+source_type: 公式資料
 ---
 
 # 協会は、構造を変えないと言った

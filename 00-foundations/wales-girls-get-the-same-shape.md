@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [ウェールズ, 女子, ナショナル・アカデミー, ライセンス, 英語資料]
 status: active
+country: Wales
+language: en
+source_type: 公式資料
 ---
 
 # 女子の経路を、男子と同じ形に

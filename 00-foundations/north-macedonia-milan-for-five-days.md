@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [北マケドニア, 海外クラブのキャンプ, 方法の窓, 大臣, マケドニア語資料]
 status: active
+country: North Macedonia
+language: mk
+source_type: 公式資料
 ---
 
 # 5日間、ミランが来る

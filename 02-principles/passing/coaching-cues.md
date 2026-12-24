@@ -4,6 +4,9 @@ layer: 3
 category: principles
 tags: [passing, coaching-cues, mbp, development]
 status: active
+country: Spain
+language: es
+source_type: 指導者教育
 ---
 
 # パスの指導ポイント（合図の階層）

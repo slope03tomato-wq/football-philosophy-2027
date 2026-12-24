@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [ベルギー, ワロン, フット・エリート・エチュード, 入口, フランス語資料]
 status: active
+country: Belgium
+language: fr
+source_type: 公式資料
 ---
 
 # 入口は、国の基地に集まる
