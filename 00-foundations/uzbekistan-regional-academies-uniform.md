@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [ウズベキスタン, 地域アカデミー, 統一アプローチ, 国家出資, 中央アカデミー, AFC3つ星]
 status: active
+country: Uzbekistan
+language: uz
+source_type: 公式資料
 ---
 
 # 14の地域に同じアカデミーを置く

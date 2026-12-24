@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [フィリピン, 民間アカデミー, 学校経路, 開発センター, フットボール・スターツ・アット・ホーム, アスカールズ開発チーム]
 status: active
+country: Philippines
+language: en
+source_type: 公式資料
 ---
 
 # 民間の寄せ集めに、協会が検問所を置く

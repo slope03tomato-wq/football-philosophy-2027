@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [ラトビア, RFS, スコラ, 起源, 民間複合施設, 社会プロジェクト]
 status: active
+country: Latvia
+language: lv
+source_type: 公式資料
 ---
 
 # 先生と生徒がクラブになった

@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [ニュージーランド, ウェリントン・フェニックス, 才能開発プログラム, 奨学金枠, 私費の投資, Aリーグ]
 status: active
+country: New Zealand
+language: en
+source_type: 公式資料
 ---
 
 # プロクラブは一つ、協会がその私費を国の制度に結ぶ

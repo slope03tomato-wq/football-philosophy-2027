@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [フィンランド, イルヴェス, 大衆クラブ, エーリッキラ, SPLユナイテッド, U15の壁]
 status: active
+country: Finland
+language: fi
+source_type: 公式資料
 ---
 
 # 4,000人の会員制クラブ

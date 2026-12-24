@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [モンゴル, エアドーム, 気候, 年間化, FIFAフォワード, フットサルへの切替]
 status: active
+country: Mongolia
+language: mn
+source_type: 公式資料
 ---
 
 # 冬に勝つための建築

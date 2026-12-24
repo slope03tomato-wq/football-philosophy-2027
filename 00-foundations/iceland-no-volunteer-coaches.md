@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [アイスランド, コーチ教育, 有給, ライセンス, 開放制, 地方自治体バウチャー]
 status: active
+country: Iceland
+language: is
+source_type: 公式資料
 ---
 
 # ボランティア・コーチを廃止する

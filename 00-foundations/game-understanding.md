@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [game-understanding, decision-making, development, rfef]
 status: active
+country: Spain
+language: es
+source_type: 公式資料
 ---
 
 # ゲーム理解と意思決定（育成段階の基礎）

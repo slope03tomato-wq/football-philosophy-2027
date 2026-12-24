@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [training, latvia, rfs, riga-football-school, municipal-pyramid, licensed-education, self-evaluation, school-in-schools]
 status: active
+country: Latvia
+language: lv
+source_type: 公式資料
 ---
 
 # 学校がクラブになった（ラトビア3巡目深掘り）― リガの市のピラミッドと、認可された教育機関としてのアカデミー

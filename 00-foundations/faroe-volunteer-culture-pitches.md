@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [フェロー諸島, 協会, 参加率, ボランティア文化, HatTrick, レガシー計画]
 status: active
+country: Faroe Islands
+language: fo
+source_type: 公式資料
 ---
 
 # 村ごとにピッチ、人口の1割が選手

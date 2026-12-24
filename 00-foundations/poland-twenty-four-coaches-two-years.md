@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [ポーランド, 指導者育成, ダブルパス, 11人制への移行, ポーランド語資料]
 status: active
+country: Poland
+language: pl
+source_type: 公式資料
 ---
 
 # 24人の指導者を2年かけて作る

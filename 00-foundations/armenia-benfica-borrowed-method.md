@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [アルメニア, 協会, テクニカルセンター, ベンフィカ, 方法の借用, HatTrick]
 status: active
+country: Armenia
+language: hy
+source_type: 公式資料
 ---
 
 # 国の器に世界の方法を借りる

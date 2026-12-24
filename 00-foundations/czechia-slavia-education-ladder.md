@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [チェコ, スラヴィア・プラハ, 教育提携, 拠点分担, コーバー, 女性育成]
 status: active
+country: Czechia
+language: cs
+source_type: 公式資料
 ---
 
 # 教育のはしご

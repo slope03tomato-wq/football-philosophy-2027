@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [北マケドニア, 協会, UEFAパイロット, ラボトニツキ, 才能工場, ディアスポラ]
 status: active
+country: North Macedonia
+language: mk
+source_type: 公式資料
 ---
 
 # パイロット国として育つ

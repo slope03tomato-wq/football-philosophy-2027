@@ -4,6 +4,9 @@ layer: 3
 category: coach-education
 tags: [netherlands, knvb, renewal, licence-points, specialisation]
 status: stocked
+country: Netherlands
+language: nl
+source_type: 公式資料
 ---
 
 # オランダ — 更新ポイントには「専門ラベル」の枠がある

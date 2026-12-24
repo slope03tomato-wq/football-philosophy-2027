@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [香港, 認定制度, 資金連動, プレミアユースリーグ, 協働文化, AFC1つ星]
 status: active
+country: Hong Kong
+language: zh
+source_type: 公式資料
 ---
 
 # 認定と資金を結ぶ

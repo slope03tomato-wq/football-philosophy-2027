@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [インド, 開始年齢, 認定アカデミー, RFYC, 4段階の濾過, ゴールデン・ベビーリーグ]
 status: active
+country: India
+language: en
+source_type: 公式資料
 ---
 
 # 始めるのが遅く、続ける者が少ない

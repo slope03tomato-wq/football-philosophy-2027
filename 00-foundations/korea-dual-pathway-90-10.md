@@ -4,6 +4,9 @@ layer: 3
 category: foundations
 tags: [韓国, 学校サッカー, Kリーグ・ジュニア, 90対10原則, Made in Korea, 二重経路]
 status: active
+country: South Korea
+language: ko
+source_type: 公式資料
 ---
 
 # 二つの道が合流する——90対10の原則

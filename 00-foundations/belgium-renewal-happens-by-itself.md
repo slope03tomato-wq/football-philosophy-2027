@@ -4,6 +4,9 @@ layer: 3
 category: coach-education
 tags: [belgium, voetbal-vlaanderen, automatic-renewal, licence-points, mentoring]
 status: stocked
+country: Belgium
+language: nl
+source_type: 公式資料
 ---
 
 # ベルギー — 更新は申請しない。ポイントが届けば、ライセンスは勝手に延びる
