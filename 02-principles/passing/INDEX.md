@@ -10,3 +10,9 @@
 | [through-passes.md](through-passes.md) | スルーパスの減少。裏の広さでなく、コンパクトで速い守備が裏へ届くコースの開く時間を短くした（YouTube「サッカー解剖図」） | 1 |
 
 書き起こしの起点は purpose.md（パスの目的の原則）です。
+| [defenders-blind-side-pass-four-elements.md](defenders-blind-side-pass-four-elements.md) | 守備の逆を取るパス。受け手の尾行と出し手の4要素で作る（hama_range／note） | 1 |
+| [break-or-pass-decided-by-first-touch.md](break-or-pass-decided-by-first-touch.md) | 突破かパスかの判断は、その前の1stタッチから作る。浸透したプレーにはあえてコーチングしない（hama_range／note） | 1 |
+| [shoot-and-cross-not-score-purpose.md](shoot-and-cross-not-score-purpose.md) | ゴール前の目的を「決める」から「打つ・上げる」に変えると回数が増える（hama_range／note） | 1 |
+| [pase-de-cara-playful-pass.md](pase-de-cara-playful-pass.md) | Pase de cara（落とし）。あえて近い味方と交換する「遊びのパス」で縦パスの成功確率を上げる（加國龍雅／note） | 1 |
+| [pase-paralelo-diagonal-approach-angle.md](pase-paralelo-diagonal-approach-angle.md) | Pase Paralelo（平行）とPase Diagonal（斜め）の使い分けは相手のアプローチ角度で決める（加國龍雅／note） | 1 |
+| [cuatro-hombre-lateral-pass-then-vertical.md](cuatro-hombre-lateral-pass-then-vertical.md) | Cuatro Hombre（4人目の動き）。横パスを挟んでから縦を通す（加國龍雅／note） | 1 |

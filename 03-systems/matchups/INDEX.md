@@ -9,3 +9,4 @@
 | [4-2-3-1-vs-4-3-3.md](4-2-3-1-vs-4-3-3.md) | 4-2-3-1と4-3-3。基本の形が残る場面が攻守で逆になる違い（YouTube「サッカー解剖図」） | 1 |
 
 噛み合わせのノートも「原則 → 判断基準 → 実際のプレー例」の3点セットで書きます（雛形は `templates/note-template.md`）。
+| [press-4-2-4-escape-via-volante-side.md](press-4-2-4-escape-via-volante-side.md) | 4-2-4プレスへの対応。VO脇の配置変更で外す。配置の修正は一瞬でも認知の修正には時間がかかる（hama_range／note） | 1 |

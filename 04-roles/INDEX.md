@@ -14,3 +14,4 @@
 | [number-ten.md](number-ten.md) | トップ下の変化。司令塔の仕事が時間のある後ろと奪う瞬間に分かれ、トップ下には持たずに走る仕事が残った（YouTube「サッカー解剖図」） | 1 |
 | [inverted-winger.md](inverted-winger.md) | 逆足ウイング。利き足で決まるのではなく、利き足を内側に置くと体がゴールを向き、決まりやすい場所へ運べる（YouTube「サッカー解剖図」） | 1 |
 | [false-nine.md](false-nine.md) | 偽9番。消えたのではなく、ライン間を詰める守備で効きにくくなり、人についてくる守備で効く（YouTube「サッカー解剖図」） | 1 |
+| [centre-back-defend-goal-win-ball.md](centre-back-defend-goal-win-ball.md) | センターバックの評価軸は「ゴールを守る能力」と「ボールを奪う能力」の2つ（加國龍雅／note） | 1 |

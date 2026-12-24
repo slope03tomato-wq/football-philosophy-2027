@@ -24,3 +24,9 @@
 | [throw-ins.md](throw-ins.md) | スローインの保持。失う理由は手で投げることではなく投げる向きで、前へ投げても得点の差し引きはほぼ変わらない（YouTube「サッカー解剖図」） | 1 |
 | [short-corners.md](short-corners.md) | ショートコーナー。短く出した瞬間に止まったボールの上乗せを手放し、得点は直接より約4割少ない（YouTube「サッカー解剖図」） | 1 |
 | [corner-kick-swing.md](corner-kick-swing.md) | コーナーのインスイングとアウトスイング。取る点は同じで、違いはGKと取り合うか外すか（YouTube「サッカー解剖図」） | 1 |
+| [match-momentum-current-and-future-feelings.md](match-momentum-current-and-future-feelings.md) | 試合の流れは気持ちの変化で生まれる。今の気持ちと未来の気持ちを先に読む（hama_range／note） | 1 |
+| [near-zone-not-alone-back-pass-angle-routes.md](near-zone-not-alone-back-pass-angle-routes.md) | ニアゾーン攻略は単独で持たない。バックパスで角度を変え、DZ・インスイングの別ルートとセットで持つ（hama_range／note） | 1 |
+| [cross-training-split-deliverer-and-finisher.md](cross-training-split-deliverer-and-finisher.md) | クロス練習は上げる側と合わせる側に分解する。ルールは最初に全部出さず現象に応じて足す（hama_range／note） | 1 |
+| [penalty-area-shoot-first-near-zone-return.md](penalty-area-shoot-first-near-zone-return.md) | PA侵入の第一優先はまず射抜く。横パスからも作れるニアゾーンへの戻し方（hama_range／note） | 1 |
+| [shoot-without-delay-reverse-engineer-form.md](shoot-without-delay-reverse-engineer-form.md) | シュートは打てる瞬間に0.1秒遅れず振り抜けるかで設計する。パスと動きの形から逆算する（hama_range／note） | 1 |
+| [conceding-interval-breaks-game.md](conceding-interval-breaks-game.md) | 連続失点は失点のタイミング（間隔）でゲームを壊す。立て直しの論点（hama_range／note） | 1 |

@@ -12,3 +12,4 @@
 | [three-back.md](three-back.md) | 3バックの増加。強さでなく形の保ちやすさ。保持時は後ろ3人・深く引けば5人の列を持ち場を変えずに作れる（YouTube「サッカー解剖図」） | 1 |
 | [4-4-2-return.md](4-4-2-return.md) | 4-4-2の復活。攻める形では消えたが、短くつなぐ組み立ての入り口を塞ぐ前の2人として守る形で戻った（YouTube「サッカー解剖図」） | 1 |
 | [matchups/](matchups/INDEX.md) | システム同士の噛み合わせ。組み合わせごとに個別ノート | 組み合わせごとに1 |
+| [introducing-system-through-influential-player.md](introducing-system-through-influential-player.md) | 新システム導入時は影響力のある選手を指示役にしてチーム全体へ伝播させる（hama_range／note） | 1 |

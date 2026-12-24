@@ -1123,6 +1123,47 @@
 | [offside-law-1925.md](offside-law-1925.md) | 1925年のオフサイド改正。3人が2人になり点が4割増え、守る側は3人目のバックと揃う線で答えた（YouTube「サッカー解剖図」） | 1 |
 | [golden-goal.md](golden-goal.md) | ゴールデンゴールの廃止。先に取られれば終わる規則が追いかける時間を消し、守備的にした（YouTube「サッカー解剖図」） | 1 |
 | [three-points-for-a-win.md](three-points-for-a-win.md) | 勝ち点3制度。先制するまでは攻撃的にするが、先制した側は失うものも倍になり凍らせる（YouTube「サッカー解剖図」） | 1 |
+| [first-step-place-not-kick-loose-ball.md](first-step-place-not-kick-loose-ball.md) | 球際の1歩目は蹴らずに置く。重心を真ん中に置いて反応で勝つ（hama_range／note） | 1 |
+| [one-v-one-half-ball-space-to-kick.md](one-v-one-half-ball-space-to-kick.md) | 1対1は抜き切らなくていい。ボール一個分外してキックを選べる形を作る（hama_range／note） | 1 |
+| [coaching-before-rules-dribble-to-connect.md](coaching-before-rules-dribble-to-connect.md) | 狙った現象はルールの前にコーチングで引き出す。ドリブルは抜くためでなくつなぐ手段（hama_range／note） | 1 |
+| [freeze-or-not-weekly-training-design.md](freeze-or-not-weekly-training-design.md) | フリーズは止めない判断も設計のうち。練習は1日でなく1週間のつながりで作る（hama_range／note） | 1 |
+| [new-team-no-demands-baseline.md](new-team-no-demands-baseline.md) | 新チームの初期はあえて要求しない。選手同士の判断と素の選択肢を観察し基準線にする（hama_range／note） | 1 |
+| [one-v-one-training-by-situation-not-play-type.md](one-v-one-training-by-situation-not-play-type.md) | 対人練習の設計はプレーの種類でなく状況作り。アップから一貫した状況をつなぐ（hama_range／note） | 1 |
+| [reproduce-under-changed-width-and-speed.md](reproduce-under-changed-width-and-speed.md) | 定着の判定は、コートの広さ・距離・スピードが変わっても再現できるか（hama_range／note） | 1 |
+| [reduce-decision-time-narrow-space-touch-limit.md](reduce-decision-time-narrow-space-touch-limit.md) | 判断時間を削る相手への備え。タッチ制限と狭いスペースで判断時間を減らした状態を先に作る（hama_range／note） | 1 |
+| [shooting-training-split-by-form.md](shooting-training-split-by-form.md) | シュートのテーマは「どの形から打つか（パスから／ドリブルから）」まで分解する（hama_range／note） | 1 |
+| [linkage-after-individual-beating.md](linkage-after-individual-beating.md) | 選択肢は個人で外す→連動の順に段階づける（hama_range／note） | 1 |
+| [futsal-environment-close-distance-linkage.md](futsal-environment-close-distance-linkage.md) | フットサル的環境はマンツーマン下の近い距離の個人技術と連動を養う。練習テーマとゲームの優先順位は区別して伝える（hama_range／note） | 1 |
+| [training-rules-check-loopholes.md](training-rules-check-loopholes.md) | 練習のルールは「ルールだけに頼る選手」の目線で隙を点検する（hama_range／note） | 1 |
+| [losing-habit-is-lack-of-obsession.md](losing-habit-is-lack-of-obsession.md) | 「負け癖」の定義と、勝ちへの執着を試合で作る仕掛け（hama_range／note） | 1 |
+| [tactics-explain-aim-before-shape.md](tactics-explain-aim-before-shape.md) | 戦術は「狙い→なぜ空くか→配置」の順で伝える。配置と狙いは別物（hama_range／note） | 1 |
+| [ringelmann-effect-environment-design.md](ringelmann-effect-environment-design.md) | 大人数練習の社会的手抜き（リンゲルマン効果）は環境設計で防ぐ（hama_range／note） | 1 |
+| [selection-by-explainable-loss.md](selection-by-explainable-loss.md) | メンバー選考は勝ち方ではなく負け方を選ぶ。説明できる4要素で選ぶ（hama_range／note） | 1 |
+| [opponent-scouting-and-self-improvement-same-session.md](opponent-scouting-and-self-improvement-same-session.md) | 相手対策と自チーム改善は分けない。両者が噛み合うトレーニングを設計する（hama_range／note） | 1 |
+| [free-touch-trap-touch-limits.md](free-touch-trap-touch-limits.md) | フリータッチの呪縛。タッチ制限は判断速度を引き出す装置であり、制限を外すと判断が落ちる（hama_range／note） | 1 |
+| [mistakes-by-type-precision-vs-compromise.md](mistakes-by-type-precision-vs-compromise.md) | ミスは種類で評価する。精度のミスは伸ばし、質のミス（妥協）は止める（hama_range／note） | 1 |
+| [short-term-team-structure-not-tactics.md](short-term-team-structure-not-tactics.md) | 短期チームの戦術は削る。チーム戦術ではなく構造と個人戦術で再現性を作る（hama_range／note） | 1 |
+| [different-standards-per-player-good-play-definition.md](different-standards-per-player-good-play-definition.md) | 競技力の差は分けない。定義を分解し、個人ごとの基準で成長させる（hama_range／note） | 1 |
+| [ad-hoc-team-direction-not-closeness.md](ad-hoc-team-direction-not-closeness.md) | 即席チームに必要なのは一体感ではなく、方向と姿勢の一致（hama_range／note） | 1 |
+| [self-correcting-team-leader-monitoring.md](self-correcting-team-leader-monitoring.md) | 自分たちで修正できる集団を作る。監視役の階層設計（hama_range／note） | 1 |
+| [technique-hardware-tactics-os.md](technique-hardware-tactics-os.md) | 技術はハードウェア、戦術はOS。いつ・どこで・なぜ使うかを決める仕組み（もりけん／note） | 1 |
+| [position-as-home-u7-u8.md](position-as-home-u7-u8.md) | ポジショニング教育の導入。ポジションは迷子にならないための家（もりけん／note） | 1 |
+| [plaza-street-football-as-self-training.md](plaza-street-football-as-self-training.md) | ストリートサッカー（プラサ）が本当の自主練。審判なし・自己交渉で育つもの（もりけん／note） | 1 |
+| [ten-goal-difference-record-stop-rule.md](ten-goal-difference-record-stop-rule.md) | 10点差ルール。大差の試合で子どもの尊厳を制度で守る（もりけん／note） | 1 |
+| [parent-as-game-master-park-quests.md](parent-as-game-master-park-quests.md) | ゲームマスター型クエスト設計。親が公園の遊びに原則を埋め込む（もりけん／note） | 1 |
+| [shortcut-wins-expire-eleven-a-side.md](shortcut-wins-expire-eleven-a-side.md) | 育成哲学。「近道の勝利」の賞味期限と、11人制で消える勝ち方（もりけん／note） | 1 |
+| [watching-matches-four-phases-age-questions.md](watching-matches-four-phases-age-questions.md) | 試合観戦の教育フレーム。4局面＋セットプレーを年齢別の問いで見る（もりけん／note） | 1 |
+| [reproducibility-shared-options-count.md](reproducibility-shared-options-count.md) | 再現性は「共有されたオプションの数」で作る。戻るべき基準の有無（坂本圭／note） | 1 |
+| [improvisation-from-episodic-memory.md](improvisation-from-episodic-memory.md) | 即興プレーはエピソード記憶から生まれる。弱点の切り出し反復は避ける（坂本圭／note） | 1 |
+| [coach-as-constraint-designer-ecological.md](coach-as-constraint-designer-ecological.md) | エコロジカル・アプローチの定義。指導者は制約のコントロール役（古賀康彦／note） | 1 |
+| [training-quality-by-interaction-not-form.md](training-quality-by-interaction-not-form.md) | 環境デザインの判定基準は「選手と環境の相互作用が生まれているか」（古賀康彦／note） | 1 |
+| [mistake-technique-or-judgment-shared-view.md](mistake-technique-or-judgment-shared-view.md) | 「目が揃う」状態がミスの構造的分類（実行ミス／認知ミス）を可能にする（Strategic Coaching／note） | 1 |
+| [teamwork-cohesion-vs-efficacy.md](teamwork-cohesion-vs-efficacy.md) | チームワークの心理的土台は集団凝集性と集団効力感で捉える（Strategic Coaching／note） | 1 |
+| [training-three-methods-analytical-global-structured.md](training-three-methods-analytical-global-structured.md) | 練習方法の3分類（アナリティコ／グローバル／構造化）と選び方（坪井健太郎／note） | 1 |
+| [principles-side-effects-teaching-order.md](principles-side-effects-teaching-order.md) | 原則は一つずつ教えると副作用が出る。「学習の順番」を設計する（まる／note） | 1 |
+| [scanning-five-and-three-seconds.md](scanning-five-and-three-seconds.md) | ボールを受ける前のスキャンは「5秒前」と「3秒前」の2点で完了させる（内野智章／note） | 1 |
+| [ball-coordination-speed-with-ball.md](ball-coordination-speed-with-ball.md) | ボールコーディネーションは「ボールと一緒に素早く動く体」を作る訓練。毎日10分×3か月が最小単位（内野智章／note） | 1 |
+| [ball-coordination-all-items-until-mastered.md](ball-coordination-all-items-until-mastered.md) | ボールコーディネーションのメニューは「全部できるまで全部やる」が原則（内野智章／note） | 1 |
 | [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
 
 ## 技術マップの置き場について

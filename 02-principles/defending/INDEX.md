@@ -15,3 +15,6 @@
 | [tactical-fouls.md](tactical-fouls.md) | カウンターへの戦術的ファウル。価値は運ばれた距離とともに増え、奪われた直後でははっきりしない（YouTube「サッカー解剖図」） | 1 |
 | [clearances.md](clearances.md) | クリアの向き。外へ出た結果でなく蹴る向きで比べると、エリアの中では前へ蹴る方がわずかに安全（YouTube「サッカー解剖図」） | 1 |
 | [offside-trap.md](offside-trap.md) | オフサイドトラップの変化。おとりに笛が鳴らなくなり判定が正確になって、動く罠から置く罠へ（YouTube「サッカー解剖図」） | 1 |
+| [tire-the-key-player-with-your-attack.md](tire-the-key-player-with-your-attack.md) | 守備でも主導権を握る。相手の特徴ある選手は攻撃で狙って守備で疲弊させ、質を下げる（hama_range／note） | 1 |
+| [cross-marking-navel-or-back.md](cross-marking-navel-or-back.md) | クロス対応のマークは2方式（へそで見る／背中で見る）を使い分ける（hama_range／note） | 1 |
+| [no-swap-defending-reverse-side-deterrence.md](no-swap-defending-reverse-side-deterrence.md) | 自陣で入れ替わらないための設計と、逆サイド牽制の3ステップ（hama_range／note） | 1 |
