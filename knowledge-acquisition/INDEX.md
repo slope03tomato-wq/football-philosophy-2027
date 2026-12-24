@@ -10,6 +10,7 @@
 | [uefa-resources.md](uefa-resources.md) | UEFA公開リソース一覧（2026-12-16調査、全34件）。指導者教育・テクニカルレポート・グラスルーツ資料の洗い出しと、移行可否の判定・移行先ノートの対応 |
 | [youtube-soccer-kaibouzu.md](youtube-soccer-kaibouzu.md) | YouTube「サッカー解剖図」（@soccer-kaibouzu）全51動画のストック台帳（2026-12-16開始）。動画ごとの処理状態とストック先ノートの対応 |
 | [paid-services.md](paid-services.md) | 有料サービスの記録台帳（2026-12-18新設）。収集の途中で有料の壁に当たったサイトと、加入したら得られる情報の要約（紹介ページの記載に基づく）。加入はしない |
+| [url-liveness-check.md](url-liveness-check.md) | URL生存確認の手順（2026-12-24新設）。スペース入りURLの誤判定（Q-1317）を防ぐため、完全形（エンコード形）での再確認を必須とする |
 
 ## 現在の対象
 
