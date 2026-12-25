@@ -30,3 +30,5 @@
 | [penalty-area-shoot-first-near-zone-return.md](penalty-area-shoot-first-near-zone-return.md) | PA侵入の第一優先はまず射抜く。横パスからも作れるニアゾーンへの戻し方（hama_range／note） | 1 |
 | [shoot-without-delay-reverse-engineer-form.md](shoot-without-delay-reverse-engineer-form.md) | シュートは打てる瞬間に0.1秒遅れず振り抜けるかで設計する。パスと動きの形から逆算する（hama_range／note） | 1 |
 | [conceding-interval-breaks-game.md](conceding-interval-breaks-game.md) | 連続失点は失点のタイミング（間隔）でゲームを壊す。立て直しの論点（hama_range／note） | 1 |
+| [cross-phase-movement-transfer.md](cross-phase-movement-transfer.md) | 局面をまたぐ動きの共通化。崩しの動きをビルドアップへ転用する（hama_range／note） | 1 |
+| [penalty-area-entry-three-principles.md](penalty-area-entry-three-principles.md) | PA侵入の3原則。寄る／抜けて横につく／逆サイドは1人幅を取る（hama_range／note） | 1 |

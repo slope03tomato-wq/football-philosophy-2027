@@ -11,6 +11,7 @@
 | [libero.md](libero.md) | リベロの消滅。後ろで余る1人がオフサイドラインとチーム全体を下げ、前へ詰める守備と合わなくなった（YouTube「サッカー解剖図」） | 1 |
 | [left-centre-back.md](left-centre-back.md) | 左センターバックと利き足。左利きの差が出るのは外へのパスではなく、隣から横に来たボールを縦へ変える場面（YouTube「サッカー解剖図」） | 1 |
 | [inverted-full-back.md](inverted-full-back.md) | インバーテッドサイドバック。目的はパスコースでなく喪失の瞬間に真ん中で守ることで、先に決まるのは後ろに残す5人（YouTube「サッカー解剖図」） | 1 |
+| [youth-full-back-development.md](youth-full-back-development.md) | 育成年代のサイドバック育成。両足＋反復スプリント＋ポリバレントを先に作る（内野智章／note） | 1 |
 | [number-ten.md](number-ten.md) | トップ下の変化。司令塔の仕事が時間のある後ろと奪う瞬間に分かれ、トップ下には持たずに走る仕事が残った（YouTube「サッカー解剖図」） | 1 |
 | [inverted-winger.md](inverted-winger.md) | 逆足ウイング。利き足で決まるのではなく、利き足を内側に置くと体がゴールを向き、決まりやすい場所へ運べる（YouTube「サッカー解剖図」） | 1 |
 | [false-nine.md](false-nine.md) | 偽9番。消えたのではなく、ライン間を詰める守備で効きにくくなり、人についてくる守備で効く（YouTube「サッカー解剖図」） | 1 |

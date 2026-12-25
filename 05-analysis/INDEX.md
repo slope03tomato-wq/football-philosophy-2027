@@ -9,6 +9,7 @@
 | [counter-press-measurement.md](counter-press-measurement.md) | カウンタープレスの測り方。定義の幅と、奪回時間・ゾーン・結果の物差し。指標の限界を含む | 1 |
 | [goal-kick-final-third-entry-uefa.md](goal-kick-final-third-entry-uefa.md) | ゴールキックのファイナルサード到達率。手段でなく到達で測る配球の物差し（UEFA UCLテクニカルレポート）。指標の限界を含む | 1 |
 | [technical-observer-method-uefa.md](technical-observer-method-uefa.md) | テクニカルオブザーバー方式。専門家の観察とデータ分析を束ねるUEFAの大会分析の方法と、その証拠としての限界 | 1 |
+| [style-analysis-100-to-1.md](style-analysis-100-to-1.md) | 分析官の核心能力は「100を1にする」こと。試合前Style分析の絞り込み基準3つ。指標の限界を含む（hama_range／note） | 1 |
 | [possession-and-winning.md](possession-and-winning.md) | ポゼッションと勝利の関係。相関は強さと先制点が作り、負けている側にボールが集まる。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
 | [late-power-play.md](late-power-play.md) | 終盤のパワープレー。放り込みで増えるのはヘディング得点で、足の得点と相殺される。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
 | [high-press-sustainability.md](high-press-sustainability.md) | ハイプレスの持続。個人の足は落ちてもチームの高さは時計で落ちず、点差で動く。PPDAの限界を含む（YouTube「サッカー解剖図」） | 1 |
@@ -16,6 +17,7 @@
 | [shoot-or-pass-boundary.md](shoot-or-pass-boundary.md) | エリア内で打つかパスかの境界。両ポストを通る約17度の円で、得点力では動かず味方と相手で動く。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
 | [losing-possession-offside-vs-interception.md](losing-possession-offside-vs-interception.md) | 失い方の損得。止まるオフサイドより、カットされたボールの方がその後1分では得だった。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
 | [long-ball-duels.md](long-ball-duels.md) | ロングボールの競り合い。浅い場所では競り負ける方が保持しやすく、競り勝つ得はゴール前で大きくなる。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
+| [behind-line-delivery-analysis.md](behind-line-delivery-analysis.md) | 背後への配球は「配球者×受け手」に分けて分析し、GKの立ち位置準備に渡す。指標の限界を含む（hama_range／note） | 1 |
 | [goalkeeper-one-on-one.md](goalkeeper-one-on-one.md) | GKと1対1。近ければ打つ／かわすは互角、遠ければかわす方が点になりやすく、その価値の中心はPK。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
 | [direct-shots-and-blocks.md](direct-shots-and-blocks.md) | ダイレクトシュートとブロック。寄せる相手には勝てるが、コースを塞ぐ相手は速さでどかせない。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |
 | [penalty-kick-goalkeeper.md](penalty-kick-goalkeeper.md) | PKのGK。飛ぶ方向は読まれないように混ぜるのが正解で、勝負は飛ぶ前の立つ位置。指標の限界を含む（YouTube「サッカー解剖図」） | 1 |

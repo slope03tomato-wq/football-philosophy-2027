@@ -2786,7 +2786,7 @@
    "aliases": [
     "ポストアップ"
    ],
-   "definition_ja": "キープのうち、前線で背後の守備者を背負い味方の上がりを待つ型。",
+   "definition_ja": "キープのうち、前線で背後の守備者を背負い味方の上がりを待つ型。体の使い方は、相手に体重を預けず自分の足で立ちながら肩を当て、腕は相手を抑えるためでなく相手の前に入るために使う。相手に体を預けると尻餅をついて崩れる。",
    "id": "control.shielding.post_up",
    "level": 3,
    "name_en": "Posting up",
@@ -2798,7 +2798,8 @@
     "攻撃:ポストプレー"
    ],
    "sources": [
-    "Comunidad de Madrid Educa2 Deportes con Balón（スペイン語指導教材: control/conducción/cobertura/finta/regate） https://www.educa2.madrid.org/web/maria.alonsocoello/home/-/book/deportes-con-balon"
+    "Comunidad de Madrid Educa2 Deportes con Balón（スペイン語指導教材: control/conducción/cobertura/finta/regate） https://www.educa2.madrid.org/web/maria.alonsocoello/home/-/book/deportes-con-balon",
+    "日本／日本語、note「育成を科学する」（hama_range）「サッカーで相手を背負うコツとは？体重のかけ方と腕の使い方を見直す #193」、https://note.com/hama_range/n/n8fbd877e0c45 、取得日 2026-12-22。出典の信頼度: 実践者記録"
    ]
   },
   {
@@ -3308,19 +3309,22 @@
   },
   {
    "aliases": [],
-   "definition_ja": "パスが移動している間や相手のファーストタッチの瞬間など、到達が間に合う機を捉えて寄せ始める判断と実行。",
+   "definition_ja": "パスが出る直前からパスが移動している間、相手のファーストタッチの瞬間までの機を捉えて寄せ始める判断と実行で、スピードのある相手には出る直前にスタートし、最初の到達距離で相手の勢いを止める。",
    "id": "def_approach_timing",
    "level": 3,
    "name_en": "Timing of the approach",
    "name_es": null,
    "name_ja": "寄せるタイミング",
    "parent": "def_approach",
-   "relations": [],
+   "relations": [
+    "defensive_combination_execution"
+   ],
    "sources": [
     "https://www.xuletas.es/ficha/tecnicas-defensivas-clave-futbol-despeje-entrada-carga/",
     "https://www.sportplan.net/drills/Football/trends/defending-1v1-delay-deny-win-2025-09.jsp",
     "https://entrenadorfutbol.es/metodologia-de-entrenamiento-principios-defensivos/",
-    "https://www.fmscout.com/a-understanding-player-attributes-fm-guide.html"
+    "https://www.fmscout.com/a-understanding-player-attributes-fm-guide.html",
+    "https://note.com/hama_range/n/n5d55cbdcd6a0"
    ]
   },
   {
@@ -4285,6 +4289,22 @@
     "FutbolHorarios - Qué es el remate https://futbolhorarios.com/articulos/que-es-el-remate-futbol/",
     "FutbolHorarios - Qué es la definición https://futbolhorarios.com/articulos/que-es-la-definicion-futbol/",
     "sortitoutsi - FM attributes explained https://sortitoutsi.net/content/67538/fm24-guide-players-attributes-explained"
+   ]
+  },
+  {
+   "aliases": [],
+   "definition_ja": "シュートの蹴り方のうち空中ボールを叩くボレーで、骨盤を上げ、ボールの水平線以上を叩き、蹴り足の着地で体重を乗せる3点を揃える打ち方であり、グラウンダークロスへの対応にも転用できる。",
+   "id": "finishing.mechanics.volley_three_points",
+   "level": 3,
+   "name_en": "Three points of the volley",
+   "name_es": null,
+   "name_ja": "ボレーの3ポイント",
+   "parent": "finishing.mechanics",
+   "relations": [
+    "finishing.mechanics.plant_foot"
+   ],
+   "sources": [
+    "日本／日本語、note「育成を科学する」（hama_range）「シュートは「打ち方」で決まる。クロスの質も変えたシュート練習の設計 #43」 https://note.com/hama_range/n/n4af1e6f478df"
    ]
   },
   {

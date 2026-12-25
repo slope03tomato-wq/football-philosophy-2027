@@ -4,6 +4,8 @@ layer: 3
 category: foundations
 tags: [training, 1v1, decision-making, vimeo]
 status: active
+country: Japan
+language: ja
 ---
 
 # 背負い1対1の判断表（攻撃側） ― 守備者の距離で決める：巻く／即反転／フェイント（easy2coach）
@@ -27,13 +29,39 @@ status: active
 
 - **セッションへの落とし方**: 同じ週のセッションは、非常に狭い空間での背負い1対1から直接始め、ドリブルとパスの作業を挟み、最後は3対3で試合に近い形で学んだことを使う構成になっている
 
+## 背を向けて受ける工夫: ボール隠し（実践者記録による補強）
+
+### 原則
+
+ライン間で受ける際、パスの移動中に距離を潰され強くぶつかられる状況では、あえてゴールに背を向けて受け、背中でボールを隠し、腰を落として接触に耐える準備をすることでボールを失わない。タッチの瞬間に力を抜ければ、その姿勢からでもターンできる。
+
+### 判断基準
+
+- 相手が速く強くぶつかってくる相手・局面かどうかで、体の向きの原則（ボールとゴールを両方見られる向き）から外れるかを判断する
+
+### 実際のプレー例
+
+- ダニ・オルモはボールと正対（ゴールに背を向ける）して受け、受ける直前に腰を落とし、相手が来なければ力を抜いてスムーズにターンした（FCバルセロナ対ヴィッセル神戸、2025年7月27日）
+
+## 競合する見解
+
+- 「ボールと相手ゴールを両方見られる方向を向いて受ける」という一般原則と逆の受け方であり、出典記事の著者自身も原則との違いを明記している。既存ノートの判断表（守備者の距離で決める攻撃側の対処）とは別の、原則の例外として決着させず併記する
+- 「同一レーンに2人いない・前向きで受ける」という一般原則に対し、逆足WGが相手を背負って受ける受け方は例外として機能する、という見解がある（出典記事。成立条件はWGの逆足配置と、背中で隠しながら内側へ運ぶ／キープして時間を作る力。詳細は [逆足ウイング](../04-roles/inverted-winger.md) の「競合する見解」を参照）。決着はつけない
+
 ## 関連ノート
 
 - [defending-back-to-goal-easy2coach.md](defending-back-to-goal-easy2coach.md) ― 背を向けた相手への1対1（守備側。本ノートは攻撃側の判断表）
 - [defending-1v1-principles-zhao.md](defending-1v1-principles-zhao.md) ― 1対1守備の原則
+- [逆足ウイング](../04-roles/inverted-winger.md) ― 背負う受け方の例外が機能するロール
 
 ## 参照
 
 出典は easy2coach の週間トレーニング計画ページ（アニメーション課題つき Web アプリへの導線を含む）のテキストで確認しました。再生映像そのものは本収集では確認していません。
 
 - ドイツ／ドイツ語、easy2coach「Aufdrehen mit Gegner im Rücken – Fußballtraining U9–U13」（Luis Österlein）、https://www.easy2coach.net/fussball/trainingsplaene/trainingswoche-18-u9-u13/ 、取得日 2026-12-18（実践者記録）
+
+- 日本／日本語、note「育成を科学する」（hama_range）「2025年7月27日_FCバルセロナ vs ヴィッセル神戸 Part2」、https://note.com/hama_range/n/n928830ee9acf 、取得日 2026-12-22（抽出資料による）、実践者記録
+
+- 日本／日本語、note「育成を科学する」（hama_range）「2024 Season -Yokohama F Marinos-」、https://note.com/hama_range/n/n5f454d3b60ba、取得日 2026-12-22、実践者記録
+
+- 日本／日本語、note「育成を科学する」（hama_range）「2024 Season -Kawasaki Frontale-」、https://note.com/hama_range/n/n56e897dc7596、取得日 2026-12-22、実践者記録

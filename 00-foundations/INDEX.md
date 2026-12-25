@@ -6,7 +6,9 @@
 | ノート／サブカテゴリ | 内容 | ノート数 |
 |---|---|---|
 | [glossary.md](glossary.md) | 用語集。64語の定義を読みのあいうえお順で収載し、一意に保つ。用語集の作り方と「言葉の4層」もここに置く | 1 |
+| [word-choice-for-presentation.md](word-choice-for-presentation.md) | 言葉の選択。一般性・翻訳耐性と、立場に合った言い回しで発表の言葉を選ぶ基準（hama_range／note） | 1 |
 | [pitch-zones.md](pitch-zones.md) | ピッチの区画。5レーン × 3サードの15ゾーン、レーン境界、相対的な空間、母数の置き方 | 1 |
+| [pitch-field-thirds-risk.md](pitch-field-thirds-risk.md) | ピッチの3分割（Field1/2/3）で攻守のリスクを読む。Fieldごとのリスク特性で局面を切り分ける枠組み（hama_range／note） | 1 |
 | [numerical-superiority.md](numerical-superiority.md) | 数的優位と3種の優位（数・配置・質）。オーバーロードとアイソレーションの成立の見方と数え方 | 1 |
 | [game-understanding.md](game-understanding.md) | ゲーム理解と意思決定。育成段階の基礎（RFEF公式教材。協力と対立の中で情報を拾い、状況を生み出す力） | 1 |
 | [training-philosophy.md](training-philosophy.md) | トレーニングの質。楽しさ・強度・反復と小人数制ゲーム（DFBアカデミー公式） | 1 |
@@ -14,6 +16,7 @@
 | [migration-record.md](migration-record.md) | 移行記録。既存の言語シートから各ノートへの対応表と、外したもの | 1 |
 | [coach-education-principles.md](coach-education-principles.md) | 指導者教育の設計原則。ライセンスの段階構造と内容の連動（DFBアカデミー公式） | 1 |
 | [zeister-visie.md](zeister-visie.md) | ザイスト・ヴィジョン。KNVBのサッカー観・指導者観（KNVB公式ビジョン文書） | 1 |
+| [knvb-u13-u14-autonomy.md](knvb-u13-u14-autonomy.md) | 13〜14歳の自立を育てる指導設計。沈黙（3秒ルール）と質問、個別育成計画（POP）と自己評価で選手の自立を育てるKNVBジュニア期の設計（オランダサッカー研究所／note） | 1 |
 | [england-dna.md](england-dna.md) | イングランドDNA。プレーの哲学と5つの中核要素（The FA） | 1 |
 | [coaching-fundamentals-england.md](coaching-fundamentals-england.md) | 指導の基礎（イングランド）。中核戦略とステア・リード・スクイーズ（The FA） | 1 |
 | [evolution-programme.md](evolution-programme.md) | エボリューション・プログラム。FIGCの全国統一育成法（10の前提と7つの特徴） | 1 |
@@ -21,11 +24,14 @@
 | [french-development-model.md](french-development-model.md) | フランスの育成モデル。単一のゲームモデルを持たない設計（FFF／DTN） | 1 |
 | [coach-education-france.md](coach-education-france.md) | 指導者教育（フランス）。グローバル・メソッドと資格のはしご（FFF） | 1 |
 | [tactical-periodization.md](tactical-periodization.md) | 戦術的ピリオダイゼーション。ゲームモデルから逆算する週の設計（フラーデ） | 1 |
+| [game-model-thirteen-actions.md](game-model-thirteen-actions.md) | ゲームモデルは「13の行動」で全行動を棚卸しする。行動ごとに配置と基準を決める枠組み（坂本圭／note） | 1 |
+| [play-model-as-constraint.md](play-model-as-constraint.md) | プレーモデルは固定配置ではなく「制約」として置く。役割は機能で規定する（古賀康彦／note） | 1 |
 | [morphocycle.md](morphocycle.md) | モルフォサイクル。戦術的ピリオダイゼーションの週型（取得―回復のリズム） | 1 |
 | [portugal-football-school.md](portugal-football-school.md) | ポルトガル・フットボール・スクール。協会の大学（FPF） | 1 |
 | [cbf-academy.md](cbf-academy.md) | CBFアカデミー。ブラジルのライセンス制度と費用への批判（CBF） | 1 |
 | [universidade-do-futebol.md](universidade-do-futebol.md) | ウニヴェルシダージ・ド・フチボウ。民間型の知識基盤（ブラジル） | 1 |
 | [game-as-complex-system.md](game-as-complex-system.md) | ゲームを複雑系として見る。分析の5つのレベル（UDF） | 1 |
+| [structured-training-optimization.md](structured-training-optimization.md) | パフォーマンスは「改善」ではなく「最適化」する。構造化トレーニングと選手の8つの構造（坂本圭／note、セイルーロ） | 1 |
 | [two-schools-argentina.md](two-schools-argentina.md) | アルゼンチンの二大学派。メノッティ派とビラルド派 | 1 |
 | [tactics-vs-strategy.md](tactics-vs-strategy.md) | 戦術家と選手派（アルゼンチン）。スカローニの統合 | 1 |
 | [atfa-coach-education.md](atfa-coach-education.md) | ATFAの指導者養成。3年制のはしごとCONMEBOL承認 | 1 |
@@ -1132,6 +1138,11 @@
 | [reproduce-under-changed-width-and-speed.md](reproduce-under-changed-width-and-speed.md) | 定着の判定は、コートの広さ・距離・スピードが変わっても再現できるか（hama_range／note） | 1 |
 | [reduce-decision-time-narrow-space-touch-limit.md](reduce-decision-time-narrow-space-touch-limit.md) | 判断時間を削る相手への備え。タッチ制限と狭いスペースで判断時間を減らした状態を先に作る（hama_range／note） | 1 |
 | [shooting-training-split-by-form.md](shooting-training-split-by-form.md) | シュートのテーマは「どの形から打つか（パスから／ドリブルから）」まで分解する（hama_range／note） | 1 |
+| [fw-shooting-by-situation-and-first-touch.md](fw-shooting-by-situation-and-first-touch.md) | FWのシュートは状況で使い分ける。フリーでは蹴り足着地（最大出力）、密集・即時では股関節中心（速さと意外性）。狭い局面の1stタッチは方向づけず臍下に置く（hama_range／note） | 1 |
+| [training-crossing-situations.md](training-crossing-situations.md) | クロス練習は「クロスの状況を作る練習」とセットにする。渡して動くを土台に守備が整う前に仕留める（hama_range／note） | 1 |
+| [volley-body-control.md](volley-body-control.md) | ボレーが浮く原因は軸足を残すこと。蹴り足着地と体の回転で抑え、飛ばす（hama_range／note） | 1 |
+| [ball-under-navel.md](ball-under-navel.md) | ボールを臍の下に置き続ける。止めた足を軸足にする止める・蹴るの本質（著者呼称「スリーボール理論」、hama_range／note） | 1 |
+| [game-model-simultaneity-self-running.md](game-model-simultaneity-self-running.md) | ゲームモデルの公開。1本目のパス後の関わりの同時性／奪うより進ませない守備／管理から自走への移行（hama_range／note） | 1 |
 | [linkage-after-individual-beating.md](linkage-after-individual-beating.md) | 選択肢は個人で外す→連動の順に段階づける（hama_range／note） | 1 |
 | [futsal-environment-close-distance-linkage.md](futsal-environment-close-distance-linkage.md) | フットサル的環境はマンツーマン下の近い距離の個人技術と連動を養う。練習テーマとゲームの優先順位は区別して伝える（hama_range／note） | 1 |
 | [training-rules-check-loopholes.md](training-rules-check-loopholes.md) | 練習のルールは「ルールだけに頼る選手」の目線で隙を点検する（hama_range／note） | 1 |
@@ -1164,7 +1175,7 @@
 | [scanning-five-and-three-seconds.md](scanning-five-and-three-seconds.md) | ボールを受ける前のスキャンは「5秒前」と「3秒前」の2点で完了させる（内野智章／note） | 1 |
 | [ball-coordination-speed-with-ball.md](ball-coordination-speed-with-ball.md) | ボールコーディネーションは「ボールと一緒に素早く動く体」を作る訓練。毎日10分×3か月が最小単位（内野智章／note） | 1 |
 | [ball-coordination-all-items-until-mastered.md](ball-coordination-all-items-until-mastered.md) | ボールコーディネーションのメニューは「全部できるまで全部やる」が原則（内野智章／note） | 1 |
-| [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全883ノードの map.json | 883ノード |
+| [technique-map/](technique-map/README.md) | 技術マップ。ノード形式の定義（NODE_FORMAT.md）と、全884ノードの map.json | 884ノード |
 
 ## 技術マップの置き場について
 
@@ -1440,6 +1451,7 @@
 | [poland-time-for-us-first-strategy.md](poland-time-for-us-first-strategy.md) | 初の女子専用戦略は、調査から作り地域へ助成する | PZPN初の女子専用戦略Time for us!（2022-26）は調査から4つの優先領域を決め、受け皿の地図と地域連盟への助成を道具として備える形を置く（ポーランド語資料、12巡目） |
 | [czechia-credit-licences-main-seminar-gate.md](czechia-credit-licences-main-seminar-gate.md) | クレジット制は上位だけに掛ける | FAČRはクレジット制を上位5種（A／PRO／ユースB・A／GK A）に限定し15点（本セミナー7点・副4点、本セミナーは失効前12か月以内が必須で次周期分も付与）、下位は再研修参加制、失効後の回復は不足期間に比例する形を置く（チェコ語資料、11巡目深掘り） |
 | [czechia-film-your-own-session.md](czechia-film-your-own-session.md) | UEFA Cの4分の1は「自分の練習を撮って自分で評価する」時間 | 60時間中15時間が個人課題で、自分の練習の撮影・自己評価と他カテゴリーの見学が核（チェコ語資料、15巡目030） |
+| [presentation-feedback-three-sources.md](presentation-feedback-three-sources.md) | 発表のフィードバックは3源泉から取る。スタッフ（基準との照合）・選手（受け手評価）・自己撮影（客観視）で発表を評価する設計（hama_range／note） | 1 |
 | [czechia-recruitment-months.md](czechia-recruitment-months.md) | 募集は、年に2か月へ集中させる | FAČRの「募集の月」は5月と9月に支援を集中させ主役をクラブに置き、初回は7クラブ中2クラブが女子チームを新設した形を置く（チェコ語資料、12巡目） |
 | [slovakia-delay-costs-five-hours.md](slovakia-delay-costs-five-hours.md) | 遅れた更新は、3年ごとに5時間ずつ高くなる | SFZの更新は本人がISSFから申請し、未更新の3年周期ごとに必要活動+5時間、子どもの保護課程はPRO除く全ライセンス必須で継続教育に算入、TRÉNER DETÍの算入はA5時間／B10時間／C15時間で1回限り、専門は基礎の更新後の形を置く（スロバキア語資料、11巡目深掘り） |
 | [slovakia-start-from-the-top.md](slovakia-start-from-the-top.md) | 女子サッカーの改革は、委員会の刷新から始める | SFZは女子サッカー委員会の全面刷新と元代表のコーディネーター任命を施策に先行させ、2部を地域の小規模チームへ開いた形を置く（スロバキア語資料、12巡目） |

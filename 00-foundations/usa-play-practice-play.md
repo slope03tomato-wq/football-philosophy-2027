@@ -4,6 +4,8 @@ layer: 3
 category: foundations
 tags: [training, usa, us-soccer, session-design, grassroots]
 status: active
+country: Japan
+language: ja
 ---
 
 # Play-Practice-Play（アメリカ）― セッションは「遊び」で始めて「試合」で閉じる
@@ -19,6 +21,22 @@ U.S. Soccerのグラスルーツ（6〜12歳）のセッション設計は、3�
 - コーチングの介入は、流れを止めすぎない形（サイドラインからの声かけ、自然な停止、必要なときだけフリーズ）を基本にする。第1のPlayでは誤りの修正をしない
 - 最後のPlayの形式は、その年代の最大ロスター数に合わせる（U6〜U8は4対4、U9〜U10は6対6、U11〜U12は8対8、U13以上は9対9が目安）。セッションの出口は常に試合である
 
+## コーチングのタイミングはプレー時間の目的で決まる
+
+### 原則
+
+コーチングのタイミングは、プレー時間の設定意図と連動する。コンディション意識の設定では序盤に伝え、フリーズよりシンクロ（プレーを止めない声かけ）を多用して時間内に現象を発現させる。テーマ獲得の設定では、選手が障害を乗り越えた瞬間が最適のタイミングで、その後はシンクロで意識づけを続ける。説明を長くせず、選手がプレーする時間（出典記事の言う『Doの確保』）を守る。
+
+### 判断基準
+
+- フリーズ／シンクロ／提示／発問の使い分けは、時間の目的と選手の到達度（乗り越えたか・途上か）で決める
+- 想定より早く乗り越えたら、オーガナイズを変更して新たな障害を足す
+- 時間がかかっている場合は、乗り越える前に発問を混ぜて考えさせる
+
+### 実際のプレー例
+
+- 出典記事はC級ライセンス講義のサポートでの評価文脈で論じており、特定の練習記録ではなく判断枠組みの提示である
+
 ## 実際のプレー例
 
 以下は出典が示す実践形式の一般化です（特定の試合の記録ではありません）。
@@ -31,9 +49,13 @@ U.S. Soccerのグラスルーツ（6〜12歳）のセッション設計は、3�
 - [セッションのブロック設計（スイス）](switzerland-session-architecture.md): 完成セッションを分単位で示す別の国の形
 - [育成コンセプト10〜14歳（オーストリア）](austria-development-concept.md): 120分セッションの組み立てと比較できる
 - [指導の基本（イングランド）](coaching-fundamentals-england.md): ゲーム中心の指導観で共通
+- [練習設計の前提](session-design-italy.md): プレー時間の2つの目的（コンディション調整／テーマ獲得）の節と対で読む
+
 
 ## 参照
 
 - アメリカ／英語。U.S. Soccer「Grassroots Play-Practice-Play 研究文書」: https://sportsmanager.us/Documents/UnitedSoccerofAuburn/36011.pdf 、取得日 2026-12-16。出典の別: 公式資料（協会の指導者教育）
 - アメリカ／英語。Currie, Korgaokar, Crawford & Pauwels「Introducing U.S. Soccer Coach Education's Play-Practice-Play Coaching Model」（Strategies 34(1), 2021）: https://www.researchgate.net/publication/348532305_Introducing_US_Soccer_Coach_Education's_Play-Practice-Play_Coaching_Model 、取得日 2026-12-16。出典の別: 学術論文（モデルの解説）
 - ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地021 アメリカ合衆国、型①公式資料・型③理論解説）
+- 日本／日本語、note「育成を科学する」（hama_range）「サッカー指導者必見｜コーチングのタイミングで練習の出来が分かれる」、https://note.com/hama_range/n/n33254491b12a 、取得日 2026-12-22、実践者記録
+

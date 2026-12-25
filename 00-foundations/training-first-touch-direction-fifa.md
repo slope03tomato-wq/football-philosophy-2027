@@ -4,6 +4,8 @@ layer: 3
 category: foundations
 tags: [training, first-touch, technique, receiving, fifa]
 status: active
+country: Japan
+language: ja
 ---
 
 # ファーストタッチで方向を付ける ― 身体の向きがパスの宛先を示し、タッチが次のプレーを決める（FIFA Training Centre／Dünker）
@@ -20,6 +22,15 @@ status: active
 - パスの前に小さく横へ動く: パスを出した後に小さく横へステップすると、相手を引きつけて「出口」が生まれ、リターンパスを受けた後にそのスペースへドリブルで入れる。受ける前の動きが受ける場所を作る
 - ファーストタッチは相手ゴール方向へ: ゲーム形式では、可能な限りファーストタッチを相手ゴール方向へ置き、2タッチ目でパスかシュートにつなげる。タッチの方向が、そのままプレーの意図になる
 
+### 判断を埋め込むパス練習（Y字パス）
+
+パス練習でも判断を埋め込む設計例として、Y字パスを置く。受け手は、ボールが移動する間に遠いマーカー保持者の色信号を確認し、指示された側へ遠い足でコントロールする。
+
+- **ボールの迎え方**: ボールへはカーブを描いて（ふくらんで）寄り、半身の開いた身体を作る
+- **「2つのつま先」**: 一方のつま先は出し手へ、もう一方は次の方向へ向ける。受ける姿勢そのものが、確認と次のプレーの準備を兼ねる
+
+既存の「身体の向きが合図になる」「ファーストタッチは相手ゴール方向へ」という原則を、色信号による判断の埋め込みで具体化した練習設計である。
+
 ## 実際のプレー例
 
 以下は出典セッションの内容の要約です（特定の試合の記録ではありません）。
@@ -33,9 +44,11 @@ status: active
 - [training-ball-manipulation-fifa.md](training-ball-manipulation-fifa.md) ― ボールマスタリーの段階化（FIFA Training Centre／Marques）
 - [training-rondo-receiving-movement-de.md](training-rondo-receiving-movement-de.md) ― ロンドでの受ける動き
 - [training-controle-hobbit.md](training-controle-hobbit.md) ― コントロールの練習（Hobbit Football）
+- [ロンドから第3の男へ](training-rondo-to-third-man-pelota.md): 遠い足での受けをコーチングポイントとして固定する点が共通する
 
 ## 参照
 
 出典は FIFA Training Centre のセッションページのテキストで確認しました（同ページはセッション動画の解説ページ）。再生映像そのものは本収集では確認していません。
 
 - 英語、FIFA Training Centre「Jacqueline Dünker: Directing the ball with the first touch」、https://www.fifatrainingcentre.com/en/practice/elite-sessions/in-possession/directing-the-ball-with-the-first-touch.php 、取得日 2026-12-18（連盟公式）
+- 日本／日本語、もりけん（moriken_coach）note 第32回（Y字パスの設計）: https://note.com/moriken_coach/n/nfefbf6aa318b 。出典の別: 実践者記録。有料記事の無料公開部分のみに基づく。抽出: `~/workspace/proactivity/note-coach-survey-2026-12-22/extract-moriken_coach.md` の候補M-23

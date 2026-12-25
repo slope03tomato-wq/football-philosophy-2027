@@ -29,14 +29,32 @@ source_type: 公式資料
 - **最初のフェスティバル**: 4都市で同時に開かれ、8〜14歳の約2,500人が参加した。ベテランの低年齢コーチが「子どもたちのスキルと情熱」を見守る場であり、順位を競う場ではない
 - **学校への用具支援**: 教育省との協定では、協会が約5万ドル分の用具（ボール、ユニフォーム、ネット等）を37の小学校と2つの教育センター（北部地域に重点）に寄贈した。環境の改善は、理念と同時に物でも行う
 
+## 保護者は帰りの車中でダメ出しをしない（子どもから言ってこない限り親からは何も言わない）（追補: U-6）
+
+### 原則
+
+練習や試合の行き帰りの車中で、保護者がプレーの「できたかどうか」だけを見てダメ出しをすることは、子どものサッカーの楽しさを奪う。練習や試合には保護者からは見えない背景があるため、結果の断片だけで評価しない。既存ノートが扱う「保護者と若い選手へのプレッシャー軽減」に、保護者の具体的な行動基準を加える。
+
+### 判断基準
+
+- 基本姿勢は「子どもから何か言ってこない限り、親からは何も言わない」とする
+- 代替行動として、ダメ出しよりも、食事（おにぎり）を食べさせ、好きな選手・お手本にする選手のプレー集（YouTube）を見せる方が上達に資する
+
+### 実際のプレー例
+
+- 記事タイトル自体が場面設定である（帰りの車でのダメ出し）
+
 ## 関連ノート
 
 - [少人数ゲーム開発センターとサイレント・サイドライン（北アイルランド）](northern-ireland-ssg-centres.md): 保護者の振る舞いを扱う点で共通
 - [Play–Enjoy–Learnと「再生」計画（ギリシャ）](greece-play-enjoy-learn.md): 保護者を教育対象に入れる点で共通
 - [モンテネグロのサッカー学校（モンテネグロ）](montenegro-football-school.md): 同じ国のエリート側の仕組み
+- [denmark-childrens-football.md](denmark-childrens-football.md)（子どもサッカーの環境設計）
 
 ## 参照
 
 - モンテネグロ／英語。UEFA「Making football more enjoyable for children in Montenegro」: https://ar.uefa.com/news-media/news/029d-1eccb4d01e1e-58511c7bd87e-1000--making-football-more-enjoyable-for-children-in-montenegro/ 、取得日 2026-12-16。出典の別: 公式資料（UEFAによる紹介）
 - モンテネグロ／英語。UEFA「A new chapter for grassroots football in Montenegro」: https://ar.uefa.com/news-media/news/0292-1c32a815e8f1-3aab263b0634-1000--a-new-chapter-for-grassroots-football-in-montenegro/ 、取得日 2026-12-16。出典の別: 公式資料（UEFAによる紹介）
 - ローテーション台帳のストック記録: [knowledge-acquisition/rotation.md](../knowledge-acquisition/rotation.md)（停車地037 モンテネグロ、型①公式資料）
+- 日本／日本語、内野智章「帰りの車でのダメ出しが、子どもからサッカーの楽しさを奪ってますよ？」、note、2026-12-15、https://note.com/uchinote14/n/nfaf101ee109f 、実践者記録（メンバーシップ記事のため、取得できたのは無料リード部分のみ。本文（2,511字）は読んでいない。本下書きは無料リードに明記された原則のみに基づく）
+
