@@ -1273,6 +1273,7 @@
 | 2026-12-16 | 013 デンマーク 2巡目深掘り／デンマーク語（型①公式資料） | DBU（星のライセンス・ランキング）（デンマーク／デンマーク語） | [00-foundations/denmark-star-licence-ranking.md](../00-foundations/denmark-star-licence-ranking.md) | なし |
 | 2026-12-16 | 014 ノルウェー 2巡目深掘り／ノルウェー語（型①公式資料） | Norsk Toppfotball（アカデミー格付け）（ノルウェー／ノルウェー語） | [00-foundations/norway-academy-classification.md](../00-foundations/norway-academy-classification.md) | なし |
 | 2026-12-16 | 015 スウェーデン 2巡目深掘り／スウェーデン語（型①公式資料） | SEF（ユニコーチ認証）（スウェーデン／スウェーデン語） | [00-foundations/sweden-unicoach-certification.md](../00-foundations/sweden-unicoach-certification.md) | なし |
+| 2026-12-29 | 不足ジャンル優先（03-systems）／イングランド／英語（型②指導者教育） | Premier League公式／The Coaches' Voice「The 4-3-3 formation: five key points」（イングランド／英語） | [03-systems/4-3-3.md](../03-systems/4-3-3.md) | なし |
 
 | 2026-12-16 | 016 オーストリア（2巡目深掘り） | ①公式資料 | LAZは平日センター練習＋週末は地元クラブで試合（所属を奪わない）。学校協力は体育の授業内でのチームティーチングと時間割内の早朝練習。 | austria-laz-model.md |
 | 2026-12-16 | 017 スイス（ドイツ語）（2巡目深掘り） | ②実践解説 | FOOTUROは才能一人ひとりに後見人（ゴッティ）をつけ、クラブと共同で強み弱み発のキャリア計画を作る。タレントマネジャーはアカデミーの必須職。 | switzerland-footuro-gotti.md |
