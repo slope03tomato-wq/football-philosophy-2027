@@ -1142,6 +1142,7 @@
 | [training-crossing-situations.md](training-crossing-situations.md) | クロス練習は「クロスの状況を作る練習」とセットにする。渡して動くを土台に守備が整う前に仕留める（hama_range／note） | 1 |
 | [volley-body-control.md](volley-body-control.md) | ボレーが浮く原因は軸足を残すこと。蹴り足着地と体の回転で抑え、飛ばす（hama_range／note） | 1 |
 | [ball-under-navel.md](ball-under-navel.md) | ボールを臍の下に置き続ける。止めた足を軸足にする止める・蹴るの本質（著者呼称「スリーボール理論」、hama_range／note） | 1 |
+| [first-touch-evaluation-forward-connection.md](first-touch-evaluation-forward-connection.md) | 止める・蹴るの評価基準は前進への接続。単体の成功でなく「前進できるか→相手を切れるか」まで見る評価の階梯（hama_range／note） | 1 |
 | [game-model-simultaneity-self-running.md](game-model-simultaneity-self-running.md) | ゲームモデルの公開。1本目のパス後の関わりの同時性／奪うより進ませない守備／管理から自走への移行（hama_range／note） | 1 |
 | [linkage-after-individual-beating.md](linkage-after-individual-beating.md) | 選択肢は個人で外す→連動の順に段階づける（hama_range／note） | 1 |
 | [futsal-environment-close-distance-linkage.md](futsal-environment-close-distance-linkage.md) | フットサル的環境はマンツーマン下の近い距離の個人技術と連動を養う。練習テーマとゲームの優先順位は区別して伝える（hama_range／note） | 1 |
