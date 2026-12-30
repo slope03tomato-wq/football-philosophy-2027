@@ -19,3 +19,6 @@
 （2026-12-23新設時点では訪問記録なし。過去の停車地ローテーションでの訪問は rotation.md が正本で、本シートへは遡って転記しない。）
 
 | 1 | https://www.premierleague.com/en/news/4243812 | 03-systems | 2026-12-29 | 済 | [03-systems/4-3-3.md](../03-systems/4-3-3.md) |
+| 2 | https://www.soccashape.com/de/artikel/4-2-3-1-system/ | 03-systems | 2026-12-30 | 済 | [03-systems/4-2-3-1.md](../03-systems/4-2-3-1.md) |
+| 3 | https://xiprism.com/tattica/3-5-2 | 03-systems | 2026-12-30 | 済 | [03-systems/3-5-2.md](../03-systems/3-5-2.md) |
+| 4 | https://quicklineup.com/it/blog/modulo-4-3-1-2 | 03-systems | 2026-12-30 | 済 | [03-systems/4-3-1-2.md](../03-systems/4-3-1-2.md) |
