@@ -32,3 +32,10 @@
 | [conceding-interval-breaks-game.md](conceding-interval-breaks-game.md) | 連続失点は失点のタイミング（間隔）でゲームを壊す。立て直しの論点（hama_range／note） | 1 |
 | [cross-phase-movement-transfer.md](cross-phase-movement-transfer.md) | 局面をまたぐ動きの共通化。崩しの動きをビルドアップへ転用する（hama_range／note） | 1 |
 | [penalty-area-entry-three-principles.md](penalty-area-entry-three-principles.md) | PA侵入の3原則。寄る／抜けて横につく／逆サイドは1人幅を取る（hama_range／note） | 1 |
+| [01-switch-of-play-timing.md](01-switch-of-play-timing.md) | サイドチェンジは相手が寄り切ってから。過負荷で寄せて反対側の孤立1対1へ届ける判断のタイミング（DorsalCup、スペイン語） | 1 |
+| [02-second-ball-structure.md](02-second-ball-structure.md) | ロングボールはセカンドボールの配置とセットで蹴る。落下点周辺の構造が回収を決める（JC Donzdorf、ドイツ語） | 1 |
+| [03-man-oriented-pressing.md](03-man-oriented-pressing.md) | 全面マンツーマンプレスは個々の対人の勝敗に賭ける守備（UEFA Performance Insights、イタリア語） | 1 |
+| [04-salida-lavolpiana.md](04-salida-lavolpiana.md) | ラボルピアーナは2人のプレスに対する算数の答え。GK+CBの3対2で出す型（スペイン語） | 1 |
+| [08-corner-blocking-screens.md](08-corner-blocking-screens.md) | コーナーのブロックは走路を消す仕事。触れない選手が標的の到着を無抵抗にする（Training Ground Guru、英語） | 1 |
+| [09-free-kick-wall.md](09-free-kick-wall.md) | 壁はGKの守るゴールを小さくする道具。FK守備での壁とGKの分担（torwart.de、ドイツ語） | 1 |
+| [10-near-post-flick-on.md](10-near-post-flick-on.md) | ニアポストのフリックは難しいヘディングを簡単なタッチに変える（The Pressing Zone、英語） | 1 |
