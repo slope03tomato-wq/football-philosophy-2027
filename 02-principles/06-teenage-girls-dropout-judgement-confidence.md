@@ -12,7 +12,7 @@ source_type: 慈善団体調査・学術研究
 # 思春期女子の離脱は能力ではなく「見られる・比べられる」環境で起きる
 
 ## 原則
-Women in Sportの4,000名超の思春期男女調査では、小学校時代に自分を「スポーツ好き」と見ていた女子の43%が思春期にスポーツから離脱し、男子の24%を大きく上回った。理由は能力ではなく、評価されることへの恐れ68%、自信のなさ61%、学業の圧力47%、屋外で安全でない感覚43%であり、73%が「見られるのが嫌」と答えた。離脱した女性20名への質的研究でも、身体の露出（ユニフォーム）、絶え間ない上方比較、親・コーチ・学校からの圧力、性別ステレオタイプが主題となり、「楽しさが消えた」ことが最終的な引き金になった。
+Women in Sportの調査（11〜18歳、女子2,291名・男子2,024名、2021年7月）では、思春期女子の43%が「以前はsportyだった（used to be sporty）」層であり、男子の24%を大きく上回った。これは「小学校時代にsportyだった女子のうち43%が離脱した」という分母ではない。その層（Missed Opportunity）では、他者に評価されていると感じる68%、自信がない61%、所属感がない47%、屋外で安全に運動できないと感じる43%、他者に見られるのが嫌73%と報告された。離脱理由の上位は「楽しむためだけに参加できなくなった」32%、「学業で忙しい」27%、「重要でなくなった」25%、「競争的になりすぎた」24%、「機会が減った」23%だった。質的研究はサッカーではなく、思春期にバレエ・水泳・体操をやめた18〜25歳女性20名への面接であり、身体の露出（ユニフォーム）、絶え間ない上方比較、親・コーチ・学校からの圧力、性別ステレオタイプが主題となった。サッカーへの転用は、露出度の低いキットでも「見られる・比べられる」機序が共通しうるという仮説として扱い、直接の実証とはしない。
 
 女子育成の継続支援は、選抜に残る選手への支援と同等に、「評価の目」から選手を守る環境設計である。観客・保護者の視線、体型への言及、順位の公表、露出の多いキットは、思春期女子にとっては競技条件そのものである。
 
@@ -35,5 +35,5 @@ Women in Sportの4,000名超の思春期男女調査では、小学校時代に�
 - 10-kit-changing-room-facility-design（露出・更衣の環境要因）
 
 ## 参照
-- England / 英語, Women in Sport「Reframing Sport for Teenage Girls: Tackling Teenage Disengagement」, https://womeninsport.org/resources/reframing-sport-for-teenage-girls-tackling-teenage-disengagement/ , 取得日2027-01-02
-- England / 英語, Cogent Psychology質的研究「'You're basically naked': a qualitative study of why girls drop out of sport in their teenage years」, https://www.tandfonline.com/doi/full/10.1080/23311908.2025.2516316 , 取得日2027-01-02
+- England / 英語, Women in Sport「Reframing Sport for Teenage Girls: Tackling Teenage Disengagement」報告書PDF, https://womeninsport.org/wp-content/uploads/2022/03/2022-Reframing-Sport-for-Teenage-Girls-Tackling-Teenage-Disengagement.pdf , 取得日2027-01-02
+- England / 英語, University of Surreyプレスリリース「Making sport fun again could keep more girls in the game, say Surrey researchers」（Cogent Psychology質的研究の要約。原参照Tandfonlineが429で開けなかったため差替）, https://www.surrey.ac.uk/news/making-sport-fun-again-could-keep-more-girls-game-say-surrey-researchers , 取得日2027-01-02

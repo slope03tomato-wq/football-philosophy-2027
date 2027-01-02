@@ -12,7 +12,7 @@ source_type: 選手会・国際連盟調査
 # 成人女子選手の二重キャリアは「副業」ではなく負荷管理の対象である
 
 ## 原則
-FIFPRO・FIFA・Edith Cowan Universityの12か国736名調査では、エリート女子選手の27%がサッカー以外の仕事を持ち、36%が正式な教育・学習を受け、52.8%はサッカー収入が年5,000米ドル未満、73.9%が年19,000米ドル未満だった。副業者の60%は非正規契約、20%はフルタイムの副業で、23%がサッカーのために無給休暇を取っていた。2025年の代表選手439名調査でも25%がサッカー外の仕事を持ち、3分の2が年20,000米ドル未満、クラブ契約は33%が1年以下、22%が無契約だった。
+FIFPRO・FIFA・Edith Cowan Universityの12か国（オーストラリア、ボツワナ、ブラジル、チリ、イングランド、フィジー、韓国、メキシコ、ニュージーランド、ナイジェリア、スウェーデン、米国）736名調査では、エリート女子選手の27%がサッカー以外の仕事を持ち、36%が正式な教育・学習を受け、52.8%はサッカー収入が年4,999米ドル以下、73.9%が年20,000米ドル未満だった。FIFPRO要約は非正規契約の副業60%、全体の20%がフルタイムの副業、23%がサッカーのために無給休暇を取ったと示すが、60%の分母は要約文だけでは確定できないため本ノートでは分母を断定しない。なお「2025年の代表選手439名調査」の数値は今回開いた参照にはなかったため削除した。
 
 つまり成人女子の二重キャリアは、ユース期の「学業との両立」とは別物で、生活費を稼ぐ労働・ケア労働・学習が、トレーニング負荷・回復・遠征と競合する構造である。クラブが選手の総負荷（サッカー＋仕事＋ケア）を把握せずに男子プロ前提のスケジュールを課すと、離脱と怪我の両方が増える。報告書の勧告は、選手を全体として捉えること、多重就労の負荷を調整すること、サッカー側が柔軟でない場合の保障を厚くすることである。
 
@@ -36,3 +36,4 @@ FIFPRO・FIFA・Edith Cowan Universityの12か国736名調査では、エリー�
 ## 参照
 - International / 英語, FIFPRO「New FIFPRO report illustrates level of multiple job-holding among elite women footballers」, https://www.fifpro.org/en/articles/2024/06/new-report-illustrates-level-of-multiple-job-holding-among-elite-women-footballers , 取得日2027-01-02
 - International / 英語, FIFA公式「Multiple job-holding report provides insights to help improve elite women's football」, https://inside.fifa.com/womens-football/news/multiple-job-holding-report-provides-insights-to-help-improve-elite-womens-football , 取得日2027-01-02
+- International / 英語, FIFA・FIFPRO・Edith Cowan University報告書「Multiple Job-Holding in Elite Women's Football」PDF, https://digitalhub.fifa.com/m/5cb0d2a5679d5ff2/original/Multiple-Job-Holding-in-Elite-Women-s-Football.pdf , 取得日2027-01-02

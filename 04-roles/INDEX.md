@@ -110,3 +110,11 @@
 | [gk-wet-weather-decide-early-body-barrier.md](gk-wet-weather-decide-early-body-barrier.md) | 雨天のGKはキャッチ基準を上げ、手の後ろに体の壁を作る | 1 |
 | [05-captain-relay-four-missions.md](05-captain-relay-four-missions.md) | キャプテンはベンチの指示を「言い直して届ける」中継役として設計する | 1 |
 | [06-assistant-coach-second-eyes-bench.md](06-assistant-coach-second-eyes-bench.md) | アシスタントはベンチの「第二の目」として反対意見まで担う | 1 |
+| [24-youth-gk-growth-landing-load.md](24-youth-gk-growth-landing-load.md) | 成長期GKは身長の伸びを見て着地反復の量と強度を調整する | 1 |
+| [25-youth-gk-height-selection-bias.md](25-youth-gk-height-selection-bias.md) | 育成GK選考では身長を「入口の足切り」にせず予測と現在の能力を分けて見る | 1 |
+| [gk-free-kick-wall-sightline-alignment.md](gk-free-kick-wall-sightline-alignment.md) | 壁の配置はGKがボールを見られる位置と人数のゾーンで仕上げる | 1 |
+| [gk-recovery-get-up-second-ball.md](gk-recovery-get-up-second-ball.md) | GKは1本目を外へ弾き、倒れたままにせずその場で構え直す | 1 |
+| [gk-recovery-position-switch-of-play.md](gk-recovery-position-switch-of-play.md) | ボールが動く間にGKも動き、受け手の初タッチ前に再配置を終える | 1 |
+| [gk-spread-and-k-block-close-range.md](gk-spread-and-k-block-close-range.md) | GKの至近距離ブロックは3ヤード以内でnarrow block、3〜8ヤードでspread | 1 |
+| [gk-sweeper-keeper-through-ball-come-or-stay.md](gk-sweeper-keeper-through-ball-come-or-stay.md) | スルーパスへの飛び出しは先着の確信で決める | 1 |
+| [gk-tight-angle-shot-near-post.md](gk-tight-angle-shot-near-post.md) | 角度のないシュートはニアを消してから遠い側を見る | 1 |

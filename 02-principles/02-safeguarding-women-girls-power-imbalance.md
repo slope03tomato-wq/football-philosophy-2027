@@ -12,9 +12,9 @@ source_type: 国際連盟公式
 # セーフガーディングは女子選手の「選考権力」への歯止めとして設計する
 
 ## 原則
-FIFA Guardiansは、子どもだけでなく18歳超の若年エリート選手、女性、障がいのある人などを特に守るべき集団として位置づけ、セーフガーディングを女子サッカー発展の前提条件と明言する。女子育成で固有なのは、選手の将来（選抜・契約・代表招集）が少数の指導者・幹部に集中しやすく、しかも代替クラブや移籍先が男子より少ない地域では「辞めたら終わり」という依存が強まる点である。ハラスメントや搾取は個人の資質問題ではなく、相談先が選考権者と同一である構造から生まれる。
+FIFAのセーフガーディング担当責任者は、守るべき対象は全員としつつ、子ども、女性、LGBTコミュニティの人々、障がいのある選手、エリートを目指す選手が有害行為や性的暴力の標的になりやすいと述べている。年齢区分を「18歳超」と限定する記述は今回開いた出典にはなかったため、本ノートでは用いない。女子育成で固有なのは、選手の将来（選抜・契約・代表招集）が少数の指導者・幹部に集中しやすく、しかも代替クラブや移籍先が男子より少ない地域では「辞めたら終わり」という依存が強まる点である。ハラスメントや搾取は個人の資質問題ではなく、相談先が選考権者と同一である構造から生まれる。
 
-FIFAの枠組みは「5原則・5ステップ」のツールキットと、セーフガーディング担当者の専門職化（Open Universityと組んだディプロマ、5コース）を柱とする。規程を置くことと、実際に通報できて報復されないことは別である。
+FIFA Guardiansのオンライン・ツールキットは、子どものセーフガーディングに関する「5原則・5ステップ」に基づく。加えて、Open Universityと開発し2021年1月に開始したディプロマは5つのオンラインコースからなり、主にFIFA加盟211協会のセーフガーディング担当者を対象として専門職化を図る。規程を置くことと、実際に通報できて報復されないことは別である。
 
 ## 判断基準
 - **相談窓口を選考ラインから独立させる**: 監督・強化部長が窓口を兼ねない。クラブ外（協会・第三者）の通報経路を選手が直接使えるようにする。
@@ -34,5 +34,5 @@ FIFAの枠組みは「5原則・5ステップ」のツールキットと、セ�
 - 10-kit-changing-room-facility-design（更衣室など物理環境の安全設計）
 
 ## 参照
-- International / 英語, FIFA公式「Safeguarding and child protection」, https://ipt.fifa.com/human-rights/fifa-guardians , 取得日2027-01-02
-- International / 英語, FIFA公式「FIFA launches major new global education programme to strengthen and build safeguarding capacity across football」, https://inside.fifa.com/human-rights/fifa-guardians/news/fifa-launches-major-new-global-education-programme-to-strengthen-and-build-safeg , 取得日2027-01-02
+- International / 英語, FIFA公式「First group graduate from two-year FIFA Guardians Safeguarding in Sport Diploma at FIFA Summit」（原参照2件が429で開けなかったため差替）, https://inside.fifa.com/news/fifa-safeguarding-summit-delivered-first-group-graduate-from-diploma , 取得日2027-01-02
+- International / 英語, FIFA公式「FIFA launches child safeguarding programme and toolkit - FIFA Guardians™」, https://ipt.fifa.com/organisation/media-releases/fifa-launches-child-safeguarding-programme-and-toolkit-fifa-guardianstm , 取得日2027-01-02

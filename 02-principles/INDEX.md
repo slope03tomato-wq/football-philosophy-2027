@@ -433,3 +433,8 @@
 | [08-quick-throw-in-five-second-window.md](08-quick-throw-in-five-second-window.md) | スローインは5秒前後で投げるほど成功と価値が上がる | 1 |
 | [09-goalkeeper-outside-box-tool-choice-and-return.md](09-goalkeeper-outside-box-tool-choice-and-return.md) | エリア外のGKは到着前に足・頭・胸の道具を決め、中央へ返さない | 1 |
 | [10-goal-kick-defender-taker-gk-as-extra-player.md](10-goal-kick-defender-taker-gk-as-extra-player.md) | ゴールキックをDFが蹴るとGKが追加の受け手になる | 1 |
+| [16-psychological-safety-mistake-tolerance.md](16-psychological-safety-mistake-tolerance.md) | 心理的安全性と失敗許容——ミスへの罰が関係性を削る | 1 |
+| [17-youth-burnout-perfectionism-pressure.md](17-youth-burnout-perfectionism-pressure.md) | 若年バーンアウト——完全主義と「条件付きの自己価値」が入口になる | 1 |
+| [18-dropout-multilevel-factors.md](18-dropout-multilevel-factors.md) | ドロップアウト要因——個人・対人・構造の3層で見る | 1 |
+| [19-transition-adaptation-support.md](19-transition-adaptation-support.md) | 移籍・進級時の適応支援——移行は「判定」ではなく数か月の過程 | 1 |
+| [20-siblings-family-environment.md](20-siblings-family-environment.md) | きょうだい・家庭環境——模倣と差別化の両方を見る | 1 |

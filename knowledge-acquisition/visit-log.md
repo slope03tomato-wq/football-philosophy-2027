@@ -2730,3 +2730,239 @@ browser.searchで候補を集め、browser.openで本文を実読した原典の
 |9|https://crickettaken.in/blog/goalkeeper-sweeper-keeper-role|開読|
 |10|https://totalfootballanalysis.com/data-analysis/why-do-defenders-take-so-many-goal-kicks-in-serie-a-data-analysis-statistics|開読|
 
+## 2027-01-02 保留73件の再読・再提出（もふもふ実施・統括検収）
+
+
+※バッチ3 GK8・バッチ4 40・バッチ5 5・バッチ7分析10を新規収納。バッチ6女子d-pathway10は収納済み原稿を再読版へ差し替え（当初原稿が抜粋ベースだった旨、再提出側の特定で判明）。統括が保留指定したバッチ6のb-league4＋c-tactics6は本便に含まれず、照合を依頼中。
+
+
+# visit-log（班A・batch3保留再読8件）取得日 2027-01-02
+
+検索抜粋のみでは合格にしていない。各ノートの最終参照はすべて browser.open で本文を開読した。
+
+| ノート | 元参照の開読 | 結果 | 最終参照（開読成功） |
+|---|---|---|---|
+| gk-free-kick-wall-sightline-alignment.md | preparatorideiportieri.com | 429（上流）・再試行せず差替 | ilnumero1.it「Principi didattici per la barriera」https://www.ilnumero1.it/principi-didattici-per-la-barriera/ |
+| gk-recovery-get-up-second-ball.md | keepix.online/goalkeeper-rebound-drills | 429（上流）・再試行せず差替 | Teloframe「The Double Save」https://teloframe.com/training-drills/the-double-save-goalkeeping |
+| gk-recovery-position-switch-of-play.md | masterthegamefootball.com | 429（上流）・再試行せず差替 | Prime Focus Goalkeeping https://www.primefocusgoalkeeping.com/single-post/goalkeeper-positioning-read-the-game-better-decisions |
+| gk-spread-and-k-block-close-range.md | groundglory.com/goalkeeper-1v1 | 429（上流）・再試行せず差替 | England Football Learning https://learn.englandfootball.com/articles-and-resources/coaching/resources/2023/Different-saving-actions-for-goalkeepers |
+| gk-sweeper-keeper-through-ball-come-or-stay.md | coach-os.com/pt/wiki/mitspielender-torwart | 開読成功 | 同左（差替なし） |
+| gk-tight-angle-shot-near-post.md | keepix.online/goalkeeper-near-post-drills | 開読成功 | 同左（差替なし） |
+| 24-youth-gk-growth-landing-load.md | bisp-surf.de/Record/PU202604002595 ＋ upnextinsports.com | 両方開読成功 | 同左（差替なし） |
+| 25-youth-gk-height-selection-bias.md | mdpi.com/2306-5729/11/11/289/pdf ＋ pmc.ncbi.nlm.nih.gov/articles/PMC10286617 | 両方開読成功 | 同左（差替なし） |
+
+## 差替探索で開いたが採用しなかったページ
+
+- portieridicalcio.net（壁）: 429で開けず、再試行せず ilnumero1.it を採用。
+- goalkeepermagazine.com（spread/K）: 開けたが「Account Suspended」表示で本文なし。不採用。
+- login.thefa.com 経由の England Football Learning、eaglestrikeapparel.com（spread/K）: 429で開けず再試行せず。learn.englandfootball.com の同一記事を検索で見つけて開読し採用。
+- thekeeperblueprint.club（spread/K）: 開読したが距離基準が無く薄いため不採用（England Football Learning を採用）。
+
+## 有料加入
+
+なし。有料加入が必要なページは無かった（台帳記録のみの対象なし）。
+
+
+# visit-log batch4-analysis 取得日2027-01-02
+
+| ノート | 参照URL | 結果 |
+|---|---|---|
+| 01 | https://dorsalcup.com/es/blog/analisis-del-rival-plan-de-partido | 開けず（429）。再試行せず検索で別原典を探した |
+| 01差替 | http://thefootballanalysisguy.com/portal/free/the-opposition-section-of-your-portfolio/ | browser.openで全文開覧・照合 |
+| 02 | https://domer.io/blog/football-match-analysis-video-review-workflow | 開けず（429）。再試行せず別原典へ |
+| 02差替候補 | Hudl Japan／Locksley 11 | いずれも429で開けず、さらに別原典へ |
+| 02差替 | https://tidalworkshoppaper.lifestyle/workflow.html | browser.openで全文開覧・照合 |
+| 03 | https://datafield.dev/professional-soccer-analytics/part-01/chapter-05/key-takeaways.html | 開けず（429）。再試行せず別原典へ |
+| 03差替 | https://www.apidadosfutebol.com/en-gb/blog/per-90-stats | browser.openで全文開覧・照合 |
+| 04 | https://datafield.dev/professional-soccer-analytics/part-04/chapter-21/index.html | 開けず（429）。再試行せず別原典へ |
+| 04差替 | https://footycontacts.com/learn/player-recruitment/how-clubs-use-data-and-video-in-player-recruitment | browser.openで全文開覧・照合 |
+| 05 | https://socceranalytics.net/articles/set-piece-xg-explained.html | 開けず（429）。再試行せず別原典へ |
+| 05差替 | https://davidcarr.me/sports/corners/ | browser.openで全文開覧・照合 |
+| 06 | https://analyticsfc.co.uk/blog/2024/04/08/expected-impact-a-new-way-to-measure-substitutions/ | browser.openで全文開覧・照合 |
+| 07 | https://theanalyst.com/articles/game-state-how-premier-league-teams-play-expected-goals | browser.openで全文開覧・照合 |
+| 08 | https://ballchemist.com/blog/fixture-pile-ups-do-not-wear-clubs-down/ | browser.openで全文開覧・照合 |
+| 09 | https://www.champions-journal.com/1000/gaining-an-edge | browser.openで本文開覧・照合 |
+| 10 | https://university2u.com/sport-exercise-nutrition/performance-analysis/papers/analysis-1/ | browser.openで全文開覧・照合 |
+
+検索抜粋のみで合格にしたノートは0件。有料加入0件。
+
+
+# visit-log（班B batch4/setpiece 前半15件）取得日 2027-01-02
+
+検索抜粋のみでの合格判定はしていない。下記「開読」は browser.open で本文を取得したもの。
+
+## 原参照URLを開読（10件・13URL）
+- deep-own-third-throw-in-escape: https://dropseet.com/es/ejercicios/saque-de-banda-campo-propio-salir-limpio/
+- defending-near-post-flick-on-zone: https://www.flashpro10.com/it/sessions/exercise/near-post-zone-and-post-players
+- dropped-ball-restart-attack-defence: https://futbolhorarios.com/articulos/que-es-el-balon-a-tierra/
+- edge-of-box-second-ball-defending-free-kick: https://www.easy2coach.net/nl/voetbal/trainingsplannen/u14-u23/week-43/ / https://entrainementdefoot.fr/comment-placer-un-mur-sur-coup-franc/
+- far-post-one-v-one-isolation-corner: https://dropseet.com/de/uebungen/ecke-nach-aussen-den-langen-pfosten-angreifen/
+- far-post-overload-attacking-wide-free-kick: https://dorsalcup.com/es/blog/defender-centros-laterales-area / https://decoinfant.com/balon-parado/faltas-laterales/
+- foul-throw-avoidance-feet-two-hands: https://de.wikipedia.org/wiki/Einwurf_(Fu%C3%9Fball)
+- free-kick-taker-footedness-angle-choice: https://soccerinteraction.com/es/como-tirar-una-falta-en-futbol / https://futbolhorarios.com/articulos/estrategias-en-tiros-libres/
+- goal-kick-bait-invite-press: https://www.chercheunclub.com/sortie-de-balle-la-methode-de-zerbi-pour-reussir
+- goal-kick-centre-backs-split-receiver-layout: https://koachfootball.com/nl/kennisbank/opbouwen-van-achteruit
+
+## 原参照URLが429で開けず、再試行せず別原典を検索して開読・差替（5件）
+- blindside-decoy-run-attacking-corner: 原 calcio20.it が429。検索→FINTER（英語）を開読し差替。検索候補 athlenow も429で開けず不採用。
+- corner-clearance-direction-zones: 原 footcorners が429。検索→Koach「Defending corners」を開読し差替。
+- corner-second-phase-edge-occupation: 原 dropseet スペイン語版が429。検索→同練習の英語版 dropseet を開読し差替（DorsalCUP セットプレー記事も開読したが三点占拠の根拠にならず不採用）。
+- corner-second-phase-redelivery: 原 bcoach が429。検索→Sportive Minds を開読し差替。
+- counterpress-after-corner-clearance: 原 coach-os が429。検索→Koach「Gegenpressing」を開読し差替。
+
+注: 429は同時取得時のレート制限であり、原URL自体の不存在を意味しない。指示通り再試行せず差替えた。
+
+
+# visit-log batch4-setpiece-b（取得日 2027-01-02）
+
+## 集計
+- 対象ノート: 15件
+- 原参照URL: 延べ22件／重複除く20件（IFAB仏語版とEntraînement de footが各2ノートで重複）
+- 原参照をbrowser.openで本文取得: 13件
+- 原参照を開けず: 7件（429レート制限6件、bot確認画面1件）
+- browser.search: 9回
+- 代替原典をbrowser.openで本文取得: 6件
+- 検索抜粋のみで合格にしたノート: 0件
+
+## 原参照・本文取得できたもの（13件）
+- https://futbolhorarios.com/articulos/estrategias-en-tiros-libres/ — 壁下の低FK、寝転ぶ選手、初回の奇襲を確認
+- https://www.lanacion.com.ar/deportes/futbol/los-arqueros-ya-no-podran-distraer-a-los-ejecutores-de-los-penales-antes-de-que-pateen-nid24032023/ — 2023年改正、アンチ・ディブ、遅延・ポスト接触禁止を確認
+- https://it.uefa.com/running-competitions/refereeing/clear-line/factual-decisions/ — 侵入してプレーした選手はVARの客観的判定、動画8〜11の型を確認
+- https://media.fff.fr/uploads/document/8f9df97871064697d9d7cfc1f1daa9e2.pdf — 壁距離・懲戒後は笛、信号前実行は警告＋やり直し、30m速攻の遮断／妨害の線引きを確認
+- https://trivela.com.br/brasil/tecnico-bola-parada-premier-league-brasil/ — 専任範囲（FK・CK・スローイン・GK・キックオフ）、アナリスト分業、ジョバー／マクフィー、ブラジルの兼任主流を確認
+- https://tareasfutbolbase.com/tarea/falta-lateral-en-corto-cambiar-el-angulo-del-centro-y-atacar-el-primer-palo — 後ろ内側へ短く、2m運ぶ、壁2＋ゾーン2、4秒以内、囮とニアを確認
+- https://dropseet.com/es/ejercicios/falta-lateral-en-corto-desdoble-centro-desde-el-fondo/ — フェイントから前方へ短く、追い越しSBがライン際からファーへ、守備が向き直す点を確認
+- https://taticaviva.com.br/artigos/defesa-de-escanteio.html — ゾーン3、ニア1、マンマーク2〜3、入口1、カウンター1、視線分担、GKとポスト選手の関係を確認
+- https://www.easy2coach.net/fr/football/plans-d-entrainement/u14-u23/semaine-43/ — サイドFKで縁に10〜12人並ぶ形の非効率、ゴールエリア手前4＋スポット〜縁3、壁はキッカー数と同数、CK二列配置を確認
+- https://entrainementdefoot.fr/comment-placer-un-mur-sur-coup-franc/ — 正面30mで3人・20mで4人・16.5mラインで5人目、サイド壁2〜3人、混合ゾーンを確認
+- https://www.portieridicalcio.net/palle%20inattive/Calci%20di%20punizione.htm — 35m前後1〜2人、30m未満3〜5人、専門キッカー5人、中央4〜5／中間3〜4／横1〜3を確認
+- https://www.bfv.de/binaries/content/assets/inhalt/spielbetrieb-verbandsleben/schiedsrichter/bezirksebene/schwaben/von-pfiff-zu-pfiff---die-regelserie_thema_5_handspiel.pdf — 腕組みは不自然な拡大、保護の手でも拡大すればハンド、肩は腕に含まれない点を確認
+- https://it.uefa.com/news-media/news/0269-125450e0ac7a-f811e917ee52-1000--gli-arbitri-euro-e-le-nuove-regole-sui-falli-di-mano/ — 不自然に面積を広げる位置は選手がリスクを負うIFAB整理を確認
+
+## 原参照・開けなかったもの（7件）と代替
+- https://www.livesoccertv.com/es/news/45490/alisson-acerca-al-liverpool-a-champions-con-un-gol-en-el-descuento/ — 429。再試行せず検索し、Diario Libreを開いて差替
+- https://theifab.com/fr/laws/latest/free-kicks/ — 429（2ノート分）。再試行せず検索し、IFAB第13条英語版（2025-26）を開いて差替
+- https://www.bestetipps.de/spiele/fifa/ball-nach-dem-anstoss-ins-aus/ — 429。再試行せず検索し、flashpro10仏語キックオフ型を開いて差替
+- https://settik.com/de/fertige-standards — 429。再試行せず検索し、dropseet独語サイドFK型＋Tareas Fútbol Baseに差替
+- https://dropseet.com/de/uebungen/torabschluss-direkt-nach-flacher-hereingabe/ — 429。同上
+- https://es.uefa.com/uefachampionsleague/news/01bc-0e6dc5589a10-d3644788d816-1000--el-campeon-sigue-vivo/ — 429。再試行せず検索し、La Prensa試合報告を開いて差替
+- https://www.voetbaltrainer.nl/plus/koeman-over-de-hoekschop-verdedigend-en-vrije-trap-aanvallend-bij-oranje/ — bot確認画面のみで本文なし。検索抜粋では合格にせず、easy2coach＋Tática Vivaを開いて差替し、特定チームの配置例は削除
+
+## 代替原典・本文取得（6件）
+- https://www.diariolibre.com/actualidad/internacional/gol-agonico-de-alisson-salva-a-liverpool-FB26272465 — 90+5分相当、2-1、5位63点／4位64点を確認
+- https://www.laprensa.hn/deportes/sacaron-el-orgullo-ODLP668754 — 13分、跳んだ壁の下を低く通した先制点を確認
+- https://www.theifab.com/laws/2025-26/free-kicks/ — ゴールエリア内間接FKの位置、9.15m例外（ゴールライン上）、壁3人以上で攻撃側1m、直接入ればゴールキック、速攻遮断と妨害警告を確認
+- https://www.theifab.com/laws/latest/the-penalty-kick/ — GKのライン・足位置・撹乱禁止、9.15m／マーク後方、影響テスト、リバウンド押し込みは間接FK・PK自体入れば再蹴り、GK違反再蹴り時の警告段階を確認
+- https://www.flashpro10.com/fr/tactics/kickoff-long-press — 後ろへ下げてSB頭上を越えコーナー近くへ、3人で囲む、タッチを割ればスローイン圧、直接割ると時間を与える条件を確認
+- https://dropseet.com/de/uebungen/freistoss-von-der-seite-zonen-angreifen/ — 速いニア配球、3ゾーン時間差、ニア走りの囮効果を確認
+
+
+# visit-log batch5-youth 取得日2027-01-02
+
+| ノート | 参照URL | 結果 |
+|---|---|---|
+| 16 | https://www.tandfonline.com/doi/full/10.1080/21640629.2026.2730388 | browser.openで本文開覧・照合 |
+| 16 | https://pubmed.ncbi.nlm.nih.gov/37683339/ | browser.openで要旨開覧・照合 |
+| 17 | http://ray.yorksj.ac.uk/id/eprint/682/1/Hill et al (2008) PSE.pdf | browser.openでPDF本文開覧・照合 |
+| 17 | https://journals.humankinetics.com/view/journals/jcsp/20/1/article-p57.xml | browser.openで要旨開覧・照合 |
+| 18 | https://www.dfb-akademie.de/studie/drop-out-im-nachwuchsfussball/-/id-15000085 | browser.openで全文開覧・照合 |
+| 18 | https://eurjhm.com/index.php/eurjhm/article/download/216/405?inline=1 | browser.openでPDF本文開覧・照合 |
+| 19 | https://researchonline.ljmu.ac.uk/id/eprint/18235/3/17479541221135626.pdf | browser.openでPDF本文開覧・照合 |
+| 19 | https://doaj.org/article/09f817f4aed348af9f4841d262d0a83b | browser.openで要旨開覧・照合 |
+| 20 | http://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2021.626327/pdf | browser.openでPDF本文開覧・照合（findでも「4家族」相当を確認できず削除） |
+| 20 | https://portalrecerca.uab.cat/en/publications/siblings-in-adolescents-sports-careers-a-systematic-mapping-revie/?utm_source=twitter&utm_medium=social&utm_campaign=sharelink&doi=10.1080/1612197X.2025.2461692 | browser.openで要旨開覧・照合 |
+
+参照10件すべて開覧。差替0件。検索抜粋のみで合格0件。有料加入0件。
+
+
+# visit-log batch6-women 班E（取得日2027-01-02）
+
+対象10件、原参照URL19件。browser.openで実際に開いた本文のみを根拠とし、検索抜粋のみでは合格にしていない。
+
+## 原参照の結果（19件中 成功13 / 429失敗6）
+- 成功13: 03-Hills et al. PDF、04-Tandfonline、04-Griffith、05-PMC、05-ResearchGate、06-Women in Sportページ、07-FIFPRO、07-FIFA、08-UEFA第20条、08-UEFA第33条、09-NCAAニュース、09-NCAA規約17.2、10-FA配布PDF
+- 429失敗6（再試行せず別原典へ差替）: 01-UEFA新基準ページ、01-UEFA Women's coaching、02-FIFA Guardiansページ、02-FIFA教育プログラム、03-Brunelプロジェクトページ、06-Tandfonline質的研究
+- 注意: 08の原参照2件は表示上「第19・20条」「第33・34条」でも実際は第20条・第33条のみだった。
+
+## 別原典・追加で開いたもの（成功12、空ページ2、404が1）
+- 01: Inside World Football（2026-09-14）、UEFA公式2021年コーチ育成ページ
+- 02: FIFA Safeguarding Summit卒業記事、FIFA Guardiansツールキット発表
+- 03: Brunel REF2021 impact case study PDF、Teaching Expertise（2006年の手紙）
+- 06: Women in Sport報告書PDF（ページ内リンク）、University of Surreyプレスリリース（質的研究要約）
+- 07: FIFA報告書PDF（digitalhub）。FIFPRO側PDFリンクは404で開けなかった。
+- 08: UEFA第19条、第34条、Edition 2026全文PDF。第3章・人員章の章ページ2件は本文が空だったため根拠に使っていない。
+- browser.searchは11回（別原典探索のみ。検索結果の抜粋は本文根拠にしていない）。
+
+## 主な照合結果
+- 01: 3,000人超は「支援」、Proは約150人。奨学金上限は2021年時点の説明として明記。メンターは2018/19パイロット→2019年10月正式開始。
+- 02: 「18歳超」「女子サッカー発展の前提条件と明言」は出典に無く削除。対象集団にLGBT等を追加。
+- 03: 委託は2008年、上限引き上げ年表（2011 U13〜2015 U18）と負傷リスク知見を追加。「性差別的な規則」の直接引用は開いた出典に無く削除。
+- 04: U17女子W杯の記述を削除。マッチングで性別効果が消える知見を追加。
+- 05: 豪州732名・「頻繁に接する」記述を削除。女子は男女スターを同程度に選びアイルランドのスターを選びやすい、へ訂正。参照国をUnited States→Canadaへ訂正。
+- 06: 43%は「思春期女子のうち以前はsportyだった層」で分母を訂正。68/61/47/43/73%はその層の値で、47%は学業圧力ではなく所属感のなさ。質的研究はバレエ・水泳・体操の20名で、サッカー直接実証でない旨を明記。
+- 07: 439名調査の数値を削除。収入は4,999ドル以下52.8%、20,000ドル未満73.9%へ訂正。対象12か国を報告書どおり訂正。60%の分母不明を明記。
+- 08: 第19・20・29・33・34・43条を分けて参照を5件に拡充。
+- 09: 被告カンファレンス／オプトイン校への限定とdesignated選手例外を追加。平均32名とドラフト廃止の断定を削除・弱化。
+- 10: レギンス・照明帰路・匿名アンケート・施錠個室の断定を出典に沿う内容へ差替。スポーツブラ・個別シャワー・ピッチ品質・ジム同等アクセスを追加。
+
+
+# visit-log — batch7/analysis d-01〜d-10 再読（班F）
+
+取得日: 2027-01-02。方法: 参照URLを browser.open で実際に開いて本文と照合。開けなかったURLは再試行せず、browser.search で別原典を探して開き、参照を差し替え・本文を調整した。検索抜粋のみで合格にした項目はない。
+
+## 集計
+
+- 対象ノート: 10件
+- 元参照URL: 22件（うち重複1件: tandfonline の監督交代論文が d-04 と d-06 に共通。distinct 21件）
+- browser.open 試行: 28回（成功19回、失敗9回。失敗はすべて upstream 429）
+- browser.search: 6回
+- 参照差替: 5件（下記「差替」）
+- 参照削除: 1件（d-02 UEFAアウェイゴール廃止。本文で使われていなかったため）
+
+## 成功（本文を開いて照合した19件）
+
+| ノート | URL | 種別 |
+|---|---|---|
+| d-01 | https://pubmed.ncbi.nlm.nih.gov/23067001/?dopt=Abstract | 差替（学術要旨） |
+| d-01 | https://simlabsports.co.uk/lab-notes/possession-myth | 差替 |
+| d-02 | https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0248590 | 差替（同一論文の出版社版） |
+| d-02 | https://theanalyst.com/articles/premier-league-substitutes-increasingly-important-stats | 差替（Opta集計） |
+| d-03 | https://freakonomics.com/2007/12/why-dont-sports-teams-use-randomization-a-guest-post/ | 元参照 |
+| d-03 | https://reference-global.com/article/10.2478/rpesh-2026-0010 | 元参照（要旨） |
+| d-04/d-06 | https://www.tandfonline.com/doi/abs/10.1080/02640414.2026.2698238 | 元参照（全文表示） |
+| d-04 | https://ideas.repec.org/p/rug/rugwps/07-430.html | 元参照（要旨） |
+| d-05 | https://www.ecss2006.com/ASP/CONGRESS/TOOLS/Scientific_Programme/Sessions_Abstract_Read.asp?mySessionID=OP-AP16&myAbstractID=380 | 差替（同一研究の学会要旨、効果量あり） |
+| d-05 | https://ouci.dntb.gov.ua/en/works/4zXXQjkr/ | 元参照（書誌・要旨） |
+| d-06 | https://sportsdatatutorials.com/tutorials/statistical-power-sample-size.html | 元参照 |
+| d-06 | https://www.shobix.co.jp/jssf/contents/supplement/files/p-244.pdf | 元参照（PDF本文） |
+| d-07/d-10 | https://piazr.github.io/agentic-sport-analysis/chapters/20.html | 元参照 |
+| d-07 | https://datatistics.app/blog/10-statistical-mistakes-research | 元参照 |
+| d-08 | https://oddsgrove.com/guides/odds-math/sports-betting-bayesian-updating-team-power-ratings-early-season-math/ | 元参照 |
+| d-08 | https://leoegidi.github.io/footBayes/articles/goal-based-models.html | 元参照 |
+| d-09 | https://kucharski.substack.com/p/the-perfect-penalty | 元参照 |
+| d-09 | https://www.ntu.ac.uk/__data/assets/pdf_file/0012/310314/Strategic-behaviour-and-risk-taking-in-football.pdf | 元参照（PDF本文） |
+| d-10 | https://redam94.github.io/pymc-challenges/examples/E16_visualising_uncertainty.html | 元参照 |
+
+## 失敗（429、再試行せず差替・削除で処理した9回）
+
+| ノート | URL | 処理 |
+|---|---|---|
+| d-01 | https://datafield.dev/professional-soccer-analytics/part-01/chapter-03/case-study-02.html | PubMed要旨＋SimLabへ差替、シミュレーション数値を削除 |
+| d-01 | https://www.goaliqai.com/correlation-vs-causation-in-football-analytics/ | 同上（参照削除） |
+| d-01 | https://xglabfootball.com/en/stories/myth-test-possession-auto/ | 差替候補として開けず、別の差替先を使用 |
+| d-02 | https://pmc.ncbi.nlm.nih.gov/articles/PMC8011816/ | 同一論文のPLOS出版社版へ差替 |
+| d-02 | https://socceranalytics.net/articles/five-substitutions-era.html | Opta Analystへ差替、数値を24.3%→24.6%（2023-24単季）に訂正 |
+| d-02 | https://www.uefa.com/uefachampionsleague/news/026a-1298aeb73a7a-5b64cb68d920-1000--abolition-of-away-goals-rule-in-all-uefa-club-competitions/ | 本文未使用のため参照削除 |
+| d-05 | https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1769008/pdf | 同一研究のECSS学会要旨へ差替 |
+| d-05 | https://pubmed.ncbi.nlm.nih.gov/41937826/ | 差替候補として開けず、ECSS要旨を使用 |
+| d-05 | https://www.mdpi.com/2076-3417/15/9/4789 | 差替候補として開けず、元参照OUCI要旨で照合 |
+
+## 検索（6回、いずれも開く原典の特定にのみ使用）
+
+1. possession winning correlation confounding football analytics study
+2. Wunderlich spectator presence football empty stadiums home advantage referee bias PLOS ONE results
+3. five substitutions Premier League late goals added time 2022-23 2023-24 percentage after 75 minutes
+4. football possession game state leading teams less possession reverse causation study
+5. "When technology meets judgment" VAR Premier League Championship difference-in-differences red cards penalties yellow
+6. Turkey Super Lig VAR 2636 matches fouls yellow cards offside penalties decreased increased study
+

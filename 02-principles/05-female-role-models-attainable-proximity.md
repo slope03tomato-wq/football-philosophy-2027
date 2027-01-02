@@ -14,7 +14,7 @@ source_type: 学術研究
 ## 原則
 同性のアスリート・ロールモデルは女性にとって特に価値が高い。4研究からなる実験・調査では、女性は男性より同性・同競技のロールモデルを挙げにくい一方、挙げられた同性モデルには強く動機づけられ、「成功は到達可能だ」という証拠と将来の自己像、性別ステレオタイプへの反証として働いた。つまり需要は高いのに供給（可視性）が不足している。
 
-ただしエリートスターを掲げるだけでは足りない。アイルランドの10〜19歳5,815名調査では、スポーツスターをロールモデルに持つ若者は身体活動ガイドライン達成や週次スポーツ参加の odds が約2倍だったが、女子は国際的スターより自国の女性選手を選びやすく、女子アスリート側の調査でも「共感できる・近づける・到達可能で、頻繁に接する」モデルが行動変容につながった。豪州の思春期女子732名調査でも、ロールモデルは家族・仲間・著名選手が中心で、スポーツをするロールモデルを持つ女子はより活動的だった。身近な女性コーチ、先輩選手、母親世代のプレーヤーが、ポスターのスターと同じくらい重要である。
+ただしエリートスターを掲げるだけでは足りない。アイルランドの10〜19歳5,815名調査では、スポーツスターをロールモデルに持つ男女の若者は身体活動ガイドライン達成と週次スポーツ参加のいずれも約2倍なりやすかった（週次参加の関連は男子でより強い）。女子は男性スターと女性スターを同程度に選び、国際的スターよりアイルランドのスターを選びやすかった（「自国の女性選手」とは限らない）。全体で人気のロールモデルはスポーツスター、コーチ、父親、友人であり、身近な指導者や先輩選手も接点として設計する意味がある。なお「共感できる・頻繁に接するモデル」や豪州732名調査に関する記述は今回開いた2出典にはなかったため削除した。
 
 ## 判断基準
 - **三層で置く**: 国際スター（憧れ）、地域・クラブのトップ選手（到達可能な目標）、身近な女性コーチ・先輩（日常の接点）を分けて設計する。
@@ -35,4 +35,4 @@ source_type: 学術研究
 
 ## 参照
 - Ireland / 英語, European Journal of Public Health抄録「The Influence of role models on participation in sport and physical activity among young males and females in Ireland」, https://pmc.ncbi.nlm.nih.gov/articles/PMC11425367/ , 取得日2027-01-02
-- United States / 英語, Midgley et al.（2021）「She Needs to See it to be it」要旨, https://www.researchgate.net/publication/348256035_She_Needs_to_See_it_to_be_it_The_Importance_of_Same-Gender_Athletic_Role_Models , 取得日2027-01-02
+- Canada / 英語, Midgley et al.（2021）「She Needs to See it to be it」要旨, https://www.researchgate.net/publication/348256035_She_Needs_to_See_it_to_be_it_The_Importance_of_Same-Gender_Athletic_Role_Models , 取得日2027-01-02
