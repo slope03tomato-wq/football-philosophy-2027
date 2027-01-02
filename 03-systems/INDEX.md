@@ -14,3 +14,19 @@
 | [4-4-2-return.md](4-4-2-return.md) | 4-4-2の復活。攻める形では消えたが、短くつなぐ組み立ての入り口を塞ぐ前の2人として守る形で戻った（YouTube「サッカー解剖図」） | 1 |
 | [matchups/](matchups/INDEX.md) | システム同士の噛み合わせ。組み合わせごとに個別ノート | 組み合わせごとに1 |
 | [introducing-system-through-influential-player.md](introducing-system-through-influential-player.md) | 新システム導入時は影響力のある選手を指示役にしてチーム全体へ伝播させる（hama_range／note） | 1 |
+| [01-england-1921-ban-to-wsl-professionalisation.md](01-england-1921-ban-to-wsl-professionalisation.md) | イングランド1921年禁止令からWSL完全プロ化への系譜 | 1 |
+| [02-usa-title-ix-college-soccer-pipeline.md](02-usa-title-ix-college-soccer-pipeline.md) | 米国Title IXと大学女子サッカー育成モデル | 1 |
+| [03-japan-nadeshiko-2011-to-we-league.md](03-japan-nadeshiko-2011-to-we-league.md) | なでしこ2011年世界一からWEリーグ開幕への系譜 | 1 |
+| [04-germany-frauen-bundesliga-single-division.md](04-germany-frauen-bundesliga-single-division.md) | ドイツ女子ブンデスリーガ発展と一本化の系譜 | 1 |
+| [05-spain-liga-f-professionalisation-2023-world-cup.md](05-spain-liga-f-professionalisation-2023-world-cup.md) | スペイン女子プロ化（Liga F）と2023年世界一の系譜 | 1 |
+| [06-netherlands-vrouwen-eredivisie-amateur-to-professional.md](06-netherlands-vrouwen-eredivisie-amateur-to-professional.md) | オランダVrouwen Eredivisieのアマチュア旗からプロ統治への移行 | 1 |
+| [07-brazil-prohibition-1941-1979-to-brasileirao-feminino.md](07-brazil-prohibition-1941-1979-to-brasileirao-feminino.md) | ブラジル女子サッカー禁止時代1941-1979と現在への系譜 | 1 |
+| [08-fifa-womens-world-cup-founding-1986-1991.md](08-fifa-womens-world-cup-founding-1986-1991.md) | FIFA女子ワールドカップ創設史1986-1991と大会系譜 | 1 |
+| [09-women-referees-petignat-to-frappart-lineage.md](09-women-referees-petignat-to-frappart-lineage.md) | 女子審判の先駆者系譜PetignatからFrappartへ | 1 |
+| [10-africa-wafcon-nigeria-dominance-to-diversification.md](10-africa-wafcon-nigeria-dominance-to-diversification.md) | アフリカ女子WAFCON創設とナイジェリア一強から多極化への系譜 | 1 |
+| [01-wsl-independent-wpll-ownership.md](01-wsl-independent-wpll-ownership.md) | WSL独立運営化とクラブ株主モデル | 1 |
+| [02-nwsl-salary-cap-allocation-phaseout.md](02-nwsl-salary-cap-allocation-phaseout.md) | NWSLサラリーキャップと配分金の廃止過程 | 1 |
+| [03-we-league-empowerment-entry-criteria.md](03-we-league-empowerment-entry-criteria.md) | WEリーグの理念と参入基準によるプロ化設計 | 1 |
+| [04-uwcl-league-phase-prize-distribution.md](04-uwcl-league-phase-prize-distribution.md) | 女子CLのリーグフェーズ化と賞金配分 | 1 |
+| [06-fifa-womens-international-calendar.md](06-fifa-womens-international-calendar.md) | FIFA女子国際試合カレンダー2026-2029と窓の削減 | 1 |
+| [08-professionalisation-cba-minimum-wage.md](08-professionalisation-cba-minimum-wage.md) | プロ化要件・最低賃金・団体協約の福祉条項 | 1 |

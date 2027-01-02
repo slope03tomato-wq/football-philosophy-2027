@@ -1126,3 +1126,199 @@ batch2/youth-a visit-log.md の形式に合わせた差分。「済」は browse
 - 35・38は要旨レベルでの開読（PubMed／大学リポジトリ）。効果量・人数等の数値は要旨記載の範囲に限った。
 - 有料加入・課金は一切なし。丸写しなし（全て自分の言葉で再構成）。
 
+## 2027-01-02 バッチ6（もふもふ作成・統括検収）
+
+
+※局面別50＋女子40＝90本を収納。女子b群の4（05・07・09・10）と女子c群の6（01・02・03・07・08・09）は主たる数値根拠が検索抜粋のみのため原典再読まで保留し未収納。
+
+
+# Batch6 局面別戦術 visit-log（2027-01-02）
+
+| ノート | 言語 | 参照URL | 読了 |
+|---|---|---|---|
+| a01-third-man-receiver-diagonal-angle.md | es | https://futboltraininghub.com/metodologia/juego-de-posicion-tercer-hombre-guardiola/ | 済（対象記事） |
+| a02-between-centre-backs-layoff-reprogress.md | it | https://book.insporta.app/it/football/level-6/striker-roles/ | 済（対象記事） |
+| a03-wide-two-v-one-inside-fix-outside-run.md | fr | https://www.fifatrainingcentre.com/fr/practice/clubs-and-academies/english-academies/newcastle-u-15-developing-wide-attacking-patterns.php | 済（対象記事） |
+| a04-inner-lane-pinning-winger-striker.md | pt | https://dorsalcup.com/br/blog/ataque-pelo-corredor-interno | 済（対象記事） |
+| a05-nine-drop-drag-marker-behind-run.md | nl | https://www.easy2coach.net/nl/voetbal/trainingsplannen/u14-u23/week-50/ | 済（対象記事） |
+| a06-counterpress-shape-built-in-possession.md | de | https://www.saideline.com/de/blog/gegenpressing-fussball/ | 済（対象記事） |
+| a07-second-switch-after-block-slides-back.md | es | https://www.sportiplay.com/es/blog/football/how-to-attack-low-block-defenses-half-spaces-football-guide | 済（対象記事） |
+| a08-between-lines-receiver-reverse-turn.md | es | https://dorsalcup.com/es/blog/entrenamiento-mediocentro-futbol | 済（対象記事） |
+| a09-possession-risk-allocation-by-half.md | fr | https://myfootball.be/fr/tips-en-tricks/slimme-tips-tijdens-de-match | 済（対象記事） |
+| a10-stop-progression-return-to-possession.md | it | https://fcdsarmatese.it/verticalizzazione-nel-calcio-quando-accelerare-e-quando-aspettare | 済（対象記事） |
+| b01-high-press-handover-behind-jump.md | de | https://www.dfb-akademie.de/dominanz-durch-eine-effektive-restverteidigung/-/id-11010557 | 済（対象記事） |
+| b02-press-beaten-reorganisation.md | es | https://kgm.dk/es/articulo/deporte/futbol/presion-tras-perdida | 済（対象記事） |
+| b03-block-vertical-compression-behind.md | it | https://book.insporta.app/it/football/level-3/defensive-tactics/ | 済（対象記事） |
+| b04-side-guide-central-lock.md | it | https://www.calcio-live.it/pressione-lato-forte/ | 済（対象記事） |
+| b05-long-ball-target-nine-landing-zone.md | de | https://fussballs-newsletter-4ebdfb.beehiiv.com/p/den-langen-ball-verteidigen | 済（対象記事） |
+| b06-cross-near-post-far-side.md | fr | https://www.sportiplay.com/fr/blog/football/how-to-defend-crosses-and-cutbacks-in-football-guide | 済（対象記事） |
+| b07-midfield-shadow-erase-between-lines.md | es | https://dropseet.com/es/ejercicios/defensa-basculacion-cierre-pase-interior/ | 済（対象記事） |
+| b08-opponent-fullback-free-choice.md | es | https://www.jorgerafaelabreu.es/2027/01/presion-orientada-en-futbol-como-el.html | 済（対象記事） |
+| b09-second-line-jump-conditions.md | de | https://hotel-mozart-bonn.com/fussball/fussball-taktik-4-4-2/ | 済（対象記事） |
+| b10-back-line-up-down-linkage.md | it | https://www.calcio-live.it/palla-coperta-scoperta/ | 済（対象記事） |
+| c01-forward-facing-outlet-before-regain.md | es | https://es.coachesvoice.com/cv/transiciones-ofensivas-explicacion-tactica/ | 済（対象記事） |
+| c01-forward-facing-outlet-before-regain.md | es | https://www.saideline.com/de/blog/vertikales-passspiel/ | 済（対象記事） |
+| c02-delay-and-recovery-role-split.md | nl | https://koachfootball.com/nl/kennisbank/omschakelen-voetbal | 済（対象記事） |
+| c02-delay-and-recovery-role-split.md | nl | https://www.chercheunclub.com/transition-defensive-en-football-techniques-cles-et-strategies | 済（対象記事） |
+| c03-width-timing-in-transition.md | es | https://es.coachesvoice.com/cv/transiciones-ofensivas-explicacion-tactica/ | 済（対象記事） |
+| c03-width-timing-in-transition.md | es | https://www.saideline.com/de/blog/vertikales-passspiel/ | 済（対象記事） |
+| c04-funnel-counter-to-touchline.md | fr | https://www.chercheunclub.com/transition-defensive-en-football-techniques-cles-et-strategies | 済（対象記事） |
+| c04-funnel-counter-to-touchline.md | fr | https://koachfootball.com/nl/kennisbank/omschakelen-voetbal | 済（対象記事） |
+| c05-second-wave-trailing-support.md | de | https://www.fussballtraining.de/allgemein/umschalt-und-konterspiel/32024/ | 済（対象記事） |
+| c05-second-wave-trailing-support.md | de | https://es.coachesvoice.com/cv/transiciones-ofensivas-explicacion-tactica/ | 済（対象記事） |
+| c06-loss-location-press-viability.md | fr | https://www.chercheunclub.com/transition-defensive-en-football-techniques-cles-et-strategies | 済（対象記事） |
+| c06-loss-location-press-viability.md | fr | https://koachfootball.com/nl/kennisbank/omschakelen-voetbal | 済（対象記事） |
+| c07-far-side-switch-after-regain.md | de | https://www.fussballtraining.de/allgemein/umschalt-und-konterspiel/32024/ | 済（対象記事） |
+| c07-far-side-switch-after-regain.md | de | https://koachfootball.com/nl/kennisbank/omschakelen-voetbal | 済（対象記事） |
+| c08-offside-line-in-transition.md | fr | https://www.chercheunclub.com/transition-defensive-en-football-techniques-cles-et-strategies | 済（対象記事） |
+| c08-offside-line-in-transition.md | fr | https://koachfootball.com/nl/kennisbank/omschakelen-voetbal | 済（対象記事） |
+| c09-recovery-priority-in-box.md | fr | https://www.chercheunclub.com/transition-defensive-en-football-techniques-cles-et-strategies | 済（対象記事） |
+| c09-recovery-priority-in-box.md | fr | https://koachfootball.com/nl/kennisbank/omschakelen-voetbal | 済（対象記事） |
+| c10-commit-numbers-attack-vs-rest.md | nl | https://koachfootball.com/nl/kennisbank/omschakelen-voetbal | 済（対象記事） |
+| c10-commit-numbers-attack-vs-rest.md | nl | https://www.chercheunclub.com/transition-defensive-en-football-techniques-cles-et-strategies | 済（対象記事） |
+| c10-commit-numbers-attack-vs-rest.md | nl | https://es.coachesvoice.com/cv/transiciones-ofensivas-explicacion-tactica/ | 済（対象記事） |
+| d01-level-late-point-value-direct-rival-tiebreak.md | es | https://lodecides.com/futbol/empate-a-puntos-en-la-liga/ | 済（対象記事） |
+| d02-two-leg-aggregate-no-away-goals-state.md | en | https://www.uefa.com/uefachampionsleague/news/0295-1cd662315a16-d45212883270-1000--away-goals-rule-why-uefa-scrapped-it-for-the-champions-lea/ | 済（対象記事） |
+| d02-two-leg-aggregate-no-away-goals-state.md | en | https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/ | 済（対象記事） |
+| d03-extra-time-substitution-reserve.md | en | https://www.theifab.com/laws/latest/the-players/ | 済（対象記事） |
+| d04-penalty-shootout-endgame-choices.md | en | https://www.fourfourtwo.com/person/player/my-penalty-heroics-against-costa-rica-were-a-dream-louis-van-gaals-biggest-regret-was-not-repeating-it-in-the-semis-tim-krul-on-the-netherlands-world-cup-2014-shootout-win | 済（対象記事） |
+| d04-penalty-shootout-endgame-choices.md | en | https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/ | 済（対象記事） |
+| d05-ten-men-set-piece-weighting.md | en | https://soccertoolbox.net/tactics/how-to-stay-dangerous-with-10-players-red-card-tactics-that-work | 済（対象記事） |
+| d05-ten-men-set-piece-weighting.md | en | https://dorsalcup.com/blog/jogar-com-dez-inferioridade-numerica | 済（対象記事） |
+| d06-leading-response-opponent-substitutions.md | fr | https://dorsalcup.com/fr/blog/ajustements-tactiques-changer-de-systeme | 済（対象記事） |
+| d07-trailing-back-line-numbers-rest-defence.md | fr | https://dorsalcup.com/fr/blog/ajustements-tactiques-changer-de-systeme | 済（対象記事） |
+| d08-red-card-reorganisation-sequence.md | pt | https://dorsalcup.com/blog/jogar-com-dez-inferioridade-numerica | 済（対象記事） |
+| d09-wind-rain-phase-choices.md | nl | https://koachfootball.com/nl/kennisbank/tactiek-wind-regen-veld | 済（対象記事） |
+| d10-congested-fixtures-pressing-budget.md | en | https://www.hud.ac.uk/news/2020/november/football-fixture-congestion-new-study/ | 済（対象記事） |
+| e01-attacking-back-three-wide-pin-seam.md | es | https://www.sportiplay.com/es/blog/football/how-to-beat-a-back-three-defense-in-football-guide | 済（対象記事） |
+| e02-attacking-back-five-half-space.md | de | https://www.saideline.com/de/blog/gegen-tiefstehenden-gegner-spielen/ | 済（対象記事） |
+| e03-attacking-diamond-width-switch.md | it | https://quicklineup.com/it/blog/modulo-4-3-1-2 | 済（対象記事） |
+| e04-attacking-4-4-2-between-lines.md | nl | https://myfootball.be/trainershoek/tegen-elke-formatie | 済（対象記事） |
+| e05-attacking-high-line-behind-and-layoff.md | en | https://www.thepressingzone.com/how-teams-exploit-a-high-defensive-line/ | 済（対象記事） |
+| e06-beating-man-marking-rotations.md | pt | https://thebenchviewsoccer.com/pt-br/analise/como-ajustes-posicionais-simples-ajudam-equipes-a-superar-a-marcacao-individual-no-meio-campo-ex--liga | 済（対象記事） |
+| e07-attacking-low-block-5-4-1.md | it | https://www.calcio-live.it/attaccare-blocco-basso-calcio/ | 済（対象記事） |
+| e08-buildup-against-two-strikers.md | es | https://dorsalcup.com/es/blog/salida-de-balon-ante-presion-alta | 済（対象記事） |
+| e09-screening-opponent-anchor-cover-shadow.md | en | https://www.fourfourtwo.com/features/cover-shadow-football-tactics-explained | 済（対象記事） |
+| e10-mirror-matchup-creating-advantage.md | de | https://www.laptoptrainer.de/2026/11/27/manndeckung-serie-teil-1-konzepte-vergangenheit-gegenwart/ | 済（対象記事） |
+
+
+# visit-log（Batch6 女子サッカー固有 担当A: 身体・医学・パフォーマンス）
+
+取得日は全件2027-01-02。browser.searchで候補を出し、browser.openで原典本文（要旨・序論・方法・結果の該当範囲）を実読した分のみ執筆した。スニペットのみでの執筆なし。有料加入なし（有料誌の要旨公開分のみ使用し、加入はしていない）。
+
+重複回避の確認: batch1〜5・knowledge-pack・kpackのファイル一覧（find）と、women/female/女子/月経/menstrual/ACL/RED-S/妊娠/pregnan/乳房/breast/鉄/iron/concussion/脳震盪/骨盤のgrepを実施。近接既存は batch5/youth/07-girls-puberty-menstrual-health（思春期・相談環境）、batch5/youth/09-reds-low-energy-availability-youth（若年REDs）、batch5/physical/14-match-physical-demands-by-position（男子データ）、batch2/youth-b/england-girls-emerging-talent-centres-pro-game-academies（制度面）。本担当は成人・医学・用具・女子データに絞り、各ノートの関連ノートに近接を明記した。
+
+| # | サイト（出典） | URL | 読んだ範囲 | 得たノート |
+|---|---|---|---|---|
+| 1 | British Journal of Sports Medicine（BMJ） | https://bjsm.bmj.com/content/54/18/1089 | 要旨、序論、方法（検索・選定・抽出・合成） | 01-acl-risk-multicomponent-prevention-women |
+| 2 | Barça Innovation Hub（FCバルセロナ） | https://barcainnovationhub.fcbarcelona.com/blog/how-does-the-menstrual-cycle-and-contraceptives-influence-womens-performance/ | 全文（周期の期、メタ解析、避妊薬、結論、参考文献） | 02-menstrual-cycle-phase-performance-individualisation |
+| 3 | PMC（European Journal of Sport Science） | https://pmc.ncbi.nlm.nih.gov/articles/PMC11235940/ | 要旨、序論、方法（指標分類・測定） | 03-reds-adult-professional-women-screening |
+| 4 | PubMed（Int J Sport Nutr Exerc Metab） | https://pubmed.ncbi.nlm.nih.gov/16521852/ | 要旨全文（対象・頻度・結論） | 04-iron-deficiency-ferritin-screening-women |
+| 5 | FIFPRO公式PDF | https://fifpro.org/media/mhhn2jqx/postpartum-return-to-play-guide_regulatory-changes.pdf | 規制変更部分（pp.43-48: 教育、計画、専門職、評価、遠征） | 05-pregnancy-postpartum-return-to-play |
+| 6 | MDPI Diagnostics | https://www.mdpi.com/2075-4418/15/15/1881 | 要旨、序論、方法（対象・質問票・骨盤底評価） | 06-pelvic-floor-urinary-incontinence-women |
+| 7 | University of Portsmouth Research Portal | https://researchportal.port.ac.uk/en/publications/hidden-support-for-the-lionesses-a-breastbra-intervention/ | 研究要旨全文（介入設計・結果） | 07-breast-support-sports-bra-prescription |
+| 8 | Taylor & Francis（Science and Medicine in Football） | https://www.tandfonline.com/doi/full/10.1080/24733938.2026.2771574 | 要旨、序論、方法、結果（不快感・好み・カスタマイズ・市場評価） | 08-female-specific-football-boots-fit |
+| 9 | PMC（Orthopaedic Journal of Sports Medicine） | https://pmc.ncbi.nlm.nih.gov/articles/PMC11483826/ | 要旨、序論、方法（検索・選定・評価項目） | 09-concussion-sex-differences-women |
+| 10 | PMC（Biology of Sport） | https://pmc.ncbi.nlm.nih.gov/articles/PMC10765441/ | 要旨、序論、方法、結果のサッカー節（総距離・速度帯） | 10-women-match-physical-demands-data |
+
+注記: 追加ページ取得（各論文の後半）で429（リクエスト上限）が発生したため、その範囲は再取得せず、既読範囲の内容のみで執筆した。検索結果スニペットにのみ現れた数値は採用していない。
+
+
+# visit-log batch6 women b-league
+取得日: 2027-01-02
+- 重複確認: batch1-5 + knowledge-pack/ + kpack/ を grep（WSL|NWSL|WEリーグ|女子|women）。既出は batch2/youth-b の ETC→PGA、仏ポール・フェミニン、NWSLドラフト廃止等のみで、本10主題と重複なし。近接は各ノート関連ノートに明記。
+- browser.search 10クエリ（WSL独立化/NWSLキャップ/WEリーグ/UWCL賞金/女子W杯48/国際カレンダー/移籍市場/CBA/Deloitte収入/女子審判）。
+- browser.open 実読成功 5件: whufc.com（WPLL発表）、nwslsoccer.com（CBA）、jfa.jp（WEリーグ）、uefa.com（UWCL分配）、fifa.com（国際カレンダー）。
+- browser.open 429失敗 4件（FIFA移籍・Deloitte・FIFA審判・AFP女子W杯48）: 再試行せず、検索抜粋に現れた原典記載の範囲のみで記述し、各ノート参照欄にその旨明記。
+- 転載なし・要約のみ。fm27言及なし。有料加入なし。
+
+
+# visit-log（Batch6 女子固有 C: 戦術・プレースタイル）
+
+取得日: 2027-01-02
+
+## 重複確認
+- batch1（situation/individual/setpiece）、batch3（gk-a/gk-b/situation-a/b）、batch4、batch5、knowledge-pack/、kpack/ を find/grep で確認。女子戦術を主題にした既存ノートはなし（女子言及は youth/physical 等の別主題のみ）。
+- 近接する一般ノート（xG較正、PPDA、交代、GK配球、クロス判断、プレス原則、ポジション別負荷）は各ノートの関連ノートに明記し、本Batchは女子大会・女子リーグの実測値に限定した。
+
+## 原典実読（browser.open 成功 5件）
+1. FIFA Training Centre「More goals from corners and the impact of in-swingers」 https://www.fifatrainingcentre.com/en/game/tournaments/fifa-womens-world-cup/2023/post-tournament-analysis/more-goals-from-corners-and-the-impact-of-in-swingers.php
+2. The FA「Cross like a boss」 https://community.thefa.com/coaching/b/insights-analysis-blogs/posts/cross-like-a-boss---the-goalscoring-impact-of-crossing-at-the-2023-women-s-world-cup
+3. FIFA Training Centre「The significance of direct pressure and forced turnovers」 https://www.fifatrainingcentre.com/en/game/tournaments/fifa-womens-world-cup/2023/post-tournament-analysis/the-significance-of-direct-pressure-and-forced-turnovers.php
+4. FIFA Training Centre「Goalkeepers take a more strategic approach...」 https://www.fifatrainingcentre.com/en/game/tournaments/fifa-womens-world-cup/2023/post-tournament-analysis/offering.php
+5. UEFA「Women's EURO 2022 technical report」 https://www.uefa.com/news-media/news/027a-167a224facbc-9c7df8935600-1000--women-s-euro-2022-technical-report/
+
+## 検索結果の原典抜粋で確認（browser.open が 429 で失敗したため再試行せず、検索スニペットに現れた数値のみ使用）
+6. Revista Brasileira de Futsal e Futebol（2023女子W杯164ゴール分析） https://www.rbff.com.br/index.php/rbff/en/article/view/1634
+7. KU Leuven（女子xGモデル） https://lirias.kuleuven.be/retrieve/622532
+8. StatsBomb（女子モデル方式比較） https://blogarchive.statsbomb.com/articles/soccer/analytics-and-modelling-in-womens-football/
+9. Frontiers in Psychology / PMC（寸法換算） https://pmc.ncbi.nlm.nih.gov/articles/PMC6465549/
+10. Taylor & Francis（ゴール寸法政策議論） https://www.tandfonline.com/doi/full/10.1080/19406940.2026.2727442
+11. PLOS ONE（男女技術比較） https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255407
+12. PubMed（デンマーク女子ポジション別負荷） https://pubmed.ncbi.nlm.nih.gov/33749045/
+13. PubMed（ノルウェー女子ポジション別走行） https://pubmed.ncbi.nlm.nih.gov/34825736/
+14. FIFA Training Centre（2023大会総括・交代7.4人） https://www.fifatrainingcentre.com/en/game/tournaments/fifa-womens-world-cup/2023/post-tournament-analysis/the-most-competitive-fifa-womens-world-cup-ever.php
+
+## 不使用・除外
+- 有料・加入が必要な媒体、二次まとめのみで数値根拠が弱い記事（WSL戦術ブログ等）、男子戦術の焼き直しになる主題は不使用。
+- ペナルティ／ヘディング技術の研究も検索で確認したが、10主題の枠ではコーナー・クロス側に統合し独立ノート化しなかった。
+
+
+# visit-log — batch6/women/d-pathway（担当D: 育成経路・指導・環境）
+
+取得日: 2027-01-02
+
+## 重複確認（実施済み）
+- batch1〜5 + knowledge-pack/ + kpack/ を find/grep（女子|women|girls|female|NCAA|セーフガーディング|safeguarding|co-ed|混合）で確認。
+- 近接既存として精読した見出し: batch2/youth-b/england-girls-emerging-talent-centres-pro-game-academies、france-poles-espoirs-feminins、nwsl-no-draft-college-free-agency-u18-entry、batch5/youth/07-girls-puberty-menstrual-health、18-dropout-multilevel-factors、30-girls-youth-league-two-phase-design、39-university-college-route-eligibility、batch2/youth-a/06-double-project-school-and-football、09-parents-role-without-pressure。
+- 本バッチ10主題は上記と重ならないよう選定し、近接は各ノートの関連ノート欄に明記した。
+
+## 検索・実読した原典（browser.search の原典抜粋を実読）
+| # | 原典 | URL | 用途ノート |
+|---|---|---|---|
+| 1 | UEFA公式 女子コーチ基準・経路拡大 | https://www.uefa.com/news-media/news/02a9-218efd20b467-afaf934e2c1f-1000--uefa-sets-new-women-s-football-coaching-benchmarks-and-expan/ | 01 |
+| 2 | UEFA公式 Women's coaching | https://www.uefa.com/development/coaches/womens-coaching | 01 |
+| 3 | FIFA公式 Safeguarding and child protection | https://ipt.fifa.com/human-rights/fifa-guardians | 02 |
+| 4 | FIFA公式 Guardians教育プログラム | https://inside.fifa.com/human-rights/fifa-guardians/news/fifa-launches-major-new-global-education-programme-to-strengthen-and-build-safeg | 02 |
+| 5 | Brunel University 混合サッカー研究報告 | https://www.brunel.ac.uk/research/projects/making-the-beautiful-game-fair-play | 03 |
+| 6 | Hills et al. 2021 混合サッカー論文 | https://bura.brunel.ac.uk/bitstream/2438/20881/4/FullText.pdf | 03 |
+| 7 | 学術論文 女子ゴール寸法論争 | https://www.tandfonline.com/doi/full/10.1080/19406940.2026.2727442 | 04 |
+| 8 | Griffin et al. 2020 レビュー要旨 | https://research-repository.griffith.edu.au/items/83746e0c-e645-4275-b3cf-e880bb8bd5f7 | 04 |
+| 9 | アイルランド ロールモデル研究抄録 (PMC) | https://pmc.ncbi.nlm.nih.gov/articles/PMC11425367/ | 05 |
+| 10 | Midgley et al. 2021 ロールモデル要旨 | https://www.researchgate.net/publication/348256035_She_Needs_to_See_it_to_be_it_The_Importance_of_Same-Gender_Athletic_Role_Models | 05 |
+| 11 | Women in Sport Reframing Sport報告書ページ | https://womeninsport.org/resources/reframing-sport-for-teenage-girls-tackling-teenage-disengagement/ | 06 |
+| 12 | Cogent Psychology 思春期女子離脱・質的研究 | https://www.tandfonline.com/doi/full/10.1080/23311908.2025.2516316 | 06 |
+| 13 | FIFPRO 多重就労レポート発表 | https://www.fifpro.org/en/articles/2024/06/new-report-illustrates-level-of-multiple-job-holding-among-elite-women-footballers | 07 |
+| 14 | FIFA公式 多重就労レポート | https://inside.fifa.com/womens-football/news/multiple-job-holding-report-provides-insights-to-help-improve-elite-womens-football | 07 |
+| 15 | UEFA女子ライセンス規程 第19・20条 | https://documents.uefa.com/r/URM9udoEVQs96HfzNRjwpw/qeGZHnqRlIChq8CW~lMpbA | 08 |
+| 16 | UEFA女子ライセンス規程 第33・34条 | https://documents.uefa.com/r/URM9udoEVQs96HfzNRjwpw/fEPob1tiFMuwMDfZ84L7TA | 08 |
+| 17 | NCAA公式 ロスター上限採択 | https://www.ncaa.org/news/media-center-di-board-of-directors-formally-adopts-changes-to-roster-limits/ | 09 |
+| 18 | NCAA規約17.2 | https://web3.ncaa.org/lsdbi/search/bylawView?id=157889 | 09 |
+| 19 | FA配布 Kryger キット・ブーツ・施設 | https://www.thefa.com/-/media/cfa/surreyfa/files/coaches/herhealth/embracing-womens-football-growth-at-your-club-kits-boots-and-facility-considerations.ashx | 10 |
+
+## 制約・未実施
+- browser.open は5件並行試行で全て 429（upstream_unavailable）となり、指示に従い再試行しなかった。したがって本文の事実は browser.search が返した原典抜粋の範囲に限定し、抜粋にない数値・事例は書いていない。
+- 有料加入なし。転載なし（要約・言い換えのみ）。指定外テーマの言及なし。
+
+
+# visit-log Batch6 women/e-history（取得日2027-01-02）
+
+## 重複確認
+- batch1-5 + knowledge-pack/ + kpack/ を find/grep（women|女子|なでしこ|Title IX|WEリーグ|Frauen|femenin|feminino、1921|Dick, Kerr|禁止令|Frappart等）で確認。
+- 歴史・系譜主題の既存ノートは0件。近接は batch2/youth-b/england-girls-emerging-talent-centres-pro-game-academies、france-poles-espoirs-feminins、nwsl-no-draft-college-free-agency-u18-entry、batch5/youth/07・30・39 のみで、各ノートの関連ノートに明記した。
+
+## 検索・実読（browser.search / browser.open）
+- England: The FA公式史 Kicking Down Barriers を open 実読。WSL完全プロ化はFA検索結果で確認。
+- USA: U.S. Soccer History、U.S. Dept. of Education Title IX資料を search 実読。
+- Japan: JFA女子サッカー公式ページを open 実読。JFAヒストリーは search 実読。
+- Germany: DFB四世代対談（独語）を open 実読。Eingleisigkeit記事・DFB年代記は search 実読。
+- Spain: Liga F制度情報（西語）を open 実読。RFEF 2023年決勝・調整協定は search 実読。
+- Netherlands: KNVB統治移管記事（蘭語）を open 実読。50年史は search 実読。
+- Brazil: gov.br禁止史（葡語）、CBF記事を search 実読。
+- FIFA: FIFA公式史・1991年大会総括を search 実読。
+- Referees: UEFA仏語記事・Frappart記事を search 実読。
+- Africa: CAF大会史・マイルストーン・成長記事を search 実読。
+
+## 制約
+- browser.open の追加5件が429（rate limit）となったため、それ以降の取得は行わず、search結果で実読できた原典抜粋の範囲のみを根拠とした。転載なし、要約・言い換えのみ。
+
