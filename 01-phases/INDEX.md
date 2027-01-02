@@ -243,3 +243,9 @@
 | [wall-arm-position-handball-avoidance.md](wall-arm-position-handball-avoidance.md) | 壁選手の腕は体の輪郭の中に収め、組み合って幅を広げない | 1 |
 | [wall-size-by-distance-and-angle.md](wall-size-by-distance-and-angle.md) | 壁の人数は距離と角度で決め、余った人数をマークとセカンドボールへ回す | 1 |
 | [zonal-assignments-defending-wide-free-kick-cross.md](zonal-assignments-defending-wide-free-kick-cross.md) | FKクロスへのゾーン守備はラインを下げて二列で受け、継ぎ目をずらす | 1 |
+| [01-goal-location-one-touch-profile.md](01-goal-location-one-touch-profile.md) | 女子のゴールはボックス内・ワンタッチに集中する | 1 |
+| [02-women-specific-xg-calibration.md](02-women-specific-xg-calibration.md) | 女子xGは男子モデルの流用で較正を疑う | 1 |
+| [03-goal-size-pitch-ball-scaling-evidence.md](03-goal-size-pitch-ball-scaling-evidence.md) | ゴール・ピッチ・ボール寸法議論とGK身長証拠 | 1 |
+| [07-short-pass-fast-regain-intensity.md](07-short-pass-fast-regain-intensity.md) | 短いパス・速い奪回・低い正確性という女子の強度構造 | 1 |
+| [08-positional-running-benchmarks-women.md](08-positional-running-benchmarks-women.md) | ポジション別走行基準と終盤低下（女子エリート実測） | 1 |
+| [09-five-substitutes-second-half-impact.md](09-five-substitutes-second-half-impact.md) | 5人交代制と交代選手の得点インパクト | 1 |

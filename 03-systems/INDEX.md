@@ -110,3 +110,7 @@
 | [08-germany-youth-reform-2000-stuetzpunkte.md](08-germany-youth-reform-2000-stuetzpunkte.md) | ドイツ育成改革2000年とシュテュッツプンクト網の系譜 | 1 |
 | [09-brazil-zagallo-1958-1970-style-lineage.md](09-brazil-zagallo-1958-1970-style-lineage.md) | ブラジル1958-1970年とザガロに見るスタイル系譜 | 1 |
 | [10-copa-libertadores-1960-founding.md](10-copa-libertadores-1960-founding.md) | コパ・リベルタドーレス1960年創設と南米クラブ大会の系譜 | 1 |
+| [05-womens-world-cup-48-expansion-slots.md](05-womens-world-cup-48-expansion-slots.md) | 女子W杯48チーム拡大と出場枠の争点 | 1 |
+| [07-womens-transfer-market-specificity.md](07-womens-transfer-market-specificity.md) | 女子移籍市場の固有性――少額・高成長・不透明な公表 | 1 |
+| [09-attendance-broadcast-commercial-growth.md](09-attendance-broadcast-commercial-growth.md) | 観客・放映権・商業収入の成長構造の非対称 | 1 |
+| [10-women-referee-development-pathway.md](10-women-referee-development-pathway.md) | 女子審判育成とエリート登用・定着支援 | 1 |

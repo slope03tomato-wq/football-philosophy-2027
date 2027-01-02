@@ -2966,3 +2966,48 @@ browser.searchで候補を集め、browser.openで本文を実読した原典の
 5. "When technology meets judgment" VAR Premier League Championship difference-in-differences red cards penalties yellow
 6. Turkey Super Lig VAR 2636 matches fouls yellow cards offside penalties decreased increased study
 
+## 2027-01-02 バッチ6女子保留10本の再読・再提出（もふもふ実施・統括検収）
+
+
+※b-league 05・07・09・10を03-systems、c-tactics 01・02・03・07・08・09を01-phasesへ収納。全件原典実読で照合、差替なし。これで拡充分1,000本の収納が完了。
+
+
+# visit-log recheck batch6 women b-league
+取得日: 2027-01-02
+- 対象特定: 元フォルダ batch6/women/b-league/visit-log.md に「browser.open 429失敗4件（FIFA移籍・Deloitte・FIFA審判・AFP女子W杯48）」と明記され、各ノート参照欄にも「検索抜粋に基づく」とある4本（05/07/09/10）が保留対象。
+- browser.open 実読成功 4件（再試行ではなく初回取得、差替なし）:
+  - 05: https://us.afpnews.com/article/?fifa-womens-world-cup-expanded-to-48-teams-from-2031,46633KJ （52行）
+  - 07: https://ipt.fifa.com/transfer-system/media-releases/global-transfer-market-new-all-time-highs-2025-mid-year-window （34行）
+  - 09: https://www.deloitte.com/uk/en/about/press-room/top-ranked-womens-football-clubs-generate-over-150-m-for-first-time.html （92行、公表2026-01-19）
+  - 10: https://ar.fifa.com/womens-football/news/female-referees-international-womens-day-bibiana-steinhaus-webb （100行）
+- 開けないものなし。別原典差替なし。検索抜粋のみの合格なし（全件原典本文で照合）。
+- 転載なし・要約のみ。fm27言及なし。有料加入なし。元フォルダ変更なし。
+
+
+# visit-log（Batch6 女子 c-tactics 保留6本 原典再読）
+
+取得日: 2027-01-02
+
+## 対象特定根拠
+- 元フォルダ `batch6/women/c-tactics/visit-log.md` の「検索結果の原典抜粋で確認」6–14（browser.open 429失敗分）に該当する参照を持つノートが 01・02・03・07・08 で、09 は UEFA 実読＋FIFA 検索抜粋（14）および RBFF 検索抜粋（6）を含む。指定された6ファイルと一致した。
+- 元フォルダは変更していない。修正版は本フォルダに同ファイル名で出力した。
+
+## 原典実読（browser.open 成功 10件／差し替え 0件）
+1. Revista Brasileira de Futsal e Futebol「Emerging trends in women's football: an analysis of goals scored during the 2023 FIFA women's world cup」 https://www.rbff.com.br/index.php/rbff/en/article/view/1634 （01・09）
+2. UEFA「Women's EURO 2022 technical report」 https://www.uefa.com/news-media/news/027a-167a224facbc-9c7df8935600-1000--women-s-euro-2022-technical-report/ （01・09）
+3. KU Leuven「Women's football analyzed: interpretable expected goals models for women」 https://lirias.kuleuven.be/retrieve/622532 （02、全文PDFテキスト）
+4. StatsBomb「Analytics And Modelling In Women's Football」 https://blogarchive.statsbomb.com/articles/soccer/analytics-and-modelling-in-womens-football/ （02）
+5. Frontiers in Psychology / PMC「Scaling Demands of Soccer According to Anthropometric and Physiological Sex Differences」 https://pmc.ncbi.nlm.nih.gov/articles/PMC6465549/ （03）
+6. Taylor & Francis「Equal goals, unequal standards: the policy debate on goalpost dimensions in women's football」 https://www.tandfonline.com/doi/full/10.1080/19406940.2026.2727442 （03、要旨・本文冒頭まで実読）
+7. PLOS ONE「Explaining the difference between men's and women's football」 https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255407 （07、全文）
+8. PubMed「Physical performance and loading for six playing positions in elite female football」 https://pubmed.ncbi.nlm.nih.gov/33749045/ （08、要旨）
+9. PubMed「Position specific physical performance and running intensity fluctuations in elite women's football」 https://pubmed.ncbi.nlm.nih.gov/34825736/ （08、要旨）
+10. FIFA Training Centre「The most competitive FIFA Women's World Cup ever」 https://www.fifatrainingcentre.com/en/game/tournaments/fifa-womens-world-cup/2023/post-tournament-analysis/the-most-competitive-fifa-womens-world-cup-ever.php （09）
+
+## 開読できなかった原典・差し替え
+- なし。全10原典が開けたため、別原典への差し替えは行っていない。検索抜粋のみで合格とした項目はない。
+
+## 照合範囲の留保
+- 01・08 は原典ページ／要旨で確認できる集計値の範囲で照合した（01 のチーム別内訳、08 の本文表の個別値は未確認）。
+- 03 の Taylor & Francis は要旨と導入部で結論を確認した。回帰表等の詳細数値はノートに載せていない。
+
