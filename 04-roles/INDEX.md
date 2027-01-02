@@ -98,3 +98,13 @@
 | [05-pivote-vertical-pass-between-lines-timing.md](05-pivote-vertical-pass-between-lines-timing.md) | ピボーテの縦パスは受け手が影から外れた瞬間だけが正解で、早い縦はただの寄贈になる | 1 |
 | [07-eight-shielded-carry-body-between.md](07-eight-shielded-carry-body-between.md) | 8番の体を入れた保持は時間を買う手段で、出口が見えたらすぐ手放す | 1 |
 | [08-mediapunta-through-pass-filtrado-timing.md](08-mediapunta-through-pass-filtrado-timing.md) | 10番のスルーパス（pase filtrado）は隙間・瞬間・走りの3つが揃ったときだけ蹴る | 1 |
+| [gk-backup-readiness-rewarmup.md](gk-backup-readiness-rewarmup.md) | 控えGKは先発と同じウォームアップをし、ベンチで冷まさない | 1 |
+| [gk-cross-claiming-rate-attempt-denominator.md](gk-cross-claiming-rate-attempt-denominator.md) | クロス主張率は成功率と「出た割合」の二つの分母で読む | 1 |
+| [gk-deflect-over-bar-help-on-fingertips.md](gk-deflect-over-bar-help-on-fingertips.md) | バー際とファー背後は指先で軌道を変える「助け出し」で守る | 1 |
+| [gk-drop-kick-lofted-choice-surface-wind.md](gk-drop-kick-lofted-choice-surface-wind.md) | ドロップキックは滞空時間と引き換えに高さで圧を越える選択 | 1 |
+| [gk-kit-colour-penalty-evidence-conflict.md](gk-kit-colour-penalty-evidence-conflict.md) | GKの赤いユニフォームのPK効果は研究が割れており、決め手にしない | 1 |
+| [gk-lateral-footwork-lead-foot-shoulders.md](gk-lateral-footwork-lead-foot-shoulders.md) | GKの横移動は進行方向側の足から出し、肩をボールへ向け続ける | 1 |
+| [gk-parry-to-wide-safe-zones.md](gk-parry-to-wide-safe-zones.md) | 捕れないシュートは中央へ返さず、ワイドの安全地帯へ弾く | 1 |
+| [gk-sightline-defender-pressure-or-clear-view.md](gk-sightline-defender-pressure-or-clear-view.md) | 守備者は圧をかけられないならGKの視線を空ける | 1 |
+| [gk-space-defence-outside-box-phases.md](gk-space-defence-outside-box-phases.md) | エリア外の空間守備は層を一つだけ空け、決めたらやり切る | 1 |
+| [gk-wet-weather-decide-early-body-barrier.md](gk-wet-weather-decide-early-body-barrier.md) | 雨天のGKはキャッチ基準を上げ、手の後ろに体の壁を作る | 1 |

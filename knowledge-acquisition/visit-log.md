@@ -2030,3 +2030,400 @@ browser.openの429（取得制限）で開けなかった以下の候補は使�
 - 検索結果のみで開いていない候補（flashpro10の別セッション、bcoach PDF、各種量産系解説）は出典に使っていない
 - GK固有の主題はbatch3との重複回避のため扱っていない
 
+## 2027-01-02 バッチ9（もふもふ作成・統括検収）
+
+
+※トレーニング20＋規則20＋運営20＋女子10＋フットサル等20＋GK10＝100本を全て収納。未読原典は不使用・切替、部分実読は範囲明記。
+
+
+# Batch9「フットサル・ビーチ・室内等」visit-log（統合）
+
+各班の詳細は以下を参照。いずれもbrowser.openで実読した原典のみを参照に採用し、429等で開けなかった候補は不使用として記録している。
+
+- a-futsal/visit-log.md（フットサル10件、西・葡・伊の母国語原典のみ、429不使用3件）
+- b-beach-etc/visit-log.md（ビーチ5＋その他5件、実読11原典、葡・西・伊・日優先）
+
+有料加入0件。読み切りは対象記事単位。
+
+
+# visit-log Batch9 GK（2027-01-02）
+
+| # | URL | 言語 | 取得日 | 読了 | ノート |
+|---|---|---|---|---|---|
+| 1 | https://keepix.online/gk-rainy-day-practice/ | ja | 2027-01-02 | 済（対象記事） | batch9/gk/gk-wet-weather-decide-early-body-barrier.md |
+| 2 | https://elitesportkeepers.com/pt/blogs/news/wet-weather-goalkeeping-guide | en | 2027-01-02 | 済（対象記事） | batch9/gk/gk-wet-weather-decide-early-body-barrier.md |
+| 3 | https://askthegaffer.io/drills/gk-parry-to-safe-zones | en | 2027-01-02 | 済（対象記事） | batch9/gk/gk-parry-to-wide-safe-zones.md |
+| 4 | http://cambiodejuegoenglish.beehiiv.com/p/blocking-the-goalkeeper-s-sightline-can-increase-goal-probability | en | 2027-01-02 | 済（対象記事） | batch9/gk/gk-sightline-defender-pressure-or-clear-view.md |
+| 5 | https://www.fifatrainingcentre.com/es/environment/fifa-goalkeeper-training/training-sessions/building-speed-into-goalkeeper-specific-training.php | es | 2027-01-02 | 済（対象記事） | batch9/gk/gk-lateral-footwork-lead-foot-shoulders.md |
+| 6 | https://playclubsoccer.org/blog/mastering-the-drop-kick-vs-side-volley-goalkeeper-counter-attacking-distribution-mechanics | en | 2027-01-02 | 済（対象記事） | batch9/gk/gk-drop-kick-lofted-choice-surface-wind.md |
+| 7 | https://www.carlisleunited.co.uk/news/2014/june/academy-keeper-training-part-four | en | 2027-01-02 | 済（対象記事） | batch9/gk/gk-deflect-over-bar-help-on-fingertips.md |
+| 8 | https://datafield.dev/professional-soccer-analytics/part-03/chapter-13/index.html | en | 2027-01-02 | 済（対象節13.4.2周辺） | batch9/gk/gk-cross-claiming-rate-attempt-denominator.md |
+| 9 | https://www.discoversoccer.info/warmups/should-subs-and-starters-warm-up-together | en | 2027-01-02 | 済（対象記事） | batch9/gk/gk-backup-readiness-rewarmup.md |
+| 10 | https://pubmed.ncbi.nlm.nih.gov/24422335/ | en | 2027-01-02 | 済（抄録） | batch9/gk/gk-kit-colour-penalty-evidence-conflict.md |
+| 11 | https://www.jssm.org/jssm-16-565.xml-Fulltext | en | 2027-01-02 | 済（冒頭〜序論） | batch9/gk/gk-kit-colour-penalty-evidence-conflict.md |
+| 12 | https://www.torwart.de/magazin/training/raumverteidigung-ausserhalb-des-strafraums.html | de | 2027-01-02 | 済（対象記事） | batch9/gk/gk-space-defence-outside-box-phases.md |
+
+- 有料サービス加入なし。台帳追加0件
+- 「読み切り」は対象記事・対象節単位。サイト全体の読み切りではない
+- 当初候補のうち429で開けなかった原典（keepix英語版、groundglory、elportero.es、flashpro10仏語版、domainegardien、PMC）は不使用とし、別原典に替えた。検索抜粋のみで書いたノートはない
+- 実読したが本バッチでは未使用の原典: flashpro10スペイン語版「Tres saques con la mano」（手配球の距離別選択。既存のスロー配球ノートと近接するため見送り）
+
+
+# Batch9 operations visit-log（取得日 2027-01-02）
+
+browser.searchで候補を集め、browser.openで本文を実読した原典のみをノートの根拠とした。検索結果の抜粋だけの情報は引用していない。転載はせず自分の言葉で再構成した。
+
+## 実読した原典（20点、20ノートで使用）
+
+| # | ノート | サイト | 言語 | URL | 実読範囲 |
+|---|---|---|---|---|---|
+| 01 | PSR→SCR | Toonover | en | https://www.toonover.com/explainers/psr-explained/ | 全文165行 |
+| 02 | 関連当事者取引 | Sports Litigation Alert | en | https://sportslitigationalert.com/how-the-premier-league-keeps-score-the-apt-rules-arbitration-and-the-manchester-city/ | 全文196行 |
+| 03 | 育成補償・連帯拠出金 | Pannavia | en | https://pannavia.com/en/pathways/training-compensation-solidarity/ | 全文221行 |
+| 04 | GBEポイント | Backroom | en | https://backroom.football/guides/how-gbe-points-work/ | 全文235行 |
+| 05 | スペイン解除条項 | Cholismo Lab | es | https://cholismo-lab.com/es/columns/release-clause | 全文145行 |
+| 06 | EFL倒産時剥奪 | Reeds Solicitors | en | https://reeds.co.uk/insights/wigan-lose-points-deduction-appeal/ | 全文61行 |
+| 07 | 代理人手数料上限 | Argus | en | https://argus.football/blog/football-agent-fees | 全文202行 |
+| 08 | UEFAリストA/B | UEFA | en | https://www.uefa.com/uefachampionsleague/news/02a8-216c54c7cf25-c163bc643149-1000--champions-league-league-phase-player-lists-registration/ | 全文102行 |
+| 09 | 再販条項 | TotalOdds | en | https://totalodds.co.uk/guides/sell-on-clause-explained-football | 全文149行 |
+| 10 | ブンデスリーガ放映権配分 | 4-4-2.com | de | https://www.4-4-2.com/weitere/diskussionen-rund-um-fernsehgelder-ist-die-verteilung-der-einnahmen-fair/ | 全文87行（スポンサー記事表示あり） |
+| 11 | ODSE審査・段階的買収 | Lexology | en | https://www.lexology.com/library/detail.aspx?g=96e6394a-c696-4aca-93cd-75f01065e1d5 | 全文78行 |
+| 12 | ローンマネージャー | GiveMeSport | en | https://www.givemesport.com/football-soccer-loan-managers-role-explained/ | 全文110行 |
+| 13 | 第三者所有禁止 | Hudl | en | https://www.hudl.com/blog/third-party-ownership-football | 全文290行 |
+| 14 | 登録権償却・減損 | Cricket Taken | en | https://crickettaken.in/england/amortisation-in-football-accounting | 全文393行 |
+| 15 | IFRライセンス・ファン関与 | Cardiff City Online（CCST報告） | en | https://www.cardiffcity-mad.co.uk/news/tmnw/independent_football_regulator_update_989328/index.shtml | 全文119行 |
+| 16 | フランスDNCG | Mezzala Partners | fr | https://mezzalapartners.com/fr/guides/fair-play-financier-dncg-regles | 全文285行 |
+| 17 | ブラジルSAF | Consultor Jurídico | pt | https://conjur.com.br/2022-fev-24/melo-lai-sociedade-anonima-futebol-regulamentacao/ | 全文71行 |
+| 18 | アウェイチケット上限 | Premier League | en | https://www.premierleague.com/en/news/4617247/premier-league-statement-on-30-pounds-cap-on-away-tickets | 全文9行 |
+| 19 | 元選手の非指導職配置 | PFA | en | https://www.ppf.org.uk/news/off-pitch-pathway-scheme/ | 全文28行 |
+| 20 | セーフガーディング担当 | FIFA Training Centre | en | https://www.fifatrainingcentre.com/en/environment/interviews/the-team-behind-the-team/the-safeguarding-officers-role.php | 全文18行 |
+
+言語内訳：en 16、es 1、de 1、fr 1、pt 1。母国語原典はスペイン・ドイツ・フランス・ブラジルの4件。イングランド／国際制度の主題は英語原典が母国語に相当する。
+
+## 検索したが実読できなかったもの（429・不使用）
+
+以下5件はbrowser.openが429（レート制限）で失敗したため本文未読とし、根拠に使っていない。再試行せず別原典へ切り替えた。
+
+- Norton Rose Fulbright「Application of the new Premier League owners' and directors' test」（en）→ 11はLexologyへ切替
+- Sky Sports「Loans manager role explained」（en）→ 12はGiveMeSportへ切替
+- FIFA TMS Support「Third-party ownership」（en）→ 13はHudlへ切替
+- Football Optics「Amortisation in Football, Explained」（en）→ 14はCricket Takenへ切替
+- Irwin Mitchell「The Independent Football Regulator - What you need to know」（en）→ 15はCCST報告へ切替
+
+## 有料サービス台帳（記録のみ、加入なし）
+
+- Hudl（映像・分析プラットフォーム。13の掲載元）：加入・購入なし
+- Argus（代理人向け業務製品。07の掲載元）：加入・購入なし
+- Mezzala Partners（スポーツ法務相談サービス。16の掲載元）：申込み・加入なし
+- いずれも台帳記録のみで、加入判断はユーザーに委ねる
+
+## 重複確認
+
+- knowledge-pack/knowledge-pack-2027-01-02/existing-paths.txt（1,977行）とbatch1-8＋pilot-10のノート（865件）を照合。ファイル名重複0、主題重複0
+- 近接既存との分離：batch7運営30件（スカウティング実務・編成・SD権限・マルチクラブ・UEFA70%・DFLライセンス・50+1・リーグ収入・スタジアム商業・アカデミー投資・データ部門・収入急落）とは主題を分け、各ノートの関連ノートに明記。batch7で未収録だったPSR単体を01で補った
+- batch5未成年代理人規制（40）とは07で手数料上限に限定して分離。batch5ローン出場保証（27）とは12で担当職に限定して分離
+
+
+# Batch9 規則 visit-log（統合）
+
+
+## a-laws
+
+# サイト訪問 足跡シート（Batch9 規則A「競技規則本体」10件分、2027-01-02）
+
+「読み切り」は対象ページを最後まで読んだ場合のみ済。検索結果のスニペットのみのページは出典に含めていない。
+
+| # | URL | ジャンル | 初回訪問日 | 読み切り | ノート化 |
+|---|---|---|---|---|---|
+| 1 | http://www.thefa.com/-/media/files/thefaportal/governance-docs/laws-of-the-game/2026-27/law-14---the-penalty-kick.ashx | 00-foundations | 2027-01-02 | 済（Law 14全文＋要約表） | 01-penalty-kick-procedure-encroachment-retake.md |
+| 2 | http://www.thefa.com/-/media/files/thefaportal/governance-docs/laws-of-the-game/2026-27/law-13---free-kicks.ashx | 00-foundations | 2027-01-02 | 済（Law 13全文） | 02-direct-free-kick-wall-distance-quick-restart.md／07-back-pass-goalkeeper-handling-indirect-free-kick.md（間接FK位置） |
+| 3 | https://www.thefa.com/-/media/files/thefaportal/governance-docs/laws-of-the-game/2026-27/law-12---fouls-and-misconduct.ashx | 00-foundations | 2027-01-02 | 済（Law 12該当部まで実読。直接／間接FK・GK扱い・8秒・懲戒手続き） | 02-direct-free-kick-wall-distance-quick-restart.md／07-back-pass-goalkeeper-handling-indirect-free-kick.md |
+| 4 | https://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-15---the-throw-in | 00-foundations | 2027-01-02 | 済（Law 15全文） | 03-throw-in-procedure-offences-five-second-countdown.md |
+| 5 | http://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-10---determining-the-outcome-of-a-match | 00-foundations | 2027-01-02 | 済（Law 10全文） | 04-goal-scored-whole-ball-offence-disallowance.md／10-minimum-seven-players-start-continue-sending-off.md |
+| 6 | https://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-9---the-ball-in-and-out-of-play | 00-foundations | 2027-01-02 | 済（Law 9全文） | 04-goal-scored-whole-ball-offence-disallowance.md／06-dropped-ball-possession-return-four-metres.md |
+| 7 | https://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-8---the-start-and-restart-of-play | 00-foundations | 2027-01-02 | 済（Law 8全文） | 05-kick-off-procedure-own-half-direct-goal.md／06-dropped-ball-possession-return-four-metres.md |
+| 8 | http://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-4---the-players-equipment | 00-foundations | 2027-01-02 | 済（Law 4全文） | 08-players-equipment-colours-safety-numbers.md |
+| 9 | http://www.thefa.com/-/media/files/thefaportal/governance-docs/laws-of-the-game/2026-27/law-1---the-field-of-play.ashx | 00-foundations | 2027-01-02 | 済（Law 1全文） | 09-field-ball-goal-dimensions-match-conditions.md |
+| 10 | https://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-2---the-ball | 00-foundations | 2027-01-02 | 済（Law 2全文） | 09-field-ball-goal-dimensions-match-conditions.md |
+| 11 | http://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-3---the-players | 00-foundations | 2027-01-02 | 済（Law 3全文） | 04-goal-scored-whole-ball-offence-disallowance.md／10-minimum-seven-players-start-continue-sending-off.md |
+| 12 | https://www.theifab.com/law-changes/latest/ | 00-foundations | 2027-01-02 | 済（2026/27版変更点全文） | 01／03／06／08／09／10（変更点・追加変更の確認） |
+
+## 留保
+
+- 条文の版はIFAB Laws of the Game 2026/27版。The FA掲載のIFAB条文全文（HTML／条文PDF）を実読して出典とし、IFAB公式サイトは法改正ページを実読した
+- ページ取得時に429（リクエスト上限）が発生したため、間隔を置いて1件ずつ開き直した。未読のURLは参照に含めていない
+- Law 14のFA HTML版では攻撃側侵入の影響条項が欠けて見えたため、条文PDF版（要約表含む）を正として実読し出典化した
+- Law 3のFA掲載文には、2026年4月28日承認の追加変更（一時的に7人未満になる場合の例外・没収原則）が含まれていなかったため、その点はIFAB法改正ページを出典として併記した
+- 大会ごとの運用差（背番号・寸法の範囲内決定・GLT使用・年代別再開方法等）は一般化せず、各ノートに大会規定確認として併記した
+
+## 有料サービス台帳への追加
+
+- なし（有料の先にあった情報は無く、加入はしていない）
+
+
+## b-discipline
+
+# visit-log — Batch9 rules/b-discipline
+
+取得日は全件 2027-01-02。browser.search 13回、browser.open 成功12件（原典実読のみを出典化）。検索抜粋のみの出典は0件。
+
+| # | ノート | 実読した原典 | URL |
+|---|---|---|---|
+| 1 | 01-yellow-card-cautionable-offences-classification.md | The FA Law 12 (2026/27) | https://www.thefa.com/-/media/files/thefaportal/governance-docs/laws-of-the-game/2026-27/law-12---fouls-and-misconduct.ashx |
+| 2 | 02-red-card-sending-off-second-caution.md | 同上 + UEFA Art.63 + NFV Spielordnung | 上記 / https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-63-Yellow-and-red-cards-Online / https://www.kreis-wolfsburg.nfv.de/fileadmin/Bezirke_Kreise/Kreis_Wolfsburg/Inhalt/Spielbetrieb/Herren/Downloads/01_Allgemeines_zum_Spielbetrieb/spielordnung___46-___56_karten.pdf |
+| 3 | 03-yellow-card-accumulation-suspension-reset.md | UEFA Art.63 + Premier League停止案内 + NFV | 上記 / https://www.premierleague.com/en/news/4425344/which-players-are-suspended-or-close-to-a-ban-in-fantasy-Which |
+| 4 | 04-violent-conduct-spitting-retrospective-video.md | FIFA決定FDD-25650 + FA not seen | https://digitalhub.fifa.com/m/fffd1842c96aacfe/original/Sumardji-Sumardji_18112025.pdf / https://www.thefa.com/news/2013/nov/06/not-seen-incidents-extension-retrospective-action |
+| 5 | 05-racism-discrimination-three-step-procedure.md | UEFA 3ステップ + UEFA CEDB決定2025-04-09 | https://www.uefa.com/news-media/news/0256-0f8e70d1f5fd-c982ef234981-1000--empowering-referees-to-act-against-racism-uefa-s-three-step/ / https://editorial.uefa.com/resources/0298-1d94a026743c-4aabe961b6f8-1000/cedb_decisions_-_panel_-_09.04.2025.pdf |
+| 6 | 06-spectator-invasion-pyrotechnics-interruption.md | UEFA CEDB決定 + UEFA 3ステップ | 上記 |
+| 7 | 07-assault-threat-referee-abandonment-sanctions.md | FIFA決定FDD-25650 + UEFA CEDB決定 | 上記 |
+| 8 | 08-match-commissioner-delegate-role.md | UEFA delegate + KFF + FIFA決定 + UEFA 3ステップ | https://www.uefa.com/news-media/news/018d-0f8e96e425da-dfe0905602ed-1000--aigner-underlines-delegates-importance/ / https://kff.kz/en/news/26963 |
+| 9 | 09-referee-appointment-conflict-of-interest.md | UEFA Art.59 + Premier League On the Pitch | https://documents.uefa.com/r/Regulations-of-the-UEFA-Europa-League-2026/27/Article-59-Appointment-and-replacement-of-referees-Online / https://www.premierleague.com/en/about/faq/on-the-pitch |
+| 10 | 10-youth-grassroots-referee-pathway.md | DFB Wie werde ich Schiri? + Lincolnshire FA | https://www.dfb.de/content/wie-werde-ich-schiri / http://www.lincolnshirefa.com/coaches-referees-volunteers/referees/get-into-refereeing/development-and-courses/the-fa-referees-course |
+
+## 429と代替
+
+- browser.open の並列実行で429が6回発生（Law12続き、FIFA決定2件、FAメディアガイド、FA審判講習、UEFA懲戒規定2026）。同一リクエストの再試行はせず、代替原典へ差し替えた: FIFA決定は別検索経由の同一決定PDFを実読、FA講習はLincolnshire FA（County FA）ページ、UEFA懲戒はCEDB決定PDFでArt.14/16の適用例を実読。FAメディアガイド2026/27は使わず、FA公式のnot seen記事（2013）で代替した。
+- 国籍回避の明文は実読原典で確認できなかったため、09ではその旨を明記して一般化しなかった。
+
+
+# Batch9 トレーニング visit-log（統合）
+
+
+## a-possession
+
+# visit-log — batch9/training/a-possession
+
+取得日は全件 2027-01-02。本文を実読した原典のみを各ノートの参照に使った。
+
+## 実読して使用（10件）
+
+| ノート | 国・言語 | ページ名 | URL |
+|---|---|---|---|
+| 01 | スペイン／スペイン語 | Rondo en fútbol: qué es, tipos y cómo entrenarlo paso a paso | https://tokkafutbol.com/blog/rondo-futbol-como-entrenarlo/ |
+| 02 | スペイン／スペイン語 | Juegos de posición en fútbol base: reglas que enseñan a pensar | https://hobbit.football/news/es/story/position-games-in-youth-soccer-rules-that-teach-thinking-2608 |
+| 03 | ドイツ／ドイツ語 | 2 super Spielformen um tief stehende Gegner zu knacken | https://fussballtraining24.de/2-super-spielformen-um-tief-stehende-gegner-zu-knacken/ |
+| 04 | スペイン／スペイン語 | Salida de balón: de la pizarra al ejercicio con oposición | https://jugada.Me/es/blog/salida-balon-ejercicios-progresion/ |
+| 05 | フランス／フランス語 | Côté faible en N2/N3 : fixer puis renverser pour marquer | https://footcorners.com/article/fixation-droite-finition-gauche-cote-faible-n2-n3 |
+| 06 | イタリア／イタリア語 | Sequenza di passaggi con terzo uomo: costruisci dal basso con fluidità | https://www.allenatorecalcio.it/sequenza-di-passaggi-con-terzo-uomo-costruisci-dal-basso-con-fluidita/ |
+| 07 | 国際／英語 | Soccer Scanning Drill: Shoulder Check Color Game | https://futbolisland.app/learn/soccer-drills/shoulder-check-colors |
+| 08 | 国際／オランダ語 | Diepteloopacties in voetbal: 3 spelvormen voor timing van loopactie en pass | https://www.kft55.com/nl/post/diepteloopacties-voetbal-timing-pass |
+| 09 | スペイン／スペイン語 | Rondos: qué son y cómo organizarlos en un entrenamiento | https://futbolexplicado.com/rondos-que-son-y-como-organizarlos-en-un-entrenamiento/ |
+| 10 | ドイツ／ドイツ語 | Linienbrechende Pässe trainieren: 4 Übungen | https://www.coach-os.com/de/wiki/linienbrechende-paesse-trainieren |
+
+言語内訳: スペイン語4・ドイツ語2・フランス語1・イタリア語1・オランダ語1・英語1。
+
+## 未読・不使用
+
+- 並行して開こうとした最初の5件（coach-os.com/es のロンド記事、hobbit.football のポジショナルゲーム記事、fussballtraining24.de、jugada.Me、footcorners.com の各初回試行）は browser.open が 429（upstream_unavailable）で開けなかったため、その試行では未読として扱い、検索抜粋のみでは書かなかった。その後、時間を置いて1件ずつ開き直し、上表のとおり本文を実読できた原典のみを使用した（ロンドは tokkafutbol.com へ差し替え）。
+- 検索候補として見たが本文を開いていない原典（coach-os.com/es、areacopa.com、withcentro.com、dorsalcup.com、allenatorecalcio.it の別記事、icoachfootball.net、rinus.knvb.nl、fifatrainingcentre.com、tareasfutbolbase.com、mbpschool.com、pizarraygol.com、scribd.com 等）は未読・不使用。有料案内のある候補への加入は行っていない。
+
+
+## b-matchday
+
+# visit-log（Batch9 トレーニングB、取得日 2027-01-02）
+
+## 実読して使用した原典（browser.openで本文確認）
+1. スペイン語、FIFAコーチング教材「Ejercicios de entrenamiento」第6章（11:11の区切り・条件付け・試験試合） https://e2803b90b6.cbaul-cdnwnd.com/d824de8a7253a354a49192372d165abf/200000222-478ba4806b/cap6_ejercicios.pdf
+2. スペイン語、AS「Las remontadas y arrasar con 10 no sólo es por Juanito y suerte」 https://as.com/futbol/las-remontadas-y-arrasar-con-10-no-solo-es-por-juanito-y-suerte-f202612-n/
+3. フランス語、dropseet「Fin de match : conserver un avantage」 https://dropseet.com/fr/exercices/fin-de-match-conserver-avantage/
+4. イタリア語、Coach OS「Allenare le palle inattive: angoli, punizioni e tattica」 https://www.coach-os.com/it/wiki/standards-fussball-ecken-freistoesse
+5. ポルトガル語、Coach OS「Treinar o lançamento lateral: a bola parada subestimada」 https://www.coach-os.com/pt-pt/wiki/einwurf-trainieren
+6. ポルトガル語、GKCoach PRO「Treino de Guarda-Redes: Guia Completo para Evoluir」 https://gkcoach.pro/treino-de-guarda-redes-guia-completo/
+7. スペイン語、Coach OS「Análisis del rival: prepara los partidos correctamente」 https://www.coach-os.com/es/wiki/gegner-analyse-match-vorbereitung
+8. ドイツ語、MOOCit「Abschlusstraining und Teambesprechung」 https://jedermenschistkunst.de/index.php?title=Abschlusstraining_und_Teambesprechung
+9. フランス語、Ligue de Football de la Guyane（FFF）「Sélection de Guyane : Un match amical et des enseignements」 https://guyane-foot.fff.fr/simple/selection-de-guyane-un-match-amical-et-des-enseignements/
+10. ドイツ語、DorsalCUP「Fußballtraining bei Kälte, Regen und Wind: wann absagen, wie anpassen」 https://dorsalcup.com/de/blog/fussballtraining-bei-kaelte-regen-gewitter
+
+## 未読・不使用（429で開けず、別原典へ差し替え）
+- ポルトガル語 Sportrail「Treino de Guarda-Redes: Periodização e Exercícios」— browser.open 429、未読・不使用。→ GKCoach PRO（上記6）へ差し替え
+- スペイン語 DorsalCUP「Análisis del rival y plan de partido」— 429、未読・不使用。→ Coach OS西語版（上記7）へ差し替え
+- スペイン語 futboltraininghub「Sesión de activación día antes del partido」— 429、未読・不使用。→ MOOCit独語（上記8）へ差し替え
+- フランス語 footcorners「Amicaux N2/N3」— 429、未読・不使用。→ FFFガイアナ（上記9）へ差し替え
+- ドイツ語 meinfussball.de「Fußball bei verschiedenen Witterungen」— 429、未読・不使用。→ DorsalCUP独語（上記10）へ差し替え
+
+## 検索のみで不使用
+- golazobrago.com の11v11セッション、assman.ai のセットプレーガイド等は検索結果のみ確認し、原典として採用しなかった（検索抜粋のみで書かないため）。
+
+
+# visit-log（Batch9 女子サッカー固有）
+
+取得日は全件2027-01-02。browser.searchで候補を出し、browser.openで原典本文を実読した分のみ執筆した。検索抜粋のみでの執筆なし。有料加入なし。
+
+重複回避の確認: batch1〜8＋knowledge-packのファイル一覧（find）と、women/女子/female/girls等のgrepを実施。既存の女子主題はbatch6/womenの50件（身体・医学10／リーグ・制度10／戦術データ10／育成経路10／歴史10）が中心で、その他はbatch2/youth-bの女子育成制度3件、batch5/youthの思春期・REDs・女子リーグ設計等。本Batchの10主題は上記と重ならないよう選定し、近接既存は各ノートの関連ノートに明記した。白ショーツ等のキット論はbatch6/women/d-pathway/10と重複するため候補から除外した。
+
+| # | サイト（出典） | URL | 読んだ範囲 | 得たノート |
+|---|---|---|---|---|
+| 1 | FIFA公式（Inside FIFA） | https://inside.fifa.com/fifa-rankings/world-ranking/procedure-women | 方法論全文（基本式、ホーム補正、重要度係数、尺度） | 01-fifa-womens-world-ranking-elo-importance |
+| 2 | AFC公式 | https://www.the-afc.com/en/club/afc_womens_champions_league/news/landmark_afc_womens_champions_league_to_kick_off_with_22_clubs_2.html | 発表全文（22協会、集中開催、賞金） | 02-afc-womens-champions-league-centralised-format |
+| 3 | Análisis（アルゼンチン、スペイン語） | https://www.analisisdigital.com.ar/deportes/2022/11/01/copa-libertadores-patronato-buscara-asociarse-con-otro-club-para-tener-un-equipo | 記事全文（CONMEBOL規程D.04条引用、パトロナート／リベルタ事例） | 03-conmebol-club-licence-womens-team-obligation |
+| 4 | FFF公式（フランス語） | https://www.fff.fr/article/12412-tout-sur-la-ligue-feminine-de-foot-professionnel.html | 発表全文（LFFP創設、予算、契約義務、ライセンス、健康保障） | 04-france-lffp-professional-league-creation |
+| 5 | Liga MX公式（スペイン語） | http://www.ligafemenil.mx/cancha/detallenoticia/35083/reglamento-de-competencia-de-la-liga-bbva-mx-femenil | 2020-21規程発表全文（第23条Regla de Menores） | 05-liga-mx-femenil-regla-de-menores-minutes |
+| 6 | Applied Sciences（MDPI） | https://www.mdpi.com/2076-3417/15/21/11678 | 要旨、序論、方法、結果冒頭（240本、成功率、コース） | 06-women-penalty-placement-liga-f-wsl-evidence |
+| 7 | Sports Medicine系統的レビュー（PMC） | http://pmc.ncbi.nlm.nih.gov/articles/PMC10289964/table/Tab4/ | Table 4全文（首訓練介入の各研究） | 07-neck-strength-heading-load-girls-women |
+| 8 | UEFAコンセンサス声明（PMC） | https://pmc.ncbi.nlm.nih.gov/articles/PMC12458775/ | 要旨、背景、対象範囲、方法、同意・辞退に関する該当箇所 | 08-menstrual-tracking-consent-privacy-governance |
+| 9 | FIFA公式 | https://www.fifa.com/en/articles/tournament-review-2026 | 大会総括全文（6王者、段階制、各試合） | 09-fifa-womens-champions-cup-six-continents |
+| 10 | Hudl Statsbomb公式 | https://www.hudl.com/blog/statsbomb-free-womens-data-wsl-ligaf-bundesliga-seriea-nwsl | 発表全文（5リーグ771試合、取得方法） | 10-open-event-data-five-womens-leagues |
+
+注記: 上記6・8の続きページ取得で429（リクエスト上限）が発生したため、その範囲は再取得せず不使用とし、既読範囲（要旨・序論・方法・該当箇所）の内容のみで執筆した。検索結果スニペットにのみ現れた数値は採用していない。母国語原典はスペイン語2件（アルゼンチン・メキシコ）、フランス語1件を含み、残りは国際機関・学術誌の英語原典である。
+
+
+# サイト訪問 足跡シート（Batch9 フットサル10件分、2027-01-02）
+
+「読み切り」は対象記事を最後まで読んだ場合のみ済。部分実読は範囲を明記。有料加入なし（0件）。検索抜粋のみで書いたノートはない。429（レート制限）で開けなかった原典は参照に使わず、下表に「未読・不使用」と記録した。
+
+| # | URL | ジャンル | 初回訪問日 | 読み切り | ノート化 |
+|---|---|---|---|---|---|
+| 1 | https://unionmultisport.com/tienda/futbol-sala/reglas-del-futbol-sala/ | futsal/rules (es) | 2027-01-02 | 済（対象記事） | 01 |
+| 2 | https://futaro.app/blog/goleiro-linha-e-goleiro-fixo | futsal/power-play (pt) | 2027-01-02 | 済（対象記事） | 02 |
+| 3 | https://www.iarreguifutsal.com/es/blog/sistemas-de-juego-futbol-sala | futsal/systems (es) | 2027-01-02 | 部分（冒頭〜練習例の途中まで実読。末尾未読） | 03・07 |
+| 4 | https://futsal.tech/pt-br/base/pivo | futsal/pivot (pt) | 2027-01-02 | 済（対象記事） | 04 |
+| 5 | https://futsal.tech/pt-br/positional-defence/y | futsal/defence (pt) | 2027-01-02 | 済（本文テキスト。埋め込み動画は未確認） | 05 |
+| 6 | https://book.insporta.app/es/futsal/level-5/the-sixth-foul-and-the-10-m-kick/ | futsal/fouls (es) | 2027-01-02 | 部分（冒頭〜前半部実読。後半テスト項目未読・不使用） | 06 |
+| 7 | https://pt.uefa.com/futsaleuro/news/0257-0df0117901a3-67b748ad3766-1000--guia-rapido-das-regras-do-futsal/ | futsal/rules (pt) | 2027-01-02 | 済（対象記事。2018年掲載） | 07 |
+| 8 | https://hobbit.football/news/pt/story/2026-latest-youth-soccer-5-winter-futsal-and-small-court-practice-menus-2461 | futsal/technique (pt) | 2027-01-02 | 済（対象記事） | 08 |
+| 9 | https://salentocalcioa5.it/blog/regola-portiere-calcio-a-5/ | futsal/goalkeeper (it) | 2027-01-02 | 済（対象記事） | 09 |
+| 10 | https://book.insporta.app/es/futsal/level-5/rehearsed-set-pieces/ | futsal/set-pieces (es) | 2027-01-02 | 部分（冒頭〜前半部実読。後半テスト項目未読・不使用） | 10 |
+
+## 未読・不使用（429レート制限で開けず、参照に使っていない）
+
+| URL | 当初予定 | 状態 |
+|---|---|---|
+| https://book.insporta.app/es/futsal/level-5/the-flying-goalkeeper-in-attack/ | 02の第2出典（西語） | 未読・不使用（429）。02は葡語原典のみで作成 |
+| https://mediafutsal.com/en/futsal-sole-control/ | 08の第2出典（英語補助） | 未読・不使用（429）。08は葡語原典のみで作成 |
+| https://it.wikipedia.org/wiki/Rimessa_dal_fondo_(calcio_a_5) | 09の第2出典（伊語） | 未読・不使用（429）。09は伊語原典1件で作成 |
+
+## 有料サービス台帳への追加
+
+- 0件（加入なし）
+
+
+# Batch9 b-beach-etc 訪問ログ（取得日2027-01-02）
+
+検索→実際に開いて読んだ原典のみをノートの参照に採用。検索抜粋のみの出典は不使用。429等のブロックは発生なし。有料加入なし。
+
+| ノート | 国・言語 | ページ名 | URL | 出典の別 | 結果 |
+|---|---|---|---|---|---|
+| 01 | ブラジル／ポルトガル語 | Regras do beach soccer: como funciona o futebol de areia | https://www.esportelandia.com.br/futebol/regras-do-beach-soccer/ | 理論メディア | 開いて読了 |
+| 01,02,03,04,05 | 日本／日本語 | ビーチサッカー競技規則2022/23 | http://jfa.jp/laws/beach/2022_23/ | 公式資料 | 開いて読了（第1・3・4・7・8・10・12条確認） |
+| 02,03 | スペイン／スペイン語 | ¿Conoces las reglas del fútbol playa? | https://rfef.es/es/noticias/conoces-reglas-del-futbol-playa | 公式資料 | 開いて読了（GK5秒記述は競合として併記） |
+| 04 | イタリア／イタリア語 | Beach soccer | https://it.wikipedia.org/wiki/Beach_soccer | 理論メディア | 開いて読了 |
+| 05 | 日本／日本語 | JFAビーチサッカー巡回クリニックを福井県坂井市で開催 | https://jfa.jp/news/00022802/ | 公式資料 | 開いて読了 |
+| 06 | 国際／英語 | The game（International Socca Federation） | https://soccafederation.com/the-game/ | 公式資料 | 開いて読了 |
+| 06 | カナダ／英語 | Socca Canada Competition Rules & Structure | https://www.soccacanada.ca/media/Socca%20Pro%20League%20Rules%20Package.pdf | 公式資料 | 開いて読了 |
+| 07 | アメリカ合衆国／英語 | Indoor soccer（Arena soccer） | https://en.wikipedia.org/wiki/Arena_soccer | 理論メディア | 開いて読了 |
+| 08 | イングランド／英語 | Walking Football Rules: The FA's Laws Explained | https://squadcard.app/guides/walking-football-rules | 理論メディア | 開いて読了 |
+| 09 | 日本／日本語 | ブラインドサッカー（視覚障がい） | http://www.jfa.jp/football_family/disability/visual_disability.html | 公式資料 | 開いて読了 |
+| 10 | 日本／日本語 | 第19回電動車椅子サッカー大会参加報告（早稲田大学） | https://www.waseda.jp/inst/athletic/news/2015/10/30/6728/ | 実践者記録 | 開いて読了 |
+
+## 不使用記録
+
+- 検索結果に出たが開かなかったページ（Prezi、個人ブログ、旧規則転載等）は参照に採用していない。
+- 429・ペイウォールによる不使用はなし。
+
+
+# サイト訪問 足跡シート（Batch9 規則A「競技規則本体」10件分、2027-01-02）
+
+「読み切り」は対象ページを最後まで読んだ場合のみ済。検索結果のスニペットのみのページは出典に含めていない。
+
+| # | URL | ジャンル | 初回訪問日 | 読み切り | ノート化 |
+|---|---|---|---|---|---|
+| 1 | http://www.thefa.com/-/media/files/thefaportal/governance-docs/laws-of-the-game/2026-27/law-14---the-penalty-kick.ashx | 00-foundations | 2027-01-02 | 済（Law 14全文＋要約表） | 01-penalty-kick-procedure-encroachment-retake.md |
+| 2 | http://www.thefa.com/-/media/files/thefaportal/governance-docs/laws-of-the-game/2026-27/law-13---free-kicks.ashx | 00-foundations | 2027-01-02 | 済（Law 13全文） | 02-direct-free-kick-wall-distance-quick-restart.md／07-back-pass-goalkeeper-handling-indirect-free-kick.md（間接FK位置） |
+| 3 | https://www.thefa.com/-/media/files/thefaportal/governance-docs/laws-of-the-game/2026-27/law-12---fouls-and-misconduct.ashx | 00-foundations | 2027-01-02 | 済（Law 12該当部まで実読。直接／間接FK・GK扱い・8秒・懲戒手続き） | 02-direct-free-kick-wall-distance-quick-restart.md／07-back-pass-goalkeeper-handling-indirect-free-kick.md |
+| 4 | https://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-15---the-throw-in | 00-foundations | 2027-01-02 | 済（Law 15全文） | 03-throw-in-procedure-offences-five-second-countdown.md |
+| 5 | http://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-10---determining-the-outcome-of-a-match | 00-foundations | 2027-01-02 | 済（Law 10全文） | 04-goal-scored-whole-ball-offence-disallowance.md／10-minimum-seven-players-start-continue-sending-off.md |
+| 6 | https://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-9---the-ball-in-and-out-of-play | 00-foundations | 2027-01-02 | 済（Law 9全文） | 04-goal-scored-whole-ball-offence-disallowance.md／06-dropped-ball-possession-return-four-metres.md |
+| 7 | https://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-8---the-start-and-restart-of-play | 00-foundations | 2027-01-02 | 済（Law 8全文） | 05-kick-off-procedure-own-half-direct-goal.md／06-dropped-ball-possession-return-four-metres.md |
+| 8 | http://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-4---the-players-equipment | 00-foundations | 2027-01-02 | 済（Law 4全文） | 08-players-equipment-colours-safety-numbers.md |
+| 9 | http://www.thefa.com/-/media/files/thefaportal/governance-docs/laws-of-the-game/2026-27/law-1---the-field-of-play.ashx | 00-foundations | 2027-01-02 | 済（Law 1全文） | 09-field-ball-goal-dimensions-match-conditions.md |
+| 10 | https://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-2---the-ball | 00-foundations | 2027-01-02 | 済（Law 2全文） | 09-field-ball-goal-dimensions-match-conditions.md |
+| 11 | http://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-3---the-players | 00-foundations | 2027-01-02 | 済（Law 3全文） | 04-goal-scored-whole-ball-offence-disallowance.md／10-minimum-seven-players-start-continue-sending-off.md |
+| 12 | https://www.theifab.com/law-changes/latest/ | 00-foundations | 2027-01-02 | 済（2026/27版変更点全文） | 01／03／06／08／09／10（変更点・追加変更の確認） |
+
+## 留保
+
+- 条文の版はIFAB Laws of the Game 2026/27版。The FA掲載のIFAB条文全文（HTML／条文PDF）を実読して出典とし、IFAB公式サイトは法改正ページを実読した
+- ページ取得時に429（リクエスト上限）が発生したため、間隔を置いて1件ずつ開き直した。未読のURLは参照に含めていない
+- Law 14のFA HTML版では攻撃側侵入の影響条項が欠けて見えたため、条文PDF版（要約表含む）を正として実読し出典化した
+- Law 3のFA掲載文には、2026年4月28日承認の追加変更（一時的に7人未満になる場合の例外・没収原則）が含まれていなかったため、その点はIFAB法改正ページを出典として併記した
+- 大会ごとの運用差（背番号・寸法の範囲内決定・GLT使用・年代別再開方法等）は一般化せず、各ノートに大会規定確認として併記した
+
+## 有料サービス台帳への追加
+
+- なし（有料の先にあった情報は無く、加入はしていない）
+
+
+# visit-log — Batch9 rules/b-discipline
+
+取得日は全件 2027-01-02。browser.search 13回、browser.open 成功12件（原典実読のみを出典化）。検索抜粋のみの出典は0件。
+
+| # | ノート | 実読した原典 | URL |
+|---|---|---|---|
+| 1 | 01-yellow-card-cautionable-offences-classification.md | The FA Law 12 (2026/27) | https://www.thefa.com/-/media/files/thefaportal/governance-docs/laws-of-the-game/2026-27/law-12---fouls-and-misconduct.ashx |
+| 2 | 02-red-card-sending-off-second-caution.md | 同上 + UEFA Art.63 + NFV Spielordnung | 上記 / https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-63-Yellow-and-red-cards-Online / https://www.kreis-wolfsburg.nfv.de/fileadmin/Bezirke_Kreise/Kreis_Wolfsburg/Inhalt/Spielbetrieb/Herren/Downloads/01_Allgemeines_zum_Spielbetrieb/spielordnung___46-___56_karten.pdf |
+| 3 | 03-yellow-card-accumulation-suspension-reset.md | UEFA Art.63 + Premier League停止案内 + NFV | 上記 / https://www.premierleague.com/en/news/4425344/which-players-are-suspended-or-close-to-a-ban-in-fantasy-Which |
+| 4 | 04-violent-conduct-spitting-retrospective-video.md | FIFA決定FDD-25650 + FA not seen | https://digitalhub.fifa.com/m/fffd1842c96aacfe/original/Sumardji-Sumardji_18112025.pdf / https://www.thefa.com/news/2013/nov/06/not-seen-incidents-extension-retrospective-action |
+| 5 | 05-racism-discrimination-three-step-procedure.md | UEFA 3ステップ + UEFA CEDB決定2025-04-09 | https://www.uefa.com/news-media/news/0256-0f8e70d1f5fd-c982ef234981-1000--empowering-referees-to-act-against-racism-uefa-s-three-step/ / https://editorial.uefa.com/resources/0298-1d94a026743c-4aabe961b6f8-1000/cedb_decisions_-_panel_-_09.04.2025.pdf |
+| 6 | 06-spectator-invasion-pyrotechnics-interruption.md | UEFA CEDB決定 + UEFA 3ステップ | 上記 |
+| 7 | 07-assault-threat-referee-abandonment-sanctions.md | FIFA決定FDD-25650 + UEFA CEDB決定 | 上記 |
+| 8 | 08-match-commissioner-delegate-role.md | UEFA delegate + KFF + FIFA決定 + UEFA 3ステップ | https://www.uefa.com/news-media/news/018d-0f8e96e425da-dfe0905602ed-1000--aigner-underlines-delegates-importance/ / https://kff.kz/en/news/26963 |
+| 9 | 09-referee-appointment-conflict-of-interest.md | UEFA Art.59 + Premier League On the Pitch | https://documents.uefa.com/r/Regulations-of-the-UEFA-Europa-League-2026/27/Article-59-Appointment-and-replacement-of-referees-Online / https://www.premierleague.com/en/about/faq/on-the-pitch |
+| 10 | 10-youth-grassroots-referee-pathway.md | DFB Wie werde ich Schiri? + Lincolnshire FA | https://www.dfb.de/content/wie-werde-ich-schiri / http://www.lincolnshirefa.com/coaches-referees-volunteers/referees/get-into-refereeing/development-and-courses/the-fa-referees-course |
+
+## 429と代替
+
+- browser.open の並列実行で429が6回発生（Law12続き、FIFA決定2件、FAメディアガイド、FA審判講習、UEFA懲戒規定2026）。同一リクエストの再試行はせず、代替原典へ差し替えた: FIFA決定は別検索経由の同一決定PDFを実読、FA講習はLincolnshire FA（County FA）ページ、UEFA懲戒はCEDB決定PDFでArt.14/16の適用例を実読。FAメディアガイド2026/27は使わず、FA公式のnot seen記事（2013）で代替した。
+- 国籍回避の明文は実読原典で確認できなかったため、09ではその旨を明記して一般化しなかった。
+
+
+# visit-log — batch9/training/a-possession
+
+取得日は全件 2027-01-02。本文を実読した原典のみを各ノートの参照に使った。
+
+## 実読して使用（10件）
+
+| ノート | 国・言語 | ページ名 | URL |
+|---|---|---|---|
+| 01 | スペイン／スペイン語 | Rondo en fútbol: qué es, tipos y cómo entrenarlo paso a paso | https://tokkafutbol.com/blog/rondo-futbol-como-entrenarlo/ |
+| 02 | スペイン／スペイン語 | Juegos de posición en fútbol base: reglas que enseñan a pensar | https://hobbit.football/news/es/story/position-games-in-youth-soccer-rules-that-teach-thinking-2608 |
+| 03 | ドイツ／ドイツ語 | 2 super Spielformen um tief stehende Gegner zu knacken | https://fussballtraining24.de/2-super-spielformen-um-tief-stehende-gegner-zu-knacken/ |
+| 04 | スペイン／スペイン語 | Salida de balón: de la pizarra al ejercicio con oposición | https://jugada.Me/es/blog/salida-balon-ejercicios-progresion/ |
+| 05 | フランス／フランス語 | Côté faible en N2/N3 : fixer puis renverser pour marquer | https://footcorners.com/article/fixation-droite-finition-gauche-cote-faible-n2-n3 |
+| 06 | イタリア／イタリア語 | Sequenza di passaggi con terzo uomo: costruisci dal basso con fluidità | https://www.allenatorecalcio.it/sequenza-di-passaggi-con-terzo-uomo-costruisci-dal-basso-con-fluidita/ |
+| 07 | 国際／英語 | Soccer Scanning Drill: Shoulder Check Color Game | https://futbolisland.app/learn/soccer-drills/shoulder-check-colors |
+| 08 | 国際／オランダ語 | Diepteloopacties in voetbal: 3 spelvormen voor timing van loopactie en pass | https://www.kft55.com/nl/post/diepteloopacties-voetbal-timing-pass |
+| 09 | スペイン／スペイン語 | Rondos: qué son y cómo organizarlos en un entrenamiento | https://futbolexplicado.com/rondos-que-son-y-como-organizarlos-en-un-entrenamiento/ |
+| 10 | ドイツ／ドイツ語 | Linienbrechende Pässe trainieren: 4 Übungen | https://www.coach-os.com/de/wiki/linienbrechende-paesse-trainieren |
+
+言語内訳: スペイン語4・ドイツ語2・フランス語1・イタリア語1・オランダ語1・英語1。
+
+## 未読・不使用
+
+- 並行して開こうとした最初の5件（coach-os.com/es のロンド記事、hobbit.football のポジショナルゲーム記事、fussballtraining24.de、jugada.Me、footcorners.com の各初回試行）は browser.open が 429（upstream_unavailable）で開けなかったため、その試行では未読として扱い、検索抜粋のみでは書かなかった。その後、時間を置いて1件ずつ開き直し、上表のとおり本文を実読できた原典のみを使用した（ロンドは tokkafutbol.com へ差し替え）。
+- 検索候補として見たが本文を開いていない原典（coach-os.com/es、areacopa.com、withcentro.com、dorsalcup.com、allenatorecalcio.it の別記事、icoachfootball.net、rinus.knvb.nl、fifatrainingcentre.com、tareasfutbolbase.com、mbpschool.com、pizarraygol.com、scribd.com 等）は未読・不使用。有料案内のある候補への加入は行っていない。
+
+
+# visit-log（Batch9 トレーニングB、取得日 2027-01-02）
+
+## 実読して使用した原典（browser.openで本文確認）
+1. スペイン語、FIFAコーチング教材「Ejercicios de entrenamiento」第6章（11:11の区切り・条件付け・試験試合） https://e2803b90b6.cbaul-cdnwnd.com/d824de8a7253a354a49192372d165abf/200000222-478ba4806b/cap6_ejercicios.pdf
+2. スペイン語、AS「Las remontadas y arrasar con 10 no sólo es por Juanito y suerte」 https://as.com/futbol/las-remontadas-y-arrasar-con-10-no-solo-es-por-juanito-y-suerte-f202612-n/
+3. フランス語、dropseet「Fin de match : conserver un avantage」 https://dropseet.com/fr/exercices/fin-de-match-conserver-avantage/
+4. イタリア語、Coach OS「Allenare le palle inattive: angoli, punizioni e tattica」 https://www.coach-os.com/it/wiki/standards-fussball-ecken-freistoesse
+5. ポルトガル語、Coach OS「Treinar o lançamento lateral: a bola parada subestimada」 https://www.coach-os.com/pt-pt/wiki/einwurf-trainieren
+6. ポルトガル語、GKCoach PRO「Treino de Guarda-Redes: Guia Completo para Evoluir」 https://gkcoach.pro/treino-de-guarda-redes-guia-completo/
+7. スペイン語、Coach OS「Análisis del rival: prepara los partidos correctamente」 https://www.coach-os.com/es/wiki/gegner-analyse-match-vorbereitung
+8. ドイツ語、MOOCit「Abschlusstraining und Teambesprechung」 https://jedermenschistkunst.de/index.php?title=Abschlusstraining_und_Teambesprechung
+9. フランス語、Ligue de Football de la Guyane（FFF）「Sélection de Guyane : Un match amical et des enseignements」 https://guyane-foot.fff.fr/simple/selection-de-guyane-un-match-amical-et-des-enseignements/
+10. ドイツ語、DorsalCUP「Fußballtraining bei Kälte, Regen und Wind: wann absagen, wie anpassen」 https://dorsalcup.com/de/blog/fussballtraining-bei-kaelte-regen-gewitter
+
+## 未読・不使用（429で開けず、別原典へ差し替え）
+- ポルトガル語 Sportrail「Treino de Guarda-Redes: Periodização e Exercícios」— browser.open 429、未読・不使用。→ GKCoach PRO（上記6）へ差し替え
+- スペイン語 DorsalCUP「Análisis del rival y plan de partido」— 429、未読・不使用。→ Coach OS西語版（上記7）へ差し替え
+- スペイン語 futboltraininghub「Sesión de activación día antes del partido」— 429、未読・不使用。→ MOOCit独語（上記8）へ差し替え
+- フランス語 footcorners「Amicaux N2/N3」— 429、未読・不使用。→ FFFガイアナ（上記9）へ差し替え
+- ドイツ語 meinfussball.de「Fußball bei verschiedenen Witterungen」— 429、未読・不使用。→ DorsalCUP独語（上記10）へ差し替え
+
+## 検索のみで不使用
+- golazobrago.com の11v11セッション、assman.ai のセットプレーガイド等は検索結果のみ確認し、原典として採用しなかった（検索抜粋のみで書かないため）。
+
