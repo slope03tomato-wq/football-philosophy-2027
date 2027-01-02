@@ -139,3 +139,152 @@
 
 - なし（加入していない）
 
+## 2027-01-02 バッチ2（もふもふ作成・統括検収）
+
+
+# サイト訪問 足跡シート（Batch2 トレーニング設計 前半25件分、2027-01-02）
+
+現行 `knowledge-acquisition/visit-log.md` の形式に合わせた差分。「読み切り」は対象記事・抄録を最後まで読んだ場合のみ済。全文有料のものは抄録範囲と明記したノートがある。
+
+| # | URL | ジャンル | 初回訪問日 | 読み切り | ノート化 |
+|---|---|---|---|---|---|
+| 1 | https://vblaine.substack.com/p/using-a-constraining-to-afford-approach | 00-foundations/training | 2027-01-02 | 済（対象記事） | 01 |
+| 2 | https://nicksmallridge.substack.com/p/what-happens-next | 00-foundations/training | 2027-01-02 | 済（対象記事） | 02 |
+| 3 | https://spielverlagerung.de/2014/11/13/die-differenzielle-lernmethode/ | 00-foundations/training | 2027-01-02 | 済（対象記事） | 03 |
+| 4 | https://rimcafd.com/work-intensity-and-heartbeat-frequency-in-b-u-p-pupils-2-3-3-2-2-2-2-7-2-2-5-3-4-2-3/ | 00-foundations/training | 2027-01-02 | 済（対象記事） | 04 |
+| 5 | https://link.springer.com/article/10.1038/s41598-026-57684-y?fromPaywallRec=false | 00-foundations/training | 2027-01-02 | 済（対象記事） | 05 |
+| 6 | https://pmc.ncbi.nlm.nih.gov/articles/PMC3592099/ | 00-foundations/training | 2027-01-02 | 済（対象記事） | 06 |
+| 7 | https://pmc.ncbi.nlm.nih.gov/articles/PMC12089100/ | 00-foundations/training | 2027-01-02 | 済（対象記事） | 07 |
+| 8 | https://pmc.ncbi.nlm.nih.gov/articles/PMC10286612/ | 00-foundations/training | 2027-01-02 | 済（対象記事） | 07 |
+| 9 | https://www.tandfonline.com/doi/full/10.1080/24733938.2021.1939408 | 00-foundations/training | 2027-01-02 | 済（対象記事） | 08 |
+| 10 | https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2026.1813770/full | 00-foundations/training | 2027-01-02 | 済（対象記事） | 08 |
+| 11 | https://pmc.ncbi.nlm.nih.gov/articles/PMC7731112/ | 00-foundations/training | 2027-01-02 | 済（対象記事） | 09 |
+| 12 | https://pubmed.ncbi.nlm.nih.gov/37116896/ | 00-foundations/training | 2027-01-02 | 済（対象記事） | 09 |
+| 13 | https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2025.1722658/full | 00-foundations/training | 2027-01-02 | 済（対象記事） | 10 |
+| 14 | https://pubmed.ncbi.nlm.nih.gov/12057890/ | 00-foundations/training | 2027-01-02 | 済（対象記事） | 11 |
+| 15 | https://citeseerx.ist.psu.edu/document?doi=6222e73166a6ef0a5ffd9128d7e68808a2616b21&repid=rep1&type=pdf | 00-foundations/training | 2027-01-02 | 済（対象記事） | 12 |
+| 16 | https://www.tandfonline.com/doi/full/10.1080/23311908.2022.2131039 | 00-foundations/training | 2027-01-02 | 済（対象記事） | 12 |
+| 17 | https://pubmed.ncbi.nlm.nih.gov/12495242/ | 00-foundations/training | 2027-01-02 | 済（対象記事） | 13 |
+| 18 | https://pubmed.ncbi.nlm.nih.gov/38989724/ | 00-foundations/training | 2027-01-02 | 済（対象記事） | 13 |
+| 19 | https://research.vu.nl/en/publications/implicit-learning-increases-shot-accuracy-of-football-players-whe/ | 00-foundations/training | 2027-01-02 | 済（対象記事） | 14 |
+| 20 | https://pubmed.ncbi.nlm.nih.gov/19153868/ | 00-foundations/training | 2027-01-02 | 済（対象記事） | 14 |
+| 21 | https://footballcoachinginstitute.com/stop-telling-start-asking/ | 00-foundations/training | 2027-01-02 | 済（対象記事） | 15 |
+| 22 | https://research.edgehill.ac.uk/en/publications/exploring-the-types-of-questions-coaches-ask-in-practice-2/ | 00-foundations/training | 2027-01-02 | 済（対象記事） | 15 |
+| 23 | https://pmc.ncbi.nlm.nih.gov/articles/PMC5673663/ | 00-foundations/training | 2027-01-02 | 済（対象記事） | 16 |
+| 24 | https://pmc.ncbi.nlm.nih.gov/articles/PMC6892557/ | 00-foundations/training | 2027-01-02 | 済（対象記事） | 17 |
+| 25 | https://martin-buchheit.net/2024/02/23/the-11-evidence-informed-and-inferred-principles-of-microcycle-periodization-in-elite-football/?utm_source=chatgpt.com | 00-foundations/training | 2027-01-02 | 済（対象記事） | 18 |
+| 26 | https://pubmed.ncbi.nlm.nih.gov/27065344 | 00-foundations/training | 2027-01-02 | 済（対象記事） | 19 |
+| 27 | https://pmc.ncbi.nlm.nih.gov:443/articles/PMC9758680/ | 00-foundations/training | 2027-01-02 | 済（対象記事） | 20 |
+| 28 | https://assets.vbt.io/public/files/7123/Sports_Trainer_Course/SISSSPT001/11plus_workbook_e_Part_1.pdf、取得日2027-01-02 | 00-foundations/training | 2027-01-02 | 済（対象記事） | 21 |
+| 29 | https://www.dfb-akademie.de/studie/vororientierung-mit-schulterblick-zum-passerfolg/-/id-15000093、取得日2027-01-02 | 00-foundations/training | 2027-01-02 | 済（対象記事） | 22 |
+| 30 | https://pdfs.semanticscholar.org/9ac4/416286733600908f0bb940f21a289edc1dbe.pdf、取得日2027-01-02 | 00-foundations/training | 2027-01-02 | 済（対象記事） | 23 |
+| 31 | https://pmc.ncbi.nlm.nih.gov/articles/PMC9025844/、取得日2027-01-02 | 00-foundations/training | 2027-01-02 | 済（対象記事） | 24 |
+| 32 | https://barcainnovationhub.fcbarcelona.com/es/blog/rehabilitacion-deportiva-retorno-juego-futbol/、取得日2027-01-02 | 00-foundations/training | 2027-01-02 | 済（対象記事） | 25 |
+
+## 有料サービス台帳への追加
+
+- なし（有料の先にあった情報は使っていない。加入はしていない）
+
+
+# サイト訪問 足跡シート（Batch2 トレーニング設計 後半25件分、2027-01-02）
+
+現行 `knowledge-acquisition/visit-log.md` の形式に合わせた差分。「読み切り」は対象記事を最後まで読んだ場合のみ済。サイト全体の読み切りではない。
+
+| # | URL | ジャンル | 初回訪問日 | 読み切り | ノート化 |
+|---|---|---|---|---|---|
+| 1 | https://footballcoachinginstitute.com/stop-telling-start-asking/ | 02-principles | 2027-01-02 | 済（対象記事） | 01・04・07 |
+| 2 | https://www.coach-os.com/es/wiki/entscheidungstraining-fussball | 02-principles | 2027-01-02 | 済（対象記事） | 02・03・05・16 |
+| 3 | https://www.traindaily.com/learn/constraint-led-approach-soccer/ | 02-principles | 2027-01-02 | 済（対象記事） | 06・17・18・19 |
+| 4 | https://studiofc.fr/articles/entrainement-foot | 02-principles | 2027-01-02 | 済（対象記事） | 08・09・12・14 |
+| 5 | https://www.knvb.nl/node/34843 | 02-principles | 2027-01-02 | 済（対象記事） | 10・11 |
+| 6 | https://www.dfb-akademie.de/3-fragen-an-das-kompetenzteam-trainingsphilosophie-deutschland/-/id-11011559 | 02-principles | 2027-01-02 | 済（対象記事） | 13・22 |
+| 7 | https://diegobuenofutebol.com.br/blog/treinos-condicionantes-tomada-de-decisao-base | 02-principles | 2027-01-02 | 済（対象記事） | 15・20・21 |
+| 8 | https://koachfootball.com/nl/kennisbank/partijvormen-voetbal | 02-principles | 2027-01-02 | 済（対象記事） | 23・24・25 |
+| 9 | https://posphorte.com.br/jogos-reduzidos-futebol-treino/noticia/n1798552863729014 | 02-principles | 2027-01-02 | 済（対象記事） | 補助（21・22の裏付け。単独ノートなし） |
+
+## 有料サービス台帳への追加
+
+- なし（有料の先にあった情報は使っていない。加入はしていない）
+
+
+# サイト訪問 足跡シート（Batch2 youth-a 育成25件分、2027-01-02）
+
+現行 `knowledge-acquisition/visit-log.md` の形式に合わせた差分。「読み切り」は対象記事を最後まで読んだ場合のみ済。
+注記: 06〜10（仏）と21〜25（独・蘭・葡）は browser.open が429制限で失敗し、母国語検索結果に表示された原典本文をもとに作成したため「検索本文」として区別する。429解消後の再読が望ましい。
+
+| # | URL | ジャンル | 初回訪問日 | 読み切り | ノート化 |
+|---|---|---|---|---|---|
+| 1 | https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2025.1565819/pdf | 00-foundations（育成） | 2027-01-02 | 済（対象記事） | 01, 03 |
+| 2 | https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2021.664231/full | 00-foundations（育成） | 2027-01-02 | 済（対象記事） | 01, 04, 05 |
+| 3 | https://www.knvb.nl/nieuws/assist-trainers/assist-trainers/69803/meetprotocol-jpn-moet-ook-weg-naar-amateurclubs-gaan-vinden | 00-foundations（育成） | 2027-01-02 | 済（対象記事） | 02, 03 |
+| 4 | https://www.dfb-akademie.de/studie/talentidentifizierung-talente-finden-und-foerdern/-/id-15000080 | 00-foundations（育成） | 2027-01-02 | 済（対象記事） | 04, 05 |
+| 5 | https://www.fff.fr/110-detecter-les-jeunes-talents.html | 00-foundations（育成） | 2027-01-02 | 検索本文 | 06, 07, 10 |
+| 6 | https://www.fff.fr/94-les-poles-espoirs-masculins.html | 00-foundations（育成） | 2027-01-02 | 検索本文 | 06, 10 |
+| 7 | https://laurafoot.fff.fr/technique/le-projet-de-performance-federal-ppf/ | 00-foundations（育成） | 2027-01-02 | 検索本文 | 07 |
+| 8 | https://foot63.fff.fr/wp-content/uploads/sites/111/2020/09/PPF-2020_2021_2.pdf | 00-foundations（育成） | 2027-01-02 | 検索本文 | 07, 08 |
+| 9 | https://www.dkmfootballconsulting.com/fr/blog/general/identification-et-developpement-du-talent-en-football-synthese-de-la-revue-sarmento-et-al-2018-27 | 00-foundations（育成） | 2027-01-02 | 検索本文 | 08 |
+| 10 | https://hautemarne.fff.fr/wp-content/uploads/sites/60/2021/03/6.-Projet-Projet-de-Performance-Fédéral.pdf | 00-foundations（育成） | 2027-01-02 | 検索本文 | 08 |
+| 11 | https://media.fff.fr/uploads/documents/pdf-livret-parent.pdf | 00-foundations（育成） | 2027-01-02 | 検索本文 | 09 |
+| 12 | https://www.brigadedufoot.com/comment-encourager-son-enfant-au-football-sans-lui-mettre-la-pression/ | 00-foundations（育成） | 2027-01-02 | 検索本文 | 09 |
+| 13 | https://media.fff.fr/uploads/documents/reglement-des-poles-espoirs-saison-2025-2026.pdf | 00-foundations（育成） | 2027-01-02 | 検索本文 | 10 |
+| 14 | https://areacopa.com/es/blog/desarrollo-de-talento-futbol-base | 00-foundations（育成） | 2027-01-02 | 済（対象記事） | 11, 12, 13, 14, 15 |
+| 15 | https://garrinchamagazine.com/la-cantera-espanola-donde-empieza-el-futbol/ | 00-foundations（育成） | 2027-01-02 | 済（対象記事） | 13, 14, 15 |
+| 16 | https://stories.bath.ac.uk/BA2-issue-31/features/science-of-sports-stars/index.html | 00-foundations（育成） | 2027-01-02 | 済（対象記事） | 16, 17 |
+| 17 | https://www.bath.ac.uk/case-studies/the-search-for-tomorrows-champions/ | 00-foundations（育成） | 2027-01-02 | 済（対象記事） | 16, 17 |
+| 18 | https://community.thefa.com/coaching/b/insights-analysis-blogs/posts/exploring-technical-returns-from-different-game-formats | 00-foundations（育成） | 2027-01-02 | 済（対象記事） | 18, 19 |
+| 19 | https://community.thefa.com/coaching/b/insights-analysis-blogs/posts/transitioning-through-game-formats-what-are-the-returns-from-different-formats | 00-foundations（育成） | 2027-01-02 | 済（対象記事） | 18 |
+| 20 | http://www.thefa.com/bootroom/resources/coaching/what-is-a-format-in-football | 00-foundations（育成） | 2027-01-02 | 済（対象記事） | 19 |
+| 21 | https://www.knvb.nl/node/72156 | 00-foundations（育成） | 2027-01-02 | 済（対象記事） | 20 |
+| 22 | https://www.knvb.nl/node/23190 | 00-foundations（育成） | 2027-01-02 | 済（対象記事） | 20, 22 |
+| 23 | https://www.dfb-akademie.de/studie/das-neue-wettspielformat-im-test/-/id-15000240 | 00-foundations（育成） | 2027-01-02 | 検索本文 | 21 |
+| 24 | https://www.dfb.de/mehr-fussball/kinderfussball | 00-foundations（育成） | 2027-01-02 | 検索本文 | 21, 22, 24 |
+| 25 | https://www.knvb.nl/nieuws/assist-trainers/assist-trainers/50362/wedstrijdvormen-voor-pupillen-vijf-belangrijke | 00-foundations（育成） | 2027-01-02 | 検索本文 | 22 |
+| 26 | https://footballmais.pt/wp-content/uploads/2020/04/Etapas-de-Desenvolvimento-do-Jogador-no-Futebol-ETNF-S15-20-Junho-2018.pdf | 00-foundations（育成） | 2027-01-02 | 検索本文 | 23, 24 |
+| 27 | https://emjogo.pt/blog/etapas-desenvolvimento-atletas-desporto-formacao/ | 00-foundations（育成） | 2027-01-02 | 検索本文 | 23 |
+| 28 | https://www.knvb.nl/node/23174 | 00-foundations（育成） | 2027-01-02 | 検索本文 | 23 |
+| 29 | https://www.fussball.de/newsdetail/alle-infos-so-aendert-sich-der-kinderfussball/-/article-id/240473 | 00-foundations（育成） | 2027-01-02 | 検索本文 | 24 |
+| 30 | https://www.knvb.nl/node/73 | 00-foundations（育成） | 2027-01-02 | 検索本文 | 24 |
+| 31 | https://www.knvb.nl/assist/trainersdashboard/kennisbank/196/doordraaien-van-positie | 00-foundations（育成） | 2027-01-02 | 検索本文 | 25 |
+| 32 | https://www.knvb.nl/assist/trainersdashboard/kennisbank/5/de-opstelling | 00-foundations（育成） | 2027-01-02 | 検索本文 | 25 |
+| 33 | https://www.knvb.nl/node/61955 | 00-foundations（育成） | 2027-01-02 | 検索本文 | 25 |
+
+URL 33件、ドメイン 20件: areacopa.com, community.thefa.com, emjogo.pt, foot63.fff.fr, footballmais.pt, garrinchamagazine.com, hautemarne.fff.fr, laurafoot.fff.fr, media.fff.fr, stories.bath.ac.uk, www.bath.ac.uk, www.brigadedufoot.com, www.dfb-akademie.de, www.dfb.de, www.dkmfootballconsulting.com, www.fff.fr, www.frontiersin.org, www.fussball.de, www.knvb.nl, www.thefa.com
+
+## 有料サービス台帳への追加
+
+- なし（有料の先にあった情報は使っていない。加入はしていない）
+
+
+# Batch2 育成後半（youth-b）visit-log（2027-01-02）
+
+対象記事単位で読み切り。サイト全体の読み切りではない。有料加入なし。
+
+| サイト | 言語 | 読んだ記事・資料 | ノート化 |
+|---|---|---|---|
+| inside.fifa.com | en | FIFA Talent Development Scheme full implementation | 1 |
+| media.dfl.de | de | DFL Leistungszentren Richtlinien 2024 | 1 |
+| dfb-akademie.de | de | Individuelles Zusatztraining für regionale Talente | 1 |
+| fff.fr | fr | Les Pôles Espoirs masculins／féminins | 2 |
+| knvb.nl | nl | Zeeburgia opleidingscertificaat | 1 |
+| premierleague.com | en | Elite Player Performance Plan | 1 |
+| eprints.leedsbeckett.ac.uk | en | Hill et al. Relative age and maturation selection biases | 1 |
+| pmc.ncbi.nlm.nih.gov | en | Helsen et al. Leveling the Playing Field | 1 |
+| uefa.com | en | Protection of young players（homegrown） | 1 |
+| aras-partners.com | en | Training Compensation and the Solidarity Contribution | 1 |
+| locksley11.com | en | Solidarity Payments and Training Compensation | 1 |
+| support.fifatms.com | en | Minors: scope／Loans: scope | 2 |
+| englandfootball.com | en | Revamped women's and girls' pathway（ETC/PGA） | 1 |
+| de.wikipedia.org | de | Eliteschule des Fußballs | 1 |
+| strategos-avocat.com | fr | Centre de formation: convention, contrat aspirant | 1 |
+| futbolhorarios.com | es | Qué es un equipo filial | 1 |
+| mlssoccer.com | en | 2025 MLS Player Development Guidelines | 1 |
+| ncaa.com | en | NWSL eliminating the draft | 1 |
+| documents.uefa.com | en | UEFA Youth League Regulations Art.28 | 1 |
+| op.europa.eu | en | EU guidelines on dual careers of athletes | 1 |
+| findmefootball.com | en | If your child is released from a football academy | 1 |
+| voetbalplus.nl | nl | Waar spelen beloftenteams in Europa? | 1 |
+| afl.pt | pt | Certificação das Entidades Formadoras da FPF 2026/2027 | 1 |
+
+- 新規サイト数: 23サイト（URL 25件。fff.frとsupport.fifatms.comは各2記事で1サイト）
+- 検索のみでノート化しなかった候補: FIFA Guardians safeguarding、FIFA agent minors、Scottish FA Performance Schools（次回候補として保留）
+
