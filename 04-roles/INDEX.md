@@ -76,3 +76,11 @@
 | [21-youth-gk-diving-landing-safety-progression.md](21-youth-gk-diving-landing-safety-progression.md) | 育成GKのダイビング着地を安全に段階化する（低く始めて確実性から不確実性へ） | 1 |
 | [22-gk-communication-calls-training.md](22-gk-communication-calls-training.md) | GKの声かけは語彙を固定して「聞こえて動ける」まで練習する | 1 |
 | [23-youth-gk-video-review-development.md](23-youth-gk-video-review-development.md) | 育成GKの映像振り返りは「見本＋自分の成功＋課題1つ」の短い循環にする | 1 |
+| [01-mediapunta-blindside-between-lines.md](01-mediapunta-blindside-between-lines.md) | 10番はライン間に「住む」のではなく相手MFの視野の外から遅れて入る | 1 |
+| [centre-back-aerial-duel-early-arrival-body.md](centre-back-aerial-duel-early-arrival-body.md) | CBの空中戦は跳ぶ高さより落下点への先着と短い助走で決まる | 1 |
+| [centre-back-line-height-covered-ball.md](centre-back-line-height-covered-ball.md) | CBはボールが塞がれている間だけラインを高く保ち、フリーなら蹴られる前に下げる | 1 |
+| [full-back-recovery-deceleration-reengage.md](full-back-recovery-deceleration-reengage.md) | SBは背後を取られたら追いつく直前に減速し、並走を1対1に戻す | 1 |
+| [holding-midfielder-screen-pass-lane-between-lines.md](holding-midfielder-screen-pass-lane-between-lines.md) | ボランチは追わずにパスコースへ先回りしてライン間を消す | 1 |
+| [striker-near-post-front-defender-finish-choice.md](striker-near-post-front-defender-finish-choice.md) | FWはニアで待たず、最後の一歩で守備者の前へ割り込んで当てる | 1 |
+| [winger-cut-inside-strong-foot-angle.md](winger-cut-inside-strong-foot-angle.md) | ウイングのカットインは外の脅威を残してから利き足の角度を作る | 1 |
+| [winger-defensive-tuck-vs-track-full-back.md](winger-defensive-tuck-vs-track-full-back.md) | ウイングの守備は戻り切るより、内を閉じてから外へ出る | 1 |

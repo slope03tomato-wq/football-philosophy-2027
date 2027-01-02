@@ -477,3 +477,273 @@ URL 33件、ドメイン 20件: areacopa.com, community.thefa.com, emjogo.pt, fo
 
 - 0件（加入なし）
 
+## 2027-01-02 バッチ4（もふもふ作成・統括検収）
+
+
+※分析a/b 20＋個人a/b 40＝60本を収納。分析c 10とセットプレー30は検索抜粋のみで作成のため原典再読まで保留し未収納（analysis/ フォルダは a/b/c と同一ノートの統合複製のため不採用）。
+
+
+# visit-log batch4/analysis-a（取得日 2027-01-02）
+
+実サイトを browser.search で発見し browser.open で本文を読んだもののみを参照に使った（スニペットのみの使用なし）。有料加入なし。
+
+| # | サイト | 言語 | URL | 用途ノート |
+|---|---|---|---|---|
+| 1 | SportsDataTutorials | en | https://sportsdatatutorials.com/tutorials/is-xg-calibrated.html | 01 xG較正 |
+| 2 | Auspex | fr | https://auspex.football/blog/fr/expected-goals-xg-definition-interpretation | 01 xG較正（補助） |
+| 3 | The Analyst (Stats Perform) | en | https://theanalyst.com/articles/what-are-expected-assists-xa | 02 xA |
+| 4 | The Pressing Zone | en | https://www.thepressingzone.com/expected-threat-xt-explained/ | 03 xT |
+| 5 | ar5iv (KDD 2019論文) | en | https://ar5iv.labs.arxiv.org/html/1802.07127 | 04 VAEP |
+| 6 | Hudl Statsbomb | en | https://www.hudl.com/blog/introducing-on-ball-value-obv | 05 OBV |
+| 7 | StatsBomb Blog Archive | en | https://blogarchive.statsbomb.com/articles/soccer/defensive-metrics-measuring-the-intensity-of-a-high-press/ | 06 PPDA |
+| 8 | SoccerAnalytics | en | https://socceranalytics.net/articles/field-tilt-territory-explained.html | 07 フィールドティルト |
+| 9 | FootyMetrics | en | https://www.footymetrics.com/learn/progressive-passes-and-carries | 08 プログレッシブパス定義差 |
+| 10 | Spielverlagerung | de | https://spielverlagerung.de/2016/08/03/packing-besser-als-der-ruf/ | 09 パッキング |
+| 11 | arXiv | en | https://arxiv.org/pdf/2511.06191 | 10 守備カバレッジ／空間支配 |
+
+- 閲覧サイト数: 11（参照に使用11）
+- 言語: en 9サイト、fr 1サイト、de 1サイト（計3言語）
+- 取得失敗: KU Leuven蘭語VAEP記事（nieuws.kuleuven.be）は browser.open 失敗のため参照に使わず、原論文（ar5iv）で代替した
+- 有料サービス台帳記録のみ（加入なし）: Hudl Statsbomb OBVデータ、Impectパッキングデータはいずれも有料データ製品だが、本バッチでは公開記事のみを読んだ
+
+
+# visit-log batch4/analysis-b（取得日 2027-01-02）
+
+| # | サイト | URL | 読解方法 | 用途ノート |
+|---|---|---|---|---|
+| 1 | Training Ground Guru | https://trainingground.guru/articles/william-spearman-how-liverpool-create-pitch-control | browser.open全文 | 01 |
+| 2 | Hugging Face（space-creation-method） | https://huggingface.co/luxury-lakehouse/space-creation-method | browser.open全文 | 02 |
+| 3 | SkillCorner Help | https://skillcorner.crunch.help/en/getting-started/run-detection-and-classification | browser.open全文 | 03 |
+| 4 | Premier League / Coaches' Voice | https://www.premierleague.com/news/4250153 | browser.open全文 | 04 |
+| 5 | Hudl StatsBomb blog archive | https://blogarchive.statsbomb.com/articles/soccer/statsbomb-launch-new-360-metrics-line-breaking-passes-and-ball-receipts-in-space-2/ | browser.open全文 | 05 |
+| 6 | Train Matricx（event definitions） | https://trainmatricx.com/blog/football-event-definitions-pass-duel-pressure-tagging | browser.open全文 | 06 |
+| 7 | Train Matricx（tagging guide） | https://trainmatricx.com/blog/football-data-tagging-services-match-event-tagging-guide | browser.open冒頭〜中盤 | 07 |
+| 8 | PubMed（Bassek et al. 2025） | https://pubmed.ncbi.nlm.nih.gov/40671171/ | browser.open要旨全文 | 08 |
+| 9 | KU Leuven DTAI | https://dtai.cs.kuleuven.be/sports/blog/etsy:-a-rule-based-approach-to-event-and-tracking-data-synchronization | browser.open全文 | 09 |
+| 10 | nation99.github.io | https://nation99.github.io/articles/sample-size-football-analysis.html | browser.open全文 | 10 |
+| 11 | Barça Innovation Hub | https://barcainnovationhub.fcbarcelona.com/blog/high-pressing-ppda-metrics/ | browser.open全文（04の補助、Pressing Intensity言及） | 04補助 |
+
+- 検索のみで使った出典: 0件（全ノート、実ページ読解あり）
+- 有料加入: 0件。fm27固有内容: 0件。
+
+
+# サイト訪問 足跡シート（Batch4 個人戦術前半・守備側5件分、2027-01-02）
+
+現行 `knowledge-acquisition/visit-log.md` の形式に合わせた差分。「読み切り」は対象記事を最後まで読んだ場合のみ済。
+
+| # | URL | ジャンル | 初回訪問日 | 読み切り | ノート化 |
+|---|---|---|---|---|---|
+| 1 | https://revistabarca.fcbarcelona.es/barça-122-diciembre-2024-febrero-2025/0247266001733828534/p33 | 04-roles | 2027-01-02 | 済（対象ページ） | centre-back-line-height-covered-ball.md |
+| 2 | https://tareasfutbolbase.com/articulos/que-mira-un-scout-en-un-central | 04-roles | 2027-01-02 | 済（対象記事） | centre-back-line-height-covered-ball.md／centre-back-aerial-duel-early-arrival-body.md |
+| 3 | https://www.easy2coach.net/fr/football/plans-d-entrainement/u14-u23/semaine-35/ | 04-roles | 2027-01-02 | 済（対象記事） | full-back-recovery-deceleration-reengage.md |
+| 4 | https://dropseet.com/es/ejercicios/pivote-defensivo-4-1-4-1/ | 04-roles | 2027-01-02 | 済（対象記事） | holding-midfielder-screen-pass-lane-between-lines.md |
+| 5 | https://book.insporta.app/it/football/level-7/defensive-midfield-mastery/ | 04-roles | 2027-01-02 | 未（対象章 Test 1〜6 まで。スクリーン章 Test 2 は読了） | holding-midfielder-screen-pass-lane-between-lines.md |
+| 6 | https://thebenchviewsoccer.com/es/unidades-entrenamiento/unit-09 | 04-roles | 2027-01-02 | 済（対象ページ） | centre-back-aerial-duel-early-arrival-body.md |
+| 7 | https://dropseet.com/it/esercitazioni/difesa-a-cinque-scivolamenti-e-chiusure/ | 02-principles | 2027-01-02 | 済（対象記事） | back-line-slide-spacing-compress-ball-side.md |
+| 8 | https://www.coachbetter.com/de/blog/wie-verteidigt-man-im-fussball-das-verhalten-der-viererkette | 02-principles | 2027-01-02 | 済（対象記事） | back-line-slide-spacing-compress-ball-side.md |
+
+## 取得できなかったURL（429・未読・ノート未使用）
+
+- https://tareasfutbolbase.com/tarea/balon-tapado-balon-destapado-cuando-sube-y-cuando-cae-la-linea-defensiva （browser.open 429。検索結果の抜粋のみで、ノートの出典には使っていない）
+- https://www.calcio-live.it/duelli-aerei-calcio/ （browser.open 429。同上、出典には使っていない）
+
+## 有料サービス台帳への追加
+
+- The Bench View Soccer（「Unidad de entrenamiento premium 09」と銘打った有料ユニットの案内ページ。公開ページの要約部分のみ読了。加入はしていない）1件を台帳候補として記録する
+- easy2coach（練習計画の完全版はWebアプリ側という案内を確認。「Sans abonnement ni carte bancaire」との記載あり。加入・登録はしていない）1件を台帳候補として記録する
+
+
+# visit-log-b（Batch4 個人戦術 前半 individual-a）
+
+取得日は全件 2027-01-02。有料加入なし。母国語（スペイン語）原典を優先し、検索結果の要約でなく実ページを開いて読解したものだけを参照に採用した。
+
+## 検索クエリ（スペイン語）
+
+- mediapunta recibir espalda del pivote lado ciego entre líneas posicionamiento
+- pivote recibir de perfil salida de balón orientación corporal presión
+- interior recibir de perfil medio giro progresar carril interior
+- segunda jugada mediocampista posicionamiento anticipación rebote duelo aéreo
+- pared un toque bajo presión tercer hombre salir presión fútbol
+
+## 実ページ読解（採用）
+
+| URL | 用途ノート | 別 |
+|---|---|---|
+| https://totalfootballstudio.com/es/blog/como-jugar-de-10-mediapunta/ | 01 | コーチングメディア |
+| https://dorsalcup.com/es/blog/entrenamiento-mediocentro-futbol | 01・02・03 | コーチングメディア |
+| https://www.flashpro10.com/es/sessions/exercise/pivot-half-turn-switch | 02 | コーチングメディア |
+| https://bcoach.app/mejores-ejercicios-mejorar-salida-balon-futbol/ | 02・05 | コーチングメディア |
+| https://dorsalcup.com/es/blog/ataque-por-el-carril-interior | 03 | コーチングメディア |
+| https://dropseet.com/es/ejercicios/juego-directo-ganar-segunda-jugada/ | 04 | コーチングメディア |
+| https://futbolisland.app/es/learn/lessons/exp11_secondball | 04 | コーチングメディア |
+| https://barcainnovationhub.fcbarcelona.com/es/blog/tercer-hombre-futbol/ | 05 | 公式資料 |
+
+## 検索で見つけたが採用しなかったもの
+
+- フットサル pívot の記事（競技が異なるため除外）
+- FC Mobile のセカンドボール記事（ゲーム解説のため除外）
+- プレミアム訓練ユニット販売ページ（有料・販売ページのため不採用）
+- mediapunta 一般論の量産系解説2件（採用済み原典と重複し、具体性が低いため不採用）
+
+
+# visit-log-c（Batch4 individual-a）
+
+取得日は全件 2027-01-02。母国語原典を優先し、実サイトの本文を読解して作成。有料加入は行っていない。
+
+| ノート | 国／言語 | ページ名 | URL | 出典の別 |
+|---|---|---|---|---|
+| striker-near-post-front-defender-finish-choice.md | ドイツ／ドイツ語 | Coach D「Stürmertraining - Verhalten und Laufwege verbessern, Torchancen verwerten」 | https://trainerblog.fussball-training.org/fussball-taktik/offensive/erfolgreicher-sturmer-torchancen-verwerten-11197.html | 指導者教育 |
+| winger-cut-inside-strong-foot-angle.md | スペイン／スペイン語 | FutbolHorarios「Qué es el recorte en fútbol」 | https://futbolhorarios.com/articulos/que-es-el-recorte-futbol/ | 理論メディア |
+| striker-offside-line-margin-arc-run.md | フランス／フランス語 | FootCorners「Toujours hors-jeu en N2/N3 : attaquer juste et marquer」 | https://footcorners.com/article/toujours-hors-jeu-n2-n3-attaquer-juste-sans-casser-elan | 実践者記録 |
+| number-nine-press-trigger-reading.md | イタリア／イタリア語 | Tactica「Pressing alto nel calcio: cos'è e come si allena」 | https://www.tacticafootball.com/it/pressing-alto/ | 理論メディア |
+| winger-defensive-tuck-vs-track-full-back.md | フランス／フランス語 | FootCorners「Ailiers fatigués en N2/N3 : marquer sans vous ouvrir」 | https://footcorners.com/article/ailiers-fatigues-heure-jeu-marquer-sans-decouvrir-n2-n3 | 実践者記録 |
+
+## 重複チェック
+
+- existing-paths.txt、batch1/individual/、pilot-10/06-far-post-arrival.md、pilot-10/10-near-post-flick-on.md を確認。
+- ニア: セットプレーのフリック（pilot 10）やファー到着（pilot 06）、死角全般（poacher blindside）と分け、流れの中のクロス・横パスで守備者の前へ割り込むタイミングと当て方に限定。
+- カットイン: 逆足ウイング全般・大外1対1・深い位置の選択と分け、切る瞬間の短いタッチ・緩急・利き足角度に限定。
+- オフサイド管理: 守る側のトラップ、深さへの走りのきっかけ、チャンネルランと分け、ライン1m手前の構えと保持者の向きへの同調に限定。
+- 9番プレス: 曲線プレスの軌道と分け、開始合図の読みと単独で出ない判断に限定。
+- ウイング守備: ワイドMFの逆サイド絞り・ファーポスト追跡と分け、前線ウイングが内を閉じるか相手SBを追うかの判断に限定。
+
+
+# visit-log-d (batch4 individual-a)
+
+取得日はいずれも2027-01-02。実サイト読解（browser.open）済み。
+
+- WB上下動: https://wwperformance.net/en/learn/2026-05-02-position-specific-demands-profiling-benchmarking-individualisation （検索→開覧。WB高強度走行+15%/SB-34%、最要求区間）
+- スキャニング: https://pmc.ncbi.nlm.nih.gov/articles/PMC7573254/ （Jordet et al. 2020、0.44回/秒、文脈差）
+- ファーストタッチ: https://coachnotes.co.uk/blogs/how-to-coach/how-to-coach-first-touch （方向付け・バックフット・0.5-1m）
+- 逆足SB: https://www.gamechanging.io/blog-1-copy-1-2/Blog Post Title One-3zaa9-zlxng-xbkmm-gzfhw （バイエルン事例、守備面の懸念）
+- 交代出場: https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0211563 （Hills et al. 2019、再ウォームアップ3±1回、最初5分）
+
+有料加入なし。fm27言及なし。
+
+
+# visit-log Batch4 individual-a
+
+## visit-log-a.md
+# サイト訪問 足跡シート（Batch4 個人戦術前半・守備側5件分、2027-01-02）
+
+現行 `knowledge-acquisition/visit-log.md` の形式に合わせた差分。「読み切り」は対象記事を最後まで読んだ場合のみ済。
+
+| # | URL | ジャンル | 初回訪問日 | 読み切り | ノート化 |
+|---|---|---|---|---|---|
+| 1 | https://revistabarca.fcbarcelona.es/barça-122-diciembre-2024-febrero-2025/0247266001733828534/p33 | 04-roles | 2027-01-02 | 済（対象ページ） | centre-back-line-height-covered-ball.md |
+| 2 | https://tareasfutbolbase.com/articulos/que-mira-un-scout-en-un-central | 04-roles | 2027-01-02 | 済（対象記事） | centre-back-line-height-covered-ball.md／centre-back-aerial-duel-early-arrival-body.md |
+| 3 | https://www.easy2coach.net/fr/football/plans-d-entrainement/u14-u23/semaine-35/ | 04-roles | 2027-01-02 | 済（対象記事） | full-back-recovery-deceleration-reengage.md |
+| 4 | https://dropseet.com/es/ejercicios/pivote-defensivo-4-1-4-1/ | 04-roles | 2027-01-02 | 済（対象記事） | holding-midfielder-screen-pass-lane-between-lines.md |
+| 5 | https://book.insporta.app/it/football/level-7/defensive-midfield-mastery/ | 04-roles | 2027-01-02 | 未（対象章 Test 1〜6 まで。スクリーン章 Test 2 は読了） | holding-midfielder-screen-pass-lane-between-lines.md |
+| 6 | https://thebenchviewsoccer.com/es/unidades-entrenamiento/unit-09 | 04-roles | 2027-01-02 | 済（対象ページ） | centre-back-aerial-duel-early-arrival-body.md |
+| 7 | https://dropseet.com/it/esercitazioni/difesa-a-cinque-scivolamenti-e-chiusure/ | 02-principles | 2027-01-02 | 済（対象記事） | back-line-slide-spacing-compress-ball-side.md |
+| 8 | https://www.coachbetter.com/de/blog/wie-verteidigt-man-im-fussball-das-verhalten-der-viererkette | 02-principles | 2027-01-02 | 済（対象記事） | back-line-slide-spacing-compress-ball-side.md |
+
+## 取得できなかったURL（429・未読・ノート未使用）
+
+- https://tareasfutbolbase.com/tarea/balon-tapado-balon-destapado-cuando-sube-y-cuando-cae-la-linea-defensiva （browser.open 429。検索結果の抜粋のみで、ノートの出典には使っていない）
+- https://www.calcio-live.it/duelli-aerei-calcio/ （browser.open 429。同上、出典には使っていない）
+
+## 有料サービス台帳への追加
+
+- The Bench View Soccer（「Unidad de entrenamiento premium 09」と銘打った有料ユニットの案内ページ。公開ページの要約部分のみ読了。加入はしていない）1件を台帳候補として記録する
+- easy2coach（練習計画の完全版はWebアプリ側という案内を確認。「Sans abonnement ni carte bancaire」との記載あり。加入・登録はしていない）1件を台帳候補として記録する
+
+## visit-log-b.md
+# visit-log-b（Batch4 個人戦術 前半 individual-a）
+
+取得日は全件 2027-01-02。有料加入なし。母国語（スペイン語）原典を優先し、検索結果の要約でなく実ページを開いて読解したものだけを参照に採用した。
+
+## 検索クエリ（スペイン語）
+
+- mediapunta recibir espalda del pivote lado ciego entre líneas posicionamiento
+- pivote recibir de perfil salida de balón orientación corporal presión
+- interior recibir de perfil medio giro progresar carril interior
+- segunda jugada mediocampista posicionamiento anticipación rebote duelo aéreo
+- pared un toque bajo presión tercer hombre salir presión fútbol
+
+## 実ページ読解（採用）
+
+| URL | 用途ノート | 別 |
+|---|---|---|
+| https://totalfootballstudio.com/es/blog/como-jugar-de-10-mediapunta/ | 01 | コーチングメディア |
+| https://dorsalcup.com/es/blog/entrenamiento-mediocentro-futbol | 01・02・03 | コーチングメディア |
+| https://www.flashpro10.com/es/sessions/exercise/pivot-half-turn-switch | 02 | コーチングメディア |
+| https://bcoach.app/mejores-ejercicios-mejorar-salida-balon-futbol/ | 02・05 | コーチングメディア |
+| https://dorsalcup.com/es/blog/ataque-por-el-carril-interior | 03 | コーチングメディア |
+| https://dropseet.com/es/ejercicios/juego-directo-ganar-segunda-jugada/ | 04 | コーチングメディア |
+| https://futbolisland.app/es/learn/lessons/exp11_secondball | 04 | コーチングメディア |
+| https://barcainnovationhub.fcbarcelona.com/es/blog/tercer-hombre-futbol/ | 05 | 公式資料 |
+
+## 検索で見つけたが採用しなかったもの
+
+- フットサル pívot の記事（競技が異なるため除外）
+- FC Mobile のセカンドボール記事（ゲーム解説のため除外）
+- プレミアム訓練ユニット販売ページ（有料・販売ページのため不採用）
+- mediapunta 一般論の量産系解説2件（採用済み原典と重複し、具体性が低いため不採用）
+
+## visit-log-c.md
+# visit-log-c（Batch4 individual-a）
+
+取得日は全件 2027-01-02。母国語原典を優先し、実サイトの本文を読解して作成。有料加入は行っていない。
+
+| ノート | 国／言語 | ページ名 | URL | 出典の別 |
+|---|---|---|---|---|
+| striker-near-post-front-defender-finish-choice.md | ドイツ／ドイツ語 | Coach D「Stürmertraining - Verhalten und Laufwege verbessern, Torchancen verwerten」 | https://trainerblog.fussball-training.org/fussball-taktik/offensive/erfolgreicher-sturmer-torchancen-verwerten-11197.html | 指導者教育 |
+| winger-cut-inside-strong-foot-angle.md | スペイン／スペイン語 | FutbolHorarios「Qué es el recorte en fútbol」 | https://futbolhorarios.com/articulos/que-es-el-recorte-futbol/ | 理論メディア |
+| striker-offside-line-margin-arc-run.md | フランス／フランス語 | FootCorners「Toujours hors-jeu en N2/N3 : attaquer juste et marquer」 | https://footcorners.com/article/toujours-hors-jeu-n2-n3-attaquer-juste-sans-casser-elan | 実践者記録 |
+| number-nine-press-trigger-reading.md | イタリア／イタリア語 | Tactica「Pressing alto nel calcio: cos'è e come si allena」 | https://www.tacticafootball.com/it/pressing-alto/ | 理論メディア |
+| winger-defensive-tuck-vs-track-full-back.md | フランス／フランス語 | FootCorners「Ailiers fatigués en N2/N3 : marquer sans vous ouvrir」 | https://footcorners.com/article/ailiers-fatigues-heure-jeu-marquer-sans-decouvrir-n2-n3 | 実践者記録 |
+
+## 重複チェック
+
+- existing-paths.txt、batch1/individual/、pilot-10/06-far-post-arrival.md、pilot-10/10-near-post-flick-on.md を確認。
+- ニア: セットプレーのフリック（pilot 10）やファー到着（pilot 06）、死角全般（poacher blindside）と分け、流れの中のクロス・横パスで守備者の前へ割り込むタイミングと当て方に限定。
+- カットイン: 逆足ウイング全般・大外1対1・深い位置の選択と分け、切る瞬間の短いタッチ・緩急・利き足角度に限定。
+- オフサイド管理: 守る側のトラップ、深さへの走りのきっかけ、チャンネルランと分け、ライン1m手前の構えと保持者の向きへの同調に限定。
+- 9番プレス: 曲線プレスの軌道と分け、開始合図の読みと単独で出ない判断に限定。
+- ウイング守備: ワイドMFの逆サイド絞り・ファーポスト追跡と分け、前線ウイングが内を閉じるか相手SBを追うかの判断に限定。
+
+## visit-log-d.md
+# visit-log-d (batch4 individual-a)
+
+取得日はいずれも2027-01-02。実サイト読解（browser.open）済み。
+
+- WB上下動: https://wwperformance.net/en/learn/2026-05-02-position-specific-demands-profiling-benchmarking-individualisation （検索→開覧。WB高強度走行+15%/SB-34%、最要求区間）
+- スキャニング: https://pmc.ncbi.nlm.nih.gov/articles/PMC7573254/ （Jordet et al. 2020、0.44回/秒、文脈差）
+- ファーストタッチ: https://coachnotes.co.uk/blogs/how-to-coach/how-to-coach-first-touch （方向付け・バックフット・0.5-1m）
+- 逆足SB: https://www.gamechanging.io/blog-1-copy-1-2/Blog Post Title One-3zaa9-zlxng-xbkmm-gzfhw （バイエルン事例、守備面の懸念）
+- 交代出場: https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0211563 （Hills et al. 2019、再ウォームアップ3±1回、最初5分）
+
+有料加入なし。fm27言及なし。
+
+
+# サイト訪問 足跡シート（Batch4 個人戦術後半20件分、2027-01-02）
+
+現行 `knowledge-acquisition/visit-log.md` の形式に合わせた差分。「読み切り」は対象記事を最後まで読んだ場合のみ済。
+
+| # | URL | ジャンル | 初回訪問日 | 読み切り | ノート化 |
+|---|---|---|---|---|---|
+| 1 | https://www.dfb.de/fileadmin/_dfbdam/266829-521-b-te.pdf | 02-principles | 2027-01-02 | 済（対象記事） | jockeying-side-on-stance-distance-delay.md |
+| 2 | https://fcdsarmatese.it/difensore-centrale-come-leggere-il-gioco-e-guidare-la-linea | 02-principles | 2027-01-02 | 済（対象記事） | between-lines-receiver-tight-or-drop-decision.md |
+| 3 | https://www.fussballtraining.de/kopfballtraining/ | 02-principles | 2027-01-02 | 一部（取得261/318行。末尾の教材紹介部分は未読、本文の技術・タイミング部分は読了） | aerial-duel-jump-timing-body-position.md |
+| 4 | https://flicktec.io/blog/is-contact-allowed-in-soccer | 02-principles | 2027-01-02 | 済（対象記事） | shoulder-to-shoulder-legal-charge-ball-protection.md |
+| 5 | https://www.sportiplay.com/es/blog/football/how-to-defend-wide-forwards-in-the-box-tactical-guide | 02-principles | 2027-01-02 | 済（対象記事） | inverted-winger-cut-inside-inner-lane-block.md |
+| 6 | https://futbolhorarios.com/articulos/que-es-el-balon-dividido/ | 02-principles | 2027-01-02 | 済（対象記事） | midfield-second-ball-body-between-opponent-ball.md |
+| 7 | https://footyeye.com/es/tactics/pressing | 02-principles | 2027-01-02 | 済（対象記事） | pressing-back-to-goal-receiver-first-touch-direction.md |
+| 8 | https://www.thepressingzone.com/how-to-defend-against-an-overlapping-full-back/ | 02-principles | 2027-01-02 | 済（対象記事） | overlap-runner-tracking-vs-ball-carrier-split.md |
+| 9 | https://www.elgoldigital.com/futbol/mediocentro-defensivo-retornos-estabilidad-competitiva/ | 02-principles | 2027-01-02 | 済（対象記事） | central-midfielder-beaten-diagonal-recovery-reduel.md |
+| 10 | https://www.discoversoccer.info/defense/how-do-i-stop-someone-from-shooting | 02-principles | 2027-01-02 | 済（対象記事） | shot-blocking-body-shape-foot-and-handball-avoidance.md |
+| 11 | https://footyplaybook.com/guides/rules/handball | 02-principles | 2027-01-02 | 済（対象記事） | shot-blocking-body-shape-foot-and-handball-avoidance.md（ハンド判定の補助出典） |
+| 12 | https://masterthegamefootball.com/defending-crosses-cutbacks.html | en | 2027-01-02 | 済（全634行） | near-post-runner-get-in-front-defending-cross.md |
+| 13 | https://www.drillpitch.com/article-coaching-centre-backs.html | en | 2027-01-02 | 済（全300行） | centre-back-drop-angle-fast-striker-channel-1v1.md |
+| 14 | https://playclubsoccer.org/blog/defending-the-aerial-long-ball-dropping-steps-body-angles-and-head-to-ball-trajectories | en | 2027-01-02 | 済（全196行） | full-back-diagonal-long-ball-aerial-landing-spot.md |
+| 15 | https://the-footballanalyst.com/cover-shadows-football-tactics-explained/ | en | 2027-01-02 | 済（全147行） | midfielder-cover-shadow-body-angle-passing-lane.md |
+| 16 | https://www.icoachfootball.net/soccer-tackling-drills/ | en | 2027-01-02 | 済（全354行） | poke-tackle-loose-first-touch-timing.md |
+| 17 | https://www.figc.dev/FigcLegacyAssets/SettoreTecnico/allegati/17122013122448.pdf | 02-principles | 2027-01-02 | 済（対象記事・全1224行） | box-one-v-one-hands-behind-back-no-penalty.md |
+| 18 | https://gafferbook.com/tactics/dealing-with-long-ball-teams/ | 02-principles | 2027-01-02 | 済（対象記事） | target-man-flick-on-front-attack-back-cover.md |
+| 19 | https://tacticsmind.com/blogs/news/how-to-defend-a-fast-striker | 02-principles | 2027-01-02 | 済（対象記事） | drop-off-cushion-against-fast-winger.md |
+| 20 | https://howtosoccer.com/blog/the-art-of-the-jockey-how-to-win-1v1-battles-as-a-fullback-without-diving-in | 02-principles | 2027-01-02 | 済（対象記事） | drop-off-cushion-against-fast-winger.md |
+| 21 | https://hobbit.football/news/es/story/why-are-youth-soccer-players-beaten-by-a-one-two-how-to-defend-2v2-and-2690 | 02-principles | 2027-01-02 | 済（本文。末尾の参考情報節のみ取得制限429で未読） | tracking-wall-pass-runner-not-ball.md |
+| 22 | https://www.faisonsdusport.fr/actu/344/comment-ameliorer-son-marquage-defensif-au-football-techniques-et-conseils | 02-principles | 2027-01-02 | 済（対象記事） | centre-back-body-contact-target-striker-back-to-goal.md |
+
