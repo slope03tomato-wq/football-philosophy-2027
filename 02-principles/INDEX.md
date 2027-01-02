@@ -19,3 +19,14 @@
 | [dribbling-five-types.md](dribbling-five-types.md) | ドリブルの5類型。抜くためだけに使わない、目的別の使い分け（カテゴリ直下。もりけん／note） | 1 |
 | [shooting-seven-priorities.md](shooting-seven-priorities.md) | シュートの7つの優先順位。打つ前のスキャン順序（カテゴリ直下。もりけん／note） | 1 |
 | [07-overlap-underlap-choice.md](07-overlap-underlap-choice.md) | オーバーラップとアンダーラップはウイングの位置で選ぶ（DorsalCup、スペイン語） | 1 |
+| [advanced-eight-pressing-jump-cover-shadow.md](advanced-eight-pressing-jump-cover-shadow.md) | 前の8番はフリーなCBへのパスを合図に跳び、カバーシャドウで戻し先を消す | 1 |
+| [central-midfielder-turn-under-pressure.md](central-midfielder-turn-under-pressure.md) | 中央MFのターンは受ける前の走査と体の向きで決まる | 1 |
+| [centre-back-diagonal-pass-break-lines.md](centre-back-diagonal-pass-break-lines.md) | CBの斜めの縦パスは真っ直ぐな縦パスが読まれる場面でラインを割る | 1 |
+| [channel-run-between-centre-back-full-back.md](channel-run-between-centre-back-full-back.md) | CBとSBの間のチャンネルを肩口から走り抜ける | 1 |
+| [defending-2v1-counter-delay.md](defending-2v1-counter-delay.md) | 2対1カウンターでは奪わずに遅らせて味方の帰陣で同数に戻す | 1 |
+| [full-back-escape-touchline-trap.md](full-back-escape-touchline-trap.md) | タッチライン際で囲まれたサイドバックは受ける前の選択で脱出する | 1 |
+| [holding-midfielder-cutback-zone.md](holding-midfielder-cutback-zone.md) | 守備的MFはゴール前へ下がり切らず、カットバックゾーンで止まる | 1 |
+| [midfielder-arrastre-drag-marker-lane.md](midfielder-arrastre-drag-marker-lane.md) | MFの囮の動き（arrastre）は受けずにマーカーを連れ出し、レーンを味方に渡す | 1 |
+| [striker-curved-press-cover-shadow.md](striker-curved-press-cover-shadow.md) | CFの曲線プレスは相手CBとGK・逆CBを同時に影に入れる | 1 |
+| [wide-defender-1v1-show-direction-by-cover.md](wide-defender-1v1-show-direction-by-cover.md) | ワイド守備者の1対1はカバーの位置で外へ追うか内へ追うかを決める | 1 |
+| [winger-cross-cutback-or-carry-inside.md](winger-cross-cutback-or-carry-inside.md) | ウイングは深い位置でクロス・カットバック・内運びを選ぶ | 1 |
