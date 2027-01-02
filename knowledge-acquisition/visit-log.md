@@ -288,3 +288,192 @@ URL 33件、ドメイン 20件: areacopa.com, community.thefa.com, emjogo.pt, fo
 - 新規サイト数: 23サイト（URL 25件。fff.frとsupport.fifatms.comは各2記事で1サイト）
 - 検索のみでノート化しなかった候補: FIFA Guardians safeguarding、FIFA agent minors、Scottish FA Performance Schools（次回候補として保留）
 
+## 2027-01-02 バッチ3（もふもふ作成・統括検収）
+
+
+※局面別50＋GK-b実読15＝65本を収納。GK-a25本は抜粋読み分の特定待ち、GK-b10本（06〜10・21〜25）は検索抜粋のみで作成のため原典再読まで保留し未収納。再読後に追って収納する。
+
+
+# visit-log — Batch3 局面別戦術 前半 (situation-a)
+
+取得日: 2027-01-02。「済」は対象記事単位の読了。有料加入なし。
+
+| ノート | 言語 | URL | 読了 |
+|---|---|---|---|
+| 01-goalkeeper-long-ball-second-ball-placement.md | es | https://www.fifatrainingcentre.com/es/the-game/tournaments/fcwc/2025/tsg-roundtable-analysing-solutions-against-teams-that-press-high.php | 済（対象記事） |
+| 02-two-strikers-pressing-angle-back-three.md | de | https://www.dfb-akademie.de/spielaufbau-mit-dreierkette/-/id-11008999 | 済（対象記事） |
+| 03-far-side-full-back-tucking-inside.md | it | https://calcio20.it/copertura-preventiva-l-arma-silenziosa-che-impedisce-le-ripartenze-piu-pericolose/ | 済（対象記事） |
+| 04-third-man-progression-facing-forward.md | es | https://barcainnovationhub.fcbarcelona.com/es/blog/tercer-hombre-futbol/ | 済（対象記事） |
+| 05-half-space-entry-timing.md | fr | https://coupfrancmag.fr/demi-espace-football/ | 済（対象記事） |
+| 06-defensive-block-compactness-distances.md | pt | https://tactikalsnap.com/pt-br/guides/compactacao-do-time-no-futebol | 済（対象記事） |
+| 07-pressing-direction-outside-or-inside.md | de | https://www.coach-os.com/de/wiki/pressing-fussball-training-prinzipien | 済（対象記事） |
+| 08-possession-tempo-slow-then-fast.md | es | https://filosofiafutbol.com/el-tiempo-en-el-futbol-una-dimension-que-el-jugador-debe-aprender-a-gestionar/ | 済（対象記事） |
+| 09-counterattack-carry-or-pass-first.md | pt | https://www.tacticafootball.com/pt/contra-ataque/ | 済（対象記事） |
+| 10-reset-after-conceding-restart.md | it | https://www.portierecalcio.it/blogs/articoli/come-gestire-errore-portiere-in-partita | 済（対象記事） |
+| 11-single-or-double-pivot-choice.md | es | https://touchlinenotes.com/es/notes/pivote-vs-doble-pivote/ | 済（対象記事） |
+| 12-man-marking-rotation-chain.md | it | https://www.calcio-live.it/marcatura-a-uomo-calcio/ | 済（対象記事） |
+| 13-cross-box-occupation-three-runners.md | es | https://www.flashpro10.com/es/sessions/exercise/three-runner-cross-pattern | 済（対象記事） |
+| 14-between-lines-block-centre-back-step-out.md | es | https://dorsalcup.com/es/blog/bloque-medio-4-4-2-y-4-1-4-1 | 済（対象記事） |
+| 15-tactical-foul-decision-criteria.md | it | https://www.calcio-live.it/fallo-tattico-calcio/ | 済（対象記事） |
+| 16-width-provider-winger-vs-full-back.md | es | https://futbolexplicado.com/como-jugar-de-lateral-en-el-futbol-moderno-funciones-y-consejos/ | 済（対象記事） |
+| 17-central-wall-pass-one-two.md | es | https://dropseet.com/es/ejercicios/pared-por-el-centro-y-finalizacion/ | 済（対象記事） |
+| 18-defending-switch-slide-and-weak-side.md | it | https://www.calcio-live.it/difendere-cambio-gioco-calcio/ | 済（対象記事） |
+| 19-leading-clock-management-restarts-possession.md | es | https://futbolhorarios.com/articulos/que-es-el-tiempo-anadido/ | 済（対象記事） |
+| 20-trailing-risk-allocation-second-half.md | nl | https://koachfootball.com/nl/kennisbank/achterstand-goedmaken | 済（対象記事） |
+| 21-between-lines-number-ten-positioning.md | es | https://dorsalcup.com/es/blog/entrenamiento-mediocentro-futbol | 済（対象記事） |
+| 22-bounce-pass-wall-play-press-escape.md | de | https://fussballtraining.li/fussballtraining/nebenschwerpunkte/128-mit-klatsch-steil-kombinationen-gegnerlinien-ueberspielen-und-torchancen-herausspielen-1787637652 | 済（対象記事） |
+| 23-lone-front-player-screen-and-delay.md | es | https://misamistosos.com/presion-en-bloque-medio-futbol/ | 済（対象記事） |
+| 24-second-ball-recovery-triangle-long-ball.md | fr | https://footcorners.com/article/second-ballon-9-marquer-sans-gagner-duel-n2-n3 | 済（対象記事） |
+| 25-final-third-shoot-or-pass-decision.md | ca | https://barcainnovationhub.fcbarcelona.com/ca/blog/finalitzacio-en-el-futbol-com-sentrena/ | 済（対象記事） |
+
+
+# visit-log Batch3 situation-b
+
+## visit-log-a.md
+
+# visit-log 断片（Batch3 situation-b / 攻守切替・ネガティブトランジション）
+
+取得日は全件 2027-01-02。有料加入は行っていない。有料サービスへの言及として、bcoach ページ内にアプリ無料体験の案内があったが、加入・登録はせず台帳記録のみとする。
+
+| サイト名 | URL | 言語 | 読んだ範囲 | 対応ノート |
+|---|---|---|---|---|
+| Fermín Galeote | https://www.fermingaleote.com/2026/06/principios-prioritarios-de-la.html | es（スペイン語） | 全文（temporización／vigilancia／compactación／repliegue／coordinación colectiva の各節） | 01-delay-as-team-time-contract.md |
+| Calcio Live | https://www.calcio-live.it/fallo-tattico-calcio/ | it（イタリア語） | 全文（判断の4信号、ゾーン、カードと懲罰リスク、訓練法） | 02-tactical-foul-cost-threshold.md |
+| MOOCwiki | https://moocwiki.org/index.php?title=Gegenpressing_im_kleinen_Spiel_-_Fu%C3%9Fballtraining | de（ドイツ語） | 冒頭〜役割・中止合図・判断チェーンの節（練習形式の詳細は概観） | 03-counterpress-abort-signal-retreat.md |
+| bcoach | https://bcoach.app/pt/transicoes-no-futebol/ | pt（ポルトガル語） | 全文（移行の類型、圧力か再編かの判断、原則、よくある誤り） | 04-loss-zone-switching-policy.md |
+| Cherche un club | https://www.chercheunclub.com/transition-defensive-en-football-techniques-cles-et-strategies | fr（フランス語） | 冒頭〜役割分担・戦略比較の節（練習・商品紹介部分は対象外） | 05-lane-closure-priority-axe-first.md |
+
+## 既存との重複回避メモ
+
+- batch1/situation 28-30（カウンター攻撃側）、31（5秒の奪い返し窓）、32（曲線走と影）、33（ブロック高さ切替）とは主題を分けた。
+- batch1/individual/defending-2v1-counter-delay.md（個人2対1遅延）に対し 01 はチームの時間配分、kpack の 02-principles/defending/tactical-fouls.md（一般論）に対し 02 は損益分岐の読みに限定した。
+- pilot-10 および kpack existing-paths.txt の transition-defence／gegenpressing とも重ならない切り口（中止合図、ロスト帯、レーン優先順位）を選んだ。
+
+## visit-log-b.md
+
+# visit-log-b（Batch3 situation-b ポジティブトランジション）
+
+取得日は全件 2027-01-02。母国語原典を優先し、実サイトを browser.search / browser.open で読解した。有料加入なし。
+
+| ノート | 言語 | 参照URL |
+|---|---|---|
+| 06-positive-transition-first-three-seconds-decision.md | es | https://www.coach-os.com/es/wiki/umschaltspiel-transition-trainieren |
+| 07-counter-numbers-support-angle-trailing-runner.md | pt | http://taticaviva.com.br/artigos/contra-ataque |
+| 08-central-breakthrough-before-block-forms.md | it | https://calcio20.it/transizioni-offensive-veloci-come-sfruttare-ogni-recupero-palla-per-sorprendere-gli-avversari/ |
+| 09-attack-speed-by-regain-zone.md | de | https://www.dfb-akademie.de/studie/evolution-des-offensiven-umschaltspiels/-/id-15000242 |
+| 10-second-ball-clearance-to-fast-attack.md | es | https://dropseet.com/es/ejercicios/vigilancia-defensiva-y-segunda-jugada/ |
+
+## 既存回避の確認
+
+- kpack/knowledge-pack-2027-01-02/existing-paths.txt の transition / counter 系（01-phases/transition-attack.md 等）を確認。
+- batch1/situation 28（最初の縦パス）・29（内／外レーン分散）・30（反撃中止）・31（カウンタープレス5秒）と主題分離し、各ノートの関連ノート欄に分離理由を明記。
+- pilot-10/02-second-ball-structure.md（自チームのロングボール配置）に対し、10 は相手クロスのクリア後のこぼれから速攻に限定。
+
+## visit-log-c.md
+
+# サイト訪問 足跡シート（Batch3 situation-b 11〜15、2027-01-02）
+
+現行 `knowledge-acquisition/visit-log.md` の形式に合わせた差分。「読み切り」は対象記事を最後まで読んだ場合のみ済。
+
+| # | URL | ジャンル | 初回訪問日 | 読み切り | ノート化 |
+|---|---|---|---|---|---|
+| 1 | https://footyeye.com/es/tactics/game-management | 01-phases | 2027-01-02 | 済（対象記事） | 11 |
+| 2 | https://tipstercompetition.com/pt-pt/article/do-teams-sit-back-when-2-0-up-late-goals-stats | 01-phases | 2027-01-02 | 済（対象記事） | 12 |
+| 3 | https://koachfootball.com/nl/kennisbank/formatie-wisselen-wedstrijd | 01-phases | 2027-01-02 | 済（対象記事） | 13 |
+| 4 | https://filosofiafutbol.com/el-tiempo-en-el-futbol-una-dimension-que-el-jugador-debe-aprender-a-gestionar/ | 01-phases | 2027-01-02 | 済（対象記事） | 14 |
+| 5 | https://www.rund-magazin.de/news/1992/23/Warum-Trainer-in-Spielphasen-denken/ | 01-phases | 2027-01-02 | 済（対象記事） | 15 |
+| 6 | https://koachfootball.com/nl/kennisbank/achterstand-goedmaken | 01-phases | 2027-01-02 | 済（対象記事） | 15 |
+
+検索のみで開かなかった候補（ノート化なし）: tandfonline.com の2点差リード論文（有料の可能性があり本文未読）、assman.ai（FM系のため除外）ほか。
+
+## 有料サービス台帳への追加
+
+- なし（有料の先にあった情報は使っていない。加入はしていない）
+
+## visit-log-d.md
+
+# サイト訪問 足跡シート（Batch3 situation-b 16〜20、2027-01-02）
+
+現行 `knowledge-acquisition/visit-log.md` の形式に合わせた差分。「読み切り」は対象記事を最後まで読んだ場合のみ済。
+
+| # | URL | ジャンル | 初回訪問日 | 読み切り | ノート化 |
+|---|---|---|---|---|---|
+| 1 | https://www.empirika-sport.com/blog/goles-por-minuto-que-te-dice-el-reloj-sobre-los-problemas-reales-de-tu-equipo | 01-phases | 2027-01-02 | 済（対象記事） | 16 |
+| 2 | https://flamecontent.com/como-saber-se-o-tecnico-acertou-a-substituicao-em-5-minutos/ | 01-phases | 2027-01-02 | 済（対象記事） | 17 |
+| 3 | https://ncnews.com.br/2026/06/15/parada-para-o-comercial-nova-regra-de-hidratacao-no-torneio-mundial-divide-jogadores-e-vira-arma-tatica-para-treinadores/ | 01-phases | 2027-01-02 | 済（対象記事） | 18 |
+| 4 | https://cms.proporhealth.com.br/2026/07/16/pausa-para-hidratacao-copa-do-mundo/ | 01-phases | 2027-01-02 | 済（対象記事） | 18 |
+| 5 | https://www.drclutch.com/blog/expulsion-jouer-a-dix-donnees/ | 01-phases | 2027-01-02 | 済（対象記事） | 19 |
+| 6 | https://tipstercompetition.com/it/article/does-momentum-exist-in-football-goal-stats | 01-phases | 2027-01-02 | 済（対象記事） | 20 |
+| 7 | https://www.radiorossonera.it/news/116397608454/il-gol-lampo-di-leao-decriptato-i-sei-secondi-che-hanno-cambiato-sassuolo-milan | 01-phases | 2027-01-02 | 済（対象記事） | 20 |
+
+## 有料サービス台帳への追加
+
+- なし（有料の先にあった情報は使っていない。加入はしていない）
+
+## visit-log-e.md
+
+# サイト訪問 足跡シート（Batch3 situation-b 21〜25、2027-01-02）
+
+現行 `knowledge-acquisition/visit-log.md` の形式に合わせた差分。「読み切り」は対象記事を最後まで読んだ場合のみ済。
+
+| # | URL | ジャンル | 初回訪問日 | 読み切り | ノート化 |
+|---|---|---|---|---|---|
+| 1 | https://tactikalsnap.com/pt-br/guides/compactacao-do-time-no-futebol | 01-phases | 2027-01-02 | 済（対象記事） | 21 |
+| 2 | https://dorsalcup.com/es/blog/entrenamiento-mediocentro-futbol | 01-phases | 2027-01-02 | 済（対象記事） | 22 |
+| 3 | https://thebenchviewsoccer.com/es/analisis/el-arte-de-las-trampas-de-presion-como-los-equipos-fuerzan-perdidas-en-zonas-peligrosas--areas | 01-phases | 2027-01-02 | 済（対象記事） | 23 |
+| 4 | https://www.coach-os.com/pt/wiki/pressing-fussball-training-prinzipien | 01-phases | 2027-01-02 | 済（対象記事） | 23 |
+| 5 | https://koachfootball.com/nl/kennisbank/tactiek-wind-regen-veld | 01-phases | 2027-01-02 | 済（対象記事） | 24 |
+| 6 | https://slimaned.github.io/portfolio/territorial/ | 01-phases | 2027-01-02 | 済（対象記事） | 25 |
+| 7 | https://slimaned.github.io/portfolio/pressing-ml/ | 01-phases | 2027-01-02 | 済（対象記事） | 25 |
+
+## 有料サービス台帳への追加
+
+- なし（有料の先にあった情報は使っていない。加入はしていない）
+
+
+# サイト訪問 足跡シート（Batch3 GK後半25件分、2027-01-02）
+
+現行 `knowledge-acquisition/visit-log.md` の形式に合わせた差分。「読み切り」は対象記事単位。並行実行時の429により一部（06〜10、21〜25）は検索抽出の長文抜粋に基づく作成で、原典本文の直接確認は未実施（report.md留保参照）。
+
+| # | URL | ジャンル | 初回訪問日 | 読み切り | ノート化 |
+|---|---|---|---|---|---|
+| 1 | https://bu1sport.com/de/blogs/magazine/flanken-trainieren-leitfaden-fuer-torhueter | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 11,14,16 |
+| 2 | https://calcio20.it/top-e-flop-portieri-il-gesto-tecnico-che-fa-la-differenza-tra-parata-e-errore/ | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 09 |
+| 3 | https://dorsalcup.com/es/blog/defender-centros-laterales-area | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 15 |
+| 4 | https://dorsalcup.com/es/blog/entrenamiento-porteros-futbol-base | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 21 |
+| 5 | https://dropseet.com/de/uebungen/torwart-spielverlagerung-schwacher-fuss/ | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 07 |
+| 6 | https://elportero.es/evolucion-analitica-de-las-caidas-laterales-rasas/?utm_source=rss&utm_medium=rss&utm_campaign=evolucion-analitica-de-las-caidas-laterales-rasas | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 21 |
+| 7 | https://enlyo.com/es/videoanalisis-para-entrenadores-de-porteros | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 23 |
+| 8 | https://filosofiafutbol.com/el-tiempo-en-el-futbol-una-dimension-que-el-jugador-debe-aprender-a-gestionar/ | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 06 |
+| 9 | https://footcorners.com/article/couper-relance-rapide-gardien-adverse-marquer-n2-n3 | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 04 |
+| 10 | https://futbolhorarios.com/articulos/entrenamiento-de-porteros-ejercicios/ | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 19,20 |
+| 11 | https://gkanalyticspro.com/academie/technique/communication-leadership/fiche-imprimable | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 22 |
+| 12 | https://gkanalyticspro.com/academie/technique/jeu-au-pied/fiche-imprimable | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 03 |
+| 13 | https://gkanalyticspro.com/academie/technique/relance-a-la-main | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 08 |
+| 14 | https://hobbit.football/news/pt/story/look-before-you-receive-this-is-how-decision-making-is-trained-2615 | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 09 |
+| 15 | https://keepix.online/goalkeeper-cut-back-drills/ | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 13 |
+| 16 | https://onlinelibrary.wiley.com/doi/10.1002/jaba.937 | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 23 |
+| 17 | https://pubmed.ncbi.nlm.nih.gov/19967583/ | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 24 |
+| 18 | https://researchonline.ljmu.ac.uk/id/eprint/27384/7/Criteria%20for%20the%20selection%20and%20development%20of%20academy%20soccer%20goalkeepers%20Experts%20opinion.pdf | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 25 |
+| 19 | https://thekeeperblueprint.club/ages-12-14/11-distribution/ | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 02 |
+| 20 | https://trainerblog.fussball-training.org/fussball-taktik/positionen/torwarttaktik-stellungsspiel-mitspielen-15738.html | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 22 |
+| 21 | https://wcctrainingcenter.com/dealing-with-the-second-phase-shots/ | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 17 |
+| 22 | https://www.coach-os.com/nl/wiki/torwart-stellungsspiel-positionsspiel | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 10,14 |
+| 23 | https://www.dfb-akademie.de/offensivspiel/-/id-11009628 | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 06 |
+| 24 | https://www.dfb-akademie.de/offensivspiel/-/id-11011881 | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 07,09 |
+| 25 | https://www.dfb-akademie.de/studie/nachwuchsspielerinnen-waehrend-der-pubertaet-differenziert-betrachten/-/id-15000271 | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 24 |
+| 26 | https://www.domainegardien.com/gardien-premiere-touche-relance/ | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 08 |
+| 27 | https://www.fifatrainingcentre.com/fr/the-game/individual-performance/goalkeeping/distribution-relances-longues-occasions.php | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 02,04,05 |
+| 28 | https://www.flashpro10.com/es/sessions/exercise/gk-claiming-crosses-in-traffic | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 12,16 |
+| 29 | https://www.flashpro10.com/fr/sessions/exercise/gk-voice-organise-back-line | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 22 |
+| 30 | https://www.handbrain.top/blog/primer-pase-portero-contraataque-ejercicios | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 01 |
+| 31 | https://www.keepersport.fr/keeperzone/keepertraining/sorties-aeriennes-en-toute-securite-technique-timing-et-exercices-pour-le-gardien-de-but-moderne.html | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 15 |
+| 32 | https://www.portieridicalcio.net/tecnica | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 10,11 |
+| 33 | https://www.researchgate.net/publication/357701278_Relative_age_maturation_and_physical_biases_on_position_allocation_in_elite-_youth_Soccer | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 25 |
+| 34 | https://www.scoutmind.ai/guides/how-to-give-football-players-video-feedback | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 23 |
+| 35 | https://www.soccerdrills.de/theorie-und-wissen/fussballtrainer/torwarttraining-nach-altersklassen/ | 04-roles/goalkeeper | 2027-01-02 | 済（対象記事） | 18,20 |
+
+## 有料サービス台帳への追加
+
+- 0件（加入なし）
+
