@@ -1322,3 +1322,393 @@ batch2/youth-a visit-log.md の形式に合わせた差分。「済」は browse
 ## 制約
 - browser.open の追加5件が429（rate limit）となったため、それ以降の取得は行わず、search結果で実読できた原典抜粋の範囲のみを根拠とした。転載なし、要約・言い換えのみ。
 
+## 2027-01-02 バッチ7（もふもふ作成・統括検収）
+
+
+※分析30＋規則30＋運営30＝90本を収納。分析d群10は参照の大半が検索本文範囲のため原典再読まで保留し未収納。
+
+
+# visit-log batch7/analysis A群（取得日 2027-01-02）
+
+実サイトを browser.search で発見し browser.open で本文を読んだもののみを参照に使った（スニペットのみの使用なし）。有料加入なし。
+
+| # | サイト | 言語 | URL | 用途ノート |
+|---|---|---|---|---|
+| 1 | Tofiko | en | https://tofiko.com/guides/elo-ratings | a-01 Elo更新式とK値 |
+| 2 | API de Datos de Fútbol | es | https://www.apidadosfutebol.com/es-es/blog/modelo-de-poisson-futbol | a-02 ポアソン得点モデル／a-03 補助 |
+| 3 | Football Data Science | en | https://www.footballdatascience.co.uk/learn/dixon-coles-ratings | a-03 Dixon-Coles低得点補正 |
+| 4 | UCL Discovery（Baio & Blangiardo論文原稿） | en | https://discovery.ucl.ac.uk/id/eprint/16040/1/16040.pdf | a-04 ベイズ階層モデル |
+| 5 | ai-sports.site | en | http://ai-sports.site/articles/how-many-simulations-does-a-season-forecast-need | a-05 モンテカルロ／a-10 補助 |
+| 6 | Algo Bet | en | https://algo-bet.online/articles/simulate-a-league-season-with-monte-carlo-in-python | a-05 補助／a-10 優勝・降格確率 |
+| 7 | SockOdds | en | https://sockodds.com/blog/remove-bookmaker-margin-devig-methods/ | a-06 オッズ→確率・控除除去 |
+| 8 | Football Data Science | en | https://www.footballdatascience.co.uk/research/evaluating-prediction-models | a-07 Brier/log loss/RPS |
+| 9 | offside.guru | fr | https://offside.guru/magazine/fr-fr/analyses/avantage-a-domicile-football-cinq-grands-championnats | a-08 ホームアドバンテージ推定と経年変化 |
+| 10 | DFB-Akademie | de | https://www.dfb-akademie.de/studie/heimvorteil-gestern-und-heute/-/id-15000276 | a-08 補助（移動距離と経年変化） |
+| 11 | arXiv（Csató論文） | en | https://arxiv.org/html/2304.09078 | a-09 リーグ間強度・UEFA係数とElo |
+| 12 | The Analyst (Opta) | en | https://theanalyst.com/articles/power-rankings-your-club-ranked | a-09 補助（階層型Elo） |
+
+- 閲覧サイト数: 11サイト・12記事（参照に使用12記事。Football Data Scienceは2記事）
+- 言語: en 8サイト、es 1サイト、fr 1サイト、de 1サイト（計4言語）
+- 取得失敗: 並列取得時に429が5件発生（offside.guru英語版Elo、futlo.io西語ポアソン、sportsdatacampus西語Dixon-Coles、pena.ltベイズ実装、thefootballcalculatorシーズン確率）。いずれも参照に使わず、別サイトの同主題記事で代替した
+- 有料サービス台帳記録のみ（加入なし）: API de Datos de Fútbolの有料プラン（BASIC/PRO/ULTRA）、SockOdds Odds API、Opta Power Rankingsのデータ製品。本バッチでは公開記事のみを読んだ
+
+
+# visit-log batch7/analysis B群（取得日 2027-01-02）
+
+browser.search 10クエリで候補を発見し、各ノートの主出典は browser.open で本文を読んだ。副出典は検索結果本文の範囲で読んだ分のみを参照に使った。有料加入なし、fm27固有内容なし。
+
+| # | サイト | 言語 | URL | 読解 | 用途ノート |
+|---|---|---|---|---|---|
+| 1 | Macro-Football | en | https://macro-football.com/about/lev2.0/ | open本文 | b-01 |
+| 2 | arXiv | en | https://arxiv.org/html/2407.17832 | 検索本文 | b-01副 |
+| 3 | xG Lab | en | https://xglabfootball.com/en/articles/data-aging-curves/ | open全文 | b-02 |
+| 4 | Linköping University | en | https://www.ida.liu.se/~patla00/publications/ISACE24-preprint.pdf | 検索本文 | b-02副 |
+| 5 | CIES Football Observatory | en | https://football-observatory.com/IMG/pdf/mr53en.pdf | open全文 | b-03 |
+| 6 | CIES Football Observatory | en | https://football-observatory.com/IMG/pdf/note01en.pdf | 検索本文 | b-03副 |
+| 7 | The Open University | en | https://www.open.edu/openlearn/money-management/management/business-studies/stefan-szymanski-on-the-business-football | open全文 | b-04 |
+| 8 | MDPI Sustainability | en | https://www.mdpi.com/2071-1050/14/24/16599 | 検索本文 | b-04副 |
+| 9 | xG Lab | en | https://xglabfootball.com/en/articles/data-per90-rates-explained/ | open全文 | b-05 |
+| 10 | Apidadosfutebol | en | https://www.apidadosfutebol.com/en-gb/blog/per-90-stats | 検索本文 | b-05副 |
+| 11 | Football Data Science | en | https://www.footballdatascience.co.uk/learn/player-similarity-distance | open全文 | b-06 |
+| 12 | PyMC Labs | en | https://www.pymc-labs.com/blog-posts/radar-plots-must-die | open本文 | b-06副 |
+| 13 | Athleet.Ai | en | https://athleet.ai/news/casting-the-net-wider-ai-talent-identification-football | open全文 | b-07 |
+| 14 | DataField | en | https://datafield.dev/professional-soccer-analytics/part-04/chapter-20/case-study-02.html | 検索本文 | b-07副 |
+| 15 | withqwerty | en | https://www.withqwerty.com/research/availability/ | open全文 | b-08 |
+| 16 | Santiago Velasquez | en | https://santivelasquezb1.github.io/files/Workforce_Substitutability.pdf | 検索本文 | b-08副 |
+| 17 | Hermes Stats | en | https://hermesstats.com/en/guides/football-goalkeeper-stats-psxg/ | open全文 | b-09 |
+| 18 | HapSport | en | https://hapsport.com/articles/goals-saved-above-expected | 検索本文 | b-09副 |
+| 19 | QuantFPL | en | https://quantfpl.com/blog/xg-overperformance-finishing | open全文 | b-10 |
+| 20 | xGoalsPro | en | https://xgoalspro.com/xg/finishing-skill/ | 検索本文 | b-10副 |
+
+- 参照URL: 20件（open本文11件、検索本文9件）、言語 en 20件
+- 母国語原典の扱い: 本群は分析手法・市場モデルの原典が英語圏／国際機関（CIES=スイス）のため英語原典を優先した。非英語原典は未使用
+- 有料加入: 0件
+
+
+# visit-log batch7/analysis C群（取得日 2027-01-02）
+
+実サイトを browser.search で発見し browser.open で本文を読んだもののみを参照に使った（スニペットのみの使用なし）。有料加入なし。browser.open の並列実行で一時的に429となったため、以降は直列で実読した。
+
+| # | サイト | 言語 | URL | 用途ノート |
+|---|---|---|---|---|
+| 1 | GitHub（Laurie Shaw実装） | en | https://github.com/keisuke198619/C-OBSO/blob/main/Metrica_Velocities.py | c-01 平滑化・速度 |
+| 2 | Redalyc（RICYDE誌） | en | https://www.redalyc.org/journal/710/71055516003/ | c-02 重心・伸縮 |
+| 3 | Soccer Analytics (datafield.dev) | en | https://datafield.dev/professional-soccer-analytics/part-01/chapter-06/case-study-02.html | c-02 重心・伸縮（数値例） |
+| 4 | PMC（Scientific Reports 2019） | en | https://pmc.ncbi.nlm.nih.gov/articles/PMC6739367/ | c-03 フォーメーション検出 |
+| 5 | PMC（Frontiers in Psychology 2017） | en | https://pmc.ncbi.nlm.nih.gov/articles/PMC5507993/ | c-04 パスネットワーク |
+| 6 | Touchline Notes | es | https://touchlinenotes.com/es/notes/zona-14/ | c-05 ゾーン14 |
+| 7 | Barça Innovation Hub | en | https://barcainnovationhub.fcbarcelona.com/blog/high-pressing-ppda-metrics/ | c-06 プレス成否 |
+| 8 | The FA Boot Room | en | http://www.thefa.com/bootroom/resources/coaching/spotlight-on-counter-attacks | c-07 カウンター |
+| 9 | Read the Shape | en | https://readtheshape.com/direct-speed-football/ | c-07 直接速度 |
+| 10 | FBPlot | en | https://fbplot.com/blog/football-data-visualization-mistakes | c-08 可視化 |
+| 11 | Zelm Kettlebounce | en | https://zelmkettlebounce.living/honest-charts.html | c-08 軸・色 |
+| 12 | Tifolab | en | https://www.tifolab.com/blog/how-to-read-football-radar-chart | c-09 レーダー |
+| 13 | Gegen Pres | en | https://gegensports.com/en/what-is-a-percentile-in-football-stats/ | c-09 百分位 |
+| 14 | Grasp | en | https://grasp.study/courses/b1df5e10-7452-43b0-a17e-8477964464d7/modules/90d164b5-75f7-42ee-82b8-19d384a8604c/lessons/8020ac45-4152-469f-a321-3a5c6de03e22 | c-10 パイプライン |
+
+- 閲覧サイト数: 14（参照に使用14）
+- 言語: en 13サイト、es 1サイト（計2言語）。母国語原典としてスペイン語のゾーン14解説、日本人研究者によるJリーグ対象のフォーメーション論文、ポルトガル研究者によるパスネットワーク／重心・伸縮の論文を採用
+- 取得失敗: browser.open並列実行時の429（5件）があったが、直列で再試行し別出典を含め全テーマで本文実読を完了した
+- 有料サービス台帳記録のみ（加入なし）: FBPlot・Tifolabには有料プラン表示があったが、公開記事のみを読んだ
+
+
+# visit-log batch7/analysis D群（取得日 2027-01-02）
+
+browser.search で発見し、検索結果に表示された本文範囲を実読した出典のみを参照に使った。一部は browser.open で本文まで読んだ。browser.open が429（レート制限）で開けなかったものは「検索本文範囲」と明記し、全文読み切りとは主張しない。有料加入なし。
+
+| # | サイト | 言語 | URL | 読解 | 用途ノート |
+|---|---|---|---|---|---|
+| 1 | DataField | en | https://datafield.dev/professional-soccer-analytics/part-01/chapter-03/case-study-02.html | browser.open本文 | d-01 |
+| 2 | GoalIQ | en | https://www.goaliqai.com/correlation-vs-causation-in-football-analytics/ | 検索本文範囲 | d-01 |
+| 3 | PMC (PLOS ONE) | en | https://pmc.ncbi.nlm.nih.gov/articles/PMC8011816/ | 検索本文範囲（open 429） | d-02 |
+| 4 | SoccerAnalytics | en | https://socceranalytics.net/articles/five-substitutions-era.html | 検索本文範囲（open 429） | d-02 |
+| 5 | UEFA | en | https://www.uefa.com/uefachampionsleague/news/026a-1298aeb73a7a-5b64cb68d920-1000--abolition-of-away-goals-rule-in-all-uefa-club-competitions/ | 検索本文範囲 | d-02 |
+| 6 | Freakonomics | en | https://freakonomics.com/2007/12/why-dont-sports-teams-use-randomization-a-guest-post/ | browser.open全文 | d-03 |
+| 7 | reference-global | en | https://reference-global.com/article/10.2478/rpesh-2026-0010 | 検索本文範囲 | d-03 |
+| 8 | Taylor & Francis | en | https://www.tandfonline.com/doi/abs/10.1080/02640414.2026.2698238 | browser.open本文 | d-04, d-06 |
+| 9 | RePEc | en | https://ideas.repec.org/p/rug/rugwps/07-430.html | 検索本文範囲 | d-04 |
+| 10 | Frontiers in Psychology | en | https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1769008/pdf | browser.open本文 | d-05 |
+| 11 | ouci.dntb.gov.ua | en | https://ouci.dntb.gov.ua/en/works/4zXXQjkr/ | 検索本文範囲 | d-05 |
+| 12 | SportsDataTutorials | en | https://sportsdatatutorials.com/tutorials/statistical-power-sample-size.html | 検索本文範囲（open 429） | d-06 |
+| 13 | shobix.co.jp | en | https://www.shobix.co.jp/jssf/contents/supplement/files/p-244.pdf | 検索本文範囲 | d-06 |
+| 14 | piazr.github.io | en | https://piazr.github.io/agentic-sport-analysis/chapters/20.html | 検索本文範囲（open 429） | d-07, d-10 |
+| 15 | DataTistics | en | https://datatistics.app/blog/10-statistical-mistakes-research | 検索本文範囲 | d-07 |
+| 16 | OddsGrove | en | https://oddsgrove.com/guides/odds-math/sports-betting-bayesian-updating-team-power-ratings-early-season-math/ | 検索本文範囲（open 429） | d-08 |
+| 17 | footBayes | en | https://leoegidi.github.io/footBayes/articles/goal-based-models.html | 検索本文範囲 | d-08 |
+| 18 | Kucharski Substack | en | https://kucharski.substack.com/p/the-perfect-penalty | 検索本文範囲 | d-09 |
+| 19 | Nottingham Trent Univ. | en | https://www.ntu.ac.uk/__data/assets/pdf_file/0012/310314/Strategic-behaviour-and-risk-taking-in-football.pdf | 検索本文範囲 | d-09 |
+| 20 | redam94.github.io | en | https://redam94.github.io/pymc-challenges/examples/E16_visualising_uncertainty.html | 検索本文範囲 | d-10 |
+
+- 参照URL: 20件（browser.open本文読解4件、検索本文範囲16件）
+- 言語: en 20件（計1言語。学術原典が英語のため。ドイツ語検索も行い監督交代の独語記事を確認したが、原論文を優先して採用しなかった）
+- 取得失敗: browser.open 429が5件（PMC、SoccerAnalytics、SportsDataTutorials、piazr、OddsGrove）。いずれも検索本文範囲の実読で構成し、全文確認は未了として残す
+- 有料加入: 0件
+
+
+# Batch7 分析・データ visit-log（2027-01-02）
+
+## visit-log-a.md
+# visit-log batch7/analysis A群（取得日 2027-01-02）
+
+実サイトを browser.search で発見し browser.open で本文を読んだもののみを参照に使った（スニペットのみの使用なし）。有料加入なし。
+
+| # | サイト | 言語 | URL | 用途ノート |
+|---|---|---|---|---|
+| 1 | Tofiko | en | https://tofiko.com/guides/elo-ratings | a-01 Elo更新式とK値 |
+| 2 | API de Datos de Fútbol | es | https://www.apidadosfutebol.com/es-es/blog/modelo-de-poisson-futbol | a-02 ポアソン得点モデル／a-03 補助 |
+| 3 | Football Data Science | en | https://www.footballdatascience.co.uk/learn/dixon-coles-ratings | a-03 Dixon-Coles低得点補正 |
+| 4 | UCL Discovery（Baio & Blangiardo論文原稿） | en | https://discovery.ucl.ac.uk/id/eprint/16040/1/16040.pdf | a-04 ベイズ階層モデル |
+| 5 | ai-sports.site | en | http://ai-sports.site/articles/how-many-simulations-does-a-season-forecast-need | a-05 モンテカルロ／a-10 補助 |
+| 6 | Algo Bet | en | https://algo-bet.online/articles/simulate-a-league-season-with-monte-carlo-in-python | a-05 補助／a-10 優勝・降格確率 |
+| 7 | SockOdds | en | https://sockodds.com/blog/remove-bookmaker-margin-devig-methods/ | a-06 オッズ→確率・控除除去 |
+| 8 | Football Data Science | en | https://www.footballdatascience.co.uk/research/evaluating-prediction-models | a-07 Brier/log loss/RPS |
+| 9 | offside.guru | fr | https://offside.guru/magazine/fr-fr/analyses/avantage-a-domicile-football-cinq-grands-championnats | a-08 ホームアドバンテージ推定と経年変化 |
+| 10 | DFB-Akademie | de | https://www.dfb-akademie.de/studie/heimvorteil-gestern-und-heute/-/id-15000276 | a-08 補助（移動距離と経年変化） |
+| 11 | arXiv（Csató論文） | en | https://arxiv.org/html/2304.09078 | a-09 リーグ間強度・UEFA係数とElo |
+| 12 | The Analyst (Opta) | en | https://theanalyst.com/articles/power-rankings-your-club-ranked | a-09 補助（階層型Elo） |
+
+- 閲覧サイト数: 11サイト・12記事（参照に使用12記事。Football Data Scienceは2記事）
+- 言語: en 8サイト、es 1サイト、fr 1サイト、de 1サイト（計4言語）
+- 取得失敗: 並列取得時に429が5件発生（offside.guru英語版Elo、futlo.io西語ポアソン、sportsdatacampus西語Dixon-Coles、pena.ltベイズ実装、thefootballcalculatorシーズン確率）。いずれも参照に使わず、別サイトの同主題記事で代替した
+- 有料サービス台帳記録のみ（加入なし）: API de Datos de Fútbolの有料プラン（BASIC/PRO/ULTRA）、SockOdds Odds API、Opta Power Rankingsのデータ製品。本バッチでは公開記事のみを読んだ
+
+## visit-log-b.md
+# visit-log batch7/analysis B群（取得日 2027-01-02）
+
+browser.search 10クエリで候補を発見し、各ノートの主出典は browser.open で本文を読んだ。副出典は検索結果本文の範囲で読んだ分のみを参照に使った。有料加入なし、fm27固有内容なし。
+
+| # | サイト | 言語 | URL | 読解 | 用途ノート |
+|---|---|---|---|---|---|
+| 1 | Macro-Football | en | https://macro-football.com/about/lev2.0/ | open本文 | b-01 |
+| 2 | arXiv | en | https://arxiv.org/html/2407.17832 | 検索本文 | b-01副 |
+| 3 | xG Lab | en | https://xglabfootball.com/en/articles/data-aging-curves/ | open全文 | b-02 |
+| 4 | Linköping University | en | https://www.ida.liu.se/~patla00/publications/ISACE24-preprint.pdf | 検索本文 | b-02副 |
+| 5 | CIES Football Observatory | en | https://football-observatory.com/IMG/pdf/mr53en.pdf | open全文 | b-03 |
+| 6 | CIES Football Observatory | en | https://football-observatory.com/IMG/pdf/note01en.pdf | 検索本文 | b-03副 |
+| 7 | The Open University | en | https://www.open.edu/openlearn/money-management/management/business-studies/stefan-szymanski-on-the-business-football | open全文 | b-04 |
+| 8 | MDPI Sustainability | en | https://www.mdpi.com/2071-1050/14/24/16599 | 検索本文 | b-04副 |
+| 9 | xG Lab | en | https://xglabfootball.com/en/articles/data-per90-rates-explained/ | open全文 | b-05 |
+| 10 | Apidadosfutebol | en | https://www.apidadosfutebol.com/en-gb/blog/per-90-stats | 検索本文 | b-05副 |
+| 11 | Football Data Science | en | https://www.footballdatascience.co.uk/learn/player-similarity-distance | open全文 | b-06 |
+| 12 | PyMC Labs | en | https://www.pymc-labs.com/blog-posts/radar-plots-must-die | open本文 | b-06副 |
+| 13 | Athleet.Ai | en | https://athleet.ai/news/casting-the-net-wider-ai-talent-identification-football | open全文 | b-07 |
+| 14 | DataField | en | https://datafield.dev/professional-soccer-analytics/part-04/chapter-20/case-study-02.html | 検索本文 | b-07副 |
+| 15 | withqwerty | en | https://www.withqwerty.com/research/availability/ | open全文 | b-08 |
+| 16 | Santiago Velasquez | en | https://santivelasquezb1.github.io/files/Workforce_Substitutability.pdf | 検索本文 | b-08副 |
+| 17 | Hermes Stats | en | https://hermesstats.com/en/guides/football-goalkeeper-stats-psxg/ | open全文 | b-09 |
+| 18 | HapSport | en | https://hapsport.com/articles/goals-saved-above-expected | 検索本文 | b-09副 |
+| 19 | QuantFPL | en | https://quantfpl.com/blog/xg-overperformance-finishing | open全文 | b-10 |
+| 20 | xGoalsPro | en | https://xgoalspro.com/xg/finishing-skill/ | 検索本文 | b-10副 |
+
+- 参照URL: 20件（open本文11件、検索本文9件）、言語 en 20件
+- 母国語原典の扱い: 本群は分析手法・市場モデルの原典が英語圏／国際機関（CIES=スイス）のため英語原典を優先した。非英語原典は未使用
+- 有料加入: 0件
+
+## visit-log-c.md
+# visit-log batch7/analysis C群（取得日 2027-01-02）
+
+実サイトを browser.search で発見し browser.open で本文を読んだもののみを参照に使った（スニペットのみの使用なし）。有料加入なし。browser.open の並列実行で一時的に429となったため、以降は直列で実読した。
+
+| # | サイト | 言語 | URL | 用途ノート |
+|---|---|---|---|---|
+| 1 | GitHub（Laurie Shaw実装） | en | https://github.com/keisuke198619/C-OBSO/blob/main/Metrica_Velocities.py | c-01 平滑化・速度 |
+| 2 | Redalyc（RICYDE誌） | en | https://www.redalyc.org/journal/710/71055516003/ | c-02 重心・伸縮 |
+| 3 | Soccer Analytics (datafield.dev) | en | https://datafield.dev/professional-soccer-analytics/part-01/chapter-06/case-study-02.html | c-02 重心・伸縮（数値例） |
+| 4 | PMC（Scientific Reports 2019） | en | https://pmc.ncbi.nlm.nih.gov/articles/PMC6739367/ | c-03 フォーメーション検出 |
+| 5 | PMC（Frontiers in Psychology 2017） | en | https://pmc.ncbi.nlm.nih.gov/articles/PMC5507993/ | c-04 パスネットワーク |
+| 6 | Touchline Notes | es | https://touchlinenotes.com/es/notes/zona-14/ | c-05 ゾーン14 |
+| 7 | Barça Innovation Hub | en | https://barcainnovationhub.fcbarcelona.com/blog/high-pressing-ppda-metrics/ | c-06 プレス成否 |
+| 8 | The FA Boot Room | en | http://www.thefa.com/bootroom/resources/coaching/spotlight-on-counter-attacks | c-07 カウンター |
+| 9 | Read the Shape | en | https://readtheshape.com/direct-speed-football/ | c-07 直接速度 |
+| 10 | FBPlot | en | https://fbplot.com/blog/football-data-visualization-mistakes | c-08 可視化 |
+| 11 | Zelm Kettlebounce | en | https://zelmkettlebounce.living/honest-charts.html | c-08 軸・色 |
+| 12 | Tifolab | en | https://www.tifolab.com/blog/how-to-read-football-radar-chart | c-09 レーダー |
+| 13 | Gegen Pres | en | https://gegensports.com/en/what-is-a-percentile-in-football-stats/ | c-09 百分位 |
+| 14 | Grasp | en | https://grasp.study/courses/b1df5e10-7452-43b0-a17e-8477964464d7/modules/90d164b5-75f7-42ee-82b8-19d384a8604c/lessons/8020ac45-4152-469f-a321-3a5c6de03e22 | c-10 パイプライン |
+
+- 閲覧サイト数: 14（参照に使用14）
+- 言語: en 13サイト、es 1サイト（計2言語）。母国語原典としてスペイン語のゾーン14解説、日本人研究者によるJリーグ対象のフォーメーション論文、ポルトガル研究者によるパスネットワーク／重心・伸縮の論文を採用
+- 取得失敗: browser.open並列実行時の429（5件）があったが、直列で再試行し別出典を含め全テーマで本文実読を完了した
+- 有料サービス台帳記録のみ（加入なし）: FBPlot・Tifolabには有料プラン表示があったが、公開記事のみを読んだ
+
+## visit-log-d.md
+# visit-log batch7/analysis D群（取得日 2027-01-02）
+
+browser.search で発見し、検索結果に表示された本文範囲を実読した出典のみを参照に使った。一部は browser.open で本文まで読んだ。browser.open が429（レート制限）で開けなかったものは「検索本文範囲」と明記し、全文読み切りとは主張しない。有料加入なし。
+
+| # | サイト | 言語 | URL | 読解 | 用途ノート |
+|---|---|---|---|---|---|
+| 1 | DataField | en | https://datafield.dev/professional-soccer-analytics/part-01/chapter-03/case-study-02.html | browser.open本文 | d-01 |
+| 2 | GoalIQ | en | https://www.goaliqai.com/correlation-vs-causation-in-football-analytics/ | 検索本文範囲 | d-01 |
+| 3 | PMC (PLOS ONE) | en | https://pmc.ncbi.nlm.nih.gov/articles/PMC8011816/ | 検索本文範囲（open 429） | d-02 |
+| 4 | SoccerAnalytics | en | https://socceranalytics.net/articles/five-substitutions-era.html | 検索本文範囲（open 429） | d-02 |
+| 5 | UEFA | en | https://www.uefa.com/uefachampionsleague/news/026a-1298aeb73a7a-5b64cb68d920-1000--abolition-of-away-goals-rule-in-all-uefa-club-competitions/ | 検索本文範囲 | d-02 |
+| 6 | Freakonomics | en | https://freakonomics.com/2007/12/why-dont-sports-teams-use-randomization-a-guest-post/ | browser.open全文 | d-03 |
+| 7 | reference-global | en | https://reference-global.com/article/10.2478/rpesh-2026-0010 | 検索本文範囲 | d-03 |
+| 8 | Taylor & Francis | en | https://www.tandfonline.com/doi/abs/10.1080/02640414.2026.2698238 | browser.open本文 | d-04, d-06 |
+| 9 | RePEc | en | https://ideas.repec.org/p/rug/rugwps/07-430.html | 検索本文範囲 | d-04 |
+| 10 | Frontiers in Psychology | en | https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1769008/pdf | browser.open本文 | d-05 |
+| 11 | ouci.dntb.gov.ua | en | https://ouci.dntb.gov.ua/en/works/4zXXQjkr/ | 検索本文範囲 | d-05 |
+| 12 | SportsDataTutorials | en | https://sportsdatatutorials.com/tutorials/statistical-power-sample-size.html | 検索本文範囲（open 429） | d-06 |
+| 13 | shobix.co.jp | en | https://www.shobix.co.jp/jssf/contents/supplement/files/p-244.pdf | 検索本文範囲 | d-06 |
+| 14 | piazr.github.io | en | https://piazr.github.io/agentic-sport-analysis/chapters/20.html | 検索本文範囲（open 429） | d-07, d-10 |
+| 15 | DataTistics | en | https://datatistics.app/blog/10-statistical-mistakes-research | 検索本文範囲 | d-07 |
+| 16 | OddsGrove | en | https://oddsgrove.com/guides/odds-math/sports-betting-bayesian-updating-team-power-ratings-early-season-math/ | 検索本文範囲（open 429） | d-08 |
+| 17 | footBayes | en | https://leoegidi.github.io/footBayes/articles/goal-based-models.html | 検索本文範囲 | d-08 |
+| 18 | Kucharski Substack | en | https://kucharski.substack.com/p/the-perfect-penalty | 検索本文範囲 | d-09 |
+| 19 | Nottingham Trent Univ. | en | https://www.ntu.ac.uk/__data/assets/pdf_file/0012/310314/Strategic-behaviour-and-risk-taking-in-football.pdf | 検索本文範囲 | d-09 |
+| 20 | redam94.github.io | en | https://redam94.github.io/pymc-challenges/examples/E16_visualising_uncertainty.html | 検索本文範囲 | d-10 |
+
+- 参照URL: 20件（browser.open本文読解4件、検索本文範囲16件）
+- 言語: en 20件（計1言語。学術原典が英語のため。ドイツ語検索も行い監督交代の独語記事を確認したが、原論文を優先して採用しなかった）
+- 取得失敗: browser.open 429が5件（PMC、SoccerAnalytics、SportsDataTutorials、piazr、OddsGrove）。いずれも検索本文範囲の実読で構成し、全文確認は未了として残す
+- 有料加入: 0件
+
+
+# サイト訪問 足跡シート（Batch7 担当A「競技規則・審判」10件分、2027-01-02）
+
+「読み切り」は対象ページを最後まで読んだ場合のみ済。検索結果のスニペットのみのページは出典に含めていない。
+
+| # | URL | ジャンル | 初回訪問日 | 読み切り | ノート化 |
+|---|---|---|---|---|---|
+| 1 | https://www.theifab.com/laws/latest/the-referee/ | 00-foundations | 2027-01-02 | 済（Law 5本文＋FAQ） | advantage-application-benefit-window.md／referee-authority-final-decision-limits.md／substitution-procedure-reentry-limits.md（負傷再入場） |
+| 2 | https://www.theifab.com/laws/latest/the-players/ | 00-foundations | 2027-01-02 | 済（Law 3本文＋FAQ冒頭） | substitution-procedure-reentry-limits.md |
+| 3 | https://www.theifab.com/laws/latest/the-goal-kick/ | 00-foundations | 2027-01-02 | 済（Law 16全文＋FAQ） | goal-kick-corner-ball-in-play-moment.md |
+| 4 | https://www.theifab.com/laws/latest/the-corner-kick/ | 00-foundations | 2027-01-02 | 済（Law 17全文＋FAQ） | goal-kick-corner-ball-in-play-moment.md |
+| 5 | https://www.theifab.com/laws/2025-26/the-duration-of-the-match/ | 00-foundations | 2027-01-02 | 済（Law 7全文＋FAQ。2025-26版ページ） | added-time-allowance-factors-minimum.md |
+| 6 | https://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-11---offside | 00-foundations | 2027-01-02 | 済（IFAB Laws of the Game 2026-27 Law 11掲載全文） | offside-involvement-interfering-play-opponent.md／offside-deliberate-play-reset-vs-deflection.md |
+| 7 | https://www.thefa.com/-/media/files/thefaportal/governance-docs/laws-of-the-game/2026-27/law-12---fouls-and-misconduct.ashx | 00-foundations | 2027-01-02 | 済（Laws of the Game 2026/27 Law 12全文） | handball-deliberate-unnaturally-bigger-test.md／dogso-spa-sanction-downgrade-conditions.md／indirect-free-kick-offence-categories.md |
+| 8 | http://www.thefa.com/-/media/files/thefaportal/governance-docs/laws-of-the-game/2026-27/law-13---free-kicks.ashx | 00-foundations | 2027-01-02 | 済（Laws of the Game 2026/27 Law 13全文） | indirect-free-kick-offence-categories.md |
+
+## 留保
+
+- IFAB公式サイトのLaw 11・Law 12ページは開こうとした際に429（リクエスト上限）で開けなかったため、同一リクエストの再試行はせず、The FAが掲載するIFAB Laws of the Game 2026-27の該当条文全文を実読して出典とした。未読のIFAB URLは参照に含めていない
+- Law 7は検索で確認できた2025-26版ページを実読した。算定要因・最低表示の条文はその版の範囲で記述している
+
+## 有料サービス台帳への追加
+
+- なし（有料の先にあった情報は無く、加入はしていない）
+
+
+# サイト訪問 足跡シート（Batch7 競技規則・審判 担当B VAR/テクノロジー10件分、2027-01-02）
+
+「読み切り」は対象記事単位。browser.openで実際に開いて読んだページのみを出典とした。検索スニペットのみのページは出典に含めていない。
+
+| # | URL | ジャンル | 初回訪問日 | 読み切り | ノート化 |
+|---|---|---|---|---|---|
+| 1 | https://theifab.com/laws/2025-26/video-assistant-referee-var-protocol/ | rules（VARプロトコル） | 2027-01-02 | 済（対象記事） | 01,02,04,05,06,07,08,10 |
+| 2 | https://inside.fifa.com/innovation/world-cup-2022/semi-automated-offside-technology | rules（SAOT） | 2027-01-02 | 済（対象記事） | 03 |
+| 3 | https://legal.fifa.com/innovation/news/what-is-football-video-support | rules（FVS） | 2027-01-02 | 済（対象記事） | 09 |
+| 4 | https://www.theifab.com/history/milestones/technology-in-football/ | rules（GLT/SAOT/FVS） | 2027-01-02 | 済（対象記事） | 01,04,09 |
+| 5 | https://www.uefa.com/running-competitions/refereeing/clear-line/attacking-offence/ | rules（APP） | 2027-01-02 | 済（対象記事） | 06 |
+| 6 | https://www.premierleague.com/en/news/4373884 | rules（PL/PGMO運用） | 2027-01-02 | 済（対象記事） | 03,07,08,10 |
+| 7 | https://www.meinfussball.de/schiris/regel-ecke/video-assistenten-faq | rules（DFB VAR FAQ） | 2027-01-02 | 済（対象記事） | 02,03,05,07,08 |
+| 8 | https://theifab.com/laws/latest/the-other-match-officials/ | rules（Law 6） | 2027-01-02 | 済（対象記事） | 10 |
+
+## 有料サービス台帳への追加
+
+- なし（加入していない）
+
+
+# visit-log — Batch7 rules/c-refereeing（担当C）
+
+取得日は全件 2027-01-02。browser.search 10回、browser.open 成功10件（原典実読のみを出典化）。スニペットのみの出典は0件。
+
+| # | ノート | 実読した原典 | URL |
+|---|---|---|---|
+| 1 | assistant-referee-delayed-offside-flag.md | IFAB VAR protocol | https://www.theifab.com/laws/latest/video-assistant-referee-var-protocol/ |
+| 2 | fourth-official-technical-area-duties.md | IFAB Law 6 | https://theifab.com/laws/latest/the-other-match-officials/ |
+| 3 | referee-fitness-test-standards.md | FIFA Fitness Tests for Match Officials (Dec 2024) PDF | https://digitalhub.fifa.com/m/4b958c43c4b415a1/original/Fitness-tests-for-Match-Officials_EN.pdf |
+| 4 | referee-observer-assessor-evaluation.md | UEFA Referee observers | https://www.uefa.com/news-media/news/025a-0f8e74e0ec78-728b1a2d536a-1000--referee-observers-giving-back-to-refereeing/ |
+| 5 | captain-only-referee-communication.md | IFAB Only the captain guidelines (Jul 2024) PDF | https://digitalhub.fifa.com/m/5d64c37a35abd4fe/original/Only-the-captain-can-approach-the-referee-Guidelines-for-competitions.pdf |
+| 6 | goalkeeper-eight-second-time-wasting.md | IFAB news + IFAB Law 12 | https://theifab.com/news/the-ifab-tackles-goalkeeper-time-wasting/ / https://www.theifab.com/laws/latest/fouls-and-misconduct/ |
+| 7 | concussion-substitution-protocol.md | IFAB concussion substitutions protocol | https://www.theifab.com/laws/latest/additional-permanent-concussion-substitutions-protocol/ |
+| 8 | cooling-drinks-break-operation.md | FIFPRO Eleven tips (FIFA指針は同記事内引用として明記) | https://www.fifpro.org/en/articles/2023/08/eleven-tips-for-dealing-with-hot-conditions-in-professional-football |
+| 9 | match-suspension-abandonment-judgement.md | IFAB Law 5 | https://www.theifab.com/laws/latest/the-referee/ |
+| 10 | dissent-and-bench-discipline.md | IFAB Law 12 + Law 5 | https://www.theifab.com/laws/latest/fouls-and-misconduct/ / https://www.theifab.com/laws/latest/the-referee/ |
+
+## 備考
+
+- Law 12後半（チーム役員の詳細列挙）の追加読み込みは browser.open が429で失敗し、再試行しなかった。そのためベンチ懲戒は実読できた Law 5 のチーム役員規定と Law 12 前半の異議・警告・退場規定の範囲で書いた。
+- 検索結果スニペットで見えたが開いていないページ（各国協会ガイド、解説サイト等）は出典に使っていない。
+
+
+# Batch7 a-scouting visit-log（取得日 2027-01-02）
+
+## 実読した原典（browser.open で本文確認済み、10サイト／10ドメイン）
+
+| # | ノート | サイト | 言語 | URL |
+|---|---|---|---|---|
+| 01 | ライブ評価シート設計 | Scouty | es | https://scouty.football/es/informe-de-scouting |
+| 02 | 映像サンプル選定 | ScoutCore | en | https://scoutcore.net/blog/video-analysis-football-scouting-guide |
+| 03 | 地域分担 | Training Ground Guru | en | https://trainingground.guru/lee-dykes-the-seven-stages-of-brentfords-recruitment/ |
+| 04 | ポジションプロファイル | NEMO Kennislink | nl | https://www.nemokennislink.nl/publicaties/hoe-scouten-profclubs-voetballers/ |
+| 05 | 背景調査 | AFCAS | en | https://afcas.education/articles/football-scouting-the-importance-of-background-checking-players |
+| 06 | トライアル設計 | Locksley Eleven | en | https://www.locksley11.com/blog/the-trial-that-was-never-really-a-trial-understanding-how-clubs-evaluate-candidates |
+| 07 | レポート言語統一 | SquadOffice | es | https://www.squadoffice.com/guias/plantilla-informe-de-scouting/ |
+| 08 | 年齢曲線・再販価値 | Frontiers in Psychology | en | https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.00076/full |
+| 09 | 失敗移籍の事後検証 | TransferRoom | en | https://blog.transferroom.com/top-seven-reasons-why-transfers-fail-for-a-player |
+| 10 | シャドースクワッド | ScoutBucket | en | https://scoutbucket.com/blog/shadow-team-football |
+
+言語内訳：en 7、es 2、nl 1。
+
+## 検索のみで本文未読のため不使用（スニペット執筆禁止のため根拠にしていない）
+
+- ratiofootball.fr（fr、スカウトの仕組み）、jcdonzdorf.de（de）、match11.it（it）、analyisport.com（en、ポジション別スカウト）：browser.open が429（レート制限）で失敗。再試行は行っていない。仏・独・伊の母国語原典は今回未収録であり、次回バッチでの補完候補。
+
+## 有料サービス台帳（記録のみ、加入なし）
+
+- ScoutCore（有料プランあり）、Wyscout／InStat／Hudl（映像プラットフォーム、02の出典内で言及）：いずれも加入・購入なし。台帳記録のみ。
+
+## 重複確認
+
+- knowledge-pack/knowledge-pack-2027-01-02/existing-paths.txt（1977行）および batch1-6＋pilot-10 の既存ノート名と照合。
+- 近接既存との主題分離：batch4 recruitment-data-shortlist-funnel（漏斗全体）に対し本バッチは各工程の実務設計。batch5 youth scout系3件（観察文脈・若年映像・評価者間信頼性）に対し本バッチはトップチーム補強の実務。データ→映像→ライブの順序そのものは主題にしていない。
+
+
+# visit-log batch7 operations b-squad
+取得日: 2027-01-02
+- 重複確認: knowledge-pack/knowledge-pack-2027-01-02/existing-paths.txt（1,977行）を squad|salary|wage|contract|transfer|loan|scout|recruit 等で grep し、batch1-6 + pilot-10 のファイル名一覧を確認。近接既存は batch2/youth-b（ローカリー・トレインド、FIFAローン上限等の制度系）、batch5/youth/27-loan-minutes-guarantee-design（送り出す側の出場保証）、batch6/women/b-league/07-womens-transfer-market-specificity（女子市場）で、本10件は編成・スカッド構築の判断として主題を分け、各ノート関連欄に明記。重複0件。
+- browser.search: 13クエリ（CIES年齢構成／ポジション別深さ／給与構造／契約残年数／Kaderplanung独語／UEFAスカッドコスト／ローン買取条項／フリー移籍・ボスマン／売却タイミング／SD継続性／昇格降格・パラシュート／FIFA登録期間／Abstieg条項独語）。
+- browser.open 実読成功 11件:
+  - football-observatory.com CIES Monthly Report 63（01・04）
+  - aguabata.com Squad Rotation（02）
+  - uefa.com Financial Sustainability explainer（03）
+  - footballfares.com Wage Bill（03補助）
+  - calciomap.it Football contracts and clauses（04）
+  - digitalhub.fifa.com Registration Periods explanatory notes PDF（05）
+  - transfermatch.org Loan Agreements（06）
+  - retainedlist.com Bosman Rule（07）
+  - coach-os.com Brighton and Brentford（08）
+  - redfab.substack.com Sporting Director（09）
+  - sportsorca.com Parachute Payments（10）
+- 検索結果のみで未実読のページは参照に使っていない。転載なし・要約のみ。fm27言及なし。有料加入なし。
+
+
+# visit-log（Batch7 operations/c-operations、取得日 2027-01-02）
+
+browser.searchで候補を集め、browser.openで実読した原典のみをノートの根拠とした。検索結果のスニペットだけの情報は引用していない。
+
+## 実読した原典（11点、10ノートで使用）
+
+1. DFB「Kompetenzprofil eines sportlichen Leiters im Profifußball」（ドイツ語）— https://assets.dfb.de/uploads/000/232/047/original_Kompetenzprofil_sportlicher_Leiter.pdf?1606486224%22 → 01
+2. UEFA「The CFCB decides on multi-club ownership cases for the 2024/25 UEFA club competitions」（英語）— https://www.uefa.com/news-media/news/028f-1b4ba6fcea09-078845f25cbf-1000--the-cfcb-decides-on-multi-club-ownership-cases-for-the-2024/ → 02
+3. UEFA「Explainer: UEFA's new Financial Sustainability regulations」（英語）— https://www.uefa.com/news-media/news/0274-14da0ce4535d-fa5b130ae9b6-1000/ → 03
+4. DFL「Anhang IX zur Lizenzierungsordnung」（2025-12-05版、ドイツ語）— https://media.dfl.de/sites/2/2025/12/Anhang-IX-zur-LO-2025-12-05-Stand-1.pdf → 04
+5. 連邦カルテル庁「50+1-Verfahren des Bundeskartellamtes」Q&A（ドイツ語）— https://www.bundeskartellamt.de/SharedDocs/Publikation/DE/Pressemitteilungen/50plus1_FAQ.pdf?__blob=publicationFile& → 05
+6. レアル・マドリード「Discurso íntegro de Florentino Pérez en la Asamblea General Ordinaria 2026」（スペイン語）— https://assets.realmadrid.com/is/content/realmadrid/Discurso%20Integro%20Florentino%20Perez%20Asamblea%20General%202026pdf → 05
+7. DFL「Wirtschaftsreport 24/25: Wirtschaftliche Kennzahlen Lizenzfußball」（ドイツ語）— https://report.dfl.de/2425/de/_assets/downloads/key-licensed-football-dfl-er25.pdf → 06
+8. トッテナム・ホットスパー「Financial results year ended 30 June 2025」（英語）— https://www.tottenhamhotspur.com/news/1018039/financial-results-year-ended-30-june-2025 → 07、10
+9. VEB「Ajax ziet herstel, maar onrust blijft」（オランダ語）— https://www.veb.net/artikel/10085/ajax-ziet-herstel-maar-onrust-blijft → 08
+10. リヴァプールFC「Behind the Badge: The physicist who leads Liverpool's data department」（英語）— https://legacy.liverpoolfc.com/news/behind-the-badge/398645-ian-graham-liverpool-fc-behind-the-badge → 09
+
+## 検索したが実読できなかったもの
+
+- Premier League PSR公式声明、トッテナムの非試合日イベント許認可（30試合）、EFLのダービー・カウンティ決定、UEFAの2025年マルチクラブ所有決定（クリスタル・パレス／リヨン）は、browser.openが429（レート制限）で失敗したため本文を実読できず、ノートには使っていない。再試行はしていない。
+- そのためPSR単体・降格時のパラシュートペイメント・管理下（administration）の勝点剥奪は今回の10件に含まれていない。危機管理（10）は実読済みのトッテナム決算から収入急落と固定費の観点で構成した。
+
+## 重複回避の確認
+
+- knowledge-pack/knowledge-pack-2027-01-02/existing-paths.txt を確認し、sporting director／multi-club／financial fair play／50+1／licensing等の既存ノート名と重ならないテーマ・ファイル名にした（既存のlicensing系は各国アカデミー／クラブ・ライセンスの概論で、本件04はDFL流動性判定に限定）。
+- batch1〜6・pilot-10の既存ノート名を確認し、運営・ガバナンス系の重複がないことを確認した（batch4 analysis-cの補強漏斗とは別に、09は組織配置に限定）。
+

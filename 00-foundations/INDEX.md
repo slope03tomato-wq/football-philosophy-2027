@@ -1825,3 +1825,33 @@
 | [training-buildup-options-mexico-u15-fifa.md](training-buildup-options-mexico-u15-fifa.md) | 動きの選択肢を先に渡す | 4-3-3のパスシークエンスで複数の動きのバリエーションを選択肢として渡し、圧力下で試してから11対11へ進む。構築の鍵は8番と10番に置く（FIFA Training Centre、2026-12-18動画サイト調査・第3ラウンド） | 1 |
 | [zimbabwe-licence-expires-unless-refreshed.md](zimbabwe-licence-expires-unless-refreshed.md) | ライセンスは発行の年の3年後まで、更新はリフレッシャー講習が条件 | CAF条約第32条の3年有効＋リフレッシャー修了で3年更新、講習が開かれなければ一斉失効になる（英語資料、16巡目087） |
 | [chile-renewal-twenty-hours.md](chile-renewal-twenty-hours.md) | CONMEBOLライセンスの更新は20時間の更新課程と手数料で決まる | 条約第37条の3暦年（3年目の12月31日まで）＋更新課程20時間＋級別手数料をANFPの公式手続き案内で確認（スペイン語資料、16巡目094） |
+| [added-time-allowance-factors-minimum.md](added-time-allowance-factors-minimum.md) | 追加時間は失われた時間の補填で、表示は最低時間 | 1 |
+| [advantage-application-benefit-window.md](advantage-application-benefit-window.md) | アドバンテージは「数秒以内の利益」で判定し、不発なら元の反則へ戻る | 1 |
+| [dogso-spa-sanction-downgrade-conditions.md](dogso-spa-sanction-downgrade-conditions.md) | DOGSO・SPAの格下げは「PKで機会が回復するか」とボールを狙ったかで決まる | 1 |
+| [goal-kick-corner-ball-in-play-moment.md](goal-kick-corner-ball-in-play-moment.md) | ゴールキックもコーナーも「蹴って明らかに動いた時点」でインプレー | 1 |
+| [handball-deliberate-unnaturally-bigger-test.md](handball-deliberate-unnaturally-bigger-test.md) | ハンドは接触でなく「故意」と「不自然な拡大」で判定する | 1 |
+| [indirect-free-kick-offence-categories.md](indirect-free-kick-offence-categories.md) | 間接フリーキックは接触のない反則・言葉の反則・GK制限違反に集まる | 1 |
+| [offside-deliberate-play-reset-vs-deflection.md](offside-deliberate-play-reset-vs-deflection.md) | 相手のdeliberate playはオフサイドを解くが、セーブと逸れは解かない | 1 |
+| [offside-involvement-interfering-play-opponent.md](offside-involvement-interfering-play-opponent.md) | オフサイドは位置でなく「関与」で反則になる | 1 |
+| [referee-authority-final-decision-limits.md](referee-authority-final-decision-limits.md) | 主審の決定は最終だが、再開後は原則変更できない | 1 |
+| [substitution-procedure-reentry-limits.md](substitution-procedure-reentry-limits.md) | 交代は入場で完了し、退いた選手は原則戻れない | 1 |
+| [01-var-four-categories-clear-and-obvious.md](01-var-four-categories-clear-and-obvious.md) | VAR介入は4カテゴリとclear and obviousの二重の門 | 1 |
+| [02-on-field-review-monitor-var-only.md](02-on-field-review-monitor-var-only.md) | オンフィールドレビューは主観判定、VARのみ確認は事実判定 | 1 |
+| [03-semi-automated-offside-saot-mechanism.md](03-semi-automated-offside-saot-mechanism.md) | 半自動オフサイドは位置を測り、反則かは審判が決める | 1 |
+| [04-goal-line-technology-one-second-signal.md](04-goal-line-technology-one-second-signal.md) | ゴールラインテクノロジーは1秒以内に審判だけへ知らせる | 1 |
+| [05-var-check-play-continues-delayed-decision.md](05-var-check-play-continues-delayed-decision.md) | VARチェック中もプレーは続き、止めるのは中立な局面 | 1 |
+| [06-attacking-phase-of-play-app-scope.md](06-attacking-phase-of-play-app-scope.md) | APP遡及は得点・PK・退場へ直接つながる攻撃局面まで | 1 |
+| [07-subjective-vs-factual-var-decisions.md](07-subjective-vs-factual-var-decisions.md) | 主観判定は主審の目、事実判定はVARの情報で分担する | 1 |
+| [08-var-stadium-announcement-screen-audio.md](08-var-stadium-announcement-screen-audio.md) | VAR説明は場内アナウンスと画面表示、音声公開は事後が中心 | 1 |
+| [09-football-video-support-fvs-low-cost.md](09-football-video-support-fvs-low-cost.md) | 低コストVAR（FVS）は監督の要求で主審がモニターを見る | 1 |
+| [10-referee-positioning-delayed-flag-whistle.md](10-referee-positioning-delayed-flag-whistle.md) | VAR時代の笛と旗は決定的局面でだけ遅らせる | 1 |
+| [assistant-referee-delayed-offside-flag.md](assistant-referee-delayed-offside-flag.md) | 副審のオフサイド判定とフラッグ遅延は「明白な攻撃」だけ | 1 |
+| [captain-only-referee-communication.md](captain-only-referee-communication.md) | キャプテンのみが審判に近づける制度は通常の会話を禁じない | 1 |
+| [concussion-substitution-protocol.md](concussion-substitution-protocol.md) | 脳震盪交代は通常交代枠の外で恒久的に下げる | 1 |
+| [cooling-drinks-break-operation.md](cooling-drinks-break-operation.md) | クーリングブレイクはWBGT閾値で決め、FIFAとFIFPROで線が違う | 1 |
+| [dissent-and-bench-discipline.md](dissent-and-bench-discipline.md) | 異議とベンチ懲戒は警告から退場まで段階で裁く | 1 |
+| [fourth-official-technical-area-duties.md](fourth-official-technical-area-duties.md) | 第4審判はベンチと交代とアディショナルタイム表示の橋渡し | 1 |
+| [goalkeeper-eight-second-time-wasting.md](goalkeeper-eight-second-time-wasting.md) | GKの時間浪費は8秒ルールでコーナーキックになる | 1 |
+| [match-suspension-abandonment-judgement.md](match-suspension-abandonment-judgement.md) | 試合の中断・放棄は主審が安全と外部干渉で決める | 1 |
+| [referee-fitness-test-standards.md](referee-fitness-test-standards.md) | 審判フィットネステストは反復スプリントとインターバルの二本立て | 1 |
+| [referee-observer-assessor-evaluation.md](referee-observer-assessor-evaluation.md) | 審判オブザーバーは採点者であると同時にコーチである | 1 |
