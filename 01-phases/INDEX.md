@@ -206,3 +206,10 @@
 | [05-cross-second-six-yard-box.md](05-cross-second-six-yard-box.md) | クロス得点はセカンド・シックスヤードに集まる | 1 |
 | [06-direct-pressure-forced-turnovers.md](06-direct-pressure-forced-turnovers.md) | プレス量より直接圧力と強制ターンオーバー | 1 |
 | [10-gk-buildup-offer-selectivity.md](10-gk-buildup-offer-selectivity.md) | GKの受けオファーは減り、質と短い配球が増えた | 1 |
+| [01-halftime-talk-sequence-sandwich.md](01-halftime-talk-sequence-sandwich.md) | ハーフタイムは回復→スタッフ合意→代替案→前向きな締めの順で | 1 |
+| [02-substitution-windows-two-counters.md](02-substitution-windows-two-counters.md) | 交代は「人数」と「機会」の2つのカウンターで管理する | 1 |
+| [04-booked-player-early-substitution-tradeoff.md](04-booked-player-early-substitution-tradeoff.md) | 警告を受けた選手の早期交代は「一律」ではなく文脈で決める | 1 |
+| [07-goalkeeper-injury-stoppage-not-free-timeout.md](07-goalkeeper-injury-stoppage-not-free-timeout.md) | GKの治療中断は「無料のタイムアウト」ではない（IFAB試行） | 1 |
+| [08-substitute-role-observation-first-action.md](08-substitute-role-observation-first-action.md) | 交代選手には「役割・観察課題・最初の行動」を渡して入れる | 1 |
+| [09-match-plan-scenario-cards-plan-b-c.md](09-match-plan-scenario-cards-plan-b-c.md) | スコア別の分岐は試合前に「誰が入り何が変わるか」まで決めておく | 1 |
+| [10-second-half-opening-adjustment-check.md](10-second-half-opening-adjustment-check.md) | 後半の入りで「調整が効いているか」を配置の変化で検証する | 1 |

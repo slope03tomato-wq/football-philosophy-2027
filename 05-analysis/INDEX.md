@@ -112,5 +112,16 @@
 | [08-age-curve-and-resale-value.md](08-age-curve-and-resale-value.md) | 年齢曲線はポジション別に読み、再販価値の山と競技ピークを分ける | 1 |
 | [09-failed-transfer-post-mortem-audit.md](09-failed-transfer-post-mortem-audit.md) | 失敗移籍の事後検証は7つの失敗要因に分類してから学ぶ | 1 |
 | [10-shadow-squad-succession-board-freshness.md](10-shadow-squad-succession-board-freshness.md) | シャドースクワッドは順位・段階・最終観察日が揃って初めて使える | 1 |
+| [01-ball-leather-to-thermal-bonding-sensor.md](01-ball-leather-to-thermal-bonding-sensor.md) | ボールの系譜――革と紐から熱接着とセンサーへ | 1 |
+| [02-boots-screw-in-studs-to-synthetic.md](02-boots-screw-in-studs-to-synthetic.md) | スパイクの系譜――釘と重い革靴から交換式スタッドと合成素材へ | 1 |
+| [03-kit-wool-cotton-to-polyester.md](03-kit-wool-cotton-to-polyester.md) | ユニフォーム素材の系譜――毛・綿からポリエステルと再生繊維へ | 1 |
+| [04-pitch-hybrid-grassmaster-lineage.md](04-pitch-hybrid-grassmaster-lineage.md) | ピッチの系譜――天然芝の限界からハイブリッド芝の標準化へ | 1 |
+| [05-reep-notation-to-event-data.md](05-reep-notation-to-event-data.md) | 記譜分析の系譜――Charles Reepの速記からイベントデータへ | 1 |
+| [06-video-analysis-prozone-lineage.md](06-video-analysis-prozone-lineage.md) | 映像分析の系譜――放送映像の限界から全ピッチ・パノラマとリアルタイムへ | 1 |
+| [07-epts-gps-wearable-lineage.md](07-epts-gps-wearable-lineage.md) | EPTS・GPS導入の系譜――試合中禁止から2015年解禁と標準化へ | 1 |
+| [08-milanlab-sports-science-lineage.md](08-milanlab-sports-science-lineage.md) | スポーツ科学部門の系譜――MilanLab（2002年）から常設部門へ | 1 |
+| [09-stadium-leitch-to-all-seater.md](09-stadium-leitch-to-all-seater.md) | スタジアム設計の系譜――Leitchの2層スタンドから全席指定と安全基準へ | 1 |
+| [10-nutrition-wenger-lineage.md](10-nutrition-wenger-lineage.md) | 栄養学導入の系譜――飲酒文化からWengerの食事改革と専属シェフへ | 1 |
+| [03-five-substitutions-use-more-home-evidence.md](03-five-substitutions-use-more-home-evidence.md) | 5人交代は「使わない」こと自体が不利になりうる（ブンデスリーガ研究） | 1 |
 | ppda.md（予定） | PPDA。相手のパス何本に対して守備アクションが起きたかでプレスの強度を表す指標 | 1 |
 | field-tilt.md（予定） | フィールドティルト。ファイナルサードでのボール支配の偏り | 1 |

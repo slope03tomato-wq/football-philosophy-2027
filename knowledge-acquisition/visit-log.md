@@ -2427,3 +2427,306 @@ browser.searchで候補を集め、browser.openで本文を実読した原典の
 ## 検索のみで不使用
 - golazobrago.com の11v11セッション、assman.ai のセットプレーガイド等は検索結果のみ確認し、原典として採用しなかった（検索抜粋のみで書かないため）。
 
+## 2027-01-02 バッチ10（もふもふ作成・統括検収）
+
+
+※歴史50＋不足補完40＋心理栄養医学10＝100本を全て収納。二次資料・要旨範囲の使用は各ノートに明記、未読原典は不使用。
+
+
+# Batch10「歴史・系譜」統合visit-log
+
+各分担のvisit-logを正とする（原典URL・実読範囲・429差し替え記録はそちらに記載）。
+
+- [a-tactics-systems/visit-log.md](a-tactics-systems/visit-log.md)（原典11件実読）
+- [b-coaches-schools/visit-log.md](b-coaches-schools/visit-log.md)（429で5件差し替え）
+- [c-rules-institutions/visit-log.md](c-rules-institutions/visit-log.md)（原典12件実読、429・有料壁なし）
+- [d-countries-tournaments/visit-log.md](d-countries-tournaments/visit-log.md)（新規サイト8、429なし）
+- [e-technology-analysis/visit-log.md](e-technology-analysis/visit-log.md)（原典11件実読、429で5件差し替え）
+
+有料加入0件、台帳追加0件。取得日は全件2027-01-02。
+
+
+# visit-log — Batch10 psychology-nutrition-medical（取得日2027-01-02）
+
+## 実読した原典（browser.openで本文・抄録を読んだもののみ根拠に使用）
+
+| # | URL | 言語 | 実読範囲 | 使用ノート |
+|---|---|---|---|---|
+| 1 | https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2026.1740420/full | en | 抄録・序論・睡眠測定節＋昼寝節（findで該当行確認） | 01 |
+| 2 | https://as.com/futbol/primera/el-ko-animico-de-las-lesiones-la-incertidumbre-me-iba-consumiendo-f202610-n/ | es | 全文（100行） | 02 |
+| 3 | https://pmc.ncbi.nlm.nih.gov/articles/PMC11569572/ | en | 抄録・序論・方法・尺度表（221行） | 03 |
+| 4 | https://pmc.ncbi.nlm.nih.gov/articles/PMC9338335/ | en | 要旨・抄録・序論・方法（189行） | 04 |
+| 5 | https://pmc.ncbi.nlm.nih.gov/articles/PMC13479675 | en | 抄録・序論冒頭（378行） | 05 |
+| 6 | https://www.tandfonline.com/doi/full/10.1080/24733938.2022.2146178 | en | 抄録・序論・方法冒頭（132行） | 06 |
+| 7 | https://pmc.ncbi.nlm.nih.gov/articles/PMC10195418/ | en | 抄録・序論・方法（224行） | 07 |
+| 8 | https://medlineplus.gov/ency/article/002433.htm | en | 全文（137行） | 08 |
+| 9 | https://www.fifpro.org/en/articles/2025/03/football-and-ramadan-three-core-considerations-for-players | en | 全文（68行） | 09 |
+| 10 | https://health.ny.gov/diseases/communicable/athletic_skin_infections/hand_washing.htm | en | 全文（137行） | 10 |
+
+## 429で不使用・別原典へ差し替え（検索抜粋のみでは書いていない）
+
+- 並列browser.open時に429（upstream rate limit）が発生し、消化器予防のPMC論文、ラマダンのPubMed抄録、CDCのMRSAページ、香港スポーツ研究所の食品衛生ページの各初回試行は開けず不使用。
+- 差し替え先: 08はMedlinePlus（公的医療情報）、09はFIFPRO医療部門記事、10はNY州保健局の公的衛生資料。いずれもbrowser.openで全文実読した。
+- 有料加入は行っていない。
+
+## 言語内訳（参照URL延べ）
+
+- 英語 en: 9件（01,03,04,05,06,07,08,09,10）
+- スペイン語 es: 1件（02）
+- 参照URL実数: 10件
+
+
+# Batch10「不足補完」visit-log 統合（2027-01-02）
+
+各班の詳細は以下を参照。全班とも原典実読分のみ使用、429等で開けなかった原典は不使用として記録。
+
+- a-match-management/visit-log.md
+- b-environment/visit-log.md
+- c-coaching/visit-log.md
+- d-setpiece-gk/visit-log.md
+
+
+# visit-log Batch10 歴史・系譜 分担A（戦術システム系譜）
+
+取得日はすべて 2027-01-02。browser.open で実際に開いて読んだ原典のみを執筆根拠とした。検索抜粋のみでの執筆はしていない。
+
+## 読了した原典（11件）
+
+| # | 国／言語 | 原典 | URL | 用途ノート |
+|---|---|---|---|---|
+| 1 | イタリア／イタリア語 | Wikipedia「Metodo (calcio)」 | https://it.wikipedia.org/wiki/Metodo_(calcio) | 07 |
+| 2 | イングランド／英語 | Guide to Football「The W-M formation」 | https://guidetofootball.pages.dev/history/the-w-m-formation/ | 01 |
+| 3 | イングランド／英語 | WingPlay「Brazil in the 1958 World Cup」 | https://wingplay.co.uk/brazil-in-the-1958-world-cup-jogo-bonito-and-the-international-debut-of-the-4-2-4 | 02 |
+| 4 | スペイン／スペイン語 | Touchline Notes「¿Qué es un falso 9 en el fútbol?」 | https://touchlinenotes.com/es/notes/falso-nueve/ | 03 |
+| 5 | イタリア／イタリア語 | Wikipedia「Catenaccio (calcio)」 | https://it.wikipedia.org/wiki/Catenaccio_(calcio) | 04 |
+| 6 | イタリア／イタリア語 | Ask Diego「Il pressing del Milan di Sacchi (1987)」 | https://ask-diego.com/it/storia-del-calcio/1987/il-pressing-del-milan-di-sacchi/ | 05, 08 |
+| 7 | オランダ／オランダ語 | Geschiedenisinfo「Eredivisie geschiedenis」 | https://www.geschiedenisinfo.nl/eredivisie-geschiedenis/ | 06 |
+| 8 | ウクライナ／英語 | UEFA.com「In profile: Valeriy Lobanovskiy」 | https://www.uefa.com/uefachampionsleague/news/0253-0d81cad2bd33-25a62e3a110f-1000--in-profile-valeriy-lobanovskiy/ | 08 |
+| 9 | スペイン／スペイン語 | De la Firma al Campo「El lateral que se cierra」 | https://www.calciotattico.com/es/analisis-tactico/lateral-que-entra-3-2-5/ | 09 |
+| 10 | イングランド／英語 | IFAB「Goalkeepers」 | https://www.theifab.com/history/milestones/goalkeepers/ | 10 |
+| 11 | スペイン／スペイン語 | Ask Diego「El Dream Team de Cruyff (1988)」 | https://ask-diego.com/es/historia-del-futbol/1988/el-dream-team-de-cruyff/ | 06 |
+
+## 429による差し替え記録
+
+並行オープン時に browser.open が 429（upstream rate limit）を返したため、規則に従い別原典へ差し替えた。差し替え前原典は執筆根拠に使っていない。
+
+| 差し替え前（429・未読） | 差し替え後（読了） | 影響 |
+|---|---|---|
+| Channel 4「FA at 150」（WM） | Guide to Football「The W-M formation」 | ノート01 |
+| Giro do Esporte「4-2-4 do Brasil em 1958」（ポルトガル語） | WingPlay（英語） | ノート02。母国語（葡）原典を使えなかった留保あり |
+| Olé「Messi de falso 9」（スペイン語） | Touchline Notes（スペイン語） | ノート03 |
+| UEFA「The greatest teams: Inter 1962–67」 | Wikipedia伊語「Catenaccio (calcio)」 | ノート04。母国語（伊）原典へ差し替え |
+| Ask Diego伊語版サッキ（初回429） | 同記事を後刻単独オープンで読了 | ノート05（差し替えではなく再試行で読了） |
+| IFAB「Back-pass Law」 | IFAB「Goalkeepers」（同機関の別ページ） | ノート10 |
+| Coaches' Voice「Laterales invertidos」 | De la Firma al Campo（スペイン語） | ノート09。クライフ期の先駆記述は未読のためノートに含めていない |
+
+## 有料サービス
+
+- 加入した有料サービスなし。ペイウォールに当たった原典なし（台帳記録のみの対象なし）。
+
+
+# visit-log（Batch10 歴史・系譜 分担B 指導者・学派系譜）
+
+取得日は全件2027-01-02。browser.searchで候補を出し、browser.openで原典本文を実読した分のみ執筆した。検索抜粋のみでの執筆なし。有料加入なし（台帳追加0件）。
+
+重複回避: batch1-9＋pilot-10のファイル一覧とknowledge-pack/existing-paths.txt（1,977行）をgrep確認した。近接既存は、00-foundations/spain-la-masia.md、00-foundations/principles-collective-intelligence-sacchi-gourcuff.md、00-foundations/netherlands-ajax-tips.md、02-principles/defending/gegenpressing.md、batch1のインバーテッドSB局面ノート。本分担は各々別角度（制度でなく3-4-3菱形、集団知でなく25m距離、TIPSでなく年代間連続性、原則でなく指導者系譜・組織化、現代局面でなく呼称と形の系譜）として差別化し、各ノートの関連ノートに明記した。
+
+429と差し替え記録: 当初5件を並行openした際に429（リクエスト上限）が発生した。対象はCoaches' Voiceスペイン語版インバーテッドSB、La Naciónビエルサ／グアルディオラ比較、coach-osスペイン語版レッドブル、coach-osオランダ語版アヤックス、kristi.com.uaウクライナ語版ロバノフスキー。指示通り再取得せず別原典へ差し替えた（下表6〜10）。差し替え先もbrowser.openで本文を実読した。差し替えにより、レッドブル／アヤックス／ロバノフスキーは母国語原典から英語原典になった。
+
+母国語原典の内訳: 英語2（チャップマン＝母国語、ミケルス＝国際機関英語）、イタリア語1（エレーラ）、スペイン語4（サッキ主題はイタリアだがスペイン語指導者教育媒体、クライフ／グアルディオラ／ビエルサはスペイン語圏原典）、英語差し替え3（ラングニック／アヤックス／ロバノフスキー）。
+
+| # | サイト（出典） | URL | 読んだ範囲 | 得たノート |
+|---|---|---|---|---|
+| 1 | Arsenal公式（英語） | https://www.arsenal.com/feature/why-a-7-0-loss-at-newcastle-led-to-our-golden-era-ajy5Q5Z8Lbbg | 全文44行（1925年改正、0-7、バカン提案、バトラー、WM完成） | 01-chapman |
+| 2 | Ask Diego（イタリア語） | https://ask-diego.com/it/storia-del-calcio/1947/il-catenaccio/ | 全文39行（ラッパンの起源、1964/65決勝、ゾーナ・ミスタ、1982年） | 02-herrera |
+| 3 | FIFA公式（英語） | https://inside.fifa.com/news/the-watchmaker-behind-the-clockwork-oranje | 全文94行（アヤックス、1974年、1988年、戦術節） | 03-michels |
+| 4 | Coaches' Voice（スペイン語） | https://es.coachesvoice.com/maestros-de-la-tactica-arrigo-sacchi/ | 全文158行（25m、ゾーン、攻撃／守備局面、イタリア代表、後継影響） | 04-sacchi |
+| 5 | Antonio Gandía（スペイン語） | https://antoniogandia.es/el-legado-de-cruyff/ | 165行まで（3-4-3、菱形、育成統一、方法論、五原則） | 05-cruyff |
+| 6 | 360Player（スペイン語）※429差し替え | https://www.360player.com/es/blog-posts/what-are-inverted-fullbacks-tactical-breakdown | 全文113行（呼称起源、2-3-2-3、優位と弱点、指導者事例） | 06-guardiola |
+| 7 | T13（スペイン語）※429差し替え | https://www.t13.cl/noticia/deportes13/futbol-internacional/por-que-el-loco-marcelo-bielsa-es-el-entrenador-mas-influyente-del-futbol-actual | 全文222行（弟子、映像準備、強度、チリ／ビルバオ） | 07-bielsa |
+| 8 | The Bench View Soccer（英語）※429差し替え | https://thebenchviewsoccer.com/guides/gegenpressing | 287行まで（起源、二枝、8秒／10秒、試合例）。後半の将来年次記述は不採用 | 08-rangnick-klopp |
+| 9 | Douwen（英語）※429差し替え | https://www.douwen.me/archives/941/ | 156行まで（KNVB土壌、全年代4-3-3、TIPS概要、卒業生、2019世代） | 09-ajax |
+| 10 | Pioneers of Human Performance（英語）※429差し替え | https://pioneersofhumanperformance.com/valeriy-lobanovskyi/ | 全文352行（9区域、誤り率、短時間練習、戦績、証拠の留保） | 10-lobanovskyi |
+
+
+# visit-log（Batch10 分担C：規則・制度系譜）
+
+取得日は全件 2027-01-02。原典は全て browser.open で実際に開いて読んだもののみを執筆根拠とした。検索抜粋のみでの執筆なし。429・アクセス拒否なし。有料加入なし。
+
+| # | 原典 | 国・言語 | URL | 用途ノート | 結果 |
+|---|---|---|---|---|---|
+| 1 | IFAB「Origins of the modern game」 | 国際／英語 | https://www.theifab.com/history/milestones/origins-of-the-modern-game/ | 01 | 開いて読了 |
+| 2 | IFAB「Penalty kick」 | 国際／英語 | https://theifab.com/history/milestones/penalty-kick/ | 02 | 開いて読了 |
+| 3 | IFAB「Red and yellow cards」 | 国際／英語 | https://www.theifab.com/history/milestones/red-and-yellow-cards/ | 03 | 開いて読了 |
+| 4 | FIFA「World Cup substitutions」 | 国際／英語 | https://www.fifa.com/en/tournaments/mens/worldcup/articles/substitutions-substitutes-rule-changes-history | 04, 10 | 開いて読了 |
+| 5 | IFAB「Substitutions in football」 | 国際／英語 | https://www.theifab.com/history/milestones/substitutions-in-football/ | 04, 10 | 開いて読了 |
+| 6 | IFAB「Back-pass Law」 | 国際／英語 | https://www.theifab.com/history/milestones/back-pass-law/ | 05 | 開いて読了 |
+| 7 | EUR-Lex 判決文 Case C-415/93（Bosman） | ベルギー付託／英語 | http://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:61993CJ0415 | 06 | 開いて読了（要旨・キーワード部中心） |
+| 8 | UEFA「Abolition of the away goals rule」2021-06-24 | 国際／英語 | https://www.uefa.com/uefachampionsleague/news/026a-1298aeb73a7a-5b64cb68d920-1000--abolition-of-away-goals-rule-in-all-uefa-club-competitions/ | 07 | 開いて読了 |
+| 9 | IFAB「Referee and other match officials」 | 国際／英語 | https://www.theifab.com/history/milestones/referee-and-other-match-officials/ | 08 | 開いて読了 |
+| 10 | IFAB Circular no.12（2018-03-07）VAR | 国際／英語 | https://theifab.com/downloads/circular-12_en?l=es | 08 | 開いて読了 |
+| 11 | IFAB「Technology in football」 | 国際／英語 | https://www.theifab.com/history/milestones/technology-in-football/ | 09 | 開いて読了 |
+| 12 | FIFA「The IFAB permanently approves five-substitute option」 | 国際／英語 | https://inside.fifa.com/innovation/media-releases/the-ifab-permanently-approves-five-substitute-option-in-top-level | 10 | 開いて読了 |
+
+差し替え記録：なし（429等による差し替えは発生しなかった）。
+
+
+# visit-log Batch10 history/d-countries-tournaments（取得日2027-01-02）
+
+## 重複確認
+- knowledge-pack existing-paths.txt（1,977行）を grep（world-cup|champions-league|european-cup|premier-league|j-league|afcon|copa-america|libertadores|bosman等）。近接既存は world-cup-expansion-upsets、premier-league-tv-distribution、j-league-season-calendar のみで、創設・系譜主題とは別主題と判定。
+- batch1-9＋pilot-10 の title 901件を抽出し、本分担10タイトルと完全一致なしを確認。
+- batch6女子歴史（女子W杯創設・WAFCON等）とは主題が重ならないよう男子大会・各国系譜に限定。ボスマンは batch7 既存（free-transfer）に言及があるため候補から外した。
+
+## 検索・実読（browser.search → browser.open で原典実読した分のみ執筆）
+1. FIFA公式史「World Cup | How the tournament has evolved」（英語）open実読 → 01
+2. UEFA公式史「Setting the standard for club football」（英語）open実読 → 02
+3. Premier League公式「History, Origins & Creation」（英語）open実読 → 03
+4. Jリーグ公式「Ｊクラブとは」（日本語）open実読 → 04。開幕戦スコア等、開いたページにない事実は書いていない。
+5. CONMEBOL公式「A 100 años de la primera conquista de la Copa América」（スペイン語）open実読 → 05
+6. UEFA公式「UEFA EUROs timeline」（英語）open実読 → 06
+7. CAF公式「How the TotalEnergies CAF Africa Cup of Nations has evolved」（英語）open実読 → 07
+8. UEFA（de.uefa.com）「Just the start for Germany」（英語本文）open実読 → 08。DFB公式は検索で財務報告書PDFが主だったため、制度の詳細が読めるUEFA公式史を採用。母国語（独語）原典ではない留保あり。
+9. CBF公式ザガロ記事（ポルトガル語）open実読 → 09
+10. CONMEBOL公式「Copa Libertadores. Historia」（スペイン語）open実読 → 10
+
+## 制約・記録
+- 429発生なし。差し替えなし。
+- 有料加入なし。有料台帳への追加候補なし（全て無料公式原典）。
+- 転載なし。要約・言い換えのみ。出典にない判断は各ノート判断基準に「考察」として明示。
+- FIFA公式ページは2026年大会を48チーム・104試合の新形式として記述。大会結果には触れていない。
+
+
+# visit-log（Batch10 分担E 技術・用具・分析系譜）
+
+取得日: 2027-01-02。全て browser.open で本文を読んだ原典のみを執筆根拠とした。検索抜粋のみの使用なし。有料加入なし（有料台帳への追加なし）。
+
+## 読了原典（11件）
+
+1. The Daily Star「From leather to chip: The historic evolution of the World Cup ball」 https://www.thedailystar.net/sports/sports-special/fifa-world-cup-2026/news/leather-chip-the-historic-evolution-the-world-cup-ball-4147401 → 01
+2. UEFA.com「Tools of the trade: the history of the football boot」 https://www.uefa.com/news-media/news/025c-0f8e77a93d00-7ec63067d431-1000--tools-of-the-trade-the-history-of-the-football-boot/ → 02
+3. National Team Jerseys「Jersey Fabrics and Technology Explained」 https://www.nationalteamjerseys.com/articles/guides/jersey-fabrics-and-technology-explained → 03
+4. GrassMaster Solutions「ABOUT US」 https://www.grassmastersolutions.com/en/about-us → 04
+5. When Saturday Comes「Grim Reep」 https://www.wsc.co.uk/the-archive/grim-reep/ → 05
+6. Historical Soccer「Why do soccer players wear GPS vests?」 https://historicalsoccer.com/tactics/why-soccer-players-wear-gps-vests → 07
+7. PR Newswire「Prozone and Pixellot Partner...」 https://www.prnewswire.co.uk/news-releases/prozone-and-pixellot-partner-to-provide-most-advanced-real-time-video-analysis-solutions-to-english-premier-and-european-elite-football-clubs-589264781.html → 06
+8. Crunchbase「Prozone Company Profile」 https://www.crunchbase.com/organization/prozone → 06
+9. FIFA Innovation「Innovation Labs in Football」 https://inside.fifa.com/innovation/news/innovation-labs-in-football → 08
+10. Football Stadium Guide「Football Stadium Design: Sightlines, Tiers and Safety」 https://footballstadiumguide.co.uk/architecture/stadium-design-basics/ → 09
+11. FED / Sliced「From binge-drinking to boiled vegetables」 https://fedfedfed.com/sliced/from-binge-drinking-to-boiled-vegetables-how-arsene-wenger-revolutionised-nutrition-in-soccer → 10
+
+## 429と差し替え記録
+
+- 並行openで後半5件（AnalyiSport Prozone記事、Soccer Politics EPTS記事、AC Milan MilanLab公式、Football Scotland Leitch記事、ESPN Wenger記事）が429（upstream rate limit）となった。同一リクエストは繰り返さず、別原典へ差し替えた:
+  - Prozone: AnalyiSport → PR Newswire＋Crunchbase
+  - EPTS: Soccer Politics → Historical Soccer
+  - MilanLab: AC Milan公式 → FIFA Innovation取材
+  - スタジアム: Football Scotland → Football Stadium Guide
+  - 栄養: ESPN → FED / Sliced
+- その後Porsche Newsroom（Prozone別原典）も429となり、PR Newswire＋Crunchbaseで確定した。
+- 差し替え後の原典は全て単独openで読了した。検索結果の抜粋のみで書いたノートはない。
+
+
+# visit-log（Batch10 担当A 試合運営・ベンチワーク）
+
+取得日は全件 2027-01-02。browser.open で実際に開いて読んだ原典のみを執筆に使用した。
+
+## 採用（開いて読んだ）11件
+
+| # | ノート | 国／言語 | URL | 読めた範囲 |
+|---|---|---|---|---|
+| 01 | halftime-talk-sequence-sandwich | Spain/es | https://www.futbollab.com/es/noticia/como-gestionas-charlas-descanso | 全文121行 |
+| 02 | substitution-windows-two-counters | Italy/it | https://curiomondo.it/approfondimenti/calcio-sostituzioni-cinque-cambi-tre-slot.html | 447/491行 |
+| 03 | five-substitutions-use-more-home-evidence | Germany/en | https://www.wiwi.uni-muenster.de/ciw/de/forschung/publikationen/128045571 | 要約のみ27行 |
+| 04 | booked-player-early-substitution-tradeoff | Spain/es | https://www.cdesteponafans.com/noticias/alerta-amarilla | 全文43行 |
+| 05 | captain-relay-four-missions | France/fr | https://www.ilahb.com/blog/capitaine-equipe-foot-amateur-leadership | 全文162行 |
+| 06 | assistant-coach-second-eyes-bench | Spain/es | https://futbolhorarios.com/articulos/que-es-el-segundo-entrenador/ | 全文108行 |
+| 07 | goalkeeper-injury-stoppage-not-free-timeout | International/es | https://www.theifab.com/es/trials/goalkeeper-injury/ | 全文117行 |
+| 08 | substitute-role-observation-first-action | Spain/es | https://marcetfootball.com/es/blog/gestionar-suplentes | FAQ部分のみ33行 |
+| 08補助 | 同上 | Spain/es | https://marcetfootball.com/es/blog/ser-suplente-en-futbol | FAQ部分のみ34行 |
+| 09 | match-plan-scenario-cards-plan-b-c | Latin America/es | https://www.growthhublatam.com/guias/plan-de-partido/ | 全文172行 |
+| 10 | second-half-opening-adjustment-check | Portugal/pt | https://foradas4linhas.pt/nacional/o-que-acontece-balneario-intervalo-futebol/ | 全文108行 |
+
+## 429で開けず不採用・差し替えた原典 7件
+
+並行オープン時の upstream 429 のため、以下は使わず別原典へ差し替えた（再試行なし）。
+
+- KNVB（nl）ハーフタイム → FutbolLab（es）へ差し替え
+- futbollibreehd（es）交代戦略 → CurioMondo（it）へ差し替え
+- Universität Münster ニュースページ（de）→ 同大学の別ページ（要約）へ差し替え
+- calcionewsweb（it）警告管理 → CD Estepona Fans（es）へ差し替え
+- maisonjaune（fr）Bellenger → ILAHB（fr）へ差し替え
+- coach-os（de）Co-Trainer → FutbolHorarios（es）へ差し替え
+- misamistosos（es）ハーフタイム → FutbolLab（es）へ差し替え
+
+## 重複確認
+
+- batch1〜9＋pilot-10 の .md 1,098件のファイル名と、knowledge-pack/knowledge-pack-2027-01-02/existing-paths.txt（1,977行）を、substitut／halftime／bench／cooling／hydration／yellow／captain／momentum 等のキーワードで照合した
+- 既存の近接ノート（給水再集中、交代直後5分、警告選手の競り合い調整、キャプテンの審判対話、高所分析官の伝達、延長交代温存、リード時計管理、劣勢形変更時期など）とは切り口を分け、各ノートの関連ノート欄に差分を明記した
+
+
+# visit-log — batch10 supplement b-environment
+
+取得日は全件 2027-01-02。browser.open で実際に開いて読んだ原典のみを使用。
+
+| # | ノート | 原典URL | 結果 |
+|---|---|---|---|
+| 01 | artificial-turf-fifa-quality-pro-field-test | https://www.turfaustralia.com.au/wp-content/uploads/2024/11/FIFA-handbook-of-requirements-2015-v31.pdf | 開けた（FIFA文書転載PDF、表3の数値を確認） |
+| 02 | grass-height-undersoil-heating-pitch-preparation | https://www.walkermorris.co.uk/comment-opinion/football-pitch-works-and-premier-league-promotion/ | 開けた（UEFA散水規定ページは記事不一致・429のため差し替え） |
+| 03 | pitch-dimensions-interactive-team-behaviour | https://research.rug.nl/en/publications/size-matters-pitch-dimensions-constrain-interactive-team-behaviou-2/ | 開けた（要約ページ） |
+| 04 | altitude-ball-flight-drag-lift | https://arxiv.org/pdf/1710.02784 | 開けた |
+| 05 | floodlight-lux-uniformity-grading | https://www.thefa.com/-/media/cfa/essexfa/files/facilities/ground-grading/fa-ground-grading-handbook.ashx | 開けた（UEFA照明ガイドは429のため差し替え） |
+| 06 | lightning-30-30-suspension-protocol | https://www.IFCPF.com/static/upload/raw/b49063df-03e8-4d40-9362-03f0633eeeab/IFCPF+-+Competition+Rules+-+2023.pdf | 開けた |
+| 07 | ball-pressure-temperature-ideal-gas | https://www.umassd.edu/news/2015/qa-on-deflategate-with-mechanical-engineering-professor-alex-fowler.html | 開けた |
+| 08 | winter-hi-vis-ball-visibility | https://www.premierleague.com/en/news/4444898 | 開けた |
+| 09 | multiball-system-restart-tempo | https://www.fourfourtwo.com/features/premier-league-202223-what-is-the-multiball-system | 開けた |
+| 10 | air-pollution-cognitive-performance | https://pmc.ncbi.nlm.nih.gov/articles/PMC11680904/ | 開けた（PLOS論文は429のため差し替え） |
+
+## 差し替え記録
+
+- UEFA Champions League規定（散水・芝丈）: browser.open の着地ページが別条文（Article 37）で散水条文本文を確認できず、再試行で429。Walker Morrisのハンドブック解説へ差し替え、散水の主張は落とした。
+- UEFA Stadium Lighting Guide / Stadium Infrastructure Regulations: 429および別条文への着地。FA公式基準へ差し替え。
+- PLOS Climate大気汚染メタ分析: 429。PMC掲載の中国リーグ研究へ差し替え。
+- 検索抜粋のみで書いたノートはない。
+
+
+# visit-log（Batch10 補完C コーチング方法論・学習）
+
+取得日はすべて 2027-01-02。browser.open で実際に開いて読んだ原典のみをノートの参照とした。
+
+| # | URL | 言語 | 対応ノート | 出典の別 | 状態 |
+|---|---|---|---|---|---|
+| 1 | https://examab.com/en/guides/praxis-health-pe/instructional-feedback-skill-acquisition | en | 01 | 指導メディア | 済 |
+| 2 | https://pmc.ncbi.nlm.nih.gov/articles/PMC6681040/ | en | 02 | 学術論文 | 済 |
+| 3 | https://community.thefa.com/coaching/b/insights-analysis-blogs/posts/effectively-using-video-within-coaching | en | 03 | 公式資料 | 済 |
+| 4 | https://www.fussballtraining.de/allgemein/was-bei-einem-einzelgesprach-zu-beachten-ist/5086/ | de | 04 | 指導メディア | 済 |
+| 5 | https://www.coach-os.com/de/wiki/co-trainer-fussball-leitfaden | de | 05 | 指導メディア | 済 |
+| 6 | https://community.thefa.com/coaching/podcasts/w/coachcast-transcripts/1329/episode-four-the-step-framework-with-paul-holder | en | 06 | 公式資料 | 済 |
+| 7 | https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1722743/full | en | 07 | 学術論文 | 済 |
+| 8 | https://pmc.ncbi.nlm.nih.gov/articles/PMC9407861/ | en | 08 | 学術論文 | 済 |
+| 9 | https://learn.englandfootball.com/articles-and-resources/coaching/resources/2024/How-to-use-observation-as-a-coach | en | 09 | 公式資料 | 済 |
+| 10 | https://eric.ed.gov/?id=EJ974199 | en | 10 | 学術論文（要旨） | 済 |
+
+## 429による差し替え記録
+
+- 初回に並列で開いた6件（ScienceInsights、Coach OS英語版CLA、FA個人・集団コーチング、Squadda発展面談、Coach OS英語版副コーチ、FA現実的練習、FAコーチ立ち位置）がブラウザサービスの429で失敗したため、同一URLの再試行はせず、別原典へ差し替えた。
+- 差し替え先は上表のとおり。副コーチはドイツ語版、個別面談はFussballtraining.de、ビデオはFAコミュニティ記事、立ち位置はEngland Football Learning観察記事、代表性はSTEP文字起こし、KR/KPはExamABガイド、制約分類はPMC論文。
+
+
+# visit-log batch10 supplement D
+
+取得日 2027-01-02。全件 browser.open で原典を開いて読んだ分のみ使用。検索抜粋のみの使用なし。429なし。
+
+| # | URL | 結果 |
+|---|---|---|
+|1|https://thexgfootballclub.substack.com/p/the-rise-of-the-long-throw-how-to|開読|
+|2|https://research.vu.nl/ws/portalfiles/portal/3035471/281416.pdf|開読|
+|3|https://global-perspectives-magazine.pages.dev/article/the-keeper-who-stood-still-why-diving/|開読|
+|4|https://la100.cienradios.com/deportes/por-que-se-acosto-un-jugador-detras-de-la-barrera-en-cada-tiro-libre-de-lionel-messi/|開読|
+|5|https://www.fussballelite.de/eckball-fussball|開読|
+|6|https://theifab.com/news/the-ifab-tackles-goalkeeper-time-wasting/|開読|
+|7|https://futbolhorarios.com/articulos/estrategias-en-tiros-libres/|開読|
+|8|https://www.americansocceranalysis.com/home/2026/4/15/throw-in-it-back|開読|
+|9|https://crickettaken.in/blog/goalkeeper-sweeper-keeper-role|開読|
+|10|https://totalfootballanalysis.com/data-analysis/why-do-defenders-take-so-many-goal-kicks-in-serie-a-data-analysis-statistics|開読|
+

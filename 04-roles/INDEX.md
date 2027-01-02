@@ -108,3 +108,5 @@
 | [gk-sightline-defender-pressure-or-clear-view.md](gk-sightline-defender-pressure-or-clear-view.md) | 守備者は圧をかけられないならGKの視線を空ける | 1 |
 | [gk-space-defence-outside-box-phases.md](gk-space-defence-outside-box-phases.md) | エリア外の空間守備は層を一つだけ空け、決めたらやり切る | 1 |
 | [gk-wet-weather-decide-early-body-barrier.md](gk-wet-weather-decide-early-body-barrier.md) | 雨天のGKはキャッチ基準を上げ、手の後ろに体の壁を作る | 1 |
+| [05-captain-relay-four-missions.md](05-captain-relay-four-missions.md) | キャプテンはベンチの指示を「言い直して届ける」中継役として設計する | 1 |
+| [06-assistant-coach-second-eyes-bench.md](06-assistant-coach-second-eyes-bench.md) | アシスタントはベンチの「第二の目」として反対意見まで担う | 1 |
