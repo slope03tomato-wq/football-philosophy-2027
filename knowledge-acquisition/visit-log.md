@@ -291,7 +291,7 @@ URL 33件、ドメイン 20件: areacopa.com, community.thefa.com, emjogo.pt, fo
 ## 2027-01-02 バッチ3（もふもふ作成・統括検収）
 
 
-※局面別50＋GK-b実読15＝65本を収納。GK-a25本は抜粋読み分の特定待ち、GK-b10本（06〜10・21〜25）は検索抜粋のみで作成のため原典再読まで保留し未収納。再読後に追って収納する。
+※局面別50＋GK-b実読15＝65本を収納。GK分35は原典再読・照合（修正29・差替10・無修正6）を経て、うち27本を追って収納。残り8本（gk-free-kick-wall、gk-recovery-get-up-second-ball、gk-recovery-position-switch-of-play、gk-spread-and-k-block-close-range、gk-sweeper-keeper-through-ball-come-or-stay、gk-tight-angle-shot-near-post、24-youth-gk-growth-landing-load、25-youth-gk-height-selection-bias）は差替先原典も429で抜粋照合止まりのため、制限解除後の全文確認まで保留。
 
 
 # visit-log — Batch3 局面別戦術 前半 (situation-a)
