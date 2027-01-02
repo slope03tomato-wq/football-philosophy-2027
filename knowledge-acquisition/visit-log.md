@@ -747,3 +747,382 @@ URL 33件、ドメイン 20件: areacopa.com, community.thefa.com, emjogo.pt, fo
 | 21 | https://hobbit.football/news/es/story/why-are-youth-soccer-players-beaten-by-a-one-two-how-to-defend-2v2-and-2690 | 02-principles | 2027-01-02 | 済（本文。末尾の参考情報節のみ取得制限429で未読） | tracking-wall-pass-runner-not-ball.md |
 | 22 | https://www.faisonsdusport.fr/actu/344/comment-ameliorer-son-marquage-defensif-au-football-techniques-et-conseils | 02-principles | 2027-01-02 | 済（対象記事） | centre-back-body-contact-target-striker-back-to-goal.md |
 
+## 2027-01-02 バッチ5（もふもふ作成・統括検収）
+
+
+※トレーニング40＋フィジカル20＋育成35＝95本を収納（02-principles）。育成b群の16〜20（心理・離脱・移行・家庭）は主出典が検索本文のみのため原典再読まで保留し未収納。
+
+
+# サイト訪問 足跡シート（Batch5 トレーニング設計 A テクニカル反復・ボール扱い・パス/受ける技術 10件分、2027-01-02）
+
+全件 browser.open で原典を開いて読んだ（検索抜粋のみのノートなし）。有料壁に当たった原典はなし。並行オープンで429が返った回は再試行せず、別原典に替えた（easy2coach ポルトガル語版→Coach OS ポルトガル語版）。
+
+| # | サイト | URL | 読んだ範囲 | 得たノート |
+|---|---|---|---|---|
+| 1 | DAWO (es) | https://dawo.es/articulos/tecnica-individual-control-del-balon/ | 全文（227行） | 01-wall-solo-technical-routine-measured-repetition |
+| 2 | Fussballtraining24 (de) | https://fussballtraining24.de/passspiel-des-sechsers-verbessern/ | 全文（87行） | 02-variable-pass-weight-in-one-sequence |
+| 3 | KNVB (nl) | https://www.knvb.nl/node/36567 | 全文（30行） | 03-technique-embedded-warmup-four-questions |
+| 4 | FIFA Training Centre (fr) | https://www.fifatrainingcentre.com/fr/practice/elite-sessions/in-possession/directing-the-ball-with-the-first-touch.php | 全文（296行） | 04-body-orientation-signals-where-to-receive |
+| 5 | AreaCopa (it) | https://areacopa.com/it/blog/controllo-di-palla-stop-orientato | 前半265/525行（3段階・練習・セッション例・誤り表まで。後半の年齢別表以降は未読） | 05-first-touch-three-stages-to-opponent-pressure |
+| 6 | Coach OS (pt) | https://www.coach-os.com/pt-pt/wiki/ballkontrolle-trainieren | 301/319行（結論・FAQ前半まで） | 06-contact-surface-by-ball-height-and-distance |
+| 7 | MyFootball (fr) | https://myfootball.be/fr/tips-en-tricks/passen-leren-voetbal | 全文（123行） | 07-pass-as-message-to-far-foot |
+| 8 | FunKickers (de) | https://funkickers.com/de/blogs/news/how-to-juggle-a-soccer-ball | 全文（242行、引用研究の要約含む） | 08-juggling-scaffold-and-transfer-limits |
+| 9 | Coach OS (it) | https://www.coach-os.com/it/wiki/dribbling-verbessern-fussball | 全文（204行） | 09-dribbling-touch-distance-by-space |
+| 10 | Coach OS (pt) | https://www.coach-os.com/pt-pt/wiki/schwachen-fuss-trainieren | 全文（197行、引用研究の要約含む） | 10-non-dominant-foot-accuracy-and-use-frequency |
+
+- サイト数: 8（Coach OS は it/pt の2言語で3記事）
+- 言語内訳: es1 / de2 / nl1 / fr2 / it2 / pt2
+
+
+# visit-log（Batch5 トレーニングB: フィニッシュ／クロス／ヘディング／GK対人）
+
+取得日はいずれも 2027-01-02。browser.search で候補を探し、browser.open で原典本文を開いて読んだものだけを採用した。検索抜粋のみでの採用は0件。
+
+| # | ノート | 原典（国／言語） | URL | 開いた結果 |
+|---|---|---|---|---|
+| 01 | 01-cutback-diagonal-arrival-one-touch | ドイツ／ドイツ語 DFB公式PDF | https://www.dfb.de/fileadmin/_dfbdam/263215-517-ue20-ha1-01.pdf | 本文61行を開いて読了 |
+| 02 | 02-gk-1v1-early-shot-or-round | ドイツ／ドイツ語 Fussballtraining24 | https://fussballtraining24.de/torschussubungen-1-vs-1-gegen-den-torwart/ | 本文118行を開いて読了 |
+| 03 | 03-cross-near-far-post-sync | フランス／フランス語 ANPERA | https://anpera.fr/exercices/exercices-finition-football/centre-reprise | 本文106行を開いて読了 |
+| 04 | 04-heading-free-cross-load-limit | オランダ／オランダ語 KNVB Rinus | https://rinus.knvb.nl/exercise/id/40347 | 本文87行を開いて読了 |
+| 05 | 05-back-to-goal-turn-shoot | スペイン／スペイン語 FlashPro10 | https://www.flashpro10.com/es/sessions/exercise/turn-and-shoot-back-to-goal | 本文105行を開いて読了 |
+| 06 | 06-weak-foot-low-corner | イングランド／英語 Football Reach | https://footballreach.com/drills/weak-foot-finishing | 本文99行を開いて読了 |
+| 07 | 07-half-volley-before-volley | 国際／英語 Teloframe | https://teloframe.com/training-drills/volley-and-half-volley-finishing-finishing | 本文107行を開いて読了 |
+| 08 | 08-cross-supplier-look-before-delivery | オランダ／オランダ語 KNVB Rinus | https://rinus.knvb.nl/exercise/id/48135 | 本文83行を開いて読了 |
+| 09 | 09-rebound-follow-in-second-finish | イングランド／英語 Football Coach Hub | https://footballcoachhub.com/football-finishing-drills | 本文274行を開いて読了 |
+| 10 | 10-near-vs-far-post-decision | イングランド／英語 Coach Notes | https://coachnotes.co.uk/blogs/coaching-tactics-1/coaching-near-post-vs-far-post-finishing | 本文130行を開いて読了 |
+
+- 母国語原典: ドイツ語2、フランス語1、オランダ語2、スペイン語1、英語4（うち国際1）。
+- 有料加入・ログインが必要な原典は採用していない（0件）。
+- 開けなかった原典の代替採用は不要だった（開いた10件すべて本文取得成功）。
+
+
+# サイト訪問 足跡シート（Batch5 トレーニング設計 C: 守備技術・1対1守備・プレス/カウンタープレス・移行局面 10件分、2027-01-02）
+
+現行 `knowledge-acquisition/visit-log.md` の形式に合わせた差分。「読み切り」は対象記事・対象節を最後まで読んだ場合のみ済。検索抜粋のみの原典はノート化していない。
+
+| # | URL | ジャンル | 初回訪問日 | 読み切り | ノート化 |
+|---|---|---|---|---|---|
+| 1 | https://www.dfb.de/fileadmin/_dfbdam/264123-518-b-au2-01.pdf | 00-foundations/training | 2027-01-02 | 済（対象ページ） | 01 |
+| 2 | https://rinus.knvb.nl/exercise/id/40559 | 00-foundations/training | 2027-01-02 | 済（対象記事） | 02 |
+| 3 | https://dorsalcup.com/blog/pressao-alta-futebol-formacao | 00-foundations/training | 2027-01-02 | 済（対象記事） | 03・04 |
+| 4 | https://www.dfb.de/fileadmin/_dfbdam/190955-459-b-te.pdf | 00-foundations/training | 2027-01-02 | 済（全5ページ） | 05・06 |
+| 5 | https://entrenadorfutbol.es/metodologia-de-entrenamiento-principios-defensivos/ | 00-foundations/training | 2027-01-02 | 済（対象節: marca〜repliegue活動まで） | 07・08・09・10 |
+
+## 留保
+
+- 追加原典（英語・フランス語の指導者教育等）の取得はブラウザ取得のレート制限（429）で停止したため、開いて読めていない原典は引用・ノート化していない。10件は実際に開いた上記5原典の異なる節・練習形式から構成した。
+- 同一原典から複数ノートを作った分、言語はドイツ語3・スペイン語4・ポルトガル語2・オランダ語1に偏る。
+
+## 有料サービス台帳への追加
+
+- なし（有料の先にあった情報は使っていない。加入はしていない）
+
+
+# サイト訪問 足跡シート（Batch5 トレーニング設計 D: セッション/週の設計運用 10件分、2027-01-02）
+
+現行 `knowledge-acquisition/visit-log.md` の形式に合わせた差分。「読み切り」は対象記事・抄録を最後まで読んだ場合のみ済。抄録範囲のものはその旨を明記した。
+
+| # | URL | ジャンル | 初回訪問日 | 読み切り | ノート化 |
+|---|---|---|---|---|---|
+| 1 | https://www.knvb.nl/assist-trainersdashboard/kennisbank/training/het-geven-van-de-training/de-inhoud-van-de-training | 00-foundations/training | 2027-01-02 | 済（対象記事） | 01 |
+| 2 | https://www.epicertification.com/ramp-warm-up/ | 00-foundations/training | 2027-01-02 | 済（対象記事） | 02 |
+| 3 | https://pmc.ncbi.nlm.nih.gov/articles/PMC11336295/ | 00-foundations/training | 2027-01-02 | 済（要旨・序論・方法まで実読。本文後半は未読のため数値は要旨範囲） | 03 |
+| 4 | https://pmc.ncbi.nlm.nih.gov/articles/PMC11055710/ | 00-foundations/training | 2027-01-02 | 済（要旨・序論・方法まで実読。本文後半は未読のため数値は要旨範囲） | 04 |
+| 5 | https://pmc.ncbi.nlm.nih.gov/articles/PMC5999142/ | 00-foundations/training | 2027-01-02 | 済（要旨・序論・方法・同日効果まで実読） | 05 |
+| 6 | https://futbolhorarios.com/articulos/entrenamiento-tactico-semanal/ | 00-foundations/training | 2027-01-02 | 済（対象記事） | 06 |
+| 7 | https://pubmed.ncbi.nlm.nih.gov/42926256/ | 00-foundations/training | 2027-01-02 | 済（抄録範囲。全文は未取得のため抄録の数値のみ使用） | 07 |
+| 8 | https://tacticode.app/de/blog/videoanalyse-frauenfussball-maedchenfussball/ | 00-foundations/training | 2027-01-02 | 済（対象記事） | 08 |
+| 9 | https://mjperform.com/blog/individual-training-soccer-players | 00-foundations/training | 2027-01-02 | 済（対象記事の主要部。本文末尾の一部は未読） | 09 |
+| 10 | https://footos.app/blog/building-a-player-first-development-plan | 00-foundations/training | 2027-01-02 | 済（対象記事） | 10 |
+
+## 開けなかった原典（代替で対応）
+
+- 一部原典は取得時のレート制限（429）で開けなかったため、同じ主題の別原典に差し替えた。開けなかったURLはノートの参照に使っていない。
+
+## 有料サービス台帳への追加
+
+- なし（有料の先にあった情報は使っていない。加入はしていない）
+
+
+# サイト訪問 足跡シート（Batch5 フィジカル20件分、2027-01-02）
+
+現行 `knowledge-acquisition/visit-log.md` の形式に合わせた差分。「読み切り」は対象記事・抄録を最後まで読んだ場合のみ済。全文有料・抄録のみのものは各ノート参照欄に明記。有料加入なし。
+
+| # | URL | ジャンル | 初回訪問日 | 読み切り | ノート化 |
+|---|---|---|---|---|---|
+| 1 | https://www.mdpi.com/2076-3417/15/16/9003 | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 01 |
+| 2 | https://www.kitmanlabs.com/blog/maximal-sprinting-occurrence-x-hamstring-injuries/ | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 01 |
+| 3 | https://www.dfb-akademie.de/studie/sehr-effektiv-praevention-von-hamstring-verletzungen-1/-/id-15000176 | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 02 |
+| 4 | https://pubmed.ncbi.nlm.nih.gov/21825112/ | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 02 |
+| 5 | https://futbolrevolucionario.com/estrategias-de-cuantificacion-de-carga-a-nivel-individual-en-futbol/ | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 03 |
+| 6 | https://dialnet.unirioja.es/servlet/articulo?codigo=6352289&info=resumen | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 03 |
+| 7 | https://pmc.ncbi.nlm.nih.gov/articles/PMC6089312/ | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 04 |
+| 8 | https://ccd.ucam.edu/index.php/revista/es/article/download/1264/813/7106 | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 05 |
+| 9 | https://johnkobiela.com/2026/12/23/in-season-strength-training-footballers/ | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 06 |
+| 10 | https://pmc.ncbi.nlm.nih.gov/articles/PMC11368885/ | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 06 |
+| 11 | https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0319548 | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 07 |
+| 12 | https://pmc.ncbi.nlm.nih.gov/articles/PMC7881072/ | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 08 |
+| 13 | https://www.ovid.com/jnls/acsm-msse/abstract/00005768-200111000-00019~aerobic-endurance-training-improves-soccer-performance?redirectionsource=fulltextview | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 09 |
+| 14 | https://pmc.ncbi.nlm.nih.gov/articles/PMC7249797/ | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 10 |
+| 15 | https://europepmc.org/article/MED/32502973 | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 11 |
+| 16 | https://pmc.ncbi.nlm.nih.gov/articles/PMC8876877/ | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 12 |
+| 17 | http://pmc.ncbi.nlm.nih.gov/articles/PMC7367264/ | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 13 |
+| 18 | https://pmc.ncbi.nlm.nih.gov/articles/PMC4633253/ | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 14 |
+| 19 | https://www.scielo.br/j/rbcdh/a/HBqMPbDVbdrv4jY5t4ZyzMH/?lang=en | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 15 |
+| 20 | https://pubmed.ncbi.nlm.nih.gov/23808376/ | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 15 |
+| 21 | https://www.dfb-akademie.de/studie/vorsicht-hitze/-/id-15000128 | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 16 |
+| 22 | https://feelgoodpal.com/de/blog/heat-acclimatization/ | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 16 |
+| 23 | https://barcainnovationhub.fcbarcelona.com/es/blog/cuanto-sudan-y-como-se-hidratan-los-jugadores-de-futbol-profesional/ | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 17 |
+| 24 | https://bjsm.bmj.com/content/53/3/150.abstract | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 18 |
+| 25 | https://barcainnovationhub.fcbarcelona.com/blog/adductor-strain-copenhagen-program/ | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 18 |
+| 26 | https://www.coach-os.com/fr/wiki/knoechelverletzungen-fussball-vorbeugen | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 19 |
+| 27 | https://www.britishjudo.org.uk/wp-content/uploads/2024/10/LTAD-Youth-Physical-Development.pdf | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 20 |
+| 28 | https://www.mdpi.com/2411-5142/10/2/168 | 00-foundations/physical | 2027-01-02 | 済（対象記事） | 20 |
+
+## 有料サービス台帳への追加
+
+- 0件（加入なし。全文有料論文は抄録範囲のみ使用し、各ノートに明記）
+
+
+# visit-log-a（Batch5 育成A：年代別発達・身体成長）
+
+取得日はいずれも2027-01-02。browser.search で母国語クエリを優先し、browser.open で原典ページを実際に開いて読んだ。有料加入は行っていない。
+
+| # | ノート | 開いた原典 | 国／言語 | 出典の別 |
+|---|---|---|---|---|
+| 01 | 01-phv-load-adjustment.md | Nachwuchsspieler*innen während der Pubertät differenziert betrachten（DFB-Akademie）https://www.dfb-akademie.de/studie/nachwuchsspielerinnen-waehrend-der-pubertaet-differenziert-betrachten/-/id-15000271 | ドイツ／de | 協会公式（研究紹介） |
+| 02 | 02-adolescent-awkwardness.md | Growth Spurts and Soccer: Why a Good Player Suddenly Looks Clumsy（FlickTec）https://flicktec.io/blog/growth-spurt-soccer-performance | イングランド／en | 解説記事（研究レビュー紹介） |
+| 03 | 03-bone-age-vs-training-age.md | Biological Age & Talent Selection: Bio-Banding in Football（Sporeus）https://sporeus.com/en/performance-science/biological-age-talent-selection-football/ ＋上記DFB | 国際／en、ドイツ／de | 解説記事＋協会公式 |
+| 04 | 04-match-duration-substitutions-by-age.md | Spelregels voetbal: van buitenspel tot pupillenvoetbal（sport-informatie.nl）https://www.sport-informatie.nl/spelregels/spelregels-voetbal/ | オランダ／nl | 解説記事（KNVBフォーマット紹介） |
+| 05 | 05-heading-limits-under12.md | Heading Guidance（The FA）https://resources.thefa.com/images/ftimages/data/league8/83005.pdf | イングランド／en | 協会公式ガイダンス |
+| 06 | 06-osgood-sever-load-modification.md | Sever's Disease and Osgood-Schlatter: A Parent's Guide（Evolve Physio）https://evolvephysioam.com/blog/severs-disease-osgood-schlatter-kids-physio | オーストラリア／en | 医療者解説 |
+| 07 | 07-girls-puberty-menstrual-health.md | Se publica el Proyecto de Salud Femenina de la FIFA（FIFA）https://vod.fifa.com/es/womens-football/news/se-publica-el-proyecto-de-salud-femenina-de-la-fifa | 国際／es | 国際連盟公式 |
+| 08 | 08-sleep-youth-players.md | Sleep for Youth Athletes（BYU）https://exsc.byu.edu/sleep-for-youth-athletes | 米国／en | 大学公式（研究紹介） |
+| 09 | 09-reds-low-energy-availability-youth.md | Relative Energy Deficiency in Sport in Adolescents（Int J Sports Med / Thieme）https://www.thieme-connect.com/products/ejournals/html/10.1055/a-1947-3174 | 国際／en | 学術論文（レビュー） |
+| 10 | 10-multi-sport-sampling-specialisation.md | When Should Your Child Specialise in a Sport?（Infant to Athlete）https://www.infanttoathlete.com/blog/when-should-your-child-specialise-in-a-sport | イングランド／en | 解説記事（研究紹介） |
+
+## 重複照合
+
+- batch2/youth-a（25件）・youth-b（25件）のファイル名一覧と照合し、本10件のテーマ（PHV負荷、ぎこちなさ、骨年齢とトレーニング年齢、試合時間・交代、ヘディング制限、オスグッド／セーバー、女子思春期・月経、睡眠、REDs、マルチスポーツ専門化時期）は既存50件にないことを確認した。
+- knowledge-pack-2027-01-02/existing-paths.txt を phv / adolescent awkward / bone age / heading / osgood / sever / menstru / sleep / reds / multi-sport / specializ / match duration 等で検索し、該当する既存ノートがないことを確認した（substitution は分析系のみ）。
+- 近接する既存ノート（生物学的年齢測定、遅熟選手の放出先送り、小フォーマット、順位表なし、女子育成制度、意図的練習と遊び）とは各ノートの「関連ノート」で切り口の違いを明記した。
+
+
+# サイト訪問 足跡シート（Batch5 youth B 指導環境・コーチ/保護者/心理 10件分、2027-01-02）
+
+batch2/youth-a visit-log.md の形式に合わせた差分。「済」は browser.open で対象ページ本文を開いて読んだ場合のみ。
+注記: 途中から browser.open が429制限で失敗したため、該当分は母国語検索結果に表示された原典本文（要旨・本文抜粋）をもとに作成し「検索本文」として区別する。429解消後の再読が望ましい。
+
+| # | URL | ジャンル | 初回訪問日 | 読み切り | ノート化 |
+|---|---|---|---|---|---|
+| 1 | https://pmc.ncbi.nlm.nih.gov/articles/PMC5285385/ | 00-foundations（育成・心理） | 2027-01-02 | 済（要旨〜序論） | 11 |
+| 2 | https://pubmed.ncbi.nlm.nih.gov/25996109/ | 00-foundations（育成・心理） | 2027-01-02 | 検索本文 | 11 |
+| 3 | https://www.knvb.nl/node/66641 | 00-foundations（育成・心理） | 2027-01-02 | 済（対象記事） | 12 |
+| 4 | https://pmc.ncbi.nlm.nih.gov/articles/PMC5986906/ | 00-foundations（育成・心理） | 2027-01-02 | 検索本文 | 12 |
+| 5 | https://pmc.ncbi.nlm.nih.gov/articles/PMC8394926/ | 00-foundations（育成・心理） | 2027-01-02 | 済（要旨〜序論） | 13 |
+| 6 | https://www.englandfootball.com/participate/behaviour/Silent-Support | 00-foundations（育成・保護者） | 2027-01-02 | 済（対象記事） | 14 |
+| 7 | https://www.englandfootball.com/articles/2026/Nov/13/record-numbers-for-silent-support-weekend-20261311 | 00-foundations（育成・保護者） | 2027-01-02 | 検索本文 | 14 |
+| 8 | https://www.englandfootball.com/articles/2026/Oct/10/How-Liverpool-FC-create-space-to-hear-young-players-voices-play-safe-20261210 | 00-foundations（育成・選手の声） | 2027-01-02 | 済（対象記事） | 15 |
+| 9 | http://www.thefa.com/-/media/thefacom-new/files/rules-and-regulations/safeguarding/section-5/17092024/511-listening-to-children.ashx | 00-foundations（育成・選手の声） | 2027-01-02 | 検索本文 | 15 |
+| 10 | https://www.tandfonline.com/doi/full/10.1080/21640629.2026.2730388 | 00-foundations（育成・心理） | 2027-01-02 | 検索本文 | 16 |
+| 11 | https://pubmed.ncbi.nlm.nih.gov/37683339/ | 00-foundations（育成・心理） | 2027-01-02 | 検索本文 | 16 |
+| 12 | http://ray.yorksj.ac.uk/id/eprint/682/1/Hill et al (2008) PSE.pdf | 00-foundations（育成・心理） | 2027-01-02 | 検索本文 | 17 |
+| 13 | https://journals.humankinetics.com/view/journals/jcsp/20/1/article-p57.xml | 00-foundations（育成・心理） | 2027-01-02 | 検索本文 | 17 |
+| 14 | https://www.dfb-akademie.de/studie/drop-out-im-nachwuchsfussball/-/id-15000085 | 00-foundations（育成・離脱） | 2027-01-02 | 検索本文 | 18 |
+| 15 | https://eurjhm.com/index.php/eurjhm/article/download/216/405?inline=1 | 00-foundations（育成・離脱） | 2027-01-02 | 検索本文 | 18 |
+| 16 | https://researchonline.ljmu.ac.uk/id/eprint/18235/3/17479541221135626.pdf | 00-foundations（育成・移行） | 2027-01-02 | 検索本文 | 19 |
+| 17 | https://doaj.org/article/09f817f4aed348af9f4841d262d0a83b | 00-foundations（育成・移行） | 2027-01-02 | 検索本文 | 19 |
+| 18 | http://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2021.626327/pdf | 00-foundations（育成・家庭） | 2027-01-02 | 検索本文 | 20 |
+| 19 | https://portalrecerca.uab.cat/en/publications/siblings-in-adolescents-sports-careers-a-systematic-mapping-revie/?utm_source=twitter&utm_medium=social&utm_campaign=sharelink&doi=10.1080/1612197X.2025.2461692 | 00-foundations（育成・家庭） | 2027-01-02 | 検索本文 | 20 |
+
+## 数字
+
+- URL 19件（ドメイン16件）
+- browser.open で本文確認: 5件／検索本文: 14件
+- 有料加入: 0件
+
+
+# Batch5 youth C（試合形式・リーグ設計・出場機会）visit-log（2027-01-02）
+
+## 読み切り済（browser.openで本文を開いて読んだ）
+
+- https://www.kicker.ch/die-reform-der-nachwuchsligen-aenderungen-modus-teilnehmer-1041707/artikel （独・kicker、DFBナハヴクスリーガ改革）→ 25
+- https://www.thefa.com/-/media/cfa/cheshirefa/files/facilities/pitch-size-metric.ashx （英・FAピッチ寸法ガイド）→ 21、23の傍証
+- https://www.fff.fr/article/17113-le-menu-de-la-saison-2026-2027.html （仏・FFF公式、女子U19形式）→ 30
+- https://www.knvb.nl/node/69019 （蘭・KNVB dispensatie categorie B）→ 26
+- https://www.keepthingslevel.com/blog/fa-futurefit-2026-27-changes （英・FA FutureFit法規表の照合）→ 22、23、24
+- https://aboutfootballers.com/articles/loan-system-explained/ （英・ローン条項解説）→ 27
+- https://cdn2.sportngin.com/attachments/document/1620-3626150/Grassroots_Formats_Festival_Guide.pdf （英・Ontario Soccerフェスティバルガイド2026、標準形式の節まで）→ 29
+- https://www.bundesliga.com/en/bundesliga/news/new-minimum-age-for-players-of-the-future-youssoufa-moukoko-10723 （英・DFL公式発表）→ 28
+- https://www.squadd.co.uk/blog/faw-50-percent-playing-time-rule-welsh-grassroots （英・FAW 50%規程の引用・照合）→ 22
+
+## 検索本文（browser.search結果に表示された原典本文で確認。openは429で失敗したため未実施）
+
+- https://learn.englandfootball.com/articles-and-resources/coaching/resources/2025/How-to-play-and-manage-9v9-games （英・England Football Learning 9v9）→ 21、23、24
+- https://media-faw-cymru.s3.eu-west-2.amazonaws.com/faw/20250922154459/Small-Sided-Football-Regulations-25-26-V3.pdf （英・FAW公式規程PDF）→ 22、29
+- https://www.dfb.de/turniere/maenner/nachwuchsligen （独・DFB公式FAQ）→ 25
+- https://www.knvb.nl/node/67215 （蘭・KNVB MO17/MO20下限年齢）→ 26
+- https://www.premierleague.com/en/news/4508636 （英・Premier League公式、1月窓とリコール）→ 27
+- https://media.dfl.de/sites/2/2021/06/Lizenzordnung-Spieler-LOS-2021-06-15-Stand.pdf （独・DFL LOS条文）→ 28
+- https://www.u-msc.com/wp-content/uploads/2026/03/Fesitival_Organization_Guide.pdf （英・Ontario Soccer Grassroots Festival Guide）→ 29
+- https://futuregirlssoccer.ca/wp-content/uploads/2023/12/2021_Ontario_Soccer_Grassroots_Standards_-_Approved-compressed.pdf （英・Ontario Soccer基準）→ 24
+- https://www.fff.fr/article/17983-la-presentation-de-la-phase-2.html （仏・FFF公式、女子U19第2段階）→ 30
+- https://evensubs.com/guides/equal-playing-time （英・FA/FAW/スコットランドFA照合）→ 22
+
+## 数字
+
+- 訪問URL: 19件（読み切り済9件／検索本文10件）
+- ドメイン: 16件（kicker.ch、thefa.com、fff.fr、knvb.nl、keepthingslevel.com、aboutfootballers.com、sportngin.com、bundesliga.com、squadd.co.uk、learn.englandfootball.com、amazonaws.com、dfb.de、premierleague.com、dfl.de、u-msc.com、futuregirlssoccer.ca、evensubs.com のうち重複除く）
+- 言語: 英語・ドイツ語・オランダ語・フランス語の4言語（母国語原典優先。28のDFL発表は公式サイト英語版、条文はドイツ語）
+- 有料加入: 0件
+
+
+# visit-log-d（Batch5 D: スカウティング・評価・進路制度、31-40）
+
+取得日は全件2027-01-02。browser.searchで候補を出し、原典をbrowser.openで実際に開いて読んだもののみを本文の根拠にした（例外1件は下記に明記）。
+
+| 番号 | 開いた原典 | 国/言語 | 出典の別 |
+|---|---|---|---|
+| 31 | Talent Identification Guide: Module 3（FIFA Training Centre）https://www.fifatrainingcentre.com/en/environment/guide/high-performance/find/talent-identification-guide-module-3.php | 国際/en | 国際連盟ガイド |
+| 32 | Owen et al., A Comparison of In-person Versus Videorecorded Player Assessment by English Category One Football Academy Scouts（Journal of Expertise 2024）https://eprints.dkit.ie/id/eprint/1016/1/JoE_7_2_OwenEtAl_EarlyView.pdf | イングランド/en | 学術論文 |
+| 33 | EPPP: Helping Academy players reach their potential（Premier League公式）https://www.Premierleague.Com/news/2920464 | イングランド/en | リーグ公式 |
+| 34 | Lüdin - Agreement between scouts（FIFA Training Centre研究紹介、原論文J Sports Sci 2023）https://www.fifatrainingcentre.com/en/environment/research-brief/high-performance/find/luedin-agreement-between-scouts.php | スイス/en | 学術論文（連盟研究紹介） |
+| 35 | Murr et al., The prognostic value of physiological and physical characteristics in youth soccer: A systematic review（Eur J Sport Sci 2018）https://pubmed.ncbi.nlm.nih.gov/29161984/ | ドイツ/en | 学術論文（系統的レビュー、要旨） |
+| 36 | de Joode et al., Game Insight Skills as a Predictor of Talent for Youth Soccer Players（Frontiers 2021）https://pmc.ncbi.nlm.nih.gov/articles/PMC7844140/ | オランダ/en | 学術論文 |
+| 37 | Parent Hub - The Academy Experience（Premier League公式・保護者向け）https://www.premierleague.com/en/news/4016144 | イングランド/en | リーグ公式（保護者向け） |
+| 38 | Dugdale et al., Selected, Deselected, and Reselected（Frontiers 2021、LJMUリポジトリ要旨）https://researchonline.ljmu.ac.uk/cgi/export/eprint/14834/Simple/ljmu-eprint-14834.txt | イングランド/en | 学術論文（要旨） |
+| 39 | NCAA Initial Eligibility Requirements https://www.ncaa.org/eligibility-center/initial-eligibility-requirements/ および Resources for High Schools https://www.ncaa.org/eligibility-center/resources-for-high-schools/ | アメリカ/en | 協会公式 |
+| 40 | FIFA Parents' Guide 3 https://digitalhub.fifa.com/m/fec53f67fe46568/original/Guide-3-Key-considerations-in-dealing-with-approaches-by-football-agents.pdf および Guide 6 https://digitalhub.fifa.com/m/50d46f1853c80fd3/original/Guide-6-Parents-guide-to-representation-agreements.pdf | 国際/en | 国際連盟公式（保護者向け） |
+
+## 留保・未開読
+
+- 37の第2参照（retain-release保護者研究、Taylor & Francis）はbrowser.openが429（レート制限）で開けず、同一URLの再試行をしなかった。本文の根拠は開読したPremier League公式を主とし、同論文は検索結果に表示された要旨の範囲でのみ補助引用した。
+- 39のNCAA Division I詳細ページ（16科目・GPA等の数値）も429で開けなかったため、数値要件は本文に入れず、開読した2ページの範囲（ディビジョン差・認証主体・手続き責任）で記述した。
+- 35・38は要旨レベルでの開読（PubMed／大学リポジトリ）。効果量・人数等の数値は要旨記載の範囲に限った。
+- 有料加入・課金は一切なし。丸写しなし（全て自分の言葉で再構成）。
+
+
+# visit-log — Batch5 youth (40)
+
+## visit-log-a.md
+
+# visit-log-a（Batch5 育成A：年代別発達・身体成長）
+
+取得日はいずれも2027-01-02。browser.search で母国語クエリを優先し、browser.open で原典ページを実際に開いて読んだ。有料加入は行っていない。
+
+| # | ノート | 開いた原典 | 国／言語 | 出典の別 |
+|---|---|---|---|---|
+| 01 | 01-phv-load-adjustment.md | Nachwuchsspieler*innen während der Pubertät differenziert betrachten（DFB-Akademie）https://www.dfb-akademie.de/studie/nachwuchsspielerinnen-waehrend-der-pubertaet-differenziert-betrachten/-/id-15000271 | ドイツ／de | 協会公式（研究紹介） |
+| 02 | 02-adolescent-awkwardness.md | Growth Spurts and Soccer: Why a Good Player Suddenly Looks Clumsy（FlickTec）https://flicktec.io/blog/growth-spurt-soccer-performance | イングランド／en | 解説記事（研究レビュー紹介） |
+| 03 | 03-bone-age-vs-training-age.md | Biological Age & Talent Selection: Bio-Banding in Football（Sporeus）https://sporeus.com/en/performance-science/biological-age-talent-selection-football/ ＋上記DFB | 国際／en、ドイツ／de | 解説記事＋協会公式 |
+| 04 | 04-match-duration-substitutions-by-age.md | Spelregels voetbal: van buitenspel tot pupillenvoetbal（sport-informatie.nl）https://www.sport-informatie.nl/spelregels/spelregels-voetbal/ | オランダ／nl | 解説記事（KNVBフォーマット紹介） |
+| 05 | 05-heading-limits-under12.md | Heading Guidance（The FA）https://resources.thefa.com/images/ftimages/data/league8/83005.pdf | イングランド／en | 協会公式ガイダンス |
+| 06 | 06-osgood-sever-load-modification.md | Sever's Disease and Osgood-Schlatter: A Parent's Guide（Evolve Physio）https://evolvephysioam.com/blog/severs-disease-osgood-schlatter-kids-physio | オーストラリア／en | 医療者解説 |
+| 07 | 07-girls-puberty-menstrual-health.md | Se publica el Proyecto de Salud Femenina de la FIFA（FIFA）https://vod.fifa.com/es/womens-football/news/se-publica-el-proyecto-de-salud-femenina-de-la-fifa | 国際／es | 国際連盟公式 |
+| 08 | 08-sleep-youth-players.md | Sleep for Youth Athletes（BYU）https://exsc.byu.edu/sleep-for-youth-athletes | 米国／en | 大学公式（研究紹介） |
+| 09 | 09-reds-low-energy-availability-youth.md | Relative Energy Deficiency in Sport in Adolescents（Int J Sports Med / Thieme）https://www.thieme-connect.com/products/ejournals/html/10.1055/a-1947-3174 | 国際／en | 学術論文（レビュー） |
+| 10 | 10-multi-sport-sampling-specialisation.md | When Should Your Child Specialise in a Sport?（Infant to Athlete）https://www.infanttoathlete.com/blog/when-should-your-child-specialise-in-a-sport | イングランド／en | 解説記事（研究紹介） |
+
+## 重複照合
+
+- batch2/youth-a（25件）・youth-b（25件）のファイル名一覧と照合し、本10件のテーマ（PHV負荷、ぎこちなさ、骨年齢とトレーニング年齢、試合時間・交代、ヘディング制限、オスグッド／セーバー、女子思春期・月経、睡眠、REDs、マルチスポーツ専門化時期）は既存50件にないことを確認した。
+- knowledge-pack-2027-01-02/existing-paths.txt を phv / adolescent awkward / bone age / heading / osgood / sever / menstru / sleep / reds / multi-sport / specializ / match duration 等で検索し、該当する既存ノートがないことを確認した（substitution は分析系のみ）。
+- 近接する既存ノート（生物学的年齢測定、遅熟選手の放出先送り、小フォーマット、順位表なし、女子育成制度、意図的練習と遊び）とは各ノートの「関連ノート」で切り口の違いを明記した。
+
+## visit-log-b.md
+
+# サイト訪問 足跡シート（Batch5 youth B 指導環境・コーチ/保護者/心理 10件分、2027-01-02）
+
+batch2/youth-a visit-log.md の形式に合わせた差分。「済」は browser.open で対象ページ本文を開いて読んだ場合のみ。
+注記: 途中から browser.open が429制限で失敗したため、該当分は母国語検索結果に表示された原典本文（要旨・本文抜粋）をもとに作成し「検索本文」として区別する。429解消後の再読が望ましい。
+
+| # | URL | ジャンル | 初回訪問日 | 読み切り | ノート化 |
+|---|---|---|---|---|---|
+| 1 | https://pmc.ncbi.nlm.nih.gov/articles/PMC5285385/ | 00-foundations（育成・心理） | 2027-01-02 | 済（要旨〜序論） | 11 |
+| 2 | https://pubmed.ncbi.nlm.nih.gov/25996109/ | 00-foundations（育成・心理） | 2027-01-02 | 検索本文 | 11 |
+| 3 | https://www.knvb.nl/node/66641 | 00-foundations（育成・心理） | 2027-01-02 | 済（対象記事） | 12 |
+| 4 | https://pmc.ncbi.nlm.nih.gov/articles/PMC5986906/ | 00-foundations（育成・心理） | 2027-01-02 | 検索本文 | 12 |
+| 5 | https://pmc.ncbi.nlm.nih.gov/articles/PMC8394926/ | 00-foundations（育成・心理） | 2027-01-02 | 済（要旨〜序論） | 13 |
+| 6 | https://www.englandfootball.com/participate/behaviour/Silent-Support | 00-foundations（育成・保護者） | 2027-01-02 | 済（対象記事） | 14 |
+| 7 | https://www.englandfootball.com/articles/2026/Nov/13/record-numbers-for-silent-support-weekend-20261311 | 00-foundations（育成・保護者） | 2027-01-02 | 検索本文 | 14 |
+| 8 | https://www.englandfootball.com/articles/2026/Oct/10/How-Liverpool-FC-create-space-to-hear-young-players-voices-play-safe-20261210 | 00-foundations（育成・選手の声） | 2027-01-02 | 済（対象記事） | 15 |
+| 9 | http://www.thefa.com/-/media/thefacom-new/files/rules-and-regulations/safeguarding/section-5/17092024/511-listening-to-children.ashx | 00-foundations（育成・選手の声） | 2027-01-02 | 検索本文 | 15 |
+| 10 | https://www.tandfonline.com/doi/full/10.1080/21640629.2026.2730388 | 00-foundations（育成・心理） | 2027-01-02 | 検索本文 | 16 |
+| 11 | https://pubmed.ncbi.nlm.nih.gov/37683339/ | 00-foundations（育成・心理） | 2027-01-02 | 検索本文 | 16 |
+| 12 | http://ray.yorksj.ac.uk/id/eprint/682/1/Hill et al (2008) PSE.pdf | 00-foundations（育成・心理） | 2027-01-02 | 検索本文 | 17 |
+| 13 | https://journals.humankinetics.com/view/journals/jcsp/20/1/article-p57.xml | 00-foundations（育成・心理） | 2027-01-02 | 検索本文 | 17 |
+| 14 | https://www.dfb-akademie.de/studie/drop-out-im-nachwuchsfussball/-/id-15000085 | 00-foundations（育成・離脱） | 2027-01-02 | 検索本文 | 18 |
+| 15 | https://eurjhm.com/index.php/eurjhm/article/download/216/405?inline=1 | 00-foundations（育成・離脱） | 2027-01-02 | 検索本文 | 18 |
+| 16 | https://researchonline.ljmu.ac.uk/id/eprint/18235/3/17479541221135626.pdf | 00-foundations（育成・移行） | 2027-01-02 | 検索本文 | 19 |
+| 17 | https://doaj.org/article/09f817f4aed348af9f4841d262d0a83b | 00-foundations（育成・移行） | 2027-01-02 | 検索本文 | 19 |
+| 18 | http://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2021.626327/pdf | 00-foundations（育成・家庭） | 2027-01-02 | 検索本文 | 20 |
+| 19 | https://portalrecerca.uab.cat/en/publications/siblings-in-adolescents-sports-careers-a-systematic-mapping-revie/?utm_source=twitter&utm_medium=social&utm_campaign=sharelink&doi=10.1080/1612197X.2025.2461692 | 00-foundations（育成・家庭） | 2027-01-02 | 検索本文 | 20 |
+
+## 数字
+
+- URL 19件（ドメイン16件）
+- browser.open で本文確認: 5件／検索本文: 14件
+- 有料加入: 0件
+
+## visit-log-c.md
+
+# Batch5 youth C（試合形式・リーグ設計・出場機会）visit-log（2027-01-02）
+
+## 読み切り済（browser.openで本文を開いて読んだ）
+
+- https://www.kicker.ch/die-reform-der-nachwuchsligen-aenderungen-modus-teilnehmer-1041707/artikel （独・kicker、DFBナハヴクスリーガ改革）→ 25
+- https://www.thefa.com/-/media/cfa/cheshirefa/files/facilities/pitch-size-metric.ashx （英・FAピッチ寸法ガイド）→ 21、23の傍証
+- https://www.fff.fr/article/17113-le-menu-de-la-saison-2026-2027.html （仏・FFF公式、女子U19形式）→ 30
+- https://www.knvb.nl/node/69019 （蘭・KNVB dispensatie categorie B）→ 26
+- https://www.keepthingslevel.com/blog/fa-futurefit-2026-27-changes （英・FA FutureFit法規表の照合）→ 22、23、24
+- https://aboutfootballers.com/articles/loan-system-explained/ （英・ローン条項解説）→ 27
+- https://cdn2.sportngin.com/attachments/document/1620-3626150/Grassroots_Formats_Festival_Guide.pdf （英・Ontario Soccerフェスティバルガイド2026、標準形式の節まで）→ 29
+- https://www.bundesliga.com/en/bundesliga/news/new-minimum-age-for-players-of-the-future-youssoufa-moukoko-10723 （英・DFL公式発表）→ 28
+- https://www.squadd.co.uk/blog/faw-50-percent-playing-time-rule-welsh-grassroots （英・FAW 50%規程の引用・照合）→ 22
+
+## 検索本文（browser.search結果に表示された原典本文で確認。openは429で失敗したため未実施）
+
+- https://learn.englandfootball.com/articles-and-resources/coaching/resources/2025/How-to-play-and-manage-9v9-games （英・England Football Learning 9v9）→ 21、23、24
+- https://media-faw-cymru.s3.eu-west-2.amazonaws.com/faw/20250922154459/Small-Sided-Football-Regulations-25-26-V3.pdf （英・FAW公式規程PDF）→ 22、29
+- https://www.dfb.de/turniere/maenner/nachwuchsligen （独・DFB公式FAQ）→ 25
+- https://www.knvb.nl/node/67215 （蘭・KNVB MO17/MO20下限年齢）→ 26
+- https://www.premierleague.com/en/news/4508636 （英・Premier League公式、1月窓とリコール）→ 27
+- https://media.dfl.de/sites/2/2021/06/Lizenzordnung-Spieler-LOS-2021-06-15-Stand.pdf （独・DFL LOS条文）→ 28
+- https://www.u-msc.com/wp-content/uploads/2026/03/Fesitival_Organization_Guide.pdf （英・Ontario Soccer Grassroots Festival Guide）→ 29
+- https://futuregirlssoccer.ca/wp-content/uploads/2023/12/2021_Ontario_Soccer_Grassroots_Standards_-_Approved-compressed.pdf （英・Ontario Soccer基準）→ 24
+- https://www.fff.fr/article/17983-la-presentation-de-la-phase-2.html （仏・FFF公式、女子U19第2段階）→ 30
+- https://evensubs.com/guides/equal-playing-time （英・FA/FAW/スコットランドFA照合）→ 22
+
+## 数字
+
+- 訪問URL: 19件（読み切り済9件／検索本文10件）
+- ドメイン: 16件（kicker.ch、thefa.com、fff.fr、knvb.nl、keepthingslevel.com、aboutfootballers.com、sportngin.com、bundesliga.com、squadd.co.uk、learn.englandfootball.com、amazonaws.com、dfb.de、premierleague.com、dfl.de、u-msc.com、futuregirlssoccer.ca、evensubs.com のうち重複除く）
+- 言語: 英語・ドイツ語・オランダ語・フランス語の4言語（母国語原典優先。28のDFL発表は公式サイト英語版、条文はドイツ語）
+- 有料加入: 0件
+
+## visit-log-d.md
+
+# visit-log-d（Batch5 D: スカウティング・評価・進路制度、31-40）
+
+取得日は全件2027-01-02。browser.searchで候補を出し、原典をbrowser.openで実際に開いて読んだもののみを本文の根拠にした（例外1件は下記に明記）。
+
+| 番号 | 開いた原典 | 国/言語 | 出典の別 |
+|---|---|---|---|
+| 31 | Talent Identification Guide: Module 3（FIFA Training Centre）https://www.fifatrainingcentre.com/en/environment/guide/high-performance/find/talent-identification-guide-module-3.php | 国際/en | 国際連盟ガイド |
+| 32 | Owen et al., A Comparison of In-person Versus Videorecorded Player Assessment by English Category One Football Academy Scouts（Journal of Expertise 2024）https://eprints.dkit.ie/id/eprint/1016/1/JoE_7_2_OwenEtAl_EarlyView.pdf | イングランド/en | 学術論文 |
+| 33 | EPPP: Helping Academy players reach their potential（Premier League公式）https://www.Premierleague.Com/news/2920464 | イングランド/en | リーグ公式 |
+| 34 | Lüdin - Agreement between scouts（FIFA Training Centre研究紹介、原論文J Sports Sci 2023）https://www.fifatrainingcentre.com/en/environment/research-brief/high-performance/find/luedin-agreement-between-scouts.php | スイス/en | 学術論文（連盟研究紹介） |
+| 35 | Murr et al., The prognostic value of physiological and physical characteristics in youth soccer: A systematic review（Eur J Sport Sci 2018）https://pubmed.ncbi.nlm.nih.gov/29161984/ | ドイツ/en | 学術論文（系統的レビュー、要旨） |
+| 36 | de Joode et al., Game Insight Skills as a Predictor of Talent for Youth Soccer Players（Frontiers 2021）https://pmc.ncbi.nlm.nih.gov/articles/PMC7844140/ | オランダ/en | 学術論文 |
+| 37 | Parent Hub - The Academy Experience（Premier League公式・保護者向け）https://www.premierleague.com/en/news/4016144 | イングランド/en | リーグ公式（保護者向け） |
+| 38 | Dugdale et al., Selected, Deselected, and Reselected（Frontiers 2021、LJMUリポジトリ要旨）https://researchonline.ljmu.ac.uk/cgi/export/eprint/14834/Simple/ljmu-eprint-14834.txt | イングランド/en | 学術論文（要旨） |
+| 39 | NCAA Initial Eligibility Requirements https://www.ncaa.org/eligibility-center/initial-eligibility-requirements/ および Resources for High Schools https://www.ncaa.org/eligibility-center/resources-for-high-schools/ | アメリカ/en | 協会公式 |
+| 40 | FIFA Parents' Guide 3 https://digitalhub.fifa.com/m/fec53f67fe46568/original/Guide-3-Key-considerations-in-dealing-with-approaches-by-football-agents.pdf および Guide 6 https://digitalhub.fifa.com/m/50d46f1853c80fd3/original/Guide-6-Parents-guide-to-representation-agreements.pdf | 国際/en | 国際連盟公式（保護者向け） |
+
+## 留保・未開読
+
+- 37の第2参照（retain-release保護者研究、Taylor & Francis）はbrowser.openが429（レート制限）で開けず、同一URLの再試行をしなかった。本文の根拠は開読したPremier League公式を主とし、同論文は検索結果に表示された要旨の範囲でのみ補助引用した。
+- 39のNCAA Division I詳細ページ（16科目・GPA等の数値）も429で開けなかったため、数値要件は本文に入れず、開読した2ページの範囲（ディビジョン差・認証主体・手続き責任）で記述した。
+- 35・38は要旨レベルでの開読（PubMed／大学リポジトリ）。効果量・人数等の数値は要旨記載の範囲に限った。
+- 有料加入・課金は一切なし。丸写しなし（全て自分の言葉で再構成）。
+
