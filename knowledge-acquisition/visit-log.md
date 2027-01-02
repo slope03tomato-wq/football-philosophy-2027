@@ -1712,3 +1712,321 @@ browser.searchで候補を集め、browser.openで実読した原典のみをノ
 - knowledge-pack/knowledge-pack-2027-01-02/existing-paths.txt を確認し、sporting director／multi-club／financial fair play／50+1／licensing等の既存ノート名と重ならないテーマ・ファイル名にした（既存のlicensing系は各国アカデミー／クラブ・ライセンスの概論で、本件04はDFL流動性判定に限定）。
 - batch1〜6・pilot-10の既存ノート名を確認し、運営・ガバナンス系の重複がないことを確認した（batch4 analysis-cの補強漏斗とは別に、09は組織配置に限定）。
 
+## 2027-01-02 バッチ8（もふもふ作成・統括検収）
+
+
+※個人40＋フィジカル30＋心理栄養医学30＝100本を全て収納。抄録・部分実読分は各ノートに範囲明記、未読原典は不使用・切替。
+
+
+# visit-log — Batch8 個人戦術A班（前線の受け・動き）
+
+取得日はいずれも 2027-01-02。browser.search で探し、browser.open で実際に開いて読んだ原典のみを根拠とした。
+
+| # | ノート | 国／言語 | ページ名 | URL | 出典の別 | 結果 |
+|---|---|---|---|---|---|---|
+| 01 | 01-cf-support-or-rupture-read-passer.md | Spain／es | Entrenamiento de delanteros: finalización, desmarques y ejercicios | https://dorsalcup.com/es/blog/entrenamiento-delanteros-futbol | 指導者教育 | 開いて読了 |
+| 02 | 02-cf-come-short-sprint-deep-shoulder-check.md | Germany／de | 3 Übungen, damit sich deine Stürmer im letzten Drittel clever freilaufen | https://fussballtraining24.de/3-uebungen-damit-sich-deine-stuermer-im-letzten-drittel-clever-freilaufen/ | 指導者教育 | 開いて読了 |
+| 03 | 03-cf-back-to-goal-layoff-or-hold-by-contact.md | France／fr | Remise du 9 dos au but : marquer sans pivot en N2/N3 | https://footcorners.com/article/remise-9-dos-but-marquer-sans-pivot-national-2-3 | 理論メディア | 開いて読了 |
+| 04 | 04-cf-diagonal-to-flank-drag-centre-back.md | Netherlands／nl | Spits in het voetbal: taken, loopacties en coachpunten | https://koachfootball.com/nl/kennisbank/rol-van-de-spits | 指導者教育 | 開いて読了 |
+| 05 | 05-winger-hold-width-choose-depth-or-feet.md | Netherlands／nl | De buitenspeler: breedte, één-tegen-één en de diepte | https://koachfootball.com/nl/kennisbank/buitenspeler-vleugelspeler | 指導者教育 | 開いて読了 |
+| 06 | 06-number-ten-half-space-arrive-on-time.md | Germany／de | Der Zehner im modernen Fußball - Taktik & Training | https://jcdonzdorf.de/der-zehner-im-modernen-fussball-taktik-training | 理論メディア | 開いて読了 |
+| 07 | 07-front-two-one-comes-one-goes-vertical.md | Italy／it | Verticalizzazione nel calcio, quando accelerare e quando aspettare | https://fcdsarmatese.it/verticalizzazione-nel-calcio-quando-accelerare-e-quando-aspettare | 理論メディア | 開いて読了 |
+| 08 | 08-winger-fix-fullback-inside-channel-arrival.md | Brazil／pt | Ataque pelo corredor interno: infiltração, cut-back e área | https://dorsalcup.com/br/blog/ataque-pelo-corredor-interno | 指導者教育 | 開いて読了 |
+| 09 | 09-winger-leave-touchline-create-space-for-others.md | France／fr | L'ailier au football : définition, rôles, types et caractéristiques | https://futboljobs.com/fr/lailier-au-football-definition-roles-types-et-caracteristiques/ | 理論メディア | 開いて読了 |
+| 10 | 10-mediapunta-scan-turn-or-arrive-at-edge.md | Spain／es | Qué es el mediapunta en el fútbol: función, cualidades y ejemplos | https://tarjetarojas.net/que-es-el-mediapunta-en-el-futbol-funcion-cualidades-y-ejemplos/ | 理論メディア | 開いて読了 |
+
+## 開けず破棄した原典（429）
+
+並行 open の集中で 429 となり開けなかったため、根拠に使わず別原典へ差し替えた（検索抜粋のみでは書いていない）。
+
+- スペイン語 WG 受けの姿勢記事（jorgerafaelabreu.es）
+- ポルトガル語 最初の接触記事（diegobuenofutebol.com.br）
+- イタリア語 trequartista 記事（coachesblog.net）
+- フランス語 numéro 10 記事（pocketcoaching.fr）
+- スペイン語 mediapunta 記事（es.coachesvoice.com、有料の可能性も含め未加入・未使用）
+
+有料加入は行っていない。
+
+
+# サイト訪問 足跡シート（Batch8 フィジカル分担A 筋力・パワー・速度力学10件分、2027-01-02）
+
+「読み切り」は対象記事・抄録を最後まで読んだ場合のみ済。抄録・部分実読は範囲を明記。有料加入なし（0件）。検索抜粋のみで書いたノートはない。429（レート制限）で開けなかった原典は参照に使わず別原典へ差し替え、下表に「未読・不使用」と記録した。
+
+| # | URL | ジャンル | 初回訪問日 | 読み切り | ノート化 |
+|---|---|---|---|---|---|
+| 1 | https://remaker.co.uk/blog/isometrics-in-season | physical/strength | 2027-01-02 | 済（対象記事） | 01 |
+| 2 | https://pubmed.ncbi.nlm.nih.gov/40272398/ | physical/strength | 2027-01-02 | 済（抄録のみ。全文未読） | 01 |
+| 3 | https://www.invicturi.com/blog/que-es-el-entrenamiento-vbt | physical/strength | 2027-01-02 | 部分（本文前半〜中盤まで実読） | 02 |
+| 4 | https://rodin.uca.es/xmlui/bitstream/handle/10498/29006/2022-23_TFG-JUN23_CarradoreRibeirodaSilvaRhulio_Memoria.pdf?sequence=1&isAllowed=y | physical/strength | 2027-01-02 | 部分（冒頭〜理論的基礎の途中まで実読。計画本体未読） | 02 |
+| 5 | https://jbmorin.net/2017/12/13/a-spreadsheet-for-sprint-acceleration-force-velocity-power-profiling/comment-page-1/ | physical/speed | 2027-01-02 | 済（対象記事） | 03 |
+| 6 | https://fsi.training/es/blogs/strength-exercises-acceleration-football | physical/speed | 2027-01-02 | 済（対象記事） | 04・05 |
+| 7 | https://fsi.training/en/blogs/speed-training-football-guide-santiago-zabaloy | physical/speed | 2027-01-02 | 済（対象記事） | 05 |
+| 8 | https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2024.1434995/full | physical/strength | 2027-01-02 | 済（本文。参考文献一覧は除く） | 06 |
+| 9 | https://sems-journal.ch/16539/ | physical/strength | 2027-01-02 | 済（対象記事） | 07 |
+| 10 | https://www.winsport.uk/articles/tendinopathy-isometric-heavy-slow-resistance-2026 | physical/strength | 2027-01-02 | 済（対象記事） | 08 |
+| 11 | https://www.coach-os.com/en/wiki/core-training-fussball-rumpfstabilitaet | physical/strength | 2027-01-02 | 済（対象記事） | 09 |
+| 12 | https://baliston-health.com/blog/limb-symmetry-index/ | physical/strength | 2027-01-02 | 済（対象記事） | 10 |
+
+## 未読・不使用（429レート制限で開けず、別原典へ差し替え）
+
+| URL | 当初予定 | 状態 |
+|---|---|---|
+| https://www.researchgate.net/profile/Firas-Zghal/publication/377874703_Jump_and_sprint_force_velocity_profile_of_young_soccer_players_differ_according_to_playing_position/links/65e796d8c3b52a117018d9cb/Jump-and-sprint-force-velocity-profile-of-young_soccer-players-differ-according-to-playing-position.pdf | 03の第2出典 | 未読・不使用（429） |
+| https://www.coach-os.com/de/wiki/antritt-fussball-verbessern | 04ドイツ語原典 | 未読・不使用（429）。04はスペイン語原典（FSI）へ差し替え |
+| https://fsi.training/en/blogs/strength-exercises-acceleration-football | 04英語版 | 未読・不使用（429）。同一記事のスペイン語版を実読して使用 |
+| https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0195477 | 05そり最適荷重 | 未読・不使用（429）。FSI解説2件へ差し替え |
+| https://www.researchsquare.com/article/rs-4521907/v1.pdf?c=1744663110000 | 05そり負荷 | 未読・不使用（429） |
+| https://pmc.ncbi.nlm.nih.gov/articles/PMC7039027/ | 06フライホイール若年選手 | 未読・不使用（429）。Frontiersオピニオン記事へ差し替え |
+| https://pubmed.ncbi.nlm.nih.gov/43008361/ | 07ヒラメ筋規範値抄録 | 未読・不使用（429）。SEMS講演要約のみ使用 |
+
+## 有料サービス台帳への追加
+
+- 0件（加入なし。抄録のみ実読の01第2出典は各ノート・本表に範囲を明記）
+
+
+# visit-log — Batch8 a-psychology（取得日2027-01-02）
+
+## 実読した原典（browser.openで本文・抄録を読んだもののみ根拠に使用）
+
+| # | URL | 言語 | 実読範囲 | 使用ノート |
+|---|---|---|---|---|
+| 1 | https://sportmental-trainer.de/mentaltraining-uebungen-fussball/ | de | 全文（210行） | 01,02,03,05,09 |
+| 2 | https://link.springer.com/article/10.1186/s40359-026-05564-5 | en | 序論〜方法（147行）＋考察・限界・結論（300〜379行） | 02 |
+| 3 | https://psycnet.apa.org/record/2011-16522-004 | en | 抄録全文 | 03 |
+| 4 | https://pubmed.ncbi.nlm.nih.gov/34843301/ | en | 抄録全文 | 04 |
+| 5 | https://purehost.bath.ac.uk/ws/files/158145863/Moore_et_al._2015_JSEP_UoB_.pdf | en | 著者稿PDF冒頭〜方法・結果冒頭（279行） | 05 |
+| 6 | https://www.tandfonline.com/doi/abs/10.1080/1750984X.2022.2116723 | en | 抄録＋序論〜方法（139行） | 07 |
+| 7 | https://revista-apunts.com/wp-content/uploads/2020/11/65-71.pdf | es | 本文冒頭〜方法（313行） | 08 |
+| 8 | https://pmc.ncbi.nlm.nih.gov/articles/PMC6220034/ | en | 抄録〜考察冒頭（187行） | 06 |
+| 9 | https://arxiv.org/html/1806.01114v4 | en | 冒頭〜順序制度の節（168行） | 10 |
+| 10 | https://elevercoaching.com/blog/coach-mental-football | fr | 全文（169行） | 09 |
+
+## 429・アクセス不可で不使用（検索抜粋のみでは書いていない）
+
+- 並列browser.open時に429（upstream rate limit）が発生: Springerクワイエットアイ論文、PsycNet目標設定、PMC凝集性、Psychology Todayリセット、BSE PK戦論文、ResearchGateクワイエットアイ、PubMed Filho凝集性の各初回試行は429で開けず不使用。別原典へ切替えた（06はPMC Timmis、07はTaylor & Francis本文、08はスペイン語Apunts原典、10はarXiv、09は独語＋仏語実務記事）。
+- https://clok.uclan.ac.uk/id/eprint/14051/1/14051_filho.pdf はAccess Deniedで不使用。
+- 有料本文（PsycNet抄録のみの03、Springer有料のクワイエットアイ訓練論文）は加入せず、抄録実読分のみ使用しノートに明記。有料加入は行っていない。
+
+## 言語内訳（参照URL延べ）
+
+- 英語 en: 7件（02,03,04,05,06,07,10の主出典）
+- ドイツ語 de: 1原典を5ノートで参照（01,02,03,05,09）
+- スペイン語 es: 1件（08）
+- フランス語 fr: 1件（09）
+- 参照URL実数: 10件（重複参照を除く実原典10件）
+
+
+# visit-log Batch8 個人戦術 B班「中盤の前進・保持」
+
+取得日は全件 2027-01-02。有料加入なし。母国語原典を優先し、browser.search で見つけた候補を browser.open で実読したものだけを参照に採用した。検索結果の抜粋のみのものは出典に使っていない。
+
+## 実ページ読解（採用）
+
+| # | URL | 言語 | 用途ノート | 出典の別 |
+|---|---|---|---|---|
+| 1 | https://www.fifatrainingcentre.com/es/practice/talent-coach-programme/position-specific/game-situations-developing-central-midfielders.php | es | 01・02・05 | 公式資料 |
+| 2 | https://www.flashpro10.com/es/sessions/build-up-pivot-and-inverted-full-back | es | 01・06 | 指導者教育 |
+| 3 | https://www.sportmagazine.it/calcio/2026/09/01/il-ruolo-del-centrocampista-tra-pressing-e-transizioni/ | it | 02 | 理論メディア |
+| 4 | https://pepguardiola.es/mediocentro/ | es | 03 | 理論メディア |
+| 5 | https://www.aentreno.com/es/component/content/article/consigna-9-la-profundidad?Itemid=104&catid=4324 | es | 03 | 指導者教育 |
+| 6 | https://futbolhorarios.com/articulos/que-es-la-pausa-futbol/ | es | 04 | 理論メディア |
+| 7 | https://thebenchviewsoccer.com/es-mx/analisis/control-del-tempo-cuando-acelerar-o-frenar-el-juego-como-centrocampista--5RXD0t | es | 04 | 理論メディア |
+| 8 | https://dropseet.com/es/ejercicios/progresion-interior-que-recibe-entre-lineas/ | es | 05 | 指導者教育 |
+| 9 | https://rotativo.com.mx/mediocampo-hibrido-rotacion-posicional-futbol-elite | es | 06 | 理論メディア |
+| 10 | https://profootballtraining.com/es/como-proteger-balon-futbol-bajo-presion/ | es | 07 | 指導者教育 |
+| 11 | https://futbolexplicado.com/como-proteger-el-balon-en-futbol-tecnica-del-cuerpo-y-6-ejercicios/ | es | 07 | 実践者記録 |
+| 12 | https://dropseet.com/es/ejercicios/el-mediapunta-entre-lineas-recibir-y-asistir/ | es | 08 | 指導者教育 |
+| 13 | https://futbolhorarios.com/articulos/que-es-el-pase-filtrado/ | es | 08 | 理論メディア |
+| 14 | https://coachingamericansoccer.com/advanced-skills/soccer-dummy-pass/ | en | 09 | 指導者教育 |
+| 15 | https://thebenchviewsoccer.com/es/analisis/retencion-y-reciclaje-del-balon-para-centrocampistas-guia-tactica--DqlcED | es | 10 | 理論メディア |
+| 16 | https://lasfutbolistas.com/como-rompe-fc-barcelona-presion-alta-salida-balon/ | es | 10 | 理論メディア |
+
+## 開けなかったURL（429・未読・ノート未使用）
+
+browser.open が 429（レート制限）で開けなかったため、以下の候補は出典に使わず、別原典へ差し替えた。
+
+- https://www.jorgerafaelabreu.es/2026/12/como-los-centrocampistas-superan-la.html
+- https://filosofiafutbol.com/el-tiempo-en-el-futbol-una-dimension-que-el-jugador-debe-aprender-a-gestionar/
+- https://thebenchviewsoccer.com/es-es/analisis/pases-verticales-como-los-centrocampistas-rompen-lineas-desde-el-mediocampo--LK4VYW
+- https://es.coachesvoice.com/cv/espacios-intermedios-analisis-explicacion/
+- https://www.jorgerafaelabreu.es/2026/12/rotaciones-de-centrocampistas-para.html
+- https://cbsgava.es/como-usar-los-desmarques-en-futbol-para-abrir-espacios
+- https://futbolisland.app/es/learn/soccer-terms/dummy
+
+## 検索で見つけたが採用しなかったもの
+
+- サイドチェンジ（cambio de orientación）系記事：pilot-10/01-switch-of-play-timing.md と主題が重なるため、ノート化自体を取りやめてスルー（dummy）に差し替えた
+- フットサルの pívot／rotaciones 記事：競技が異なるため除外
+- ゲーム解説・有料ユニット販売ページ：除外（加入・購入なし）
+
+
+# visit-log Batch8 physical B-conditioning（2027-01-02）
+
+## 実読して参照に使用（本文または抄録範囲を明記）
+- https://formations.balliumfootball.com/es/ressources/tests-physiques-football-vma （スペイン語・本文実読）
+- https://chelohenigbis.blogspot.com/2014/06/programa-de-carrera-de-6-semanas-para.html （スペイン語訳・本文実読。表の一部画像は未読）
+- https://strivn.net/fr/blog/test-30-15-ift-protocole-calcul-vift/ （フランス語・本文実読）
+- https://barcainnovationhub.fcbarcelona.com/blog/yo-yo-intermittent-recovery-test-and-its-relationship-with-other-field-tests-for-footballers/ （英語・本文実読）
+- https://pubmed.ncbi.nlm.nih.gov/12673156/ （英語・抄録のみ）
+- https://www.mdpi.com/1660-4601/18/5/2721 （英語・本文実読、序論〜結果冒頭精読）
+- https://iris.unipa.it/bitstream/10447/667203/2/pillitteri-et-al-2024-translating-player-monitoring-into-training-prescriptions-real-world-soccer-scenario-and.pdf （英語・本文実読、冒頭〜負荷概念節精読）
+- https://hull-repository.worktribe.com/output/4221298/the-utility-of-playerload-in-soccer-an-examination-of-the-reliability-validity-determinants-and-the-within-match-patterns （英語・博士論文要旨のみ、PDF全文未読）
+- https://athlemetry.pro/en/blog/wellness-questionnaire-football/ （英語・本文実読）
+- https://research.poin-t-go.com/en/research/wellness-questionnaire-hooper-index （英語・本文実読）
+- https://www.ssns.ch/wp-content/uploads/2025/11/HotTopic_Reisen_V5.0.pdf （ドイツ語・本文実読）
+- https://www.fifpro.org/en/articles/2025/03/overcoming-jet-lag-and-travel-fatigue-tips-for-footballers （英語・本文実読）
+- https://gradedhealth.org/topics/cold-water-immersion （英語・本文実読）
+- https://scienmag.com/ice-baths-reconsidered-landmark-review-maps-when-cold-water-immersion-helps-athletes-and-when-it-backfires/ （英語・本文実読、原論文全文未読）
+- https://culturacientifica.com/2017/11/17/los-beneficios-las-prendas-compresion-los-jugadores-futbol/ （スペイン語・本文実読）
+- https://blog.marti.mx/ropa-de-compresion-beneficios-y-mejores-opciones/ （スペイン語・本文実読）
+- https://bjsm.bmj.com/node/77311 （英語・本文実読、抄録〜方法精読）
+- https://altitudedream.com/en/altitude-training-for-team-sports-players/ （英語・本文実読、ベンダー記事）
+- https://barcainnovationhub.fcbarcelona.com/blog/what-effects-can-holidays-have-on-football-players/ （英語・本文実読）
+- https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0087803 （英語・本文実読、抄録〜方法精読）
+
+## 未読・不使用（参照に使っていない）
+- https://martin-buchheit.net/2018/09/25/football-specific-fitness-testing-adding-value-or-confirming-the-evidence/ （browser.open 429のため未読・不使用、差し替え済み）
+- https://www.tafadycursos.com/recursos/trabajo-resistencia-interval-training/ （ロボット確認画面のため本文未読・不使用）
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC8782283/ （browser.open 429のため未読・不使用、Hull要旨へ差し替え）
+- https://strivn.net/en/blog/wellness-questionnaire-football-hooper-index/ （browser.open 429のため未読・不使用、Athlemetry/PoinTへ差し替え）
+- https://www.ihht-therapie.zuerich/blog/hhentraining-und-ihht-im-fuball-physiologische-anpassungen-und-leistungssteigerung （browser.open 429のため未読・不使用、BJSM/Altitude Dreamへ差し替え）
+
+## 留保
+- 検索抜粋のみで書いたノートはない。全ノート、実読した本文または明記した抄録範囲に基づく。
+- 有料加入なし。全文有料論文は抄録範囲のみ使用し各ノートに明記。
+
+
+# サイト訪問 足跡シート（Batch8 b-nutrition 10件分、2027-01-02）
+
+「読み切り」は対象記事・該当節を最後まで読んだ場合のみ済。抄録のみのものは明記。有料加入なし。検索抜粋のみで書いたノートは0件。
+
+| # | URL | ジャンル | 初回訪問日 | 読み切り | ノート化 |
+|---|---|---|---|---|---|
+| 1 | https://bjsm.bmj.com/content/55/8/416 | principles/nutrition | 2027-01-02 | 済（試合日・練習日・ビタミンD・移動・サプリメント・アルコール節を実読。全文1989行中該当節） | 01,02,03,04,05,06,07,08,09,10 |
+| 2 | https://ernaehrungs-umschau.de/wp-content/uploads/2026/free_pdfs/EU11_2019_M660_M667_neu.pdf | principles/nutrition | 2027-01-02 | 済（前負荷・負荷中・直後回復節、965行中595行まで実読） | 01,07 |
+| 3 | https://archivosdemedicinadeldeporte.com/articulos/upload/Doc-consenso-ayudas-2019.pdf | principles/nutrition | 2027-01-02 | 済（クレアチン節10.1・硝酸塩節10.16を実読。全体11523行中の該当節） | 03,05 |
+| 4 | https://bjsm.bmj.com/content/52/7/439 | principles/nutrition | 2027-01-02 | 済（全文484行実読） | 04,05,10 |
+| 5 | https://pubmed.ncbi.nlm.nih.gov/36870101/ | principles/nutrition | 2027-01-02 | 抄録のみ（全文未読。ノートに明記） | 04 |
+| 6 | https://www.anses.fr/fr/content/vitamine-d-pourquoi-et-comment-assurer-un-apport-suffisant | principles/nutrition | 2027-01-02 | 済（全文155行実読） | 06 |
+| 7 | https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0088384 | principles/nutrition | 2027-01-02 | 済（抄録・序論・方法実読） | 08 |
+
+## 429で開けず不使用にした原典（再試行なし・別原典へ切替）
+- ISSNクレアチン声明（PMC5469049）: 429 → SEMD合意文書（西）へ切替
+- DFBアカデミー栄養補給記事（dfb-akademie.de）: 429 → DGEポジションペーパー（独）へ切替
+- Kölner Liste公式（koelnerliste.com）: 429 → UEFA声明内のプログラム列挙のみ使用し、公式詳細は書いていない
+- DGE「Ernährung und Sport」ページ（dge.de）: 429 → DGE炭水化物ポジションペーパーPDFへ切替
+
+## 有料サービス台帳への追加
+- 0件（加入なし）
+
+
+# サイト訪問 足跡シート（Batch8 個人戦術C班 守備10件分、2027-01-02）
+
+「読み切り」は対象記事を最後まで読んだ場合のみ済。browser.search→browser.openで実読した原典のみを使用。
+
+| # | URL | ジャンル | 初回訪問日 | 読み切り | ノート化 |
+|---|---|---|---|---|---|
+| 1 | https://dorsalcup.com/es/blog/defender-centros-laterales-area | 02-principles | 2027-01-02 | 済（対象記事） | full-back-block-cross-at-source.md |
+| 2 | https://www.formacionprofesional.info/defensa-y-despejes/ | 02-principles | 2027-01-02 | 済（対象記事） | centre-back-clearance-direction-high-wide.md |
+| 3 | https://www.notiziainterista.it/rientri-dei-quinti-nella-fase-difensiva-dell-inter-l-automatismo-che-protegge-la-corsia/ | 04-roles | 2027-01-02 | 済（対象記事） | wing-back-jump-or-drop-by-covered-ball.md |
+| 4 | https://www.notiziainterista.it/marcatura-a-zona-o-a-uomo-nella-difesa-inter-il-criterio-che-cambia-tutto-in-area/ | 02-principles | 2027-01-02 | 済（対象記事） | centre-back-zone-to-man-red-zone-switch.md |
+| 5 | https://www.watson.ch/856850870-fc-wetzikon-2-diese-8-coaching-punkte-beachten-wir-in-der-viererabwehrkette | 02-principles | 2027-01-02 | 済（対象記事） | back-four-sickle-triangle-shape-switch.md |
+| 6 | https://www.chercheunclub.com/defendre-en-zone-au-football-techniques-et-conseils | 02-principles | 2027-01-02 | 済（対象記事） | midfielder-press-jump-trigger-no-cover-no-jump.md |
+| 7 | https://www.thepressingzone.com/underlap/ | 02-principles | 2027-01-02 | 済（対象記事） | full-back-underlap-blindside-half-space.md |
+| 8 | https://tacticsmind.com/es/blogs/news/cambio-de-orientacion-futbol | 02-principles | 2027-01-02 | 済（対象記事） | defending-switch-flight-time-two-tempo-slide.md |
+| 9 | https://touchlinenotes.com/it/notes/terzo-uomo/ | 02-principles | 2027-01-02 | 済（対象記事） | midfielder-third-man-runner-early-slide.md |
+| 10 | https://dorsalcup.com/blog/defender-cruzamentos-organizacao-da-area | 02-principles | 2027-01-02 | 済（対象記事） | centre-back-line-height-by-cross-origin.md |
+
+## 開けなかった原典（不使用）
+
+browser.openの429（取得制限）で開けなかった以下の候補は使用せず、同一テーマの別原典へ切り替えた。再試行はしていない。
+
+- https://MOOCit.de/index.php?curid=80655 （中盤プレス）
+- https://teloframe.com/training-drills/underlap-and-cut-back-crossing （アンダーラップ）
+- https://es.coachesvoice.com/cv/cambios-orientacion-tactica/ （サイドチェンジ）
+- https://book.insporta.app/it/football/level-6/marking-systems-zonal-man-oriented-and-hybrid/ （受け渡し）
+- https://www.easy2coach.net/pt-pt/futebol/planos-de-treino/u14-u23/semana-36/ （CB対角マーク）
+- https://scalafoot.fr/pressing-triggers-adversaire.html （プレス合図）
+- https://mysoccerpad.com/fr/blog/pressing-collectif-football （プレス合図）
+
+## 有料サービス台帳への追加
+
+なし（加入・課金なし）。
+
+
+# visit-log — batch8/physical/c-medical（取得日2027-01-02）
+
+## 実際に開いて読んだ原典（参照に使用）
+- 21: Springer/Knee Surg Sports Traumatol Arthrosc「Development of a test battery...ACLR」全文（抄録・方法・結果・考察冒頭まで）。https://link.springer.com/article/10.1007/s00167-016-4246-3
+- 22: BJSM「Return to play after hamstring injuries...Delphi」全文前半。https://bjsm.bmj.com/node/109074 ／ 蘭語 Personal. Sportpraktijk Mechelen 全文。https://www.mpc-mechelen.be/nl/kine/terug-sporten-na-een-blessure-waarom-pijnvrij-niet-klaar-is
+- 23: BJSM「Doha agreement meeting...groin pain」全文前半。https://bjsm.bmj.com/node/78251 ／ 西語 Radiología（Elsevier）「Dolor inguinal en atletas」全文前半。https://www.elsevier.es/es-revista-radiologia-119-articulo-dolor-inguinal-atletas-una-revision-S0033833826000056?newsletter=true
+- 24: REAP Concussion Navigator 段階的RTS表（アムステルダム合意2022）全文。https://reap.concussionnavigator.org/pace ／ 仏語 Fractall「Protocole Commotion Cérébrale: Étapes FA et RFU」本文。https://fractall.fit/fr/blog/posts/protocole-commotion-retour-au-jeu-etapes
+- 25: Barça Innovation Hub「Fifth metatarsal fracture in footballers」本文。https://barcainnovationhub.fcbarcelona.com/blog/fifth-metatarsal-fracture-footballers/ ／ PubMed抄録 Moraesら2026 ビタミンDメタ解析（抄録のみ）。https://pubmed.ncbi.nlm.nih.gov/42226402/
+- 26: IOC合意声明 Part1 全文PDF（定義・重症度・RTS手順・運動チャレンジの節を精読）。https://stillmed.olympics.com/media/Documents/Athletes/Medical-Scientific/Consensus-Statements/Acute-respiratory-illness-in-athletes-part-1.pdf
+- 27: PubMed抄録 FIFA成人心臓スクリーニング合意2026（抄録のみ）。https://pubmed.ncbi.nlm.nih.gov/43234471/ ／ PMC全文 FIFAユース心臓スクリーニング合意2025（要旨・キーポイント・序論）。https://pmc.ncbi.nlm.nih.gov/articles/PMC12171438/
+- 28: PMC全文 Hullら2009 EIB診断調査。https://pmc.ncbi.nlm.nih.gov/articles/PMC2702295/ ／ PubMed抄録 Priceら2022 下気道機能障害有病率（抄録のみ）。https://pubmed.ncbi.nlm.nih.gov/34872908/
+- 29: 独語 DFB-Akademie「Eigenmassage mit Schaumstoffrollen」全文。https://www.dfb-akademie.de/studie/eigenmassage-mit-schaumstoffrollen/-/id-15000123 ／ Active Rehab 教育記事全文。https://activerehab.vercel.app/en/insights/foam-rolling-what-the-evidence-shows
+- 30: Research Square プレプリント系統的レビュー「The Impact of Football Boot Design...」抄録・序論・表の一部。https://assets-eu.researchsquare.com/files/rs-8081392/v1/d51fe6e4-ed00-4f2c-980d-47321a2f5eff.pdf
+
+## 開けなかった・未読のため参照に使わなかったもの（429等）
+- browser.open 並行実行時に429（レート制限）が発生し、以下は未読・不使用として差し替えた:
+  - NorthLine「neck check」記事の代替としてIOC合意PDFを使用（NorthLine自体は後に開けたが商業サイトのため参照に採用せず）。
+  - FIFA公式「Sudden cardiac arrest」ページ（inside.fifa.com）未読・不使用。代替: FIFA合意2件。
+  - IOC喘息合意PDF（stillmed.olympic.org、2008年）未読・不使用。代替: Hullら2009＋Priceら2022抄録。
+  - PubMed抄録 Cheathamら2015 フォームローリング系統的レビュー未読・不使用。代替: DFB独語解説＋教育記事。
+  - Springer掲載版スパイク系統的レビュー（link.springer.com）未読・不使用。代替: 同論文のResearch Squareプレプリント全文。
+  - 伊語 clinicanering「Esami del cuore del calciatore」429で未読・不使用。代替: FIFAユース合意全文。伊語原典は今回未収録（留保）。
+- 検索結果の抜粋のみで書いた箇所はない。抄録のみ閲覧の3件（25ビタミンD、27成人FIFA、28 Price）は各ノート参照欄に「抄録のみ閲覧」と明記した。
+
+
+# visit-log（Batch8 c-medical）
+
+取得日は全て2027-01-02。browser.search→browser.openで本文を実読した原典のみを使用。検索抜粋のみでは書いていない。429で開けなかった原典は不使用とし別原典へ切り替えた（下記）。
+
+## 実読した原典（使用）
+1. BJSM ハムストリングRTP Delphi（Netherlands/en）https://bjsm.bmj.com/content/early/2017/03/30/bjsports-2016-097206?versioned=true — 要旨・書誌・著者所属まで（全文は購読壁のため要旨範囲）
+2. スペイン臨床解説 足関節捻挫（Spain/es）https://www.traumatologo-murcia.es/esguince-tobillo-deportista/ — 全文126行
+3. BJSM Doha合意（Qatar/en）https://bjsm.bmj.com/node/78251 — 全文669行
+4. BJSM 骨ストレス損傷メタ分析 PubMed要旨（Germany/en）https://pubmed.ncbi.nlm.nih.gov/36720584/ — 要旨全文
+5. FIFA若年心臓スクリーニング合意 PMC（Switzerland/en）https://pmc.ncbi.nlm.nih.gov/articles/PMC12171438/ — 要旨・キーポイント・序論＋AED 3分条項をfindで確認
+6. DFB 突然死専門家インタビュー（Germany/de）https://www.dfb.de/news/detail/ploetzlicher-herztod-experten-tipps-zur-vorbeugung-248178/ — 全文158行
+7. ATS EIBガイドラインPDF（United States/en）https://www.thoracic.org/statements/resources/allergy-asthma/exercise-induced-bronchoconstriction.pdf — 要旨・推奨・序論（冒頭262行）
+8. LSB Niedersachsen 風邪後スポーツ解説（Germany/de）https://lsb-niedersachsen.vibss.de/sportpraxis/sport-theorie/klinikwissen-sportmedizin/verletzungen-erkrankungen-und-regeneration/sport-nach-erkaeltung?type=123 — 全文93行
+9. Oralpedia 選手の口腔健康（Spain/es）https://oralpedia.org/boca-y-salud-general/deportistas-y-salud-oral/ — 全文215行
+10. DFB ヘディング公式指針（Germany/de）https://www.dfb.de/content/kopfballspiel — 全文83行
+11. 無症候選手膝BMO研究 PMC（United Kingdom/en）https://pmc.ncbi.nlm.nih.gov/articles/PMC7205964/ — 要旨・方法・結果（冒頭287行）
+
+## 429で開けず不使用にした原典（別原典へ切替）
+- スペイン語 慢性足関節不安定性ガイド（nudocero.es）→ traumatologo-murcia.es へ切替
+- BJSMブログ 段階的復帰（blogs.bmj.com）／IOC呼吸器合意PDF（stillmed.olympics.com）→ LSB Niedersachsen解説（IOC合意引用）へ切替
+- UCL 口腔スクリーニングPDF（discovery.ucl.ac.uk）→ Oralpedia（BJSM研究引用）へ切替
+- DFB-Akademie ヘディング記事（dfb-akademie.de）→ DFB公式ヘディング指針へ切替
+- 腰椎MRI無症候研究PDF（research.stmarys.ac.uk）→ PMC膝BMO研究へ切替
+- ドイツスポーツ医学誌 疲労骨折PDF（germanjournalsportsmedicine.com、2001年）→ 不使用（骨ストレスはBJSMメタ分析のみ）
+
+## 既存重複確認
+- batch5/physical/（02ノルディック、16暑熱、18内転筋、19足関節、20PHV）、batch5/youth/（05ヘディング、06オスグッド）、batch6/women/a-body/（01ACL、09脳震盪性差）、batch7/rules、kpack existing-paths.txt を確認。各ノートに関連明記し主題分離した。
+
+
+# visit-log Batch8 individual d-transition
+
+取得日は全件 2027-01-02。browser.search→browser.openで実読した原典のみを参照に採用。有料加入なし。母国語原典優先（スペイン語7件・英語3件）。
+
+| # | URL | 国／言語 | 読み切り | ノート化 |
+|---|---|---|---|---|
+| 1 | https://futbolexplicado.com/transiciones-en-futbol-que-son-por-que-deciden-partidos-y-como-entrenarlas/ | Spain／es | 済 | 01 |
+| 2 | https://coachnotes.co.uk/blogs/how-to-coach/how-to-coach-counter-pressing | England／en | 済 | 02 |
+| 3 | https://www.elmundodeldeporte.com/transicion-defensiva-en-futbol-como-leer-la-reaccion-de-un-equipo-tras-perder-el-balon | Spain／es | 済 | 03 |
+| 4 | https://futbolexplicado.com/como-proteger-el-balon-en-futbol-tecnica-del-cuerpo-y-6-ejercicios/ | Spain／es | 済 | 04 |
+| 5 | https://futbolhorarios.com/articulos/que-es-el-balon-dividido/ | Spain／es | 済 | 05 |
+| 6 | https://masterthegamefootball.com/weak-foot-under-pressure.html | England／en | 済 | 06 |
+| 7 | https://murciafootballacademy.com/what-does-a-yellow-card-mean-in-soccer-rules/ | Spain／en | 済 | 07 |
+| 8 | https://footyeye.com/es/tactics/game-management | Spain／es | 済 | 08 |
+| 9 | https://www.flashpro10.com/es/learn/attacking-1v1 | Spain／es | 済 | 09 |
+| 10 | https://www.flashpro10.com/es/sessions/exercise/defensive-heading-and-clearing | Spain／es | 済 | 10 |
+
+## 検索で見つけたが採用しなかったもの
+
+- 検索結果のみで開いていない候補（flashpro10の別セッション、bcoach PDF、各種量産系解説）は出典に使っていない
+- GK固有の主題はbatch3との重複回避のため扱っていない
+

@@ -84,3 +84,17 @@
 | [striker-near-post-front-defender-finish-choice.md](striker-near-post-front-defender-finish-choice.md) | FWはニアで待たず、最後の一歩で守備者の前へ割り込んで当てる | 1 |
 | [winger-cut-inside-strong-foot-angle.md](winger-cut-inside-strong-foot-angle.md) | ウイングのカットインは外の脅威を残してから利き足の角度を作る | 1 |
 | [winger-defensive-tuck-vs-track-full-back.md](winger-defensive-tuck-vs-track-full-back.md) | ウイングの守備は戻り切るより、内を閉じてから外へ出る | 1 |
+| [01-cf-support-or-rupture-read-passer.md](01-cf-support-or-rupture-read-passer.md) | CFは保持者が出せる瞬間に合わせて受けるか背後かを選ぶ | 1 |
+| [02-cf-come-short-sprint-deep-shoulder-check.md](02-cf-come-short-sprint-deep-shoulder-check.md) | CFの「短く来て深く sprint」は肩越し確認で分岐する | 1 |
+| [03-cf-back-to-goal-layoff-or-hold-by-contact.md](03-cf-back-to-goal-layoff-or-hold-by-contact.md) | 背負ったCFは接触の強さでワンタッチ落としと保持を使い分ける | 1 |
+| [04-cf-diagonal-to-flank-drag-centre-back.md](04-cf-diagonal-to-flank-drag-centre-back.md) | WGが内へ入るときCFは斜めに外へ流れCBを連れ出す | 1 |
+| [05-winger-hold-width-choose-depth-or-feet.md](05-winger-hold-width-choose-depth-or-feet.md) | WGは幅を保ち、SBとの距離で背後か足元かを選ぶ | 1 |
+| [06-number-ten-half-space-arrive-on-time.md](06-number-ten-half-space-arrive-on-time.md) | トップ下はハーフスペースへ「ちょうどその秒」に現れる | 1 |
+| [09-winger-leave-touchline-create-space-for-others.md](09-winger-leave-touchline-create-space-for-others.md) | WGはタッチラインを離れる時刻で内と外の空間を作り替える | 1 |
+| [10-mediapunta-scan-turn-or-arrive-at-edge.md](10-mediapunta-scan-turn-or-arrive-at-edge.md) | トップ下は受ける前の走査で回転・最終パス・エリア際到着を選ぶ | 1 |
+| [01-pivote-carry-until-midfielder-jumps.md](01-pivote-carry-until-midfielder-jumps.md) | ピボーテがフリーなら横へ振らず、相手MFが跳ぶまで運んで空いた男へ渡す | 1 |
+| [02-interior-vertical-carry-fix-release.md](02-interior-vertical-carry-fix-release.md) | インテリオール／メッツァラの縦運びはドリブルでなく、相手を1人引き出して味方を空ける領地取得 | 1 |
+| [04-number-ten-pausa-tempo-control.md](04-number-ten-pausa-tempo-control.md) | 10番のpausaは止まるためでなく、相手を寄せて味方を整えてから一番良いパスを選ぶ1秒 | 1 |
+| [05-pivote-vertical-pass-between-lines-timing.md](05-pivote-vertical-pass-between-lines-timing.md) | ピボーテの縦パスは受け手が影から外れた瞬間だけが正解で、早い縦はただの寄贈になる | 1 |
+| [07-eight-shielded-carry-body-between.md](07-eight-shielded-carry-body-between.md) | 8番の体を入れた保持は時間を買う手段で、出口が見えたらすぐ手放す | 1 |
+| [08-mediapunta-through-pass-filtrado-timing.md](08-mediapunta-through-pass-filtrado-timing.md) | 10番のスルーパス（pase filtrado）は隙間・瞬間・走りの3つが揃ったときだけ蹴る | 1 |
